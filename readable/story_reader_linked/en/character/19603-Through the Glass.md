@@ -49,8 +49,6 @@ What is stirring beyond the wall? Calamity.
 
 **Kakania:** It is as simple as this, right.
 
-Kakania: ...She holds up the knot in her hand.But there are no cheers of jubilation.Despite the knots in their hands, the people around her have all started to melt away in the rising rain.Kakania: ...Kakania: ...
-
 **Kakania:** ...
 
 She holds up the knot in her hand.

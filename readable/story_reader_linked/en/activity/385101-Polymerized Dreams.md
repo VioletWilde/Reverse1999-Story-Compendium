@@ -534,8 +534,6 @@ Six steel cables shoot out from the Bumblebee and attach to the Turbine, lifting
 
 **X:** Come on. Why don't we check out some of the local music!
 
-Vertin: This place really is like what the prediction indicated—a world that champions science, rationality, and order. Wouldn't you agree, Mesmer?Vertin: I think you might like it here after all. Think of it as a paid vacation.Mesmer Jr.: I won't deny the appeal.Mesmer Jr.: But since I'm here with you two, I'd call this a business trip at best.X: I propose we look at it as an academic exchange, the kind with complimentary refreshments, featuring the illustrious Dr. Vertin, Dr. Mesmer Jr., and Dr. X.Vertin: I think I'm the only one that feels out of place here, "Doctors."X: Ah, well, here's to a pleasant trip.
-
 **Vertin:** This place really is like what the prediction indicated—a world that champions science, rationality, and order. Wouldn't you agree, Mesmer?
 
 **Vertin:** I think you might like it here after all. Think of it as a paid vacation.
@@ -3825,8 +3823,6 @@ Mesmer leans over to inspect her reckless colleague. X, meanwhile, is still nurs
 **Right:** Synchronization complete. Please allow me to provide help.
 
 Right connects herself to the Artificial Somnambulism machine without hesitation.
-
-Right: Warning: data ... overflow ...Vertin: Left? Right?Mesmer Jr.: W-What are they doing?X: I believe this is their method of sharing computational power. Though the ballet aesthetic only serves as a personal affectation of the designer.X: Watch out!
 
 **Right:** Warning: data ... overflow ...
 

@@ -42,8 +42,6 @@ One instant captured, forever immortalized.
 > The universe is far from innocent.
 
 <!-- reader-body:start -->
-???: \*breathing\* Take a deep breath, and relax.???: This is my debut. I can't fail, not now. I have to do this for Mr. and Mrs. Kozlov and everyone in the circus. I must make them proud.???: Mrs. Kozlov told me that I must guide the air through my body until it finds its balance.???: Left, right. Good. Now, wave to the audience and say hello.???: Oh, no!???: I can do this. I'm almost there.Steady yourself. Find your footing on a strand-thin wire.Is it even there????: I can have this handled. First, I need to ...???: I ...???: There's no absolute direction up there. Up or down depends on the reference you choose.???: I think she has the right to know what the "Storm" really is.???: We will still need to cross the year 1999.???: Alia. Come home.
-
 **???:** \*breathing\* Take a deep breath, and relax.
 
 **???:** This is my debut. I can't fail, not now. I have to do this for Mr. and Mrs. Kozlov and everyone in the circus. I must make them proud.
@@ -5360,8 +5358,6 @@ I will complete my mission.
 ***
 
 There's no sound anymore. Just her breathing inside the helmet and the beat of her heart in her ears.
-
-Kiperina: My existence will be small and short. There are many, many others like me, searching for answers from the universe.Kiperina: But there is no answer to be found. No answers but the ones we choose for ourselves.Kiperina: It's been our choice the whole time.Kiperina: The past is in the past, and the future will wait for us. There is no time to be spared on regrets in the moment.Kiperina: I must keep going, venture further into this world to uncover what's in the distance, to know whether things that vanish come back or not.Kiperina: I must keep going or die trying.
 
 **Kiperina:** My existence will be small and short. There are many, many others like me, searching for answers from the universe.
 

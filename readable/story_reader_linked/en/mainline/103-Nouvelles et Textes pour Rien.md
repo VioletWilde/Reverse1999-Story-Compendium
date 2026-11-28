@@ -4750,8 +4750,6 @@ On the night of the 27th
 
 **“The Ring”:** ... Damn it! It's the patrol team.
 
-Vertin: People in the classroom, distract them.Student C: Roger that!Patroller: It'll be the curfew soon. What are you doing here?“The Ring”: I ... I had an upset stomach and was trying to walk it off. Sorry, sir, I'm heading back to the dorm now.Patroller: Stop. Show me your ID.Constantine: Ba4. Cut off the power for the central watchtower for five minutes.Vertin: ...! Fuse box tripped?! Now is the time! Go!Student C: Sir, sir ...! The light is out in the central tower. Please come take a look! Is it gonna be problematic?Patroller: What ... We are going back.Vertin: Everyone, go to the library now!Vertin: It's difficult to sneak out of the dorm at this time ... Isabella, if we get stopped by the supervisor, be prepared for conflict.Constantine: Bb3. Are the flower bouquets for the dorm supervisor in position? There're also quite a number of gifts in them.Vertin: Heads down, stay low ... Don't get caught ... hm?Isabella: How come there're so many visitors at the supervisor's office ... They won't see us getting by.Vertin: Great. Go!Student B: How long until you get here? I'm already at the back of the library.Isabella: Is the window still open at A12? The caretakers didn't notice it, did they?Student B: Yeah, but ... window A12 is a small one! Only little girls like you can get in!Isabella: Ah ... How come ...Isabella: I chose it for it's hidden in the corner ... This is awful ...Student B: It's ok, don't worry! Ha ...! I'm in! A11 is not locked either!Student B: You can get in through A11 too!Constantine: 0-0. The windows were all left opened, just in case.Constantine: The caretaker would of course be careless at work, given the inspection was just over.Constantine: What's your move then, Vertin? To boldly push forward or ... start to feel skeptical?Vertin: Amazing, everything is going so well today. You keep watching. We will be right there!Constantine: Heh-heh ...
-
 **Vertin:** People in the classroom, distract them.
 
 **Student C:** Roger that!
@@ -5275,8 +5273,6 @@ Like a celebratory salute ...
 Meanwhile, people's clothes fall to the ground like confetti.
 
 At last, a scratchy sound, like something ferrous, falls on the ground.
-
-Vertin: ...?Vertin: ...!Vertin.Z: Do you want to be ... the Timekeeper?Constantine: Heh, checkmate.
 
 **Vertin:** ...?
 

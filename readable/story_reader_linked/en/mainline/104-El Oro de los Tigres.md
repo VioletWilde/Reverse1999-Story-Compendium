@@ -67,8 +67,6 @@ The slender figure gets up. The lobby is as spacious as it used to be, but she's
 
 **Druvis Ⅲ:** Is it because I haven't seen them for so long?
 
-Rarely this place would be in such serenity.Since their return to the Foundation, each one of them has been invited to a one-on-one talk with the Foundation's personnel.Druvis Ⅲ: Vertin ... was the first to leave.Druvis Ⅲ: She said she was going to talk to Madam Z about which department we would belong to. I haven't heard from her since then.Vertin: Yes. Here are their background reports I wrote for your perusal.Druvis Ⅲ: Then, Sotheby.Druvis Ⅲ: Her boredom was swept away by the invitation. She departed in such a haste that her beloved doll was left behind on the carpet.Vertin: This is Sotheby. A well-educated lady born in a traditional arcanist family.Vertin: She comes from an extremely privileged background. Her family had a special influence around the world.Vertin: Besides, she has limited social skills and scientific knowledge. It will be difficult to assimilate her.Druvis Ⅲ: Compared to Sotheby, Mr. APPLe was apparently not very happy to be invited. When he left, he turned a little green.Vertin: Mr. APPLe, under his modest and gentle appearance, lies a sharp perception by nature.Vertin: Being so erudite, he always has his own views of our historical intelligence.Vertin: As far as I know, he remains upset about Captain Regulus's involuntary affiliations with the Foundation.Vertin: While Regulus has never been truly accepted by the Foundation.Vertin: She has missed out all the education and training a member of the Foundation should have received. The influence left by the outside world on her is like a banner among the ordinary staff in the Foundation. A banner way too salient.Vertin: Once the banner was held up, new arguments were raised, and thus exacerbated the factional conflict inside the Foundation.
-
 Rarely this place would be in such serenity.
 
 Since their return to the Foundation, each one of them has been invited to a one-on-one talk with the Foundation's personnel.
@@ -265,8 +263,6 @@ She taps her pen on the table and calls out a thin pile of documents. The signat
 Constantine gets up on her feet and walks to the other side of the table.
 
 There stands an unfinished card tower.
-
-Constantine: You, who accidentally and rather luckily escaped from the "Storm" in 1929 and now seek refuge from the Foundation—Weyerhaeuser, Sotheby, and APPLe. You are the spire of the tower.Constantine: Between you and the Foundation, the storeys in the middle, are our investigators who go out to rescue the wandering arcanists and humans.Constantine: Vertin, is one of them.Constantine: Merely a drop in the ocean.Druvis Ⅲ: ...!Constantine: Vertin indeed is the key to connect you and the Foundation.Constantine: But let's not forget, only an entity as massive and powerful as the Foundation can provide you with long-lasting protection.Constantine: Without the Foundation's supplies, manpower, and technology, even Vertin can barely sail against the great tides of history, let alone the ordinary people, whose fate is doomed to struggle in the endless hazards of time.Constantine: Open your eyes and take a look ...Constantine: We, are the unshakable fortress you should rely on.
 
 **Constantine:** You, who accidentally and rather luckily escaped from the "Storm" in 1929 and now seek refuge from the Foundation—Weyerhaeuser, Sotheby, and APPLe. You are the spire of the tower.
 
@@ -3581,8 +3577,6 @@ The people on the stage are greeting each other. Madam Z takes off her glasses a
 
 The chamber is filled with noises. The confrontation between the two sides in her blurred vision is a scene she has seen many times.
 
-Debate Moderator: Alright, both sides are seated.Debate Moderator: Before we start the debate officially, I suggest we give Mark the draft writer an opportunity to introduce the draft.Debate Moderator: Would you please, Mark?Delegate: With pleasure.Delegate: Storm Reformation and its advocators believe in such a goal:Delegate: In this ever changing environment smitten by the "Storm," this draft will help the Foundation win the trust of a considerable number of arcanists who have different backgrounds and abilities, in a more efficient and stable way.Committee Member Ⅰ: That is exactly where I must raise an objection.Committee Member Ⅰ: The draft has a huge risk which Mark Hal has not realized at all.Delegate: No, sir. I totally understand what you're trying to say.Delegate: You have put forward several questionable arguments to prove Vertin's suspicion of disloyalty.Delegate: In response to that, please allow me to invoke the following cases to prove Vertin's competence for leading the unregistered arcanists.Delegate: Please turn to page 373 of Vertin's personnel file. As you can see, since Vertin became the Timekeeper, the number of unregistered arcanists she has rescued so far is, 63.Delegate: That is a number unmatched by that of anyone present. If that's not enough to prove her loyalty, let's continue ...Committee Member Ⅰ: I have to say, Mark, you have completely misunderstood my point of view.Committee Member Ⅰ: I don't care what Vertin has done.Committee Member Ⅰ: But the feasibility of the draft.Committee Member Ⅰ: According to the existing regulations, the duties of educating and disciplining unregistered arcanists are taken by the School of Discipline.Committee Member Ⅰ: While you suggested in the draft that Timekeeper's personal teaching would replace the current collective training ...Committee Member Ⅰ: Have you ever thought about the budget that we could possibly spend on it?Committee Member Ⅰ: The Foundation spends an alarming sum of money on education every year, and there is no way we pay extra for personal training.Delegate: What, budget?Delegate: Um, I don't see why we're talking about budget all of a sudden.Delegate: Did you really read the draft? I didn't mention a word about budget ...Committee Member Ⅰ: Of course you didn't, which exactly proves you have never realized the risk I just mentioned.Debate Moderator: Oh, it seems the real topic of the debate has just surfaced.Debate Moderator: I believe everyone in the hall is looking forward to where it goes. So Mark, in terms of this point, we would like to know your real thoughts ...
-
 **Debate Moderator:** Alright, both sides are seated.
 
 **Debate Moderator:** Before we start the debate officially, I suggest we give Mark the draft writer an opportunity to introduce the draft.
@@ -4559,8 +4553,6 @@ Katz turns her body to one side, striking the ball back confidently.
 **Committee Member Ⅱ:** But in fact it still belongs to the Timekeeper, right?
 
 **Z:** That is our minimum requirement and it will not change.
-
-Committee Member Ⅱ: Heh heh ...Committee Member Ⅱ: I didn't expect you to compromise.Z: It's not a compromise. It's a reasonable amendment to the draft.Z: Transferring the power of education and discipline to the Foundation will help lower the budget and reduce the pressure on Vertin.Committee Member Ⅱ: And you would even lobby an opponent, me, for this amendment.Z: A reasonable appeal shouldn't be rejected just because it is raised by a different faction.Z: The Foundation needs solidarity, not contradiction.Z: If the draft is meant to pass, I will do whatever I can to make it meet most expectations.Z: Just like this ping-pong game …Z: Friendship first, competition second.Z: Legislation shall serve the people.
 
 **Committee Member Ⅱ:** Heh heh ...
 
@@ -6013,8 +6005,6 @@ Outside the Spotlight
 > The sunlight shed on our face — we've never been so close to the clouds.
 
 <!-- reader-body:start -->
-Chairwoman: Final round of the vote.Chairwoman: Voters, please hurry up.Chairwoman: One minute to go.Mesmer Jr.: ...Chairwoman: Please be responsible to your votes in every round.Chairwoman: Vote as soon as possible.Debate Moderator: The draft-avocates have more votes now, but they still need more than that to meet the supermajoritarian requirement.Mesmer Jr.: What ...!Chairwoman: Please vote now.Chairwoman: Thirty seconds to go.Chairwoman: Final countdown.Chairwoman: Ten seconds to go.Chairwoman: This will be your last chance to vote. Please hurry up!Chairwoman: Voting closed.Chairwoman: Storm Reformation: Manpower and Discipline passed.Mesmer Jr.: ...!!Lilya: Bucket list, one less!Lilya: The glass is not as hard as I thought.Lilya: Hey, time to wake up, Vertin.Vertin: ...Senior Guard: What's that sound? What's going on?!
-
 **Chairwoman:** Final round of the vote.
 
 **Chairwoman:** Voters, please hurry up.
@@ -6289,8 +6279,6 @@ A Clipping of Old Newspaper
 > Welcome back to your warm nest. Welcome back to a good ending.
 
 <!-- reader-body:start -->
-Lilya: How do you feel?Lilya: Getting used to the light?Vertin: Hmm ...Vertin: The wind feels ... so good ...Lilya: Haha, this is just an appetizer. I'll be gentle since you are just "discharged."Vertin: Are they alright?Lilya: Good as new.Lilya: They stayed up all night, just to save you.Lilya: Haha, I guess you are the only one who has slept tight.Vertin: Haha ...Lilya: Madam Z, Druvis, Sonetto ...Lilya: From the bill, and the protesting, to countless debates, planning and ...Lilya: Everyone is holding their umbrellas for you, Vertin.Vertin: ...Lilya: The "Storm"...Lilya: It will pass, one day.Vertin: Thank you. Thank you all.Vertin: Yes. Everything is going to be alright.Lilya: Enough flying. Time to head back.Vertin: What are we doing next?Lilya: Hmm ... no idea. Meet your friends first.Lilya: Fight with your comrade in arms, fear no danger ahead.Lilya: Grab tight, I'm going to speed up.The wind flows through them like waves.Lilya: Charge! The great Red 38!Lilya: Long live Su-01ве!
-
 **Lilya:** How do you feel?
 
 **Lilya:** Getting used to the light?

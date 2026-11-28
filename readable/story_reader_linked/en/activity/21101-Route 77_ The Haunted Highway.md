@@ -4834,8 +4834,6 @@ The maid's eyes widen in surprise.
 
 **Tuesday:** Why didn't I think of that?
 
-Tuesday: Your eyes haven't recovered yet, have they? Tsk, Tsk. Such poor aim.Tuesday: Let me lend you a hand.Tuesday: Listen to Mama.Tuesday: I told you long ago about the consequences of disobedience.Tuesday: Oh, it's out of bullets. Could you help me reload?Tuesday: Oh, my sweet child.Tuesday: Can you see it? This is the beauty of fear.Argus: Watch out!Tuesday: Please, come in, my dear guests.Tuesday: You'll find what you seek inside.
-
 **Tuesday:** Your eyes haven't recovered yet, have they? Tsk, Tsk. Such poor aim.
 
 **Tuesday:** Let me lend you a hand.

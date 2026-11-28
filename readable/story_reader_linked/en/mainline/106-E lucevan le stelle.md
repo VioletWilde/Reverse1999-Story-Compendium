@@ -739,8 +739,6 @@ They wait, but the android does not offer up any further information.
 
 **Medicine Pocket:** They're in big trouble!
 
-Pilot: D\*\*n it! What are they?!Pilot: Krupp did not tell us about these things!Pilot: D\*\*n it! Get away from me, you arcane fiends!???: ... Marcus????: Marcus????: Ooh!
-
 **Pilot:** D\*\*n it! What are they?!
 
 **Pilot:** Krupp did not tell us about these things!
@@ -7904,8 +7902,6 @@ On the stage, Isolde, playing Tosca, turns around, revealing a pleased expressio
 
 **Isolde:** We will go to the sacred kingdom of happiness and freedom ... where no one knows us!
 
-Marcus: What, what are these ...Marcus: "Ausker Botiorak poisoned to death." ... "Frasnik shot dead." ... And ... "Hötzenhof assassinated."... "King of Greece assassinated." ... "Archduke Franz assassinated."Marcus: All these assassinations ... at the same time?Applause comes from the main hall, from the balconies, from beneath the dome, from beyond the unreachable sky, all converging into an unstoppable frenzy of sound.It rings through the hall like a torrential downpour.Communicator: ...Hofmann: Marcus, change of plan.Hofmann: We have a code red. Evacuate immediately.
-
 **Marcus:** What, what are these ...
 
 **Marcus:** "Ausker Botiorak poisoned to death." ... "Frasnik shot dead." ... And ... "Hötzenhof assassinated."... "King of Greece assassinated." ... "Archduke Franz assassinated."
@@ -10517,8 +10513,6 @@ Images appear in the mirror.
 Clear, bright, and accompanied by the echo of the tide.
 
 **Arcana:** I am intrigued by the name of your little group. "The Circle" ...
-
-Theophil: Yes, unlike other animals, there's a power in every one of us. It's the source of our instinct. Following it, man survived the cruelty of nature.Theophil: In awe of this extraordinary power, the first of man drew a magical circle on the ground, symbolizing a higher power, and declaring that man would no longer be at the mercy of nature.Theophil: That was the first circle. The first magic, the first art!Arcana: Heh heh ...Arcana: An interesting take.Arcana: I happened to have a circle too.Arcana: This is also an ancient miracle, a circle of salvation.Arcana: It shelters the chosen ones from the falling rain,Arcana: and sees them to the promised land.
 
 **Theophil:** Yes, unlike other animals, there's a power in every one of us. It's the source of our instinct. Following it, man survived the cruelty of nature.
 

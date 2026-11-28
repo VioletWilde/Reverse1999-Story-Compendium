@@ -115,8 +115,6 @@ A written document is hidden between blank sheets of paper. The handwriting is i
 
 **Yenisei:** "In this way, we might be able to enter the city of Omsk without passing the north gate."
 
-Yenisei: "After all, the travelers from the Far East had said ... the city was heavily guarded like a fortress, and the guards would not overlook the slightest inconsistency between people's stories and their documents."Yenisei: "We had to go through this trouble because we were in such a rush when we set off that we had little time ..."???: "... to prepare the documents. They were far from authentic enough to convince the guards."???: "Before we left, I gave several speeches to raise funds for the travel. The last speech was in a new park in the downstream area of the Om River."???: "My assistant described to me that the park was crowned by a large pile of cumulate rock, which was burdened with the European Russian vegetation, all in its best time of year."???: "This is the note on the 17th. The day after ..."???: "Emm, October 18th ..." I have almost no recollection of that day. Child, do you recall anything?
-
 **Yenisei:** "After all, the travelers from the Far East had said ... the city was heavily guarded like a fortress, and the guards would not overlook the slightest inconsistency between people's stories and their documents."
 
 **Yenisei:** "We had to go through this trouble because we were in such a rush when we set off that we had little time ..."

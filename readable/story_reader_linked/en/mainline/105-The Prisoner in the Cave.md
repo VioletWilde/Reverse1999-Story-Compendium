@@ -153,8 +153,6 @@ Without hesitation, Regulus pounces on Ms. Radio immediately.
 
 A soothing song comes on the radio.
 
-Vertin: Well, she did try her best to pick the music.Vertin: Though no one is in the mood, I think this piece is not bad.Vertin: As to Regulus's question ...Vertin: We need to slightly twiddle this knob.Vertin: To ... 1913.
-
 **Vertin:** Well, she did try her best to pick the music.
 
 **Vertin:** Though no one is in the mood, I think this piece is not bad.

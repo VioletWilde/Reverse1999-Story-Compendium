@@ -89,8 +89,6 @@ Rayashki
 
 **???:** But I'm not a swan like her. And now there's never any Alenka in the canteen's cupboard.
 
-???: Now, Nina is the swan princess—the most prettiest of all swans.???: Pasono is the swan prince. He is a nice swan, and he has many many swan friends.???: And Pyotr is the evil sorcerer, a black swan. Nobody wanted to be the bad guy, but Pyotr doesn't mind.???: He is very serious and always bossy to everyone, so he doesn't have many swan friends.???: Pyotr just wants to do his job as perfectly as he can, because he loves our town.Avgust: Now Avgust is not a swan, but he also loves his town.Avgust: \*sniffs\*Avgust: Then there is the little mouse, who moves as quickly as the blowing wind.Avgust: Will it be our new visitor?!Avgust: What was it that Vila said about new visitors? I don't remember now.
-
 **???:** Now, Nina is the swan princess—the most prettiest of all swans.
 
 **???:** Pasono is the swan prince. He is a nice swan, and he has many many swan friends.
@@ -4673,8 +4671,6 @@ The roar of the wind grows, but there is something else groaning with it. Clouds
 **Evgeni:** I will tell you that I read some papers on your ley lines after that night. It holds some great ideas, I admit. You and Rayashki deserve a better future.
 
 **Windsong:** ...!
-
-Avgust: Wow, sea swallow, our brave friend!Evgeni: Comrades, I want you to know I recommended you to Zeno only because I was worried for your future. I did not want you to be stuck in a dying town.Knut: Comrade Evgeni?Evgeni: And it gives me pain to see how brave and determined you all have been. I won't let any of you die here.Vila: Evgeni, what are you doing!Evgeni: The sad thing is I took a very different path long ago. But what does it matter now?Evgeni: Rayashki is proud of you. I am proud of you. You will continue to build the new world of your dreams—our dream, no matter where or when.Evgeni: I will always be there with you.Evgeni: Seize the opportunity, Vila, Windsong, my comrades!Windsong: Природа это числа и черты.The trails of the old machines wore deep into the frozen ground, forming a raised pathway that led up and away from the scene.
 
 **Avgust:** Wow, sea swallow, our brave friend!
 

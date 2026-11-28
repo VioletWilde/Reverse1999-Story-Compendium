@@ -43,8 +43,6 @@ They voyage beyond the other side, past "eternity," toward the light of dawn.
 > The train will leave as scheduled, weather permitting. Please have your ticket ready for boarding.
 
 <!-- reader-body:start -->
-This is no ordinary train.From Istanbul to Vienna, each land it passes through still carries the echoes of gunshots and explosions.Before the war, it was a symbol of luxury. Now it is an ark, a way to outrun death, and everyone is scrambling for a ticket.They have no idea that when night falls and the train stops, death comes aboard too.On one such night, a group of passengers awoke to the sound of crying. They followed it. Then the crying turned to bawling, and the bawling to wailing, until they reached it—A door that wasn't there before. And there, in a carriage that never was, in that place that shouldn't even have existed, blood-red eyes blinked in the darkness.Before they could utter a scream, they were pulled into the darkness, doomed to join the wailing of the dead and dying in their accursed chorus.As the night fell and the last slivers of light gave in to the darkness, their cries faded ...And the blood of those sorry passengers trickled, sweet and warm, into the throats of the red-eyed monsters.Only when that last drop had been swallowed up did the conductress appear. Walking amidst the shredded flesh, counting off each passenger the way a butler might inspect a mess left behind from his master's feast."... 231, 232. The ceremony is complete, and this journey has come to an end.""We hope you had a pleasant trip, and we look forward to seeing you again aboard ...""The 'Danube Dawn'!"
-
 This is no ordinary train.
 
 From Istanbul to Vienna, each land it passes through still carries the echoes of gunshots and explosions.
@@ -6201,8 +6199,6 @@ The next second, shadows surge like a black tide.
 
 **Pyrrhos:** Hm? A shadow?
 
-Pyrrhos: Uggh!Pyrrhos: You ... Why?Rubuska: I want to be a vampire more than anything I've ever wanted.Rubuska: To have the power to save the people I love from death.Rubuska: To be the one to protect and provide.Rubuska: But I never want to be like you! I may have red eyes and fangs, but I don't want to lie and manipulate to get what I want!Pyrrhos: Ugh!Rubuska: Heh. Did you really think I'd just surrender? That I'd take the easy way out? My family wants me to live.Rubuska: So, I'll live, damn it! Live until the smoke clears and the sky turns blue again, till the rain puts out the fires and the primroses bloom in the forests of Strandzha!Rubuska: I'll live till my friends grow old and gray and wrinkly, till my family comes back!Rubuska: I'll live! We'll all live!Rubuska: And you—you will rot in your grave!Rubuska: You wretched bastard!
-
 **Pyrrhos:** Uggh!
 
 **Pyrrhos:** You ... Why?
@@ -6647,8 +6643,6 @@ His old comrade stands before him in silence. The space between them is not far,
 
 **Corvus:** It is, Pyrrhos.
 
-Pyrrhos: Do you remember our old rallying cry?Pyrrhos: "In hope, we stand as one." Hmph. Yet here we are.Pyrrhos: Do you still believe in it?Corvus: I've never doubted it. I still feel the power of those words.Corvus: And tonight, I feel its presence stronger than ever.Not on the battlefield, nor in a field of slaughter, nor in hollow declarations. It lives in every moment, here and now.Corvus: It lives inside each of us.Pyrrhos: ...Pyrrhos: Then you've found the right path. And I-I've strayed too far.Pyrrhos: Go on, Iglika. Do it.Pyrrhos: I hope you live to see that dream come true.
-
 **Pyrrhos:** Do you remember our old rallying cry?
 
 **Pyrrhos:** "In hope, we stand as one." Hmph. Yet here we are.
@@ -6878,8 +6872,6 @@ It starts with a few clumsy notes, followed by a jumble of uneven chords. But th
 **Infected Passenger:** Oooh ... Arraagh ...
 
 It is a soft, lonesome tune, one that once carried her through battlefields that had gone quiet, graveyards, and mountains.
-
-Through long years, she was the melody's only listener.Back then, all she saw was silence stretching to the horizon and futures unseen.So she recited tale after tale of vampires."Dracula the Vampire": Before you stands the forefather of young Rubuska—Dracula the Impaler!"Arnold the Vampire": And I, her noble grandfather, the glorious First Duke of Arges!"Savonovic the Vampire": And I ...That lineage, growing ever more tangled, became her closest companion on the road.When she comes to, she realizes just how far she has wandered.Rubuska: Мама!Mother: You've come so far, my Buska.Rubuska: Yes, I have.Rubuska: I crossed the Rila Mountains, waded through-through the Struma River, and traveled along the Danube.Rubuska: Oh, I even rode a train!Mother: You sound happy, my dear girl.Rubuska: Happy?Mother: Those sights you've seen, your new friends, the train. I can feel your joy.Rubuska: ...In the fading flute's descent, the last note melts into the sunlight.She tilts her face upward, as if catching the April wind once more.Rubuska: Yes, I am happy.Rubuska: Happier than I've been in a long time, Mама.
 
 Through long years, she was the melody's only listener.
 

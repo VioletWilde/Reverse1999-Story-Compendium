@@ -44,8 +44,6 @@ The "Storm" is coming.
 
 NEWTON STREET
 
-Aha ... Are you feeling seasick?Open your eyes, followers!It's 12 at noon and the rocking APPLe is welcoming the most unwelcome visitors ...I'll hold of you a public hearing!You stalkers, stalking me the Pirate for days.Get ready to be shocked away by the rock'n'rolling coasters night and day!Now, listen to Radio APPLe, come with me! Let's count down to ecstasy!Three!Two!One!Say your names, you British government stooges!Say your names, you Manus Vindictae robbers!You banned music?You robbed traders?Our lips are sealed and we wanderedbut nothing's gonna changeour love for freedom ever!
-
 Aha ... Are you feeling seasick?
 
 Open your eyes, followers!

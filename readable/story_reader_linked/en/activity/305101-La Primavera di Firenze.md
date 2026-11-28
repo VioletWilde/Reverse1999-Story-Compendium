@@ -2868,8 +2868,6 @@ The priest paces over to the stained glass window; at first he looks anxious, bu
 
 **Alberto:** My memory is as poor as ever. It's nearly dusk, and our assassin is most assuredly dead—
 
-Alberto: Ugh!Dust-covered stained glass and blood spray intertwine into a breathtaking arc of light.The priest kneels in the sunset light, staring up at his own death reflected in his killer's eyes.Alberto: Ezio ...? How ...?A faint metallic scent lingers in the air, blood and dust staining the Assassin's grayish robe.He arrives just in time.Ezio: You claim to bring order, but all you do is seek control.Ezio: Fortunately, neither the world nor its people will bow so easily.
-
 **Alberto:** Ugh!
 
 Dust-covered stained glass and blood spray intertwine into a breathtaking arc of light.

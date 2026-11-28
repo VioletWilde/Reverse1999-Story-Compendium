@@ -6326,8 +6326,6 @@ END OF DIALOGUE
 > An ancient proclamation arrives at a foreign city's gate, clad in blood and dust.
 
 <!-- reader-body:start -->
-Laboratory Technician: How are you feeling, Ms. Urd?Urd?: Just as I have the many other times I've sat on this chair. And must you insist on calling me by my pen name?Laboratory Technician: Urd is your real name. If you want to find the true you, you need to accept it.Urd?: But I'm just a journalist, an occasional writer on hippies. Urd is simply a pseudonym for my submissions to a certain magazine.Urd?: I still don't understand the purpose of this experiment. Your claims of "world peace" sound no different from many of my interviewees on the street.Laboratory Technician: She's ready.Laboratory Technician: Vessel ensoulment test number 13, begin.Urd: Vertin?Vertin: Mum?Urd: It really is you, my child.Urd: It's been so, so very long. You're slighter than I'd imagined, but how wonderful it is to see how you've grown.Vertin: Why are you here? This isn't reality. I can feel it. Where are you really? Where can I find you?Urd: Don't cry, my child.Urd: This is but a moment from the past. I can only tell you what has already happened.
-
 **Laboratory Technician:** How are you feeling, Ms. Urd?
 
 **Urd?:** Just as I have the many other times I've sat on this chair. And must you insist on calling me by my pen name?
@@ -10200,8 +10198,6 @@ Krutov points toward the hazy outline of the city in the distance.
 **Krutov:** Over half the Zeno cavalrymen are gone. When my men storm the city, they will crumble at my feet, and Igor will be mine.
 
 **Manus Officer:** Heh, let's hope everything goes as smoothly as you say. I'll be taking my leave now.
-
-The officer turns, his foot sinking into soft, false earth. Fireflies rise from the liquid ground.Manus Officer: What's this?Ritualist: A Baba Yaga ritual! Step away from it!Krutov: ...!Krutov: You ...Igor: It's been a long time, Krutov.Krutov: Charging headfirst, alone, into the wolf's den—your tactical brilliance continues to astound.Krutov: You haven't changed a bit, my friend. Arrogant and ignorant in equal measure.Igor: Alone? Heh, I'm afraid not.Igor: Meet my new allies.He and Commander Ivan share a firm nod.Commander Ivan: Move out!
 
 The officer turns, his foot sinking into soft, false earth. Fireflies rise from the liquid ground.
 

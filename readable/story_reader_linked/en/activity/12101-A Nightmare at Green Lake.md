@@ -3083,8 +3083,6 @@ She is surrounded by sparkling powder.
 
 **Tooth Fairy:** What they need is a song.
 
-Sonetto: This is Ms. Tooth Fairy's singing!Sonetto: Ms. Tooth Fairy, behind you!Horropedia: Jeez! What on earth is that!Blonney: Ahahaha! What is it, do you think?Blonney: Of course, a good surpriiiiiiiiise!
-
 **Sonetto:** This is Ms. Tooth Fairy's singing!
 
 **Sonetto:** Ms. Tooth Fairy, behind you!

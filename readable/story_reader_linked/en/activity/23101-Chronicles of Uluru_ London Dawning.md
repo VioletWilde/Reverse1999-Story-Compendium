@@ -4852,8 +4852,6 @@ The sounds of people's hopes for Uluru flow steadily into her ears.
 
 Willow strikes her beginning pose, a black swan in the smog, and the didgeriwood starts to play.
 
-Willow: Palest yellow turns to godly light ...Willow: The sun births shadows, the moon shines bright!Willow: Lugh, reborn from dark's embrace, I walk your path, in sacred space.Willow: Life's end is death, but bones to life ascend!Willow: Lugh, before me, from underworld I wend.Willow: Lugh, gaze on me, I rise from shadows dark.Willow: Lugh, heed me, your power impart, as you are me, and I your counterpart!Spectator I: The smog ... It's clearing!Spectator III: Everyone, come back! The Games are on again!Spectator I: There's something there! There in the smog!Black Fog: \*roar\*
-
 **Willow:** **Palest yellow turns to godly light ...**
 
 **Willow:** **The sun births shadows, the moon shines bright!**

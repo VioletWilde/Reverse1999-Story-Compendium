@@ -198,8 +198,6 @@ Just keep her occupied until Señor Tlazo comes! Or we're dead meat!
 
 ***
 
-???: Operation codename, "The Sacrifice"? "Itzpapalotl"? "Nine Trials of Death"????: The last one has a good ring to it. I can already see the expression on the faces of those Laplace rats.???: Performer: Lorentz Butterfly.Lorentz Butterfly: Target has entered the crossroads at Juárez Street. Activating Chaos Interference Device.Rumbling Roaring Box - X: Chaos Interference Device activated.Rumbling Roaring Box - X: Tip: Rumbling Roaring Box upgrade completed. Should a problem occur, please call the developer, provided you manage to survive, haha!Lorentz Butterfly: Nice one, X. But what's the contact number?Lorentz Butterfly: Two targets, no followers.Lorentz Butterfly: "Ain't no way! We gotta get backup from Mr. Tlazo!"Lorentz Butterfly: "Get her!"Lorentz Butterfly: Your voice cracks, your movements hesitant. You instinctively tilt to the right and take out the knife you've kept in your inside pocket—a habit you've formed since the fight that cost you your index finger—hoping it will bring you luck.Lorentz Butterfly: "STOP!!"Lorentz Butterfly: Perhaps the knife does grant you courage, or you simply forgot about the shots that failed to hit the target until you saw the holes on the fence. That's when fear strikes again.Lorentz Butterfly: So you halt. That's it, right where I need you to be.Rumbling Roaring Box - X: Virtual environmental model constructed. All variables within predicted range.Rumbling Roaring Box - X: Short-term behavior prediction possible. Conditions ideal!Lorentz Butterfly: Initial condition disturbance activated.Gang Grunt I: W-What's that sound?Gang Grunt II: Look out!
-
 **???:** Operation codename, "The Sacrifice"? "Itzpapalotl"? "Nine Trials of Death"?
 
 **???:** The last one has a good ring to it. I can already see the expression on the faces of those Laplace rats.
@@ -4745,8 +4743,6 @@ She takes a deep breath.
 
 **Ramona:** I followed their marigold trail here. Am I their final target?
 
-Muriel: You've finally come. Teresita, my dear friend!Ramona: Teresita?Ramona: You think I'm a friend of yours? Is that why you chose me?Muriel: You've truly forgotten everything. That's quite alright. I'll help you remember, just as you once helped me.Muriel: This mural is my first and final piece of the era.Muriel: A product of blood, sweat, and tears. A tribute to the Mexican mythos you held so dear, one that honors both the sacred traditions of our ancestors and our courageous struggles in the modern world.Muriel: You see, no matter how strange this world becomes, I will never abandon our shared dream.Muriel: I incorporated each of us into the painting, just as I've done many times before. Think of it as a celebration of our rebirth.Muriel: I've waited a long time for this reunion.Muriel: Four long years, crossing several "Storms" under Manus Vindictae's protection, I chased all sorts of myths and legends, all to find a way to resurrect the dead, and I've finally found it.Muriel: The Aztecs believed that the manner of one's death determines the soul's reincarnation.Muriel: And so, tonight, the souls of our warriors will be reborn like butterflies emerging from their cocoons, carried on sacred winds from the north.Muriel: This is our reunion, one not even death can keep us from.
-
 **Muriel:** You've finally come. Teresita, my dear friend!
 
 **Ramona:** Teresita?
@@ -5878,8 +5874,6 @@ She loads the round into a pistol and pulls back the slide.
 Then she turns to place the gun in Larisa's hand. The terrified girl is forced to level the weapon at their commander's head.
 
 **Marguerite:** She's yours, Larisa.
-
-Hush Trooper: M-Mine?Hush Trooper: Marguerite, this is wrong. We-We can't do this. I can't do this.Hush Squad Commander: You're insane, both of you! Put the gun down, and let me go.Marguerite: Think, Larisa. Why should you let her go?Marguerite: She'll report everything you did. They'll make sure you quietly disappear in the "Storm."Marguerite: You don't really care what happens to you, I know.Marguerite: But think about those poor kidnapped "deserters." They're just innocent arcanists, some of them children.Marguerite: They'll be sent to that lab, subjected to torture you can't even imagine, unless you do something now.Marguerite: You've known this all along. It's time you faced it.Hush Trooper: ...Hush Trooper: You're right. I-I have to face it.Hush Trooper: I have to ...Hush Squad Commander: Larisa, don't!
 
 **Hush Trooper:** M-Mine?
 

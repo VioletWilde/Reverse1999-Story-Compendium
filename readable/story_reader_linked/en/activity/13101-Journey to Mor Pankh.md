@@ -4673,8 +4673,6 @@ She suddenly realizes something.
 
 **Ms. Sherjah:** They will be back after the meteor shower.
 
-Kanjira: Ah! Meteor shower! So many of they as the news mention!Kanjira: Hmm. I wish I can have my stomach full every day when I go school!Matilda: Let me be an investigator, even for once!Shamane: Alright, people, don't be greedy! One wish only!Kaalaa Baunaa: Goodbye, Kumar.
-
 **Kanjira:** Ah! Meteor shower! So many of they as the news mention!
 
 **Kanjira:** Hmm. I wish I can have my stomach full every day when I go school!

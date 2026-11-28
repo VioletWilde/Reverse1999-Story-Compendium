@@ -10666,8 +10666,6 @@ She hears herself cry out in desperation. But the Spinning Wheel has already beg
 
 **Vertin:** Mum!
 
-Vertin: This is ...?Doctor Dores: Vertin?The water rises.More and more water rises.Doctor Dores: How can this be?Doctor Dores: No. This can't be my calling.Believers: Tides run in blind by their ever-be routine,Believers: Staining that Heaven with obscene calamity.Believers: The breaker of death's shackles shall rule us all,Believers: From this day forth, and evermore.Believers & Animus: The blessing of the coming age is near. And, humbly, we kneel to receive such grace.Believers & Animus: O Glorious One, walk the Earth again—Believers & Animus: Shape this land with your mighty, vengeful hands!Animus: Heh. Ms. Urd. We owe you our thanks for starting the ritual.Animus: At last, we are no longer lost.Animus: For the Guiding One is risen!
-
 **Vertin:** This is ...?
 
 **Doctor Dores:** Vertin?
@@ -11985,8 +11983,6 @@ The robes shrivel until only empty fabric remains, carried away by the formless 
 The once-red blood darkens, becoming veins, pulsing with the rhythmic throbbing of the black heart at their center.
 
 **Vertin:** These fluctuations are powerful. This is bad.
-
-Animus: At last, the moment has come!Animus: The Sufferer is returned! For through flesh and blood a vessel is forged, and so SHE walks among us once more!Animus: SHE shall right the wrongs of this world and lead us to our former glory!Animus: SHE shall restore the promised land! Let the great "Flood" wash away all falsehood!Animus: Let the ages begin anew! Return us to the Blank Era, where arcanists reign as masters of all!Animus: Return us to paradise! Restore the true utopia!
 
 **Animus:** At last, the moment has come!
 

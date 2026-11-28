@@ -44,8 +44,6 @@
 > A new era bearing many marks of another time, caught in an endless spiral of war.
 
 <!-- reader-body:start -->
-Everyone imagines their future.In most, they grow up, they make friends, get married, and hope to make their fathers and grandfathers proud.We entered this new era full of those same hopes for our future. We had no idea what lay in wait for us.We called it the triumphant opening to the "greatest era in history," a rite of passage for every man-to-be."Join us in an adventure side by side, bound by courage and loyalty! Return home victorious, and let your legend be told for generations to come!"That was the future we imagined.Now those sweet and fitting lies have melted away.Barely more than children, we find ourselves bound, not for adventure, but for an open grave of mud and ruin.Those of us who were lucky—or unlucky—to survive this battlefield were forged into something new.Numb.Cruel.Corrupted.The earth became fire and mud, and all of us devils.What was it that we wanted from this war?To be remembered, celebrated as heroes, or to forget and be forgotten?The answer may seem obvious, but the question itself lies at fault. Because death, meaningless death, came for thousands of us every day, and we knew ...We soldiers never had a choice.
-
 Everyone imagines their future.
 
 In most, they grow up, they make friends, get married, and hope to make their fathers and grandfathers proud.
@@ -3097,8 +3095,6 @@ He raises his head. The movement is heavy and labored.
 
 A hollow and foreboding presence seems to fill the trench around them.
 
-Major Braun: Good heavens ...Charon: This is not a sight fit for the living, Eberhard.Charon: But perhaps you must be reminded.Major Braun: No! Your face. Cover it now!Charon: Do you remember the fear as bombs exploded by our sides, the pain when our brothers moaned out their last breaths? Have you forgotten, or have you only hardened your heart?Major Braun: This war is ... \*cough\* sacrifice is necessary for a nation to make progress.Major Braun: Every soldier who has died for the fatherland should feel honored for their sacrifice! You should have been honored, Paul—Charon: We do not speak of sacrifice now.Major Braun: ...!Charon: Death is not honored—death knows no ceremony, it holds no virtues, it is emptiness and void.Charon: You have become so numb to death that you laugh as it walks among us. It is so close to you that you have mistaken it for life, Eberhard.Charon: There is nothing to be gained from this war that will pay for what we have already lost.Major Braun: You ... want me dead ... then kill me ... do it.Charon: Death will not save you, old friend.Charon: I want you to save yourself.Major Braun: I ... Ugh ...
-
 **Major Braun:** Good heavens ...
 
 **Charon:** This is not a sight fit for the living, Eberhard.
@@ -4483,8 +4479,6 @@ He saves the last bullet for himself.
 > No one can make sense of why this war drags on.
 
 <!-- reader-body:start -->
-Captain: Fix bayonets!Captain: For Victory!Captain: Charge!Captain: Damn! Their cavalry's returned!Captain: Hold the line! I'll shoot any coward that runs!Captain: You, you're from the Arcane Support Company? Go get that monster!
-
 **Captain:** Fix bayonets!
 
 **Captain:** For Victory!

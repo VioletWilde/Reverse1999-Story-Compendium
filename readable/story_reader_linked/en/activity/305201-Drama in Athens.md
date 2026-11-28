@@ -1129,8 +1129,6 @@ He dons a hideous mask.
 
 He reveals a hidden axe and brings it down toward her.
 
-???: Hold.A cold voice rings out of the darkness.???: Leave her to me.Kassandra: That voice ... I should have guessed, Alexios.Alexios: "The mercenary with the broken spear," do you still wear that title, sister?"Cultist I": Deimos, forgive us, we've failed ...Alexios: Get out of my sight, all of you!"Cultist I": Y-yes ...Kassandra: You surprise me, Alexios. I didn't think you'd stoop so low.Alexios: I told you to stay out of my way, Kassandra.Alexios: Yet here you are.
-
 **???:** Hold.
 
 A cold voice rings out of the darkness.

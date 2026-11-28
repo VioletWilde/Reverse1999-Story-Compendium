@@ -4746,8 +4746,6 @@ The narrow operating room shakes, as if responding to him, emitting a distorted 
 
 **Vertin:** What's happening?
 
-The Physician: Visitors from another era, you have come here with plagued ideologies in an attempt to break the subtle balance of the Panopticon.The Physician: But did you not notice the tiles beneath your feet, the cracks, and water stains on the walls constantly changing right before your eyes?The Physician: This room, the previous room, every room.The Physician: You have blindly wandered through them, seeing them as nothing more than the building blocks of a monotonous labyrinth.The Physician: But this place was not born from the chaotic imaginings of a madman. No, every inch has been crafted through the meticulous harnessing of order and power.The Physician: Every wisp of spider silk drifting in the wind, every speck of rust on the gallery rail,The Physician: every detail of the Panopticon has been built by my own hands.The Physician: With this ever-shifting die, concepts may be transformed into reality, and ideals into substance.The Physician: I observe the movement of every entity—the passage of every second. The moment you entered this realm, you, too, became subjects of my experiment.
-
 **The Physician:** Visitors from another era, you have come here with plagued ideologies in an attempt to break the subtle balance of the Panopticon.
 
 **The Physician:** But did you not notice the tiles beneath your feet, the cracks, and water stains on the walls constantly changing right before your eyes?
@@ -6183,8 +6181,6 @@ She lingers inside the infinite Mask in the Mirror, the boundless universe filli
 
 **The Physician:** To put it bluntly, her phraseology feels overly deliberate to the point of distortion. Her verbiage is like a collection of vague sentiment bubbles.
 
-Recoleta: I see, Aleph. Then this is how you really feel about my novel?Aleph: A thousand readers will interpret a story a thousand different ways. Some believe the text itself is dead, and it is the reader who gives it life.Aleph: The truth cannot be fully conveyed through words alone. That said, I think The Rise and Fall of Sanity is a good story.Her heart skips a beat.Within this "paradise" that harbors the boundless histories and mysteries of humanity, she finally finds the mirror that shows her reality as it truly is.Recoleta: Oh, so the eternal paradise is a library of sorts, just like I always imagined! Or, is this just another reflection of my inner thoughts?Recoleta: Hmm, I like it here. It's nice being surrounded by literature.Recoleta: But it's time to go back. Back to reality.
-
 **Recoleta:** I see, Aleph. Then this is how you really feel about my novel?
 
 **Aleph:** A thousand readers will interpret a story a thousand different ways. Some believe the text itself is dead, and it is the reader who gives it life.
@@ -6972,8 +6968,6 @@ She takes one last look at her new friends, feeling a longing as if they had kno
 Then, without a backward glance, the girl sprints back to the burning ruins of the prison.
 
 **Recoleta:** Farewell, my cherished friends!
-
-I hear a sound in the distanceGuiding me on to a land of existenceSo I journey on to a path that feels realThere is a voice that's calling meTo somewhere far—Have mercy, please!For happiness, I sing to youAnd for freedom, I sing to youNothing can break me, nothing bring me downLike a child I leap aroundFor happiness, I sing to you ...
 
 I hear a sound in the distance
 

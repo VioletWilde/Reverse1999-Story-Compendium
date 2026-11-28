@@ -10455,8 +10455,6 @@ The glow of the ritual envelops Arcana.
 
 The Parmenides Base, Zeno
 
-Operator I: Launch sequence initiated. Starting countdown. 30, 29, 28 ...Observer I: The target has not reached the designated location. I repeat, the target has ...Operator I: 15, 14, 13 ...Observer I: Large-scale arcane ritual detected. "Aferoj Around," verified. Life signal detected. Target is in position. Initiating detonation ...Operator I: 6, 5, 4, 3, 2 ...Operator I: 1!Operator I: Vacuum bomb detonated.Observer I: No arcane energy detected. No life signal detected.Observer I: Target eliminated. I repeat. The target has been eliminated.Operator I: We did it? We actually did it!Operator I: Admiral, Hans, we made up for what we didn't do in '99.Observer I: Did we win?Admiral Igor: It's too early to celebrate.Admiral Igor: But history will remember this moment and honor all that was lost in this long battle.Operator I: Wait. Hans!Operator I: You hear that? In your headphones.Everyone can hear it.A grating static.Observer I: ...Observer I: A-Admiral, we might have a life signal, but there's too much interference.Admiral Igor: Give me that.The plan was made with little time to spare, and the location chosen for the observation room is far from ideal.But soon enough, the strange sound in the room subsides.Admiral Igor: ...Admiral Igor: ...Admiral Igor: No, it's nothing. There is no sign of life.Admiral Igor: It was the wind.Crowd: ...Operator I: So, that means ...We did it, everyone.Operator I: A triumphant victory! A salute to you, admiral, and to the Timekeeper!Observer I: Our efforts for peace have prevailed, and we have emerged victorious. Let us forever remember this day for its greatness!Crowd: Glory to all who fought for this moment!Crowd: We did it!
-
 **Operator I:** Launch sequence initiated. Starting countdown. 30, 29, 28 ...
 
 **Observer I:** The target has not reached the designated location. I repeat, the target has ...
@@ -13548,8 +13546,6 @@ She smiles and shakes her head, turning her face toward the leader.
 She steps into the path of no return.
 
 **37:** NO!
-
-When I saw Bacchus on the distant hilltopTeaching his songs, and believe me, for posterity,Nymphs and goat-legged satyrs surround him, listening intently with their ears pointing.Euhoe! How this sight fills me with trembling awe,And the influence of Bacchus intoxicates me with delight.Oh, Euhoe! Spare me, Liber,Spare me from the power of your mighty thyrsus,So that I may sing of your endlessly revelrous followersOf your fountains of wine and rivers of milk,And tell again of your streamsOf ever flowing honey;And so that I may praise of your beloved, who is addedAnd honored among the constellations,And sing of how the house of Pentheus came to ruins,Along with the fall of the Thracian Lycurgus.You, the bender of rivers and barbaric seas,You, so flushed with wine on your distant hilltopTie the hair of Bistonian womenWith harmless knots made of serpents.With harmless knots made of serpents.
 
 When I saw Bacchus on the distant hilltop
 

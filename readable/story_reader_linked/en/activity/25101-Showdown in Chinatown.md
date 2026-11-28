@@ -940,8 +940,6 @@ The tension between them has been totally forgotten. The situation is urgent. Po
 
 Liáng gives a firm nod before rushing toward the suspect.
 
-Enraged Man: Kill ... I must kill this bastard.Enraged Man: Who are you?!Liang Yue: Please stay calm, sir. I have no weapon.Liang Yue: I'm just here to make a phone call.Enraged Man: What? A phone call?Liang Yue: Yes.Liang Yue: And you're going to make it.Enraged Man: Who are you dialing?Liang Yue: You'll soon find out.Liang Yue: Arise Qiángliáng, swift and fierce! Banish all evil and cleanse this place!
-
 **Enraged Man:** Kill ... I must kill this bastard.
 
 **Enraged Man:** Who are you?!
@@ -5098,8 +5096,6 @@ And Liáng takes it in her own.
 
 **Deputy Chief Elden:** Good. Everyone, take your positions.
 
-Qi Xing: Alright, Noire. The time has come.Qi Xing: This will be our final scene.Tourist: Huh? What's going on? That light's so bright.Chinatown Resident: Woah. I'm feeling kinda dizzy.Child: Mommy, I-I'm scared.Liang Yue: That arcane fluctuation—it's from Reunion of the Three Swallows.Liang Yue: But, how did she ...?
-
 **Qi Xing:** Alright, Noire. The time has come.
 
 **Qi Xing:** This will be our final scene.
@@ -5560,8 +5556,6 @@ No, little Vigil. This isn't my curtain call ... not yet.
 ...! Watch out, Liáng!
 
 ***
-
-Arcane Affairs Officer: Ammo's running low, sir.Deputy Chief Elden: They must be gaining power from this barrier we're in.Qi Xing: I hate you, Noire.Qi Xing: You were born with a silver spoon and exceptional talent. You took everything for granted. You looked down on everyone else.Qi Xing: I've always hated you.Liang Yue: Ms. Noire, hold on!Noire: That was close.Liang Yue: Ms. Qí Xīng, is this really what you want to do? Are you really going to kill Ms. Noire?Liang Yue: You have to stop. This is completely meaningless.Qi Xing: Hah. Meaningless? No, this is exactly what needs to happen. Every story must have an ending, after all.Qi Xing: The past has held me prisoner for far too long.Qi Xing: I need an ending, a conclusion, so I can finally leave it behind me. Only then ...Qi Xing: ... can I reach my perfect grand finale.Qi Xing: Qiángliáng?Qi Xing: Impossible! You didn't chant the incantation.Liang Yue: This time, I won't hesitate.Liang Yue: You were my inspiration, Ms. Qí Xīng. Like the countless kids who were once lost, I found myself in C07.Liang Yue: And that's exactly why I have to stop you.Liang Yue: Arise Qiángliáng, swift and fierce! Banish all evil and cleanse this place!Qi Xing: ...!
 
 **Arcane Affairs Officer:** Ammo's running low, sir.
 
@@ -6122,8 +6116,6 @@ Before either Elden or Qí Xīng can react, the film reel is already in Liáng's
 **Liang Yue:** Every story has an ending, and I must act to create the best one for everyone.
 
 **Liang Yue:** Sorry, I don't have any flowery words or clever arguments, but if you're willing to help me ...
-
-Liang Yue: Please, Qiángliáng, heed my call.Liang Yue: Ugh!Liang Yue: Th-This isn't good. Is this the best I can ...Liang Yue: ?!Liang Yue: Qiángliáng?!Liang's Father: On the emperor's order, Fāngxiàngshì the Wise sought the assistance of the twelve gods of Shètí. Bestowed with their divine might, Fāngxiàngshì bound the creatures and turned their monstrous power to the service of the people. These creatures became known as the Xiǎndào Beasts, guardians of the perilous path.Liang's Father: However, even formidable creatures such as these couldn't defend against all the evil spirits across the continent.Liang's Father: But the people never gave up, for they knew that as long as they kept fighting ...Liang's Father: ... a Xiǎndào Beast would one day come to their aid, expelling the fiends and restoring peace and prosperity.Liang Yue: Qiángliáng, no!
 
 **Liang Yue:** Please, Qiángliáng, heed my call.
 

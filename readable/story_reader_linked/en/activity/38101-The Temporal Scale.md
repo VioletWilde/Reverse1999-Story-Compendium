@@ -772,8 +772,6 @@ It's only been a few short months, yet Grundriss already finds herself strugglin
 
 Another familiar voice reaches her ears.
 
-Grundriss: Hmm? Wait. Is that ...?White blocks unfold to form a dome above her head, shielding her from the drizzle.Grundriss: Cornerstone?Cornerstone: It's been a while, Grundriss.Cornerstone: Don't stand in the rain. You'll catch—Cornerstone: Ah—Achoo! A cold.Cornerstone: Haha. The Materials Department have outdone themselves with this defective shipment. Reliably unreliable as ever.Grundriss: ...
-
 **Grundriss:** Hmm? Wait. Is that ...?
 
 White blocks unfold to form a dome above her head, shielding her from the drizzle.
@@ -6619,8 +6617,6 @@ And with new life comes a brilliant white-gold radiance—
 
 A glow to celebrate Everecho's awakening.
 
-Everecho: —!Everecho: Where am I? No, what am I?You are Lucjan.You are Róża.You are everything.You are the echoes, the teardrops, the memories of those that have gone.You are the elusive stream of happiness.You are us. So, you exist.Everecho: So, I exist.She sinks deeper and deeper, until all that surrounds her is the transparent, overflowing, and boundless sea of light.Nothingness. Vastness. Connection.She is returned to infinity itself.
-
 **Everecho:** —!
 
 **Everecho:** Where am I? No, what am I?
@@ -8986,8 +8982,6 @@ There, on the other side of the glass panes, flutters the hem of a familiar dres
 **Cornerstone:** ...
 
 **Cornerstone:** Everecho?
-
-Cornerstone: Come back, Everecho! You'll vanish!Everecho: I have lived a long, fulfilling life on this land.Everecho: As for the future, I have friends to walk toward it in my place.Everecho: Remember one another. Remember this land.Everecho: And I, among the fading whispers, will always watch over you.Everecho: I was never meant to be in the future, yet.It's an era between ending and beginning.An era yet to be defined.An era of nothingness.Everecho: I ask that you have faith in tomorrow.Everecho: It all begins in the past, begins with the hopes you carry.♫ The floating song murmurs sure ♫♫ The riverbank whispers low to me ♫Everecho: Goodbye, my dear friends.Her song ends, yet the stones of the dome carry it on. And in their hum come beams of gold, warm and radiant.Then, the golden light fades. And the rain falls.
 
 **Cornerstone:** Come back, Everecho! You'll vanish!
 

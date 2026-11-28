@@ -5175,8 +5175,6 @@ Dazed by her assault, he nearly misses the slip of red paper drifting past him.
 
 **Master Ren:** Eyes forward. There's no escape now!
 
-Cheng Heguang: Ugh!Paper Heron: Chéng!Cheng Heguang: Take the sword!Paper Heron: My thanks!Paper Heron: I hope I'm not too late!
-
 **Cheng Heguang:** Ugh!
 
 **Paper Heron:** Chéng!
@@ -5717,8 +5715,6 @@ Far beneath her, Master Rén takes notice of the change in her former teacher.
 
 Yet the howling wind drowns out her cry.
 
-Paper Heron: If the sword breaks, the Method of Longevity will die with it.Paper Heron: And the legacy of the White Horse School will be forever lost.Master Ren: Heron, you'll never forgive yourself for this.Master Ren: Shatter the sword, and everything here will be sealed for another hundred years or more, your new friend included.Cheng Heguang: Do it!Cheng Heguang: If you believe it is necessary, do not hold back.Master Ren: You're mad. How could you be willing to seal yourself into that tree again?Paper Heron: For years, I have dwelled on the day my master shattered the first sword, trying to understand his thoughts, his fears, his hopes.Paper Heron: My mind is set, even if I must give up my senses and become like stone again.Paper Heron: Like him, once again, I will shatter the sword.Paper Heron: And like him, once again, I will feel no regret.Paper Heron: See you in a hundred years.
-
 **Paper Heron:** If the sword breaks, the Method of Longevity will die with it.
 
 **Paper Heron:** And the legacy of the White Horse School will be forever lost.
@@ -6040,8 +6036,6 @@ She strains with all her might, but Master Rén has already raised her hand, rea
 **Master Ren:** It's too late. The beast ends today, and your mission with it.
 
 **Master Ren:** Haaah!
-
-Reed: Lǎnzhū has awakened.Master Ren: The beast is weak. But my Qi, it flows out from me.Master Ren: What have you done, Heron?Master Ren: I will never ...Master Ren: ...!Paper Heron: Eight views merge, the mystery of Qi.Paper Heron: Three lights darken, and all lose their way.
 
 **Reed:** Lǎnzhū has awakened.
 

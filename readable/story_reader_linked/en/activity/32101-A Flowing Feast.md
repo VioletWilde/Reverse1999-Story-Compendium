@@ -292,8 +292,6 @@ The diviner leans forward. The space between them closes too fast. A chill runs 
 
 **Madame Raymond:** All must return! All must restore—
 
-Madame Raymond: ...!Madame Raymond: Monster! ... B-Beast!Madame Raymond: Urh—Ugh!Adèle: She needs help! Someone fetch-fetch a doctor! Madame, can you hear me?Participant I: Why can't she breathe?Participant II: What's going on? Are we in danger?Adèle: Wait ...Adèle: Is she smiling?
-
 **Madame Raymond:** ...!
 
 **Madame Raymond:** Monster! ... B-Beast!
@@ -5847,8 +5845,6 @@ We stand in a vast garden surrounded by innumerable intersecting paths, welcomin
 
 Hernani, Notre Dame, the hot air balloons drifting above the Palais Saint-Pierre ... Philosophies find their form, passing lip to lip and heart to heart through all her residents.
 
-To regard fate and life with elegance and levity—that is the very spirit of Paris.Where dreams and imaginings never fade—they stay with you across all times and eras, like a moveable feast.Immortal. Indestructible.Adèle: No ...Professor Roseau: What more is there for me to seek in this meaningless, inferior world? The "true" world—the one that matters—has already descended!Professor Roseau: Voilà, see that? The clearest, most perfect water at the bottom of the Archive!Professor Roseau: Now so close, almost within reach! In the deepest, most pristine layer of our joined consciousness!Eternally real.Eternally imprinted in the mind.
-
 To regard fate and life with elegance and levity—that is the very spirit of Paris.
 
 Where dreams and imaginings never fade—they stay with you across all times and eras, like a moveable feast.
@@ -6254,8 +6250,6 @@ The diamond drops into Beryl's palm.
 **Beryl:** Thank you.
 
 **Beryl:** You have led me to the answer. I will respond with the sincerity it deserves.
-
-Beryl: As I have said before, your fates have converged.Beryl: Félicienne, your journey through the spiritual realm has reached its end. But you still have a place in the crown of the material world.Beryl: Now, the pneuma that has reached the edge of one world must begin anew in the next.Beryl: Take this, Adèle.Beryl: An accolade for your adventure.
 
 **Beryl:** As I have said before, your fates have converged.
 

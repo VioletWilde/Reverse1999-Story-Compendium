@@ -5004,8 +5004,6 @@ Grace places a delicate hand on her raised arm, interrupting her speech.
 
 **Ms. Grace:** What a coincidence, Ms. Vertin. I so happen to have a similar device myself.
 
-Ms. Grace: ...Ms. Grace: Three.Ms. Grace: Two.Vertin: ...!Ms. Grace: One.Vertin: Impossible!Ms. Grace: Ms. Vertin.Ms. Grace: As you said, lies will not succeed here. The question is, who here is the liar?Ms. Grace: Ladies and gentlemen, I invite you to relish the sight before you.Ms. Grace: Here we are ...Ms. Grace: The last evening on earth.
-
 **Ms. Grace:** ...
 
 **Ms. Grace:** Three.
@@ -6413,8 +6411,6 @@ No need to remember. No need to think.
 
 Familiar, simple tones flow from her Crackling Box.
 
-A soft, indescribable melody washes over Fatutu.This song is both strange yet intimate. Where is it from?Is it from the Cremona that Barcarola talked about? The helmsmen's spontaneous sing-song? Or from Meli's traditional bonfire festival?Fatutu: We're not so different deep down, are we?Surprised Guest: Huh? What's that sound? Violins, piano, cellos, double bass, and flutes!Confused Guest: But violins? She hates violins!Dismayed Guest: I-I want to go home! \*sob\*Delirious Believer: \*roar\* ... \*roar\*Delirious Believer: \*roar\* Nukutaeao ...Her people raise their hands helplessly, clawing at the air.Tears blur her vision, but her thoughts only grow clearer.Though her hands are trembling, she gently lifts the harmonica to her lips.Her quivering lips blow a gentle rhythm into the harmonica.A new melody joins the ensemble.The islander and the musician exchange a glance, and, with no baton nor words, music flows between them like an ancient, joyful river.
-
 A soft, indescribable melody washes over Fatutu.
 
 This song is both strange yet intimate. Where is it from?
@@ -7164,8 +7160,6 @@ The sound of the waves seems to fade away as it's replaced by a new melody.
 Familiar and foreign songs from countless lands intertwine as voices carry gently over the sea.
 
 Regulus paddles fiercely toward the music.
-
-Singing Crowd: Oh, give me a home where the buffalo roam, where the deer and the antelope play.Singing Crowd: Where seldom is heard a discouraging word, and the skies are not cloudy all day.Singing Crowd: There we have spent many an hour, sitting in a joyful circle.Singing Crowd: And we sang, the songs resounding in the oak grove.Singing Crowd: By moonlight, little can be seen.Singing Crowd: They looked for the pen, they looked for the fire.Singing Crowd: Melancholy of the past visits my soul this tranquil morn.Singing Crowd: When I go out to see her, she flies back to her home.A familiar ballad leaves Barcarola's lips.Barcarola: Silver stars shine upon the sea.Barcarola: Feel the gentle waves and warm breeze.Barcarola: Sail with me beneath the stars.Barcarola: Santa Lucia, Santa Lucia.Regulus: You have a truly heavenly voice, Barcarola!Regulus: I've never heard that song before. Where's it from?Fatutu: Oh, I know! It must be from Cremona!Barcarola: N-No! It's a Neapolitan song. It has nothing to do with Cremona!Sonetto: That's a Foundation helicopter!Vertin: That island ...
 
 **Singing Crowd:** Oh, give me a home where the buffalo roam, where the deer and the antelope play.
 

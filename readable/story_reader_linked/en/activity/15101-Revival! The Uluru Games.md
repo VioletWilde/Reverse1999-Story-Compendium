@@ -245,8 +245,6 @@ Like a bird fluffing its damp feathers, struggling its way out from her body.
 
 **Spathodea:** \*retches\* ... \*coughs and gasps\*
 
-Spathodea: \*coughs\* ... Ughhh ...Spathodea: \*vomits\*Spathodea: M-Mom ...Spathodea: M-M-Mom never told me ... w-w-we are descendants of the Red Dragon ...Spathodea: No ... No no no no! I need to see the doctor right now!
-
 **Spathodea:** \*coughs\* ... Ughhh ...
 
 **Spathodea:** \*vomits\*
@@ -2089,8 +2087,6 @@ An elderly man staggers to his feet and rises from the depths of the dark cave.
 **Priest:** Your hands are dusted, but you win the game, and your soul is sparkling. It's you who find the hottest fire for us! It's you who connect to it and make friends with it!
 
 **Priest:** I shall grant you the scepter and lead you to the highest platform.
-
-Spathodea: I shall become the next Priestess of the Uluru Temple.Spathodea: I shall take responsibility for every drop of sweat on the red soil, and I shall eulogize all the significant, fair competitions.Spathodea: I shall store the flame in my mouth, my stomach, my heart, and my ribs.Spathodea: I shall protect her, not to let her extinguish, nor to let her go astray or away.Spathodea: I hereby swear ...Spathodea: I shall be with the Uluru Games, until ... forever.Spathodea: M-Mom ...Spathodea: M-M-Mom never told me ... w-w-we are descendants of the Red Dragon ...
 
 **Spathodea:** I shall become the next Priestess of the Uluru Temple.
 
@@ -4845,8 +4841,6 @@ Yes, the fact! The fact that is 100% true! You can't deny it ...
 **Spathodea:** I did say that. I take responsibility for every word heard in that photo!
 
 **Spathodea:** But people! Listen to me!
-
-Spathodea: Those words are wrong, so am I. I am a fool, an idiot, the stinkiest rotten egg in the kitchen!Spathodea: I've seen countless humans on my way here, from Melbourne to Alice Springs, and then Uluru.Spathodea: I've met the construction team from Laplace, the receptionist at the City Hall, the considerate doctors, and ... and my first human friend, my good friend!Spathodea: In the past, I saw humans as "the other kind." I thought they were unreasonable, cruel people who deceive others with bureaucratic jargon …Spathodea: But now, when I think of humans, I'm reminded of …Spathodea: Of ...Spathodea: Of my friend, my gentle, brave, smart, selfless, clumsy human friend.
 
 **Spathodea:** Those words are wrong, so am I. I am a fool, an idiot, the stinkiest rotten egg in the kitchen!
 

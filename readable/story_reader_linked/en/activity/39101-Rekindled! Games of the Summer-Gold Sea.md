@@ -2754,8 +2754,6 @@ X's eyes widen at the sight.
 
 **Hedone:** Let this vessel fly as far and true as my arrow!
 
-Hedone draws her bow skyward and looses the arrow. The bowstring snaps taut, cutting the air with one sharp note.Hedone: Hah. Watch me.The world itself seems to obey her. The arrow vanishes into the blue, already forgotten, as every eye turns back to her.The island erupts into cheers, cheers for her and her alone.One hand is all it takes to drive her colossal ship forward. She breaks into a run, and its side wings begin churning the air.Hedone: Hargh!Hedone: I need not pray for the wind.Hedone: For it will always harken to me.The flight becomes less of a competition and more of a spectacle of distance and time.At long last, the water swells as it welcomes her ship in.Sonetto: It's just like the fresco.
-
 Hedone draws her bow skyward and looses the arrow. The bowstring snaps taut, cutting the air with one sharp note.
 
 **Hedone:** Hah. Watch me.
@@ -4396,8 +4394,6 @@ Regulus straps the pack onto her trusted friend.
 
 **Vertin:** ...!
 
-Vertin: What's happening down there?Vertin: Not good. I don't have enough power for another boost.Vertin: I'm going down.Vertin: Is this meant to be the last obstacle? Or has the volcano ...Hedone: Vertin!Hedone: Would that even the Walls of Ilium could hold you back!Hedone: You shouldn't be here! Not now!
-
 **Vertin:** What's happening down there?
 
 **Vertin:** Not good. I don't have enough power for another boost.
@@ -4918,8 +4914,6 @@ Someone moves to stop her, but a single look from Hedone holds them back.
 Yet she keeps running, yelping now and then as the scorching rocks singe her feet. She tears the necklace from her throat and, without a moment's hesitation, hurls her most treasured blessing into the magma.
 
 In this instance, victory is the last thing on her mind.
-
-Narcissus: Ah ...Narcissus: So, that's what it's supposed to look like.Narcissus: "The path ahead belongs to you alone."Narcissus: "Stretching wherever you dare to go."Narcissus: "Move forward, and you shall arrive."
 
 **Narcissus:** Ah ...
 

@@ -44,8 +44,6 @@
 > Facing the firing squad, you must hold onto your dignity, even as a traitor.
 
 <!-- reader-body:start -->
-Lopera: Cowards, mutineers, traitors!Lopera: You've made your choices; now you'll learn the consequences.Lopera: Zeno never forgives!Lopera: Attention! Ready, aim—Lopera: Fire!
-
 
 
 > **Title card：** Tristes Tropiques
@@ -1387,8 +1385,6 @@ Lucky for her, Lopera quickly grabs her hand and pulls her onto the wooden plank
 **Sotheby:** Somebody, please get her! She's still ...
 
 "She" is still on the ship.
-
-With one final explosion, the ship is obliterated entirely.The river swallows everything.Vertin: ...The sunlight ripples on the surface, growing farther and farther away.Whose hand is that????: Can't have you dying here.???: \*sigh\* Why do we keep meeting in these awkward situations????: Consider my debt paid.
 
 With one final explosion, the ship is obliterated entirely.
 
@@ -5153,8 +5149,6 @@ He receives the same oracle—the same answer—like the inscription on the Behi
 An ancient verse rises in the old admiral's memory.
 
 Dark omens. Ill prophecies. It is all whispered from his lips.
-
-I have seen the hawk chase the dove and the sun god pull his golden bowstring taut.I watched as the wooden horse was welcomed into our territories, and the sacred fountain flowed with the blood of the fledgling birds.Ah, but a man of steely mind and lofty pride knows ...That his city will endure. Its walls will stand strong. It will be as steadfast as the earth's core.What wickedness ...Now, the die is cast ...The pale shroud will devour him, and he will be enveloped by the grim night.Admiral Igor: All for a better future.Admiral Igor: A better future for everyone ...
 
 I have seen the hawk chase the dove and the sun god pull his golden bowstring taut.
 
@@ -9357,8 +9351,6 @@ She's lost, lost and alone. Nothing but herself and the hollow sound of the wind
 She drops to the floor and curls up against the wall.
 
 **Lopera:** Why?!
-
-Anjo Nala: At the same crossroadAnjo Nala: When the warm days grow coldAnjo Nala: Leaves are falling down to the groundAnjo Nala: Fire can't burn downAnjo Nala: My past into ashesAnjo Nala: By nowAnjo Nala: In the melancholy tropic we say goodbyeAnjo Nala: I see whispers in your eyesAnjo Nala: In the melancholy tropic we kiss goodbyeAnjo Nala: You will find someone in your lifeAnjo Nala: You will find the love of your life
 
 **Anjo Nala:** At the same crossroad
 

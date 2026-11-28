@@ -4431,8 +4431,6 @@ She tugs at his arm, but J remains frozen.
 
 In the distance, the chanting becomes clearer.
 
-Chanting: Faced with sorrow, eyes shall be blinded.Chanting: Open your arms and offer us your senses as proof of devotion.J: Paulina?J: Are you ... Paulina?Chanting: Place your palms upon your eyes.Chanting: Feel joy and happiness. Become one with the Sufferer.Paulina: \*coughs\*Paulina: You're too late.Chanting: Recall the origin of your soul, and return to the one and only home.Elysium.
-
 **Chanting:** Faced with sorrow, eyes shall be blinded.
 
 **Chanting:** Open your arms and offer us your senses as proof of devotion.
@@ -4635,8 +4633,6 @@ With it, a torrent pours down.
 
 **Apostle Matheus:** We praise, we rejoice.
 
-Believers: We praise, we rejoice.Apostle Matheus: We punish, we cleanse, we awaken—we are one.Believers: We punish.Believers: We cleanse.Believers: We awaken.Mercuria: We awaken.Believers: We are one.Mercuria: We are one.
-
 **Believers:** We praise, we rejoice.
 
 **Apostle Matheus:** We punish, we cleanse, we awaken—we are one.
@@ -4744,8 +4740,6 @@ He raises the golden key up toward the altar.
 A sharp pain shoots through his palm.
 
 The key falls from his hand and plunges into the dense crowd below.
-
-Apostle Matheus: What?! The body ... What happened?!Cateye Wisen: Got it, boss!J: Thanks for making me one of "the dead" for a while, Legers.J: Sorry, Matilda. I lied to you.J: I said you have to be brave and decisive.J: But the truth is, being prepared is even more important.Apostle Matheus: Damn it! The key was your target from the very beginning!Becket: Get lost, dickwads!J: You've been declawed, grandpa.J: Now it's our turn. These "street rats" are gonna tear you apart.
 
 **Apostle Matheus:** What?! The body ... What happened?!
 
@@ -5590,8 +5584,6 @@ He lets out a final deep cry.
 **Matilda:** I will stand and fight until the reinforcements arrive!
 
 Her hand steadies and tightens into a fist.
-
-J: Just run ... \*coughs\*J: Forget about us. Save yourself.Paulina: Some people are willing to deal with pain, even willing to sacrifice themselves if they have to.Paulina: If I die out there, it'll be because I chose to.Paulina: If that's the price I'll pay to protect everyone, then so be it.J: I wish you could've lived a different life.J: I wish you'd been born into a happy family.J: That you'd had your own room with a huge bed and lived in a beautiful, fancy house.J: I wish you'd been a rich girl. I wish you'd been cherished by your parents and that everyone had been proud of you.J: I wish you'd never known about the poverty, disease, and war in the real world.J: I wish you could've slept in a room without a broken window and with a fireplace that kept you warm at night.J: I wish you didn't have to live in that run-down room I set up for you. I wish you could've worn new clothes that no one laughed at.J: I wish you could've been surrounded by kind and loyal friends.J: I wish ...J: ... we'd never met.
 
 **J:** Just run ... \*coughs\*
 

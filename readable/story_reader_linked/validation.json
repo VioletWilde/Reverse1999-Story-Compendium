@@ -70,5 +70,20 @@
     "restored_dialogue_lines": 77,
     "restored_choices": 12,
     "existing_localized_trail_bodies_verified": 4
+  },
+  "body_repetition_report": "../../structured/story_reader_repetition_20261128/README.md",
+  "long_video_subtitle_recheck": {
+    "source_sections_scanned": 7622,
+    "affected_sections": 424,
+    "duplicate_presentations_removed": 425,
+    "parallel_video_duplicates_removed_total": 657,
+    "by_locale": {
+      "zh-CN": 90,
+      "en": 82,
+      "ja": 85,
+      "ko": 84,
+      "zh-TW": 84
+    },
+    "original_ids_choices_and_supplements_preserved": true
   }
 }

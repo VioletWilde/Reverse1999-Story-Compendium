@@ -1137,8 +1137,6 @@ Pickles stares at the sky.
 
 It's still March, but why is there an apple on the cherry tree?!
 
-APPLe: Hmm. The front door of Ace Cafe faces the North Circular Road. It is around 4.803 miles from the destination.APPLe: Captain Regulus drives at 65 miles an hour. Given the rules of the racing, she will arrive earlier.Pickles: Woof ... woof?! \<A premature apple ... that can talk ...\>Pickles: Woof woof woof … \<I haven't sniffed anything poisonous, so this shouldn't be hallucination ...\>Pickles: Woof woof … \<I assume it's because I'm hungry ...\>APPLe: Hmm? There is a lovely puppy.
-
 **APPLe:** Hmm. The front door of Ace Cafe faces the North Circular Road. It is around 4.803 miles from the destination.
 
 **APPLe:** Captain Regulus drives at 65 miles an hour. Given the rules of the racing, she will arrive earlier.
@@ -5177,8 +5175,6 @@ This is a parting gift after all the failures.
 
 **Melania:** Sorry, but it's better to destroy the remote control that will place our security at risk as early as possible, okay?
 
-She laughs, snaps her fingers, and disappears.What remains is the exhibition name tag for the Rimet Cup, which appears again on the showcase.Passerby: Wait! Look at that dog!Wendy: Woof woof!Passerby: No, not that one! Look at that border collie!Passerby: He found us the Rimet Cup!!Pickles: Woof? \<Hmm?\>
-
 She laughs, snaps her fingers, and disappears.
 
 What remains is the exhibition name tag for the Rimet Cup, which appears again on the showcase.
@@ -5668,8 +5664,6 @@ On the other side of the hall, someone else is crying.
 **Diggers:** ...
 
 **Diggers:** Ahh! Art is dead.
-
-???: That's one of the stories I've come across, readers of UTTU.???: It's dramatic—full of misunderstandings, lovely animals, and terrifying intrigues, again providing us with a ludicrous ending.???: I'm glad to have the great honor to share this with you.???: Wherever you are, whatever you've been ... I hope this story will bring you a moment of joy.???: And I am also sincerely looking forward to ... your stories.
 
 **???:** That's one of the stories I've come across, readers of UTTU.
 

@@ -4427,8 +4427,6 @@ Ms. Stranger offers a wordless goodbye and rushes off.
 
 **Druvis III:** ...
 
-Warning: Stage one alert. Unidentified intruders in headquarters. Emergency evacuation procedures initiated.All personnel are to obey ranking officers during evacuation and await further instructions in the emergency shelters.This is not a drill. Repeat: Stage one alert. Unidentified intruders in headquarters.Arcana: Well, well. It is of little surprise—Arcana: That the white fortress doth not extend its courtesy to an unbidden guest.Arcana: Yet I shall brook no refusal.
-
 Warning: Stage one alert. Unidentified intruders in headquarters. Emergency evacuation procedures initiated.
 
 All personnel are to obey ranking officers during evacuation and await further instructions in the emergency shelters.
@@ -9455,8 +9453,6 @@ The incantation worked. She knows she's succeeded. Yet her success will come at 
 
 Without control over the Phototaxis, she is powerless to resist the mask's trial.
 
-Ms. Stranger: No. Don't do this to me. No!Ms. Stranger: I don't ... want to ... go ...Ms. Stranger: No more names ... No more orders ...Ms. Stranger: I've ... never ... really lived ... ㄜ ...Ms. Stranger: I ... No ... ㄨ ...Ms. Stranger: Harrrgh! \*cough\*Ms. Stranger: \*vomit\*Ms. Stranger: I want to live.Ms. Stranger: To leave here.Ms. Stranger: To never, never come back.
-
 **Ms. Stranger:** No. Don't do this to me. No!
 
 **Ms. Stranger:** I don't ... want to ... go ...
@@ -11266,8 +11262,6 @@ Yet part of the library doesn't yield. She sees light pouring out from the doors
 **Merel:** Come on, Merel. Move your feet.
 
 **Merel:** ...!
-
-Lavender: Everyone, stay together. Don't leave the light.Lavender: Gather around Ms. Vertin.Vertin: Merel?Vertin: Where's Merel?Merel?: Keep going. Just a little more.Merel: ...Merel?: It's so close. We can make it.Merel?: We still have a promise to keep. Remember?Merel: Vertin ... Sonetto ...Vertin: Is that Merel?Merel: Just a little bit closer.Merel: I don't want to go.Merel: Don't leave me, Vert—Vertin: Merel! No!
 
 **Lavender:** Everyone, stay together. Don't leave the light.
 
