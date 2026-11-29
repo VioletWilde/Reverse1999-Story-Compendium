@@ -9337,8 +9337,6 @@ Join me! Let us reign together in hell!
 
 **Sentinel:** I'm sorry, Agnès.
 
-Creius: ...Creius: Attention all Foundation Operators: the Manus fortress at Hill 299 has been destroyed!Creius: Execute retreat as planned!
-
 We're getting out of here, brother! Come on!
 
 Soldiers of the 3rd Battalion, 106th Regiment, with me!

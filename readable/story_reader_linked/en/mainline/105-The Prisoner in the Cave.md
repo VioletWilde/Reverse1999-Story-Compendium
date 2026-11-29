@@ -7424,8 +7424,6 @@ Now she can return home with peace of mind.
 > Reaching out, we are so close to the answer.
 
 <!-- reader-body:start -->
-Thirty-seven: Apeiron, the Boundless, the beginning of all things.Thirty-seven: Everything originates from it and returns to it.Thirty-seven: Infinity has no start and no end. But nothing would come into existence if there's only infinity.Thirty-seven: Look up there, Vertin.Thirty-seven: Now, they are presenting in their true Forms.Thirty-seven: In their purest and newest Forms.The cave is bright as daytime, as if it's ready for a grand orchestra performance.37 stretches out her hands like a proud conductor.Thirty-seven: Our world was born from the wounds on "infinity" when it's cut by "finity." The patterns of the cuttings are what we call mathematics.Thirty-seven: Thus, the essences of numbers exist inside all beings, and the patterns of all numbers exist in all Matters.Thirty-seven: The length of a butterfly's wings and its body are in golden ratio, and plant leaves grow on their stems in the pattern of the Fibonacci spiral.Thirty-seven: This is the most primitive rhythm of "arcanum," and it is also the beginning of our extraordinary study.Thirty-seven: This is the essence.Vertin: And how do I submit my proof?Thirty-seven: Close your eyes, Vertin.Thirty-seven: Only when your eyes are closed will your mind open up.
-
 **37:** Apeiron, the Boundless, the beginning of all things.
 
 **37:** Everything originates from it and returns to it.
@@ -7457,8 +7455,6 @@ The cave is bright as daytime, as if it's ready for a grand orchestra performanc
 **37:** Close your eyes, Vertin.
 
 **37:** Only when your eyes are closed will your mind open up.
-
-Thirty-seven: Now, stay fully concentrated and recall the question you want to verify.Thirty-seven: Only in the absolute contemplation can truth reveal itself to you.The body is tossed up and falls into the eternal silence.
 
 **37:** Now, stay fully concentrated and recall the question you want to verify.
 
@@ -7946,8 +7942,6 @@ She gently closes the book.
 **Arcana:** However, hast this been unto thee ...
 
 **Arcana:** ... That who led us to the exile in this cave?
-
-The flare stars are approaching.They move in an orderly manner, as if they are a group of swifts returning to their habitat.Thirty-seven: What are they? I've never seen these before.Thirty-seven: Why are they here?Thirty-seven: These things should not appear on this island.Vertin: No! 37! NO!The eternal and ever-circulating current has been cut off.Upon the silent sea ...A fleet in black is breaking the waves and sailing toward the island.Sophia: ...!Sophia: Sonetto.Sophia: Did you bring the humans' army here?
 
 The flare stars are approaching.
 

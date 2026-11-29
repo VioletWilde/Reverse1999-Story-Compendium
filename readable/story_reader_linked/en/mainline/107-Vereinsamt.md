@@ -123,8 +123,6 @@ The girl listens intently. As always, she understands quickly.
 
 **37:** But, you haven't told me why people on the island hate them.
 
-77: ...The image of her mother's face fractures.But her smile is clear—gentle, quiet, and almost ... pitying.Thirty-seven: Mama?Sophia: ...!
-
 **77:** ...
 
 The image of her mother's face fractures.

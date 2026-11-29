@@ -1169,11 +1169,9 @@ The moment she hears the strange voice, Matilda regains strength in her limbs.
 
 She can't help but bounce up like a puppet controlled by some invisible threads.
 
-Kaalaa Baunaa: Well done, little diviner.Kaalaa Baunaa: &Matilda: My legs, they heal themselves. Where are the wounds?Kaalaa Baunaa: Close your eyes. Don't look at anything.Kaalaa Baunaa: The illusions would destroy your will.Matilda: Wait. That, that was ...Kaalaa Baunaa: %
-
 **Kaalaa Baunaa:** Well done, little diviner.
 
-**Kaalaa Baunaa:**
+**Kaalaa Baunaa:** &
 
 **Matilda:** My legs, they heal themselves. Where are the wounds?
 

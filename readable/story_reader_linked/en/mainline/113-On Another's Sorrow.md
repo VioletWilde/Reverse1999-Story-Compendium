@@ -131,7 +131,11 @@ The Special Prosecutor organizes her files—an excuse for a brief pause.
 
 **???:** Give us the room, will you? We don't need any help with the injection.
 
+05:00
+
 **Merel:** ...!
+
+04:30
 
 The elevator's doors open, freeing Merel from its cold, silvery walls.
 
@@ -580,6 +584,8 @@ Complaints From a Part-Time Guard
 <!-- reader-body:start -->
 Hallway, St. Pavlov Foundation
 
+04:30
+
 **Captain Osborn:** Paravyan, Yermolai, front and center, please.
 
 The two "new recruits" stand at attention before their captain.
@@ -732,6 +738,8 @@ The applause continues as the principal takes the stage. He taps the microphone,
 
 **Principal:** A mission this institution has pursued for centuries. Our philosophy ...
 
+04:00
+
 The loudspeakers carry the principal's speech across the campus, same as ever.
 
 Matilda leans against the guardrail, finding her eyes drifting over and over to the time.
@@ -775,6 +783,10 @@ A flash of purple squeezes out from the sea of white uniforms.
 **Matilda:** Well, yes, but, hmm, we need some privacy. Follow me.
 
 Classroom
+
+04:00
+
+03:45
 
 Matilda inspects the classroom. Only once she's confirmed it to be empty does she speak, albeit cautiously.
 
@@ -1156,6 +1168,8 @@ George the Oak
 
 > **Title card：** Escape Plan
 
+03:25
+
 The passage of time has done little to change the face of the old oak. Years pass by as fleeting moments, but it remains as it ever was.
 
 And just as ever, a flock of little white doves gathers beneath its ancient boughs.
@@ -1239,6 +1253,8 @@ I need your help, Merel!
 Copy! But go easy on them; they're just students.
 
 ***
+
+03:20
 
 No match for the alumni, the two young students are soon caught and detained beneath the oak tree.
 
@@ -1375,6 +1391,10 @@ She withdraws the tester with satisfaction.
 **Matilda:** Ah, uh, what? But, but, but that's, that's vandalism!
 
 Hallway, St. Pavlov Foundation
+
+03:20
+
+03:30
 
 **Sonetto:** ...
 
@@ -1556,6 +1576,8 @@ Ms. Stranger approaches gently.
 **Ms. Stranger:** Follow me. They asked for an open space, so we agreed to meet in the garden.
 
 Southern Garden, St. Pavlov Foundation
+
+03:15
 
 Cold white auxiliary buildings form an uneven enclosure around the pleasant green commons of the Foundation's southern annex.
 
@@ -1949,6 +1971,10 @@ Classification: High Patient Codename: Moth Medical Record: Examination reveals 
 <!-- reader-body:start -->
 Top Floor, Central Watchtower
 
+03:00
+
+03:05
+
 **Merel:** Whoa!
 
 The large Shelter Dove casts a soft glow over its perch.
@@ -2063,6 +2089,8 @@ A rustling sound coming from the southwestern watchtower draws their attention.
 
 First Floor, Southwestern Watchtower
 
+02:50
+
 Met by an open door at the watchtower's base, they tread with caution as they enter the dim, circular room beyond.
 
 **Merel:** Huh? No one's here?
@@ -2146,6 +2174,8 @@ But now is not the time for compliments. You must leave at the first opportunity
 I ... Right away!
 
 ***
+
+02:45
 
 **Matilda:** Now! Go!
 
@@ -2492,6 +2522,8 @@ Marguerite interjects with an understated satisfaction.
 > A bird flies on more than wings alone.
 
 <!-- reader-body:start -->
+02:45
+
 Matilda dodges nimbly around the cascade of rubble. She can see the cracks forming over the cement ceiling, leading to only one conclusion.
 
 **Matilda:** That explosion came from the top of the tower. No, it can't be. They must be targeting the Shelter Dove.
@@ -2559,6 +2591,8 @@ She lunges over to Matilda and, gathering all her strength, drags her from the r
 **Merel:** We have to move!
 
 Broom Closet, Air Raid Shelter
+
+02:40
 
 Merel throws herself and her unconscious companion into a small, dark room.
 
@@ -2680,6 +2714,8 @@ The enemy falls, but Merel keeps her sights trained on it, watching with disgust
 
 Several heartbeats pass, but the enemy doesn't stir. Confident in her victory, she stows her weapon.
 
+02:35
+
 **Student:** \*sob\*
 
 Beverly rushes out from his hiding place.
@@ -2746,6 +2782,8 @@ It ... It's down for good, right?
 
 ***
 
+02:30
+
 **Sonetto:** Merel, are you alright?
 
 **Merel:** I'm fine.
@@ -2775,6 +2813,10 @@ Sonetto leads the terrified student away and comforts him.
 **Merel:** But how did you both get here so quickly?
 
 Registration Desk, St. Pavlov Foundation
+
+02:30
+
+02:35
 
 **Yermolai:** Teleport disks?
 
@@ -3142,6 +3184,8 @@ Running Out of Disks
 <!-- reader-body:start -->
 Team Timekeeper's Room
 
+02:30
+
 **Regulus:** What in the name of Penny Lane is going on out there?
 
 Regulus picks up on the shift in energy like a sour note. She rushes over to the window to look out toward the Foundation's eastern entryway.
@@ -3256,6 +3300,8 @@ Before she leaves, Ms. Stranger pauses at the door to Team Timekeeper's temporar
 
 Broom Closet, Air Raid Shelter
 
+02:20
+
 **Vertin:** How's Matilda doing?
 
 **Sonetto:** Her vitals are strong, and she doesn't appear to have any dangerous wounds, but she still hasn't come to.
@@ -3331,6 +3377,8 @@ Path, SPDM
 Light flows from the tip of her glasfeder, condenses, then cleaves through the air like a sword.
 
 **Manus Believer:** ㄜ ...
+
+02:10
 
 **Merel:** \*exhalation\* Vertin, Beverly, all clear.
 
@@ -3773,6 +3821,8 @@ Lavender never imagined she'd run into so many "campus legends" all at once.
 <!-- reader-body:start -->
 Study Room, Library
 
+02:05
+
 **Lavender:** That's everything I know.
 
 **Vertin:** Thank you.
@@ -3814,6 +3864,10 @@ A map of the campus "on loan" from the library is laid out over the table.
 **Vertin:** The Foundation's reinforcements should be here any minute. They'll have brought enough Equilibrium Umbrellas for everyone.
 
 Inside the Car
+
+02:05
+
+02:10
 
 **5 minutes earlier.**
 
@@ -3944,6 +3998,8 @@ COMBAT:
 ***
 
 Square, Committee Building
+
+02:00
 
 Despite the ongoing threats, the Foundation continues trudging through its Pre-Storm procedures as planned, but it has become obvious that their capacity is being stretched to its limits.
 
@@ -4231,6 +4287,8 @@ The Wearable Equilibrium Umbrella is a compact version of the standard Equilibri
 <!-- reader-body:start -->
 Foundation Office
 
+01:50
+
 **Operation Team Leader I:** No comms from the First Squad?
 
 "Razor" catches the bad news as he enters their makeshift command post. His brow furrows beneath his mask as he surveys the room.
@@ -4292,6 +4350,8 @@ The other captains take their leave, and Ms. Stranger prepares to follow.
 **"Razor":** Wait, Ms. Stranger.
 
 Registration Desk, St. Pavlov Foundation
+
+01:40
 
 **Soldier I:** What? I have to leave my things behind?
 
@@ -4904,6 +4964,8 @@ A tiny yet shrill screech rings in Ms. Stranger's ears. In the end, however, it'
 
 Room, St. Pavlov Foundation
 
+01:20
+
 **Ms. Stranger:** Ugh!
 
 It feels as though her ears are bleeding. Fortunately, when she raises a hand to check, she finds it to be only sweat.
@@ -5504,6 +5566,10 @@ Manus Vindictae Leaders
 > Now each of us must find our own way forward.
 
 <!-- reader-body:start -->
+01:20
+
+01:35
+
 **Lopera:** Help me get Paravyan over here, and remember to keep yourself in my smoke at all times.
 
 They crouch low and drag Paravyan behind cover.
@@ -5773,6 +5839,8 @@ Igor looks out in the direction of the Foundation. He doesn't argue the point.
 **Igor:** Your complaints can wait. The Manus are preparing another attack.
 
 President's Office
+
+01:35
 
 The top floor of Foundation headquarters remains tranquil despite the chaos below.
 
@@ -6243,6 +6311,8 @@ Matilda walks away, hefting a copy of An Introduction to Shapeshifting and Its P
 
 **Merel:** ...
 
+01:30
+
 Reading Room, Library
 
 She holds a book she picked up from the library corridor.
@@ -6389,6 +6459,8 @@ The "boon" appears in her hands once more and casts its mysterious, unpredictabl
 
 Time. She needs time to calm her nerves.
 
+01:25
+
 **Sonetto & Merel:** ...
 
 **Vertin:** Unlock the leaden secret.
@@ -6478,6 +6550,8 @@ Having agreed upon a rendezvous location, they exchange a final glance—a momen
 The dark entrance welcomes them in.
 
 A strange rumbling follows. Then, both gate and cube vanish altogether.
+
+01:20
 
 **Merel:** They're gone.
 
@@ -6884,7 +6958,11 @@ The registrar finally pries himself up from the corner.
 
 **Registrar:** I'll come with you. Let's move this table outside.
 
+01:20
+
 Fourth Floor, Committee Building
+
+01:15
 
 **Soldier I:** Just a little more.
 
@@ -7069,6 +7147,8 @@ He picks up the talking tin box.
 **Tin Box:** Hi there, whoever you are, this is a prerecorded instructional message from X.
 
 **Tin Box:** Now, allow me to walk you through the specifications of the equipment. First up: the semi-automatic construction arm.
+
+01:10
 
 The aftershocks of the battle for the third floor reverberate through the building, shaking both the higher and lower levels.
 
@@ -7382,6 +7462,8 @@ Stomping feet echo through the corridor, fortunately concealing another's approa
 
 **???:** ...
 
+00:55
+
 Southern Annex, St. Pavlov Foundation
 
 The ritualist arrives at an outdoor space behind the building, where the wide-open gardens are replaced with tidy pathways.
@@ -7409,6 +7491,8 @@ She whips her head around to face the voice's source.
 COMBAT:
 
 ***
+
+00:30
 
 **Ritualist:** \*choke\*
 
@@ -7545,6 +7629,8 @@ She sinks back down only to be pulled to one side, her body dragging against the
 **Nautika:** N-No! I can't stop!
 
 Then, with a flick of her wrist, Arcana sends Nautika and all the people, objects, and foliage in her path hurtling out of the building.
+
+00:45
 
 ...
 
@@ -8033,6 +8119,8 @@ Lucas's youthful face flushes red with effort as he pulls on the door.
 **Lucas:** Quick! Get in.
 
 The three of them shut their pursuers out. Only when the lock clicks into place do they let out a sigh of relief.
+
+01:05
 
 Second Floor, Central Watchtower
 
@@ -8833,6 +8921,8 @@ Nautika tumbles through the air.
 **Eagle:** Nautika!
 
 The impact of her landing rumbles the ground like a burst of artillery.
+
+00:40
 
 **Nautika:** I-I took as much of the impact as I could. Are you alright?
 
@@ -9725,6 +9815,10 @@ Queenside Attack
 > It's time to leave—ready or not.
 
 <!-- reader-body:start -->
+00:30
+
+00:45
+
 A door opens.
 
 **Merel:** \*pant\*
@@ -10184,6 +10278,8 @@ She wipes away the tears welling in her eyes with a shaky hand, then gathers the
 
 **Merel:** Y-Yes. I found it. Just a minute. Stay right there.
 
+00:35
+
 The solemn shutting of the door behind her feels like shoveling the last bit of dirt over a grave.
 
 **Lucas:** So, inside there ...
@@ -10304,6 +10400,8 @@ COMBAT:
 
 ***
 
+00:10
+
 **Manus Disciple:** ...
 
 Soft tissue flows from its cracked skull.
@@ -10362,6 +10460,8 @@ She rushes into the rain.
 > Power and reason were pressed into white bricks, and the great statue built from them is unbreakable.
 
 <!-- reader-body:start -->
+00:30
+
 Hallway, Committee Tower
 
 **Creius:** Fall back to the Spire.
@@ -10560,6 +10660,8 @@ The barrier begins to crack under the warriors' blades.
 
 **Arcana:** Very well. I shall leave thee to thine workings. May thou find it worthwhile.
 
+00:15
+
 Following the brief diversion, Arcana returns her focus to the president.
 
 **Arcana:** Thy Foundation's hospitality hath grown cold, Mr. President.
@@ -10601,6 +10703,10 @@ Ugh ... It's about to strike again.
 White light shines from the floating room, making the Spire look like a lighthouse from a bygone era.
 
 The radiance recedes, and the world takes back its contrast.
+
+00:15
+
+00:05
 
 **Marsha:** It's gone. Have we won?
 
@@ -11181,6 +11287,8 @@ Dust appears and sweeps everything away once more. Darkness and silence flood al
 
 The dark gate at the center of the room disappears, and in its place, shrunk down to its original form, appears the floating black box.
 
+00:03
+
 **Vertin:** But there's only three minutes left before the "Storm."
 
 **Lavender:** Ah, Ms. Vertin, Ms. Sonetto!
@@ -11212,6 +11320,10 @@ They've brought Matilda here, too. A Shelter Dove casts a faint glow on her stil
 **Vertin:** Things will be alright now, Lavender.
 
 **Vertin:** I've found a shelter strong enough for all of us.
+
+00:03
+
+00:05
 
 **Merel:** ...
 
@@ -11263,6 +11375,8 @@ Yet part of the library doesn't yield. She sees light pouring out from the doors
 
 **Merel:** ...!
 
+00:02
+
 **Lavender:** Everyone, stay together. Don't leave the light.
 
 **Lavender:** Gather around Ms. Vertin.
@@ -11281,11 +11395,15 @@ Yet part of the library doesn't yield. She sees light pouring out from the doors
 
 **Merel:** Vertin ... Sonetto ...
 
+00:01
+
 **Vertin:** Is that Merel?
 
 **Merel:** Just a little bit closer.
 
 **Merel:** I don't want to go.
+
+00:00
 
 **Merel:** Don't leave me, Vert—
 

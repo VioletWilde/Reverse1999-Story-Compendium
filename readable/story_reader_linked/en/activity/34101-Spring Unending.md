@@ -2387,8 +2387,6 @@ Under the cover of night, under the gaze of many hundreds of eyes, a hundredfold
 
 **Cheng Heguang:** Ah. They're using the candlelight to conjure illusions! Avert your eyes!
 
-Mayfly: Only a fool would give up such a chance.Paper Heron: Do you wish to become immortal?Mayfly: Hmm?Mayfly: He-Heron?Paper Heron: Heaven and earth bear the essence which forms all life. I shall live as long as the sun and the moon shine.
-
 **Only those given the chance to cultivate their lives
 
 may enjoy the everlasting spring of Penglai.**

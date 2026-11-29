@@ -2142,8 +2142,6 @@ His offer of support rings like a melody in her ears. But it's his appearance th
 > To be misunderstood is the fate of every apple.
 
 <!-- reader-body:start -->
-A song descends from Olympus,Of an apple gold as the sun.For secrets held in Hesperides bough,Stirs to conflict the fairest and foul.APPLe: Must I really be up so high, Captain? Between the thin air and the fumes from this paint, I'm beginning to feel woozy.APPLe: Must I really be up so high, Captain? Between the thin air and the fumes from this paint, I'm beginning to feel woozy.Regulus: Well, whose fault is that for shaking off your old coat?Regulus: Though you do look smashing in gold, mate!Vertin: Mr. APPLe, are you high enough to be visible to the crowd?APPLe: ... I'm bloody well high enough to be sick.Vertin: Excellent, good luck!APPLe: !Regulus: Hello, Athens! Allow me to direct your eyes to the skies!Athenian I: By Zeus—is that a golden apple?!Athenian II: An offering like that might convince the gods to cleanse our city of its sorrow and pain ...Regulus: Oi! Wouldn't you like to be the first one to have their mitts on it? Too bad, I'm getting to it first!Regulus: Oi! Wouldn't you like to be the first one to have their mitts on it? Too bad, I'm getting to it first!Athenian III: We must offer that apple to the great Dionysos!Athenian I: After her! Don't let that strange foreigner steal our golden apple!Kassandra: Well done.
-
 A song descends from Olympus,
 
 Of an apple gold as the sun.
