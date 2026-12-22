@@ -6898,6 +6898,8 @@ Ward, Rehab Center
 
 <strong>Sonetto:</strong> Please, don't get up. The doctor said you need to rest for now.
 
+<a id="episode-11323-gifts"></a>
+
 <strong>Vertin:</strong> We've got a few more "get well" presents for you. Probably easier if we show them to you.
 
 > **Choice 1：** A Shelter Dove
@@ -6931,6 +6933,12 @@ Ward, Rehab Center
 <strong>Vertin:</strong> J? Yes. He went to great lengths to sneak them in.
 
 <strong>Matilda:</strong> Chips? He's hopeless. What on earth must go through that big head of his?
+
+> **Choice 1：** [End Conversation](#episode-11323-after-gifts)
+
+> **Choice 2：** [Continue](#episode-11323-gifts)
+
+<a id="episode-11323-after-gifts"></a>
 
 <strong>Matilda:</strong> Just leave the rest. I'll look through them myself once I can move a bit more easily. It shouldn't be more than a few days.
 
