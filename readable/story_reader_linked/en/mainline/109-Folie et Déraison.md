@@ -40,191 +40,191 @@
 > Our story begins on the evening of March 22, 1991.
 
 <!-- reader-body:start -->
-So the platonic year
+<em>So the platonic year</em>
 
-Whirls out new right and wrong,
+<em>Whirls out new right and wrong,</em>
 
-Whirls in the old instead;
+<em>Whirls in the old instead;</em>
 
-All men are dancers and their tread
+<em>All men are dancers and their tread</em>
 
-Goes to the barbarous clangour of a gong.
+<em>Goes to the barbarous clangour of a gong.</em>
 
-W.B. Yeats—Nineteen Hundred and Nineteen
+<em>W.B. Yeats—Nineteen Hundred and Nineteen</em>
 
-It's the final days of March, and the daylight hours in Ushuaia are shrinking away.
+<em>It's the final days of March, and the daylight hours in Ushuaia are shrinking away.</em>
 
-Past the busy season, the city is faded and quiet. At this moment, in a café at the end of the world, conversation and laughter are sealed within an airtight glass dome.
+<em>Past the busy season, the city is faded and quiet. At this moment, in a café at the end of the world, conversation and laughter are sealed within an airtight glass dome.</em>
 
-**Recoleta:** "A few years ago, I worked as a forest ranger at a campsite in Cuernavaca. There, I met a Mexican surrealist poet."
+<strong>Recoleta:</strong> "A few years ago, I worked as a forest ranger at a campsite in Cuernavaca. There, I met a Mexican surrealist poet."
 
-**Recoleta:** "He was especially grateful that I was there. Some animals had wandered into the campground, and I drove them off for him. It wasn't a big deal, really."
+<strong>Recoleta:</strong> "He was especially grateful that I was there. Some animals had wandered into the campground, and I drove them off for him. It wasn't a big deal, really."
 
-**Recoleta:** "As a token of gratitude, he elucidated this strange story to me—one that happened in a Sonoran Desert town called Amalfitano back in 1975."
+<strong>Recoleta:</strong> "As a token of gratitude, he elucidated this strange story to me—one that happened in a Sonoran Desert town called Amalfitano back in 1975."
 
-**Recoleta:** "The people there adhered to a most unorthodox belief, which centered on the Die of Babylon."
+<strong>Recoleta:</strong> "The people there adhered to a most unorthodox belief, which centered on the Die of Babylon."
 
-**Recoleta:** "One day, a researcher with a suitcase arrived in town. She came to study their local customs—an unsurprising reason for a learned intellectual to appear in a remote desert settlement."
+<strong>Recoleta:</strong> "One day, a researcher with a suitcase arrived in town. She came to study their local customs—an unsurprising reason for a learned intellectual to appear in a remote desert settlement."
 
 Cafe, Ushuaia
 
-**Recoleta:** "But little did she know, this dusty old town and its peculiar custom would lead her down an entirely unexpected path—"
+<strong>Recoleta:</strong> "But little did she know, this dusty old town and its peculiar custom would lead her down an entirely unexpected path—"
 
-**Young Woman:** Hold on. Sorry to interrupt, Recoleta. Does this researcher have a name?
+<strong>Young Woman:</strong> Hold on. Sorry to interrupt, Recoleta. Does this researcher have a name?
 
-**Young Woman:** She could be Nora, Joanna, or Teresa. Any name really. I feel like you want people focusing on the story, not keeping track of who's who.
+<strong>Young Woman:</strong> She could be Nora, Joanna, or Teresa. Any name really. I feel like you want people focusing on the story, not keeping track of who's who.
 
-Confusion and shock intertwine on the storyteller's face.
+<em>Confusion and shock intertwine on the storyteller's face.</em>
 
-**Recoleta:** Errr, thank you for your advice.
+<strong>Recoleta:</strong> Errr, thank you for your advice.
 
-**Recoleta:** But she isn't a Nora, or a Joanna, or a Teresa. She's just herself.
+<strong>Recoleta:</strong> But she isn't a Nora, or a Joanna, or a Teresa. She's just herself.
 
-**Recoleta:** A Paracausality Researcher.
+<strong>Recoleta:</strong> A Paracausality Researcher.
 
-**Young Man:** Hahahaha! You see that look? She's halfway to eating you alive!
+<strong>Young Man:</strong> Hahahaha! You see that look? She's halfway to eating you alive!
 
-**Young Man:** Face it, María. She wouldn't be the freak we know if she listened to anyone.
+<strong>Young Man:</strong> Face it, María. She wouldn't be the freak we know if she listened to anyone.
 
-**Recoleta:** Ah, alright! So you didn't like the opening, fine. I'll come up with something new.
+<strong>Recoleta:</strong> Ah, alright! So you didn't like the opening, fine. I'll come up with something new.
 
-**Recoleta:** Maybe I'll start with a bit of exposition on the Die of Babylon? Beginning with its origins as a secret relic created by an Aztec priest imprisoned by the Conquistadors—
+<strong>Recoleta:</strong> Maybe I'll start with a bit of exposition on the Die of Babylon? Beginning with its origins as a secret relic created by an Aztec priest imprisoned by the Conquistadors—
 
-The mysterious die's origins never get a continuation, as her story is interrupted a second time.
+<em>The mysterious die's origins never get a continuation, as her story is interrupted a second time.</em>
 
-**Young Woman:** I don't know if that's going to do much, sister. I'm beginning to think we'll never figure out what you're trying to say with this novel.
+<strong>Young Woman:</strong> I don't know if that's going to do much, sister. I'm beginning to think we'll never figure out what you're trying to say with this novel.
 
-**Young Woman:** And, well, and this isn't your fault.
+<strong>Young Woman:</strong> And, well, and this isn't your fault.
 
-**Young Man:** Ay, goodness! Just tell her, María. We're going back to Buenos Aires!
+<strong>Young Man:</strong> Ay, goodness! Just tell her, María. We're going back to Buenos Aires!
 
-**Recoleta:** Back to Buenos Aires? All of a sudden, just like that?
+<strong>Recoleta:</strong> Back to Buenos Aires? All of a sudden, just like that?
 
-**Recoleta:** Pancho, María, what's going on? Did I do something wrong during our travels?
+<strong>Recoleta:</strong> Pancho, María, what's going on? Did I do something wrong during our travels?
 
-The startled storyteller eyes her companions of the last two months, searching for reasons.
+<em>The startled storyteller eyes her companions of the last two months, searching for reasons.</em>
 
-**Recoleta:** Ah, yes, I know what it is. I've bored you with my constant rambling over this novel.
+<strong>Recoleta:</strong> Ah, yes, I know what it is. I've bored you with my constant rambling over this novel.
 
-**Young Woman:** No, Recoleta. It's got nothing to do with your novel.
+<strong>Young Woman:</strong> No, Recoleta. It's got nothing to do with your novel.
 
-**Young Man:** Don't you get it? We're flat broke!
+<strong>Young Man:</strong> Don't you get it? We're flat broke!
 
-**Young Man:** Why do you think we're stuck here scrubbing tables?
+<strong>Young Man:</strong> Why do you think we're stuck here scrubbing tables?
 
-The man slams his damp washcloth on the table to emphasize his point. His voice breaks the illusion of silence in the café.
+<em>The man slams his damp washcloth on the table to emphasize his point. His voice breaks the illusion of silence in the café.</em>
 
-**Recoleta:** Because we can't pay for all the mate we've been drinking.
+<strong>Recoleta:</strong> Because we can't pay for all the mate we've been drinking.
 
-**Young Man:** That wasn't a question, Recoleta. We've crossed the continent, crashed the readings of all those "prestigious poets," and lived the way a real artist should. And, I admit it, it's been just as amazing as you promised.
+<strong>Young Man:</strong> That wasn't a question, Recoleta. We've crossed the continent, crashed the readings of all those "prestigious poets," and lived the way a real artist should. And, I admit it, it's been just as amazing as you promised.
 
-**Young Man:** But we can't go on living like this.
+<strong>Young Man:</strong> But we can't go on living like this.
 
-**Young Woman:** You know that we both care about you. And we believe in your novel, too.
+<strong>Young Woman:</strong> You know that we both care about you. And we believe in your novel, too.
 
-**Young Woman:** I'd be lying if I said this journey meant nothing to me. Getting to ride around the continent on a motorcycle like Che Guevara himself? I never could have imagined I'd get the chance to go on an adventure like this. We got to live the dream!
+<strong>Young Woman:</strong> I'd be lying if I said this journey meant nothing to me. Getting to ride around the continent on a motorcycle like Che Guevara himself? I never could have imagined I'd get the chance to go on an adventure like this. We got to live the dream!
 
-**Young Man:** A real dream, except for those days when the motorcycle broke down. Though that was a real tribute to Che's journey too.
+<strong>Young Man:</strong> A real dream, except for those days when the motorcycle broke down. Though that was a real tribute to Che's journey too.
 
-**Young Woman:** Don't tease, Pancho.
+<strong>Young Woman:</strong> Don't tease, Pancho.
 
-**Young Woman:** Recoleta, since you invited us to join the visceral realists, we've both found amazing new ways to channel our inner poetry.
+<strong>Young Woman:</strong> Recoleta, since you invited us to join the visceral realists, we've both found amazing new ways to channel our inner poetry.
 
-**Young Woman:** Even though I still don't understand what in the world you're trying to say with your novel, or for that matter, what visceral realism actually is.
+<strong>Young Woman:</strong> Even though I still don't understand what in the world you're trying to say with your novel, or for that matter, what visceral realism actually is.
 
-**Recoleta:** María, Pancho ...
+<strong>Recoleta:</strong> María, Pancho ...
 
-**Young Woman:** You told us not to worry about the definitions, to feel and to live in our words. We did just as you said, and it felt great! But ...
+<strong>Young Woman:</strong> You told us not to worry about the definitions, to feel and to live in our words. We did just as you said, and it felt great! But ...
 
-She looks out at Ushuaia, feeling a chill.
+<em>She looks out at Ushuaia, feeling a chill.</em>
 
-Snow falls from the dimming sky. The season is shifting. Soon, gray and white will blanket the colorful houses of this desolate land.
+<em>Snow falls from the dimming sky. The season is shifting. Soon, gray and white will blanket the colorful houses of this desolate land.</em>
 
-**Young Woman:** Now the winter chill is setting in, and the only thing you seem to care about is that little fictional town.
+<strong>Young Woman:</strong> Now the winter chill is setting in, and the only thing you seem to care about is that little fictional town.
 
-**Recoleta:** ...
+<strong>Recoleta:</strong> ...
 
-The storyteller sinks back against their accusations, searching for words.
+<em>The storyteller sinks back against their accusations, searching for words.</em>
 
-**Recoleta:** I appreciate your honesty, friends. I was worried the problem was much worse than all that!
+<strong>Recoleta:</strong> I appreciate your honesty, friends. I was worried the problem was much worse than all that!
 
-**Recoleta:** Winter here isn't as dreadful as you think, and I know just the place to keep us warm!
+<strong>Recoleta:</strong> Winter here isn't as dreadful as you think, and I know just the place to keep us warm!
 
-**Recoleta:** It was 1520. Arcanist Ferdinand Magellan sailed across unfamiliar waters under orders from the Spanish crown.
+<strong>Recoleta:</strong> It was 1520. Arcanist Ferdinand Magellan sailed across unfamiliar waters under orders from the Spanish crown.
 
-**Recoleta:** Over the vast gray sea, he saw spots of light in the distance—an island. He named it Tierra del Fuego.
+<strong>Recoleta:</strong> Over the vast gray sea, he saw spots of light in the distance—an island. He named it Tierra del Fuego.
 
-**Recoleta:** For the next 400 years, Ushuaia faithfully served its role at the end of the world: it became the continent's penal colony, and its largest building even served as a prison!
+<strong>Recoleta:</strong> For the next 400 years, Ushuaia faithfully served its role at the end of the world: it became the continent's penal colony, and its largest building even served as a prison!
 
-**Recoleta:** Many arcanists were exiled there. By the turn of the century, the arcanist hunt had reached its peak, and the Comala Sanatorium was built.
+<strong>Recoleta:</strong> Many arcanists were exiled there. By the turn of the century, the arcanist hunt had reached its peak, and the Comala Sanatorium was built.
 
-**Recoleta:** Well, as you may already know, at that time, most arcanists were believed to be victims of madness.
+<strong>Recoleta:</strong> Well, as you may already know, at that time, most arcanists were believed to be victims of madness.
 
-**Recoleta:** The sanatorium was their "Ship of Fools." However, as people began to realize that arcanist blood wasn't a guarantee of madness, fewer and fewer were imprisoned there. By 1947, it was officially closed.
+<strong>Recoleta:</strong> The sanatorium was their "Ship of Fools." However, as people began to realize that arcanist blood wasn't a guarantee of madness, fewer and fewer were imprisoned there. By 1947, it was officially closed.
 
-**Recoleta:** Until the 1970s, when a group of people from the National Foucault Studies Association returned to the island with new ideas for the location.
+<strong>Recoleta:</strong> Until the 1970s, when a group of people from the National Foucault Studies Association returned to the island with new ideas for the location.
 
-**Recoleta:** They spoke in abstract terms and opaque theories that no one could understand. They rebuilt this place and gave it a new name.
+<strong>Recoleta:</strong> They spoke in abstract terms and opaque theories that no one could understand. They rebuilt this place and gave it a new name.
 
-**Recoleta:** After a long period of construction, the Comala Sanatorium became a prison once more, one designed to hold arcanist criminals.
+<strong>Recoleta:</strong> After a long period of construction, the Comala Sanatorium became a prison once more, one designed to hold arcanist criminals.
 
-**Recoleta:** They were taken from the streets and the psychiatric clinics, from secret societies, and rebel groups. Any arcanists deemed mentally or socially unfit would be locked away there.
+<strong>Recoleta:</strong> They were taken from the streets and the psychiatric clinics, from secret societies, and rebel groups. Any arcanists deemed mentally or socially unfit would be locked away there.
 
-**Recoleta:** This association claimed the inmates would receive the best treatment, and they would fully "recover" before being returned to society.
+<strong>Recoleta:</strong> This association claimed the inmates would receive the best treatment, and they would fully "recover" before being returned to society.
 
-**Recoleta:** A prison, a medical lab, a sanatorium—call it whatever you want. That is what Comala is today.
+<strong>Recoleta:</strong> A prison, a medical lab, a sanatorium—call it whatever you want. That is what Comala is today.
 
-**Recoleta:** And we could spend the whole winter there. It'd probably be the easiest winter we've ever had. All that it requires is a little bit of acting.
+<strong>Recoleta:</strong> And we could spend the whole winter there. It'd probably be the easiest winter we've ever had. All that it requires is a little bit of acting.
 
-**Recoleta:** It won't be hard to pass ourselves off as a bunch of unstable crackpots. A touch of madness comes parceled with the gifts of being an arcanist!
+<strong>Recoleta:</strong> It won't be hard to pass ourselves off as a bunch of unstable crackpots. A touch of madness comes parceled with the gifts of being an arcanist!
 
-**Young Man:** That's your "brilliant idea"? To get us locked up in an asylum?
+<strong>Young Man:</strong> That's your "brilliant idea"? To get us locked up in an asylum?
 
-**Young Man:** You understand we'd be prisoners there, don't you? It's not like we'd get to put our feet up and relax by a fire!
+<strong>Young Man:</strong> You understand we'd be prisoners there, don't you? It's not like we'd get to put our feet up and relax by a fire!
 
-Her increasingly agitated companion turns his head aside, catching the faint outline of a patrolling gendarme through the frosted window.
+<em>Her increasingly agitated companion turns his head aside, catching the faint outline of a patrolling gendarme through the frosted window.</em>
 
-**Young Man:** You wanna go to jail? Well, see that man over there? Go greet him with a punch to the jaw, then you'll be set for the whole winter.
+<strong>Young Man:</strong> You wanna go to jail? Well, see that man over there? Go greet him with a punch to the jaw, then you'll be set for the whole winter.
 
-**Recoleta:** Hmm. It sounds like a good idea.
+<strong>Recoleta:</strong> Hmm. It sounds like a good idea.
 
-**Young Woman:** Recoleta, please! We're not messing with the gendarme.
+<strong>Young Woman:</strong> Recoleta, please! We're not messing with the gendarme.
 
-**Young Woman:** We're going to my Aunt Julia's. She said she can take us in at her vineyard up north near the capital. But it's harvest season. They could use all the help they can get.
+<strong>Young Woman:</strong> We're going to my Aunt Julia's. She said she can take us in at her vineyard up north near the capital. But it's harvest season. They could use all the help they can get.
 
-**Young Woman:** We'll return to Ushuaia next year, or when the winter has passed. It'll still be great!
+<strong>Young Woman:</strong> We'll return to Ushuaia next year, or when the winter has passed. It'll still be great!
 
-Recoleta's expression is as cold as the mate tea on the table.
+<em>Recoleta's expression is as cold as the mate tea on the table.</em>
 
-**Recoleta:** I hear you, friends.
+<strong>Recoleta:</strong> I hear you, friends.
 
-**Recoleta:** But respectfully, I must turn down your offer.
+<strong>Recoleta:</strong> But respectfully, I must turn down your offer.
 
-**Recoleta:** This has been more than just a road trip for me.
+<strong>Recoleta:</strong> This has been more than just a road trip for me.
 
-**Recoleta:** I know sticking around here for the winter won't be easy. But this could be my last chance. What if things change again? I can't just wait for spring.
+<strong>Recoleta:</strong> I know sticking around here for the winter won't be easy. But this could be my last chance. What if things change again? I can't just wait for spring.
 
-**Young Woman:** Recoleta ...
+<strong>Young Woman:</strong> Recoleta ...
 
-**Young Man:** What did I tell you, María? She never listens. Wasting your breath!
+<strong>Young Man:</strong> What did I tell you, María? She never listens. Wasting your breath!
 
-**Young Man:** Goodbye, Recoleta. I don't think we'll meet again—
+<strong>Young Man:</strong> Goodbye, Recoleta. I don't think we'll meet again—
 
-Pancho's apologetic words freeze in his mouth.
+<em>Pancho's apologetic words freeze in his mouth.</em>
 
-**Young Man:** S\*\*t! Those gendarmes are looking straight at us!
+<strong>Young Man:</strong> S\*\*t! Those gendarmes are looking straight at us!
 
-**Recoleta:** What?!
+<strong>Recoleta:</strong> What?!
 
-The café door swings open.
+<em>The café door swings open.</em>
 
-A gust of cold air and dampness sweeps through the room. Recoleta's hair stands on end with the chill as she turns to face the door.
+<em>A gust of cold air and dampness sweeps through the room. Recoleta's hair stands on end with the chill as she turns to face the door.</em>
 
-**Gendarme:** Stop right there! You three match the descriptions of some intruders at the Poetry Meeting in Pioneer Street!
+<strong>Gendarme:</strong> Stop right there! You three match the descriptions of some intruders at the Poetry Meeting in Pioneer Street!
 
-Recoleta plans a response, only to hear the scrambling sounds of her companions bolting away out the back door.
+<em>Recoleta plans a response, only to hear the scrambling sounds of her companions bolting away out the back door.</em>
 
-**Recoleta:** Just when I thought things couldn't get any worse.
+<strong>Recoleta:</strong> Just when I thought things couldn't get any worse.
 
 ***
 
@@ -234,287 +234,48 @@ COMBAT:
 
 Street, Ushuaia
 
-The gendarmes are left behind in the cold, but the flustered young writer still dares not stop running.
+<em>The gendarmes are left behind in the cold, but the flustered young writer still dares not stop running.</em>
 
-Until she stumbles on a patch of wet and mushy snow.
+<em>Until she stumbles on a patch of wet and mushy snow.</em>
 
-**Recoleta:** Oh! Thank God. I think I lost them.
+<strong>Recoleta:</strong> Oh! Thank God. I think I lost them.
 
-**Vertin:** Are you alright?
+<strong>Vertin:</strong> Are you alright?
 
-**Recoleta:** Ah, thank you.
+<strong>Recoleta:</strong> Ah, thank you.
 
-**Recoleta:** Better to kiss the ground than kiss the gendarme's boots, if one must choose.
+<strong>Recoleta:</strong> Better to kiss the ground than kiss the gendarme's boots, if one must choose.
 
-**Recoleta:** Wait a second. Dores? Is that you?
+<strong>Recoleta:</strong> Wait a second. Dores? Is that you?
 
-**Recoleta:** Funny how life moves in circles and puts an old friend in my path! How have you been? Are you paying another visit to Comala?
+<strong>Recoleta:</strong> Funny how life moves in circles and puts an old friend in my path! How have you been? Are you paying another visit to Comala?
 
-**Vertin:** Dores?
+<strong>Vertin:</strong> Dores?
 
-A name falls from the sky—offered by a girl who has just face-planted and cannot see the figure before her.
+<em>A name falls from the sky—offered by a girl who has just face-planted and cannot see the figure before her.</em>
 
-**Sonetto:** Timekeeper, could she mean our Dr. Dores?
+<strong>Sonetto:</strong> Timekeeper, could she mean our Dr. Dores?
 
-**Recoleta:** Emm. Was I mistaken?
+<strong>Recoleta:</strong> Emm. Was I mistaken?
 
-She wipes the snow from her face. Still dizzy, she makes out the stranger before her.
+<em>She wipes the snow from her face. Still dizzy, she makes out the stranger before her.</em>
 
-As her vision clears, it becomes apparent that fate is not a perfect loop. At least, the person holding the suitcase in front of her is not the same woman she met before.
+<em>As her vision clears, it becomes apparent that fate is not a perfect loop. At least, the person holding the suitcase in front of her is not the same woman she met before.</em>
 
-**Recoleta:** How strange. I've never seen two people so alike.
+<strong>Recoleta:</strong> How strange. I've never seen two people so alike.
 
-**Recoleta:** But please, forgive me. It's been a long day.
+<strong>Recoleta:</strong> But please, forgive me. It's been a long day.
 
-**Vertin:** No need to apologize. In fact, the person you just mentioned sounds like someone we're looking for.
+<strong>Vertin:</strong> No need to apologize. In fact, the person you just mentioned sounds like someone we're looking for.
 
-**Vertin:** Could you tell me where you last saw her?
+<strong>Vertin:</strong> Could you tell me where you last saw her?
 
-**Recoleta:** Sure, I—\*sneeze\*—excuse me.
+<strong>Recoleta:</strong> Sure, I—\*sneeze\*—excuse me.
 
-**Recoleta:** You're not from around here, are you? Your accents and those clothes give you away.
+<strong>Recoleta:</strong> You're not from around here, are you? Your accents and those clothes give you away.
 
-**Recoleta:** Come with me. I know a warmer place to talk.
+<strong>Recoleta:</strong> Come with me. I know a warmer place to talk.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Our story begins on the evening of March 22, 1991.
-
-### Segment 1 · `script 100901`
-
-> **Title card：** Folie et Déraison
-
-> **Title card：** Prologue
-
-So the platonic year<br><br>Whirls out new right and wrong,<br><br>Whirls in the old instead;<br><br>All men are dancers and their tread<br><br>Goes to the barbarous clangour of a gong.<br><br>                              W.B. Yeats—Nineteen Hundred and Nineteen
-
-It's the final days of March, and the daylight hours in Ushuaia are shrinking away.
-
-Past the busy season, the city is faded and quiet. At this moment, in a café at the end of the world, conversation and laughter are sealed within an airtight glass dome.
-
-**Recoleta**："A few years ago, I worked as a forest ranger at a campsite in Cuernavaca. There, I met a Mexican surrealist poet."
-
-**Recoleta**："He was especially grateful that I was there. Some animals had wandered into the campground, and I drove them off for him. It wasn't a big deal, really."
-
-**Recoleta**："As a token of gratitude, he elucidated this strange story to me—one that happened in a Sonoran Desert town called Amalfitano back in 1975."
-
-**Recoleta**："The people there adhered to a most unorthodox belief, which centered on the Die of Babylon."
-
-**Recoleta**："One day, a researcher with a suitcase arrived in town. She came to study their local customs—an unsurprising reason for a learned intellectual to appear in a remote desert settlement."
-
-> **Title card：** Cafe, Ushuaia
-
-**Recoleta**："But little did she know, this dusty old town and its peculiar custom would lead her down an entirely unexpected path—"
-
-**Young Woman**：Hold on. Sorry to interrupt, Recoleta. Does this researcher have a name?
-
-**Young Woman**：She could be Nora, Joanna, or Teresa. Any name really. I feel like you want people focusing on the story, not keeping track of who's who.
-
-Confusion and shock intertwine on the storyteller's face.
-
-**Recoleta**：Errr, thank you for your advice.
-
-**Recoleta**：But she isn't a Nora, or a Joanna, or a Teresa. She's just herself.
-
-**Recoleta**：A Paracausality Researcher.
-
-**Young Man**：Hahahaha! You see that look? She's halfway to eating you alive!
-
-**Young Man**：Face it, María. She wouldn't be the freak we know if she listened to anyone.
-
-**Recoleta**：Ah, alright! So you didn't like the opening, fine. I'll come up with something new.
-
-**Recoleta**：Maybe I'll start with a bit of exposition on the Die of Babylon? Beginning with its origins as a secret relic created by an Aztec priest imprisoned by the Conquistadors—
-
-The mysterious die's origins never get a continuation, as her story is interrupted a second time.
-
-**Young Woman**：I don't know if that's going to do much, sister. I'm beginning to think we'll never figure out what you're trying to say with this novel.
-
-**Young Woman**：And, well, and this isn't your fault.
-
-**Young Man**：Ay, goodness! Just tell her, María. We're going back to Buenos Aires!
-
-**Recoleta**：Back to Buenos Aires? All of a sudden, just like that?
-
-**Recoleta**：Pancho, María, what's going on? Did I do something wrong during our travels?
-
-The startled storyteller eyes her companions of the last two months, searching for reasons.
-
-**Recoleta**：Ah, yes, I know what it is. I've bored you with my constant rambling over this novel.
-
-**Young Woman**：No, Recoleta. It's got nothing to do with your novel.
-
-**Young Man**：Don't you get it? We're flat broke!
-
-**Young Man**：Why do you think we're stuck here scrubbing tables?
-
-The man slams his damp washcloth on the table to emphasize his point. His voice breaks the illusion of silence in the café.
-
-**Recoleta**：Because we can't pay for all the mate we've been drinking.
-
-**Young Man**：That wasn't a question, Recoleta. We've crossed the continent, crashed the readings of all those "prestigious poets," and lived the way a real artist should. And, I admit it, it's been just as amazing as you promised.
-
-**Young Man**：But we can't go on living like this.
-
-**Young Woman**：You know that we both care about you. And we believe in your novel, too.
-
-**Young Woman**：I'd be lying if I said this journey meant nothing to me. Getting to ride around the continent on a motorcycle like Che Guevara himself? I never could have imagined I'd get the chance to go on an adventure like this. We got to live the dream!
-
-**Young Man**：A real dream, except for those days when the motorcycle broke down. Though that was a real tribute to Che's journey too.
-
-**Young Woman**：Don't tease, Pancho.
-
-**Young Woman**：Recoleta, since you invited us to join the visceral realists, we've both found amazing new ways to channel our inner poetry.
-
-**Young Woman**：Even though I still don't understand what in the world you're trying to say with your novel, or for that matter, what visceral realism actually is.
-
-**Recoleta**：María, Pancho ...
-
-**Young Woman**：You told us not to worry about the definitions, to feel and to live in our words. We did just as you said, and it felt great! But ...
-
-She looks out at Ushuaia, feeling a chill.
-
-Snow falls from the dimming sky. The season is shifting. Soon, gray and white will blanket the colorful houses of this desolate land.
-
-**Young Woman**：Now the winter chill is setting in, and the only thing you seem to care about is that little fictional town.
-
-**Recoleta**：...
-
-The storyteller sinks back against their accusations, searching for words.
-
-**Recoleta**：I appreciate your honesty, friends. I was worried the problem was much worse than all that!
-
-**Recoleta**：Winter here isn't as dreadful as you think, and I know just the place to keep us warm!
-
-**Recoleta**：It was 1520. Arcanist Ferdinand Magellan sailed across unfamiliar waters under orders from the Spanish crown.
-
-**Recoleta**：Over the vast gray sea, he saw spots of light in the distance—an island. He named it Tierra del Fuego.
-
-**Recoleta**：For the next 400 years, Ushuaia faithfully served its role at the end of the world: it became the continent's penal colony, and its largest building even served as a prison!
-
-**Recoleta**：Many arcanists were exiled there. By the turn of the century, the arcanist hunt had reached its peak, and the Comala Sanatorium was built.
-
-**Recoleta**：Well, as you may already know, at that time, most arcanists were believed to be victims of madness.
-
-**Recoleta**：The sanatorium was their "Ship of Fools." However, as people began to realize that arcanist blood wasn't a guarantee of madness, fewer and fewer were imprisoned there. By 1947, it was officially closed.
-
-**Recoleta**：Until the 1970s, when a group of people from the National Foucault Studies Association returned to the island with new ideas for the location.
-
-**Recoleta**：They spoke in abstract terms and opaque theories that no one could understand. They rebuilt this place and gave it a new name.
-
-**Recoleta**：After a long period of construction, the Comala Sanatorium became a prison once more, one designed to hold arcanist criminals.
-
-**Recoleta**：They were taken from the streets and the psychiatric clinics, from secret societies, and rebel groups. Any arcanists deemed mentally or socially unfit would be locked away there.
-
-**Recoleta**：This association claimed the inmates would receive the best treatment, and they would fully "recover" before being returned to society.
-
-**Recoleta**：A prison, a medical lab, a sanatorium—call it whatever you want. That is what Comala is today.
-
-**Recoleta**：And we could spend the whole winter there. It'd probably be the easiest winter we've ever had. All that it requires is a little bit of acting.
-
-**Recoleta**：It won't be hard to pass ourselves off as a bunch of unstable crackpots. A touch of madness comes parceled with the gifts of being an arcanist!
-
-**Young Man**：That's your "brilliant idea"? To get us locked up in an asylum?
-
-**Young Man**：You understand we'd be prisoners there, don't you? It's not like we'd get to put our feet up and relax by a fire!
-
-Her increasingly agitated companion turns his head aside, catching the faint outline of a patrolling gendarme through the frosted window.
-
-**Young Man**：You wanna go to jail? Well, see that man over there? Go greet him with a punch to the jaw, then you'll be set for the whole winter.
-
-**Recoleta**：Hmm. It sounds like a good idea.
-
-**Young Woman**：Recoleta, please! We're not messing with the gendarme.
-
-**Young Woman**：We're going to my Aunt Julia's. She said she can take us in at her vineyard up north near the capital. But it's harvest season. They could use all the help they can get.
-
-**Young Woman**：We'll return to Ushuaia next year, or when the winter has passed. It'll still be great!
-
-Recoleta's expression is as cold as the mate tea on the table.
-
-**Recoleta**：I hear you, friends.
-
-**Recoleta**：But respectfully, I must turn down your offer.
-
-**Recoleta**：This has been more than just a road trip for me.
-
-**Recoleta**：I know sticking around here for the winter won't be easy. But this could be my last chance. What if things change again? I can't just wait for spring.
-
-**Young Woman**：Recoleta ...
-
-**Young Man**：What did I tell you, María? She never listens. Wasting your breath!
-
-**Young Man**：Goodbye, Recoleta. I don't think we'll meet again—
-
-Pancho's apologetic words freeze in his mouth.
-
-**Young Man**：S**t! Those gendarmes are looking straight at us!
-
-**Recoleta**：What?!
-
-The café door swings open.
-
-A gust of cold air and dampness sweeps through the room. Recoleta's hair stands on end with the chill as she turns to face the door.
-
-**Gendarme**：Stop right there! You three match the descriptions of some intruders at the Poetry Meeting in Pioneer Street!
-
-Recoleta plans a response, only to hear the scrambling sounds of her companions bolting away out the back door.
-
-**Recoleta**：Just when I thought things couldn't get any worse.
-
-### Segment 2 · `script 100902`
-
-> **Title card：** Street, Ushuaia
-
-The gendarmes are left behind in the cold, but the flustered young writer still dares not stop running.
-
-Until she stumbles on a patch of wet and mushy snow.
-
-**Recoleta**：Oh! Thank God. I think I lost them.
-
-**Vertin**：Are you alright?
-
-**Recoleta**：Ah, thank you.
-
-**Recoleta**：Better to kiss the ground than kiss the gendarme's boots, if one must choose.
-
-**Recoleta**：Wait a second. Dores? Is that you?
-
-**Recoleta**：Funny how life moves in circles and puts an old friend in my path! How have you been? Are you paying another visit to Comala?
-
-**Vertin**：Dores?
-
-A name falls from the sky—offered by a girl who has just face-planted and cannot see the figure before her.
-
-**Sonetto**：Timekeeper, could she mean our Dr. Dores?
-
-**Recoleta**：Emm. Was I mistaken?
-
-She wipes the snow from her face. Still dizzy, she makes out the stranger before her.
-
-As her vision clears, it becomes apparent that fate is not a perfect loop. At least, the person holding the suitcase in front of her is not the same woman she met before.
-
-**Recoleta**：How strange. I've never seen two people so alike.
-
-**Recoleta**：But please, forgive me. It's been a long day.
-
-**Vertin**：No need to apologize. In fact, the person you just mentioned sounds like someone we're looking for.
-
-**Vertin**：Could you tell me where you last saw her?
-
-**Recoleta**：Sure, I—*sneeze*—excuse me.
-
-**Recoleta**：You're not from around here, are you? Your accents and those clothes give you away.
-
-**Recoleta**：Come with me. I know a warmer place to talk.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · The Circling Ghost
 
@@ -570,8 +331,33 @@ The Circling Ghost
 
 Buenos Aires Division: Intake Report
 
-The Buenos Aires Division has received members of the "Storm" Research Team—Ulrich and Regulus. Both are to be temporarily stationed at the division while undergoing basic health examinations. ... The Timekeeper and her assistant received the message upon landing at Tierra del Fuego and have departed on a mission. The message source and details of the operation have been reported by Sonetto. Our side currently has no access. ... Other survivors taken in: Barcarola A pureblood arcanist and musician aboard the "Free Breeze." ... Fatutu A pureblood arcanist, and a member of the Nukutaeo people. \*Further investigation of her people is required. ... For the full risk level assessment report, see Attachments 1-35.
+The Buenos Aires Division has received members of the "Storm" Research Team—Ulrich and Regulus. Both are to be temporarily stationed at the division while undergoing basic health examinations.
 
+...
+
+The Timekeeper and her assistant received the message upon landing at Tierra del Fuego and have departed on a mission.
+
+<em>The message source and details of the operation have been reported by Sonetto. Our side currently has no access.</em>
+
+...
+
+Other survivors taken in:
+
+Barcarola
+
+A pureblood arcanist and musician aboard the "Free Breeze."
+
+...
+
+Fatutu
+
+A pureblood arcanist, and a member of the Nukutaeo people.
+
+<em>\*Further investigation of her people is required.</em>
+
+...
+
+For the full risk level assessment report, see Attachments 1-35.
 
 ### Trail · The Ushuaia Port Explosion
 
@@ -583,9 +369,13 @@ The Buenos Aires Division has received members of the "Storm" Research Team—Ul
 
 The Ushuaia Port Explosion
 
-The tremors from the explosion at Ushuaia Port shook the surroundings for nearly 10 seconds, after which strong winds carried the flames across the dock area. Thick smoke spread for several kilometers. The explosion injured 12 people, over 200 residents were evacuated, and it took the navy and fire department nearly six hours to contain the fire. Unfortunately, key logistics facilities were reduced to ruins. Investigations confirm that the explosions originated from three sources: an oil storage tank and two cargo warehouses along the third dock. However, the disproportionate scale of the explosions raises suspicions of arcane skill involvement. It is still unclear whether this incident is related to the Zeno mutiny, and simultaneous investigations are ongoing into other arcanist organizations that may be responsible. What the hell is this?! You call this a report? This is all you're handing in? Panic is already spreading—do I need to remind you that Ushuaia is our nearest deep-water port? Flames higher than the lighthouse, seawater dyed blood-red—this catastrophe is bringing up painful memories of the war from over a decade ago! Our wounds are being torn open in the worst way possible, and after all this time I gave you to investigate, you're just giving me a list of possibilities? A few days ago, people suspected those lunatics locked up in prison—but what the hell can they even do besides bash their heads against barbed wire and spout their pathetic rhetoric? Maybe they scribbled out a doppelgänger on a pile of backwards poetry, conjured up a few imaginary hot-air balloons to float them to the port, and then molded a ton of bombs from mud and ice? Fat chance! The only thing you got right was not including them in your list of suspects—otherwise, I'd have you thrown in that prison alongside them!
+The tremors from the explosion at Ushuaia Port shook the surroundings for nearly 10 seconds, after which strong winds carried the flames across the dock area. Thick smoke spread for several kilometers. The explosion injured 12 people, over 200 residents were evacuated, and it took the navy and fire department nearly six hours to contain the fire. Unfortunately, key logistics facilities were reduced to ruins.
 
+Investigations confirm that the explosions originated from three sources: an oil storage tank and two cargo warehouses along the third dock. However, the disproportionate scale of the explosions raises suspicions of arcane skill involvement. It is still unclear whether this incident is related to the Zeno mutiny, and simultaneous investigations are ongoing into other arcanist organizations that may be responsible.
 
+<em>What the hell is this?! You call this a report? This is all you're handing in? Panic is already spreading—do I need to remind you that Ushuaia is our nearest deep-water port? Flames higher than the lighthouse, seawater dyed blood-red—this catastrophe is bringing up painful memories of the war from over a decade ago! Our wounds are being torn open in the worst way possible, and after all this time I gave you to investigate, you're just giving me a list of possibilities?</em>
+
+<em>A few days ago, people suspected those lunatics locked up in prison—but what the hell can they even do besides bash their heads against barbed wire and spout their pathetic rhetoric? Maybe they scribbled out a doppelgänger on a pile of backwards poetry, conjured up a few imaginary hot-air balloons to float them to the port, and then molded a ton of bombs from mud and ice? Fat chance! The only thing you got right was not including them in your list of suspects—otherwise, I'd have you thrown in that prison alongside them!</em>
 
 ---
 
@@ -595,178 +385,174 @@ The tremors from the explosion at Ushuaia Port shook the surroundings for nearly
 > A ring that closes on itself? That is far from enough to define the essence of "fate."
 
 <!-- reader-body:start -->
-> **Title card：** More than Circles
+<strong>Sonetto:</strong> According to these news reports from Ushuaia, there was an arcane attack on the pier about a week ago. All the ships in the port were destroyed.
 
-**Sonetto:** According to these news reports from Ushuaia, there was an arcane attack on the pier about a week ago. All the ships in the port were destroyed.
+<strong>Sonetto:</strong> Could Manus Vindictae be responsible for this, or perhaps the Zeno rebels?
 
-**Sonetto:** Could Manus Vindictae be responsible for this, or perhaps the Zeno rebels?
+<strong>Vertin:</strong> Hard to say. But things have been suspiciously quiet these past few days.
 
-**Vertin:** Hard to say. But things have been suspiciously quiet these past few days.
+<strong>Vertin:</strong> I had been hoping we'd find some clues here in Ushuaia after we lost track of the Manus in the "Free Breeze" shipwreck.
 
-**Vertin:** I had been hoping we'd find some clues here in Ushuaia after we lost track of the Manus in the "Free Breeze" shipwreck.
+<strong>Vertin:</strong> They would've gone to ground, somewhere remote and off the radar. Indeed, it's possible they've already left Ushuaia.
 
-**Vertin:** They would've gone to ground, somewhere remote and off the radar. Indeed, it's possible they've already left Ushuaia.
+<strong>Vertin:</strong> For whatever reason, it seems they haven't been pushing for the "Storm" to happen quite as eagerly as before.
 
-**Vertin:** For whatever reason, it seems they haven't been pushing for the "Storm" to happen quite as eagerly as before.
+<strong>Vertin:</strong> I have a strange feeling about it all. They're definitely up to something.
 
-**Vertin:** I have a strange feeling about it all. They're definitely up to something.
+<strong>Vertin:</strong> For now, it seems our new friend's story lines up with the intel from Moth. It seems the Zeno rebels really did bring Dr. Dores here. We should see if there's anything more she can tell us.
 
-**Vertin:** For now, it seems our new friend's story lines up with the intel from Moth. It seems the Zeno rebels really did bring Dr. Dores here. We should see if there's anything more she can tell us.
+<strong>Sonetto:</strong> Timekeeper ...
 
-**Sonetto:** Timekeeper ...
+<em>The chief assistant hesitates.</em>
 
-The chief assistant hesitates.
+<strong>Sonetto:</strong> The Foundation doesn't have any intelligence on Tierra del Fuego. If the Manus really are here ...
 
-**Sonetto:** The Foundation doesn't have any intelligence on Tierra del Fuego. If the Manus really are here ...
+<strong>Sonetto:</strong> Then, we'll be on our own. The closest Foundation Branch is in Buenos Aires, 3200 km away.
 
-**Sonetto:** Then, we'll be on our own. The closest Foundation Branch is in Buenos Aires, 3200 km away.
+<em>She reflects without words, a reminder that the chaos caused by Igor's rebellion is still fresh.</em>
 
-She reflects without words, a reminder that the chaos caused by Igor's rebellion is still fresh.
+<strong>Vertin:</strong> Careful and well-considered as ever, Sonetto. It's possible they've already infiltrated Ushuaia, just as they did in Chisos.
 
-**Vertin:** Careful and well-considered as ever, Sonetto. It's possible they've already infiltrated Ushuaia, just as they did in Chisos.
+<strong>Vertin:</strong> But the Zeno rebels may still be holding Dores. We can't just wait around. I'm afraid we'll have to take the risk.
 
-**Vertin:** But the Zeno rebels may still be holding Dores. We can't just wait around. I'm afraid we'll have to take the risk.
+<strong>Vertin:</strong> Ushuaia's not very big. If Manus Vindictae is here, we'll notice. Stay sharp.
 
-**Vertin:** Ushuaia's not very big. If Manus Vindictae is here, we'll notice. Stay sharp.
+<strong>Sonetto:</strong> Understood, Timekeeper.
 
-**Sonetto:** Understood, Timekeeper.
+<strong>Sonetto:</strong> I'll keep an eye out for them and for Dr. Dores.
 
-**Sonetto:** I'll keep an eye out for them and for Dr. Dores.
+<em>After a chaotic "hunt and escape," the café regains its usual peace.</em>
 
-After a chaotic "hunt and escape," the café regains its usual peace.
+<em>The gendarmes are gone, and so too are Recoleta's companions.</em>
 
-The gendarmes are gone, and so too are Recoleta's companions.
+<strong>Recoleta:</strong> My friends ... They're really gone.
 
-**Recoleta:** My friends ... They're really gone.
+<strong>Recoleta:</strong> "Goodbye, Recoleta. I don't think we'll meet again—" So that's all I get?
 
-**Recoleta:** "Goodbye, Recoleta. I don't think we'll meet again—" So that's all I get?
+<strong>Recoleta:</strong> We could've exchanged some farewell poems, read them out loud like we used to, and shed a few bitter tears over our heartfelt goodbyes.
 
-**Recoleta:** We could've exchanged some farewell poems, read them out loud like we used to, and shed a few bitter tears over our heartfelt goodbyes.
+<strong>Recoleta:</strong> But you know what they say: "Goodbyes are only a senseless feast of unhappiness."
 
-**Recoleta:** But you know what they say: "Goodbyes are only a senseless feast of unhappiness."
+<strong>Vertin:</strong> Pardon?
 
-**Vertin:** Pardon?
+<strong>Recoleta:</strong> Oh, it's nothing. Never mind. Please, sit down. And could we get a pot of mate with mint, please?
 
-**Recoleta:** Oh, it's nothing. Never mind. Please, sit down. And could we get a pot of mate with mint, please?
+<strong>Sonetto:</strong> Thank you.
 
-**Sonetto:** Thank you.
+<em>Recoleta watches with interest as the two girls take the offered cups of tea.</em>
 
-Recoleta watches with interest as the two girls take the offered cups of tea.
+<strong>Recoleta:</strong> So, you're looking for Dores?
 
-**Recoleta:** So, you're looking for Dores?
+<strong>Recoleta:</strong> I can tell she's important to you from your look.
 
-**Recoleta:** I can tell she's important to you from your look.
+<strong>Vertin:</strong> Correct. Is there anything more you could tell us about the day you met her?
 
-**Vertin:** Correct. Is there anything more you could tell us about the day you met her?
+<strong>Recoleta:</strong> Of course. It was one of those gray, overcast afternoons ...
 
-**Recoleta:** Of course. It was one of those gray, overcast afternoons ...
+<strong>Recoleta:</strong> I had just turned onto Calle Bolivar when I ran into this blind woman on my way to the post office.
 
-**Recoleta:** I had just turned onto Calle Bolivar when I ran into this blind woman on my way to the post office.
+<strong>Recoleta:</strong> To be exact, I didn't run into her. She called to me. It felt like a sacred moment in time, like something unworldly. I just stood there, frozen, as she walked up and fixed a loose thread on my sweater.
 
-**Recoleta:** To be exact, I didn't run into her. She called to me. It felt like a sacred moment in time, like something unworldly. I just stood there, frozen, as she walked up and fixed a loose thread on my sweater.
+<strong>Recoleta:</strong> I stared at her until my fingers went numb and the letter almost slipped out of my hand.
 
-**Recoleta:** I stared at her until my fingers went numb and the letter almost slipped out of my hand.
+<strong>Dores:</strong> Miss, could you tell me what's in that direction?
 
-**Dores:** Miss, could you tell me what's in that direction?
+<strong>Recoleta:</strong> I followed her hand as she pointed forward. Strangely, even though I could see she was blind, I had a feeling that she knew exactly where she was pointing and where she intended to go.
 
-**Recoleta:** I followed her hand as she pointed forward. Strangely, even though I could see she was blind, I had a feeling that she knew exactly where she was pointing and where she intended to go.
+<strong>Recoleta:</strong> That's the way to Comala Prison, madam.
 
-**Recoleta:** That's the way to Comala Prison, madam.
+<strong>Recoleta:</strong> Is that where you're headed? I could walk you there, if you'd like.
 
-**Recoleta:** Is that where you're headed? I could walk you there, if you'd like.
+<strong>Dores:</strong> Thank you, Miss. But I think I've found my way.
 
-**Dores:** Thank you, Miss. But I think I've found my way.
+<strong>Recoleta:</strong> She held a typewriter. How ironic that God would give her at once both books and night.
 
-**Recoleta:** She held a typewriter. How ironic that God would give her at once both books and night.
+<strong>Recoleta:</strong> I'm Recoleta. What may I call you, Ms. ...?
 
-**Recoleta:** I'm Recoleta. What may I call you, Ms. ...?
+<strong>Dores:</strong> ...?
 
-**Dores:** ...?
+<strong>Recoleta:</strong> I hope you don't mind me asking, madam. I didn't mean to pry.
 
-**Recoleta:** I hope you don't mind me asking, madam. I didn't mean to pry.
+<strong>Recoleta:</strong> It's only that I have to know. You're a writer too, aren't you? I've been working on a novel, and for some reason, I have this feeling you could be a character in it!
 
-**Recoleta:** It's only that I have to know. You're a writer too, aren't you? I've been working on a novel, and for some reason, I have this feeling you could be a character in it!
+<strong>Recoleta:</strong> Forgive me. I'm just so excited! I really want to remember this moment. Please, may I have your name? Or whatever you'd like me to call you?
 
-**Recoleta:** Forgive me. I'm just so excited! I really want to remember this moment. Please, may I have your name? Or whatever you'd like me to call you?
+<strong>Dores:</strong> Heh heh.
 
-**Dores:** Heh heh.
+<strong>Recoleta:</strong> I don't think I'll ever forget her smile. It was soft, kind, almost merciful, and oddly, it felt so ancient.
 
-**Recoleta:** I don't think I'll ever forget her smile. It was soft, kind, almost merciful, and oddly, it felt so ancient.
+<strong>Dores:</strong> No offense taken, Ms. Recoleta. But first, I have a question for you.
 
-**Dores:** No offense taken, Ms. Recoleta. But first, I have a question for you.
+<strong>Dores:</strong> What does literature mean to you?
 
-**Dores:** What does literature mean to you?
+<strong>Recoleta:</strong> Sorry?
 
-**Recoleta:** Sorry?
+<strong>Recoleta:</strong> What a question it was! I wasn't expecting anything like it!
 
-**Recoleta:** What a question it was! I wasn't expecting anything like it!
+<strong>Dores:</strong> You're a writer, are you not? And one, I sense, with purpose. Tell me—where does such powerful motivation come from?
 
-**Dores:** You're a writer, are you not? And one, I sense, with purpose. Tell me—where does such powerful motivation come from?
+<strong>Recoleta:</strong> Actually, well, I'm not sure, madam.
 
-**Recoleta:** Actually, well, I'm not sure, madam.
+<strong>Recoleta:</strong> I have my pursuits and questions, but literature is neither the goal nor the answer to them. Literature is ... Well, it's just literature.
 
-**Recoleta:** I have my pursuits and questions, but literature is neither the goal nor the answer to them. Literature is ... Well, it's just literature.
+<strong>Recoleta:</strong> I suppose if I had to define it, I'd say it's a tool, a kindling for fire, or a lens to see through, a means to explore and raise questions from different angles and express our perspectives.
 
-**Recoleta:** I suppose if I had to define it, I'd say it's a tool, a kindling for fire, or a lens to see through, a means to explore and raise questions from different angles and express our perspectives.
+<strong>Dores:</strong> And what an interesting perspective you've expressed. I see.
 
-**Dores:** And what an interesting perspective you've expressed. I see.
+<strong>Dores:</strong> But how does literature make you feel?
 
-**Dores:** But how does literature make you feel?
+<strong>Recoleta:</strong> As though I'm a kid looking through a kaleidoscope for the first time.
 
-**Recoleta:** As though I'm a kid looking through a kaleidoscope for the first time.
+<strong>Recoleta:</strong> Well, maybe that's not the best way to put it. Perhaps something a little more subtle.
 
-**Recoleta:** Well, maybe that's not the best way to put it. Perhaps something a little more subtle.
+<strong>Recoleta:</strong> Just when I was looking for the right word, she turned away with a little wave, heading toward the prison, her feet crunching over the fine snow.
 
-**Recoleta:** Just when I was looking for the right word, she turned away with a little wave, heading toward the prison, her feet crunching over the fine snow.
+<strong>Recoleta:</strong> So, she must've gone to the prison!
 
-**Recoleta:** So, she must've gone to the prison!
+<strong>Vertin:</strong> When did all of this happen?
 
-**Vertin:** When did all of this happen?
+<strong>Recoleta:</strong> About three days ago. I remember the sun came out for a while that day, and the streets were glistening with melting snow.
 
-**Recoleta:** About three days ago. I remember the sun came out for a while that day, and the streets were glistening with melting snow.
+<strong>Recoleta:</strong> You've heard of Comala Prison, haven't you?
 
-**Recoleta:** You've heard of Comala Prison, haven't you?
+<em>Word by word, the question turns from an implication into a declaration.</em>
 
-Word by word, the question turns from an implication into a declaration.
+<strong>Sonetto:</strong> Three days ago? Then we may be able to catch up with her there, Timekeeper.
 
-**Sonetto:** Three days ago? Then we may be able to catch up with her there, Timekeeper.
+<strong>Vertin:</strong> You're right. We need to get there as soon as we can.
 
-**Vertin:** You're right. We need to get there as soon as we can.
+<strong>Recoleta:</strong> Whoa. Amazing! So decisive, assertive—a true show of character!
 
-**Recoleta:** Whoa. Amazing! So decisive, assertive—a true show of character!
+<strong>Recoleta:</strong> You must be the very archetype of a charismatic leader!
 
-**Recoleta:** You must be the very archetype of a charismatic leader!
+<strong>Recoleta:</strong> What's left to say? Whenever the protagonist has what they want fall into their laps, we're all quick to complain about lazy writers using "deus ex machina" to keep the story together. So let's not dwell on it.
 
-**Recoleta:** What's left to say? Whenever the protagonist has what they want fall into their laps, we're all quick to complain about lazy writers using "deus ex machina" to keep the story together. So let's not dwell on it.
+<em>She reconciles this observation with a silent nod to an unseen author.</em>
 
-She reconciles this observation with a silent nod to an unseen author.
+<strong>Recoleta:</strong> But anything can happen in a place like Ushuaia. It's a city where the day may only last four hours and the streets are full of exiled arcanists.
 
-**Recoleta:** But anything can happen in a place like Ushuaia. It's a city where the day may only last four hours and the streets are full of exiled arcanists.
+<strong>Vertin:</strong> We appreciate your help, Ms. ...
 
-**Vertin:** We appreciate your help, Ms. ...
+<strong>Recoleta:</strong> Recoleta. Please, think nothing of it.
 
-**Recoleta:** Recoleta. Please, think nothing of it.
+<strong>Vertin:</strong> Ms. Recoleta, I'm Vertin, and this is Sonetto. We're investigators from the St. Pavlov Foundation.
 
-**Vertin:** Ms. Recoleta, I'm Vertin, and this is Sonetto. We're investigators from the St. Pavlov Foundation.
+<strong>Sonetto:</strong> Pleasure to meet you.
 
-**Sonetto:** Pleasure to meet you.
+<strong>Recoleta:</strong> Likewise, likewise! Glad that I could help. But listen, ladies.
 
-**Recoleta:** Likewise, likewise! Glad that I could help. But listen, ladies.
+<em>The girl winks playfully.</em>
 
-The girl winks playfully.
+<strong>Recoleta:</strong> Everything happens for a reason, and now it's becoming clear. You're going to Comala Prison, and so am I.
 
-**Recoleta:** Everything happens for a reason, and now it's becoming clear. You're going to Comala Prison, and so am I.
+<strong>Recoleta:</strong> Maybe it's fate that brought us together.
 
-**Recoleta:** Maybe it's fate that brought us together.
+<strong>Vertin:</strong> What's your business there, if you don't mind our asking?
 
-**Vertin:** What's your business there, if you don't mind our asking?
+<strong>Recoleta:</strong> Oh, it's a ... writer's mission. But anyway, we're friends now.
 
-**Recoleta:** Oh, it's a ... writer's mission. But anyway, we're friends now.
-
-**Recoleta:** If you're going to Comala, you'll need someone who knows the way.
+<strong>Recoleta:</strong> If you're going to Comala, you'll need someone who knows the way.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Ushuaia, the End of the World
 
@@ -800,8 +586,6 @@ The girl winks playfully.
 
 END OF DIALOGUE
 
-
-
 ---
 
 <a id="episode-10903"></a>
@@ -812,73 +596,69 @@ END OF DIALOGUE
 <!-- reader-body:start -->
 Comala Prison Perimeter
 
+<em>The gray riverbed winds through the frostbitten earth, disappearing into the distant horizon.</em>
 
+<em>A neat yet dilapidated circular complex stands alone beneath the snow-capped mountains, as if abandoned by God, humanity, and ghosts alike.</em>
 
-> **Title card：** The Place That Time Forgot
+<em>Outside the fence, three uninvited guests discuss their plan to get inside.</em>
 
-The gray riverbed winds through the frostbitten earth, disappearing into the distant horizon.
+<strong>Recoleta:</strong> Behold! Comala Prison! It's the biggest building around. When the sun comes out, it looks like a rusty button stitched into the earth.
 
-A neat yet dilapidated circular complex stands alone beneath the snow-capped mountains, as if abandoned by God, humanity, and ghosts alike.
+<strong>Recoleta:</strong> Everyone tries not to pay attention to it, but it's undoubtedly one of the most important places in town. This way, careful, we're heading uphill—Oops!
 
-Outside the fence, three uninvited guests discuss their plan to get inside.
+<em>The young writer begins to slip again. She is prevented only by Sonetto's quick reflexes.</em>
 
-**Recoleta:** Behold! Comala Prison! It's the biggest building around. When the sun comes out, it looks like a rusty button stitched into the earth.
+<strong>Recoleta:</strong> Phew! Thanks. So, my new friends! You're from that St. Palomino's ...
 
-**Recoleta:** Everyone tries not to pay attention to it, but it's undoubtedly one of the most important places in town. This way, careful, we're heading uphill—Oops!
+<strong>Sonetto:</strong> St. Pavlov Foundation.
 
-The young writer begins to slip again. She is prevented only by Sonetto's quick reflexes.
+<strong>Sonetto:</strong> And Vertin is the Timekeeper there.
 
-**Recoleta:** Phew! Thanks. So, my new friends! You're from that St. Palomino's ...
+<strong>Recoleta:</strong> Ah, very impressive! Sounds all official and polished! Then, I take it you've already got a way into the prison?
 
-**Sonetto:** St. Pavlov Foundation.
+<em>The gate presents an unwelcoming face to the world.</em>
 
-**Sonetto:** And Vertin is the Timekeeper there.
+<strong>Sonetto:</strong> I'll draft a letter to headquarters right away. Once they approve it, they'll notify the local branch in Buenos Aires. From there, they'll need to inform the Argentine government,
 
-**Recoleta:** Ah, very impressive! Sounds all official and polished! Then, I take it you've already got a way into the prison?
+<strong>Sonetto:</strong> who will then issue us a permit.
 
-The gate presents an unwelcoming face to the world.
+<strong>Recoleta:</strong> Excellent! Looks like our bureaucrats still have some worth. No offense intended, of course.
 
-**Sonetto:** I'll draft a letter to headquarters right away. Once they approve it, they'll notify the local branch in Buenos Aires. From there, they'll need to inform the Argentine government,
+<strong>Sonetto:</strong> Since we're pressed for time, I believe we can ask that headquarters give high priority to our request. If all goes well, we should have the permit in about a month.
 
-**Sonetto:** who will then issue us a permit.
+<strong>Recoleta:</strong> Ah. How, how expedient of them! But you know what? Maybe we shouldn't bother all those hard-working government officials with these trifling matters after all.
 
-**Recoleta:** Excellent! Looks like our bureaucrats still have some worth. No offense intended, of course.
+<em>She instantly returns to her previous judgment.</em>
 
-**Sonetto:** Since we're pressed for time, I believe we can ask that headquarters give high priority to our request. If all goes well, we should have the permit in about a month.
+<strong>Recoleta:</strong> I have a simpler solution that suits the urgency of our cause!
 
-**Recoleta:** Ah. How, how expedient of them! But you know what? Maybe we shouldn't bother all those hard-working government officials with these trifling matters after all.
+<strong>Sonetto:</strong> That sounds great. Oh! Umm, where are you going, Ms. Recoleta?
 
-She instantly returns to her previous judgment.
+<em>Before anyone can stop her, the young writer hurls herself up the wall, scaling the side with the sort of skill that immediately suggests she's done this before.</em>
 
-**Recoleta:** I have a simpler solution that suits the urgency of our cause!
+<strong>Recoleta:</strong> To the other side of the wall, of course! From Guadalajara to Ushuaia, there has yet to be a wall that could stop me!
 
-**Sonetto:** That sounds great. Oh! Umm, where are you going, Ms. Recoleta?
+<strong>Recoleta:</strong> Come on, ladies of the Foundation! Sonetto, take my hand!
 
-Before anyone can stop her, the young writer hurls herself up the wall, scaling the side with the sort of skill that immediately suggests she's done this before.
+<em>Sonetto looks utterly flustered.</em>
 
-**Recoleta:** To the other side of the wall, of course! From Guadalajara to Ushuaia, there has yet to be a wall that could stop me!
+<strong>Sonetto:</strong> Ms. Recoleta, please! A reckless act like that could have serious consequences! Please come back down!
 
-**Recoleta:** Come on, ladies of the Foundation! Sonetto, take my hand!
+<strong>Sonetto:</strong> In fact, while the details of our mission are classified, I should warn you, it may be dangerous, and we cannot guarantee your safety once we're inside. Perhaps it's in your best interest to return to town.
 
-Sonetto looks utterly flustered.
+<strong>Recoleta:</strong> What? That is definitely not in my best interest!
 
-**Sonetto:** Ms. Recoleta, please! A reckless act like that could have serious consequences! Please come back down!
+<strong>Recoleta:</strong> What sort of pusillanimous coward would I be if I just abandoned my fated companions here? Of course, I'm going in with you, or rather, you're coming with me!
 
-**Sonetto:** In fact, while the details of our mission are classified, I should warn you, it may be dangerous, and we cannot guarantee your safety once we're inside. Perhaps it's in your best interest to return to town.
+<strong>Vertin:</strong> Please get down, Ms. Recoleta. Someone's coming our way.
 
-**Recoleta:** What? That is definitely not in my best interest!
+<em>From the other side of the prison fence, a predator's gaze locks onto the figure perched on the wall.</em>
 
-**Recoleta:** What sort of pusillanimous coward would I be if I just abandoned my fated companions here? Of course, I'm going in with you, or rather, you're coming with me!
+<strong>???:</strong> Stop right there! What do you think you're doing?!
 
-**Vertin:** Please get down, Ms. Recoleta. Someone's coming our way.
+<strong>Recoleta:</strong> Damn! It's her again. The jailer of Comala!
 
-From the other side of the prison fence, a predator's gaze locks onto the figure perched on the wall.
-
-**???:** Stop right there! What do you think you're doing?!
-
-**Recoleta:** Damn! It's her again. The jailer of Comala!
-
-**Sonetto:** Did she say jailer or jaguar?
+<strong>Sonetto:</strong> Did she say jailer or jaguar?
 
 ***
 
@@ -886,54 +666,52 @@ COMBAT:
 
 ***
 
-**Jailer:** Ms. Recoleta. Haven't I made myself clear? I don't want to see you here again.
+<strong>Jailer:</strong> Ms. Recoleta. Haven't I made myself clear? I don't want to see you here again.
 
-**Recoleta:** Jailer! We meet again! What a delightful encounter on such a—
+<strong>Recoleta:</strong> Jailer! We meet again! What a delightful encounter on such a—
 
-A sudden gust of cold wind interrupts her.
+<em>A sudden gust of cold wind interrupts her.</em>
 
-**Recoleta:** —lovely day!
+<strong>Recoleta:</strong> —lovely day!
 
-**Jailer:** Would you please just leave this place alone?
+<strong>Jailer:</strong> Would you please just leave this place alone?
 
-**Jailer:** I'll never understand why a promising young woman like you keeps snooping around a prison.
+<strong>Jailer:</strong> I'll never understand why a promising young woman like you keeps snooping around a prison.
 
-**Jailer:** I can't make this any clearer: trying to break into Comala will do nothing to get you inside, but it will get you into a world of trouble with the gendarmes.
+<strong>Jailer:</strong> I can't make this any clearer: trying to break into Comala will do nothing to get you inside, but it will get you into a world of trouble with the gendarmes.
 
-**Jailer:** So, will you stop these senseless break-in attempts?
+<strong>Jailer:</strong> So, will you stop these senseless break-in attempts?
 
-**Jailer:** Comala Prison is only accessible to academic researchers and journalists, and even they must have official credentials in order to enter.
+<strong>Jailer:</strong> Comala Prison is only accessible to academic researchers and journalists, and even they must have official credentials in order to enter.
 
-**Recoleta:** Isn't there any other way to pay a visit? I truly do need to get in there.
+<strong>Recoleta:</strong> Isn't there any other way to pay a visit? I truly do need to get in there.
 
-She racks her brain for a plausible excuse.
+<em>She racks her brain for a plausible excuse.</em>
 
-**Vertin:** Sorry to interrupt, but did you just say "official credentials"?
+<strong>Vertin:</strong> Sorry to interrupt, but did you just say "official credentials"?
 
-**Jailer:** Yes, you heard me right. And you are?
+<strong>Jailer:</strong> Yes, you heard me right. And you are?
 
-**Vertin:** I'm the Timekeeper of the St. Pavlov Foundation.
+<strong>Vertin:</strong> I'm the Timekeeper of the St. Pavlov Foundation.
 
-**Vertin:** My assistant and I are here to visit Comala Prison on official orders from the Foundation. Here, this is my ID.
+<strong>Vertin:</strong> My assistant and I are here to visit Comala Prison on official orders from the Foundation. Here, this is my ID.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-At the thought of lying, Sonetto's lips fail to open for even a squeak. She goes flush red with embarrassment.
+<em>At the thought of lying, Sonetto's lips fail to open for even a squeak. She goes flush red with embarrassment.</em>
 
-Through the prison fence, the jailer examines the pair as she takes the ID in her sizeable paws.
+<em>Through the prison fence, the jailer examines the pair as she takes the ID in her sizeable paws.</em>
 
-It is at least a very presentable-looking card, boldly stamped with the seal of the St. Pavlov Foundation.
+<em>It is at least a very presentable-looking card, boldly stamped with the seal of the St. Pavlov Foundation.</em>
 
-**Jailer:** This is indeed legitimate.
+<strong>Jailer:</strong> This is indeed legitimate.
 
-She murmurs.
+<em>She murmurs.</em>
 
-**Jailer:** Welcome to Comala Prison.
+<strong>Jailer:</strong> Welcome to Comala Prison.
 
-**Jailer:** Apologies for my earlier behavior. It's been a while since we've had any official visitors.
+<strong>Jailer:</strong> Apologies for my earlier behavior. It's been a while since we've had any official visitors.
 <!-- reader-body:end -->
-
-
 
 ### Trail · National Foucault Studies Association
 
@@ -969,8 +747,6 @@ She murmurs.
 
 END OF DIALOGUE
 
-
-
 ---
 
 <a id="episode-10904"></a>
@@ -985,11 +761,7 @@ la naturaleza fuera del pueblo de Amalfitano estudiando los
 
 datos que había recolectado.
 
-
-
-> **Title card：** Comala's Callers
-
-Day after day, the Paracausality Researcher hid away in the wilderness outside the town of Amalfitano studying the data she had collected.
+<em>Day after day, the Paracausality Researcher hid away in the wilderness outside the town of Amalfitano studying the data she had collected.</em>
 
 Una tarde al anochecer, una voz llamó desde
 
@@ -1015,11 +787,11 @@ levantadas, una mandíbula suave. Era una
 
 cara llena de esperanza.
 
-One evening at dusk, a voice called out from outside her cave. She put down the equipment and her tapes and stepped outside. A man stood curiously at her door.
+<em>One evening at dusk, a voice called out from outside her cave. She put down the equipment and her tapes and stepped outside. A man stood curiously at her door.</em>
 
-"What are you doing here?" he asked, raising both eyebrows. "Nothing ever happens in Amalfitano these days."
+<em>"What are you doing here?" he asked, raising both eyebrows. "Nothing ever happens in Amalfitano these days."</em>
 
-The local introduced himself as the Bank Clerk. He had probably the most amiable face around—bright eyes, lifted cheeks, a soft jawline. It was a face beaming with hope.
+<em>The local introduced himself as the Bank Clerk. He had probably the most amiable face around—bright eyes, lifted cheeks, a soft jawline. It was a face beaming with hope.</em>
 
 La Investigadora le mostró los espectros
 
@@ -1047,11 +819,11 @@ Tres días después, los mismos pasos
 
 regresaron a su cueva.
 
-The Researcher showed him the spectrums she'd been compiling. "I've been collecting stories about the Die," she explained. "Perhaps they hold the key to explaining the randomness that fate displays."
+<em>The Researcher showed him the spectrums she'd been compiling. "I've been collecting stories about the Die," she explained. "Perhaps they hold the key to explaining the randomness that fate displays."</em>
 
-"Ah, that does intrigue me so!" the Bank Clerk replied briskly, "I'd love to hear all about it. But I have to go. I mustn't be late to the Dune Piscator's funeral." And with that, he left.
+<em>"Ah, that does intrigue me so!" the Bank Clerk replied briskly, "I'd love to hear all about it. But I have to go. I mustn't be late to the Dune Piscator's funeral." And with that, he left.</em>
 
-Three days later, the same footsteps returned to her cave.
+<em>Three days later, the same footsteps returned to her cave.</em>
 
 "¡Volviste! ¿Cómo has estado? ¿Lograste
 
@@ -1073,9 +845,9 @@ arrancada, dejándolo solo con una cáscara
 
 vacía.
 
-"You're back! How have you been? Did you make it to the funeral?" She asked.
+<em>"You're back! How have you been? Did you make it to the funeral?" She asked.</em>
 
-"I have no idea what you're talking about," he replied tersely. "I'm not the man you think I am." His face was drained and gaunt, his eyes sunken deep into hollow sockets. It was as if every spark of life had been drawn out of him, leaving only an empty husk.
+<em>"I have no idea what you're talking about," he replied tersely. "I'm not the man you think I am." His face was drained and gaunt, his eyes sunken deep into hollow sockets. It was as if every spark of life had been drawn out of him, leaving only an empty husk.</em>
 
 La investigadora insistió en que no se
 
@@ -1101,154 +873,152 @@ Se alejó con pasos que sonaban exactamente
 
 como los del Empleado del Banco.
 
-The Researcher insisted she wasn't mistaken. "I know people by their deeper nature, down to the synchronicity of their spectrums. I've never been wrong before."
+<em>The Researcher insisted she wasn't mistaken. "I know people by their deeper nature, down to the synchronicity of their spectrums. I've never been wrong before."</em>
 
-"Whatever you say." The man muttered roughly. "I don't understand anything of your high-minded ideas. Just let me go. It's been a long day out there fishing, and all I want now is to collapse on my rickety bed." He trudged off with footsteps that sounded exactly like those of the Bank Clerk's.
+<em>"Whatever you say." The man muttered roughly. "I don't understand anything of your high-minded ideas. Just let me go. It's been a long day out there fishing, and all I want now is to collapse on my rickety bed." He trudged off with footsteps that sounded exactly like those of the Bank Clerk's.</em>
 
-**Jailer:** As you might have noticed, Ms. Vertin, this facility isn't just a prison. It's also a research center.
+<strong>Jailer:</strong> As you might have noticed, Ms. Vertin, this facility isn't just a prison. It's also a research center.
 
-**Jailer:** Its full name is "the Panopticon of Comala." It was established by the Foucault Association in 1975.
+<strong>Jailer:</strong> Its full name is "the Panopticon of Comala." It was established by the Foucault Association in 1975.
 
-**Jailer:** We've hosted workshops, academic sessions, and even lectures about the Panopticon. You may even have seen some reports about it.
+<strong>Jailer:</strong> We've hosted workshops, academic sessions, and even lectures about the Panopticon. You may even have seen some reports about it.
 
-**Jailer:** Experts of psychoanalysis and scholars from various fields have come here to exchange ideas and seek collaboration in their studies.
+<strong>Jailer:</strong> Experts of psychoanalysis and scholars from various fields have come here to exchange ideas and seek collaboration in their studies.
 
-**Jailer:** In many ways, the Panopticon is unlike any other prison you've seen before.
+<strong>Jailer:</strong> In many ways, the Panopticon is unlike any other prison you've seen before.
 
-**Vertin:** I see. No wonder Ms. Recoleta has gone to such lengths to become a part of it.
+<strong>Vertin:</strong> I see. No wonder Ms. Recoleta has gone to such lengths to become a part of it.
 
-**Vertin:** Actually, my assistant and I are here to inquire about a prisoner named Dores. Does that name sound familiar?
+<strong>Vertin:</strong> Actually, my assistant and I are here to inquire about a prisoner named Dores. Does that name sound familiar?
 
 Corridor, Comala Prison
 
-**Jailer:** Not that I recall. Could she have used a different name? What does she look like?
+<strong>Jailer:</strong> Not that I recall. Could she have used a different name? What does she look like?
 
-**Vertin:** Hmm. She'd have arrived here about three days ago. It's also possible that she came as a visitor, not a prisoner.
+<strong>Vertin:</strong> Hmm. She'd have arrived here about three days ago. It's also possible that she came as a visitor, not a prisoner.
 
-**Vertin:** She's a blind woman who always carries an old typewriter.
+<strong>Vertin:</strong> She's a blind woman who always carries an old typewriter.
 
-**Vertin:** She used to be a doctor at the São Paulo Veterans' Residence in Brazil.
+<strong>Vertin:</strong> She used to be a doctor at the São Paulo Veterans' Residence in Brazil.
 
-**Vertin:** And on the subject of different names, she once wrote for UTTU under the name "Urd."
+<strong>Vertin:</strong> And on the subject of different names, she once wrote for UTTU under the name "Urd."
 
-**Jailer:** I don't think I've seen anyone fitting that description. And as I said, we haven't had any visitors in some time. Certainly not in the last three days.
+<strong>Jailer:</strong> I don't think I've seen anyone fitting that description. And as I said, we haven't had any visitors in some time. Certainly not in the last three days.
 
-**Recoleta:** But I did see her! I saw her walking towards Comala Prison!
+<strong>Recoleta:</strong> But I did see her! I saw her walking towards Comala Prison!
 
-**Jailer:** Someone must have mixed up their memories. Simply put, I don't recall seeing anyone by that name or with that description here.
+<strong>Jailer:</strong> Someone must have mixed up their memories. Simply put, I don't recall seeing anyone by that name or with that description here.
 
-**Vertin:** I see. Thank you, Miss. Perhaps we made a mistake.
+<strong>Vertin:</strong> I see. Thank you, Miss. Perhaps we made a mistake.
 
-Sensing that her current line of questioning is going nowhere, she shifts toward a different topic.
+<em>Sensing that her current line of questioning is going nowhere, she shifts toward a different topic.</em>
 
-**Vertin:** Ms. Recoleta, you've gone to great lengths to get into the Panopticon. Would you mind telling us why?
+<strong>Vertin:</strong> Ms. Recoleta, you've gone to great lengths to get into the Panopticon. Would you mind telling us why?
 
-**Recoleta:** Finally! I've been waiting for you to ask!
+<strong>Recoleta:</strong> Finally! I've been waiting for you to ask!
 
-**Recoleta:** I'm here to find my pen pal in Comala!
+<strong>Recoleta:</strong> I'm here to find my pen pal in Comala!
 
-**Vertin:** You have a pen pal ... in here?
+<strong>Vertin:</strong> You have a pen pal ... in here?
 
-**Recoleta:** Yes. Six months ago, I went to a book exhibition in Guadalajara and came across the contact details of a few writers. I sent them my novel and asked for feedback.
+<strong>Recoleta:</strong> Yes. Six months ago, I went to a book exhibition in Guadalajara and came across the contact details of a few writers. I sent them my novel and asked for feedback.
 
-**Recoleta:** Looking back, it was a bit forward. But nothing unheard of between writers. A lot of friendships start through letters, you see.
+<strong>Recoleta:</strong> Looking back, it was a bit forward. But nothing unheard of between writers. A lot of friendships start through letters, you see.
 
-**Recoleta:** And Aleph wrote back.
+<strong>Recoleta:</strong> And Aleph wrote back.
 
-Recoleta produces a thick stack of letters from her coat.
+<em>Recoleta produces a thick stack of letters from her coat.</em>
 
-The recipient's address changes with each letter, reflecting the turbulent lifestyle of the wandering writer, yet the sender's address is eternally constant—Comala.
+<em>The recipient's address changes with each letter, reflecting the turbulent lifestyle of the wandering writer, yet the sender's address is eternally constant—Comala.</em>
 
-**Vertin:** And how much do you know about this pen pal of yours?
+<strong>Vertin:</strong> And how much do you know about this pen pal of yours?
 
-**Recoleta:** Oh, well. He calls himself "Aleph," which is a grammatically masculine word, so—
+<strong>Recoleta:</strong> Oh, well. He calls himself "Aleph," which is a grammatically masculine word, so—
 
-**Vertin:** So you assume Aleph is a man.
+<strong>Vertin:</strong> So you assume Aleph is a man.
 
-A reasonable suspicion, but in her experience, never a certainty.
+<em>A reasonable suspicion, but in her experience, never a certainty.</em>
 
-**Recoleta:** Yes. He's probably a poet, a writer, perhaps even an alchemist. He's one of the brightest people I know. There's never been a question that he couldn't answer!
+<strong>Recoleta:</strong> Yes. He's probably a poet, a writer, perhaps even an alchemist. He's one of the brightest people I know. There's never been a question that he couldn't answer!
 
-**Recoleta:** I've asked him about religion, politics, history, potions, even critters in length and breadth. Can you imagine someone who knows all those things and so extensively too?
+<strong>Recoleta:</strong> I've asked him about religion, politics, history, potions, even critters in length and breadth. Can you imagine someone who knows all those things and so extensively too?
 
-**Recoleta:** And he helped me with my novel. He always seems to know the best ways to bring my characters to life.
+<strong>Recoleta:</strong> And he helped me with my novel. He always seems to know the best ways to bring my characters to life.
 
-**Recoleta:** Honestly, he's so insightful. I've begun wondering if he's omniscient.
+<strong>Recoleta:</strong> Honestly, he's so insightful. I've begun wondering if he's omniscient.
 
-**Recoleta:** With his help, my story grew richer and fuller, like a well-tended plant. Strangely, I can't seem to take it any further now. It's as if the roots have been sapped of their strength.
+<strong>Recoleta:</strong> With his help, my story grew richer and fuller, like a well-tended plant. Strangely, I can't seem to take it any further now. It's as if the roots have been sapped of their strength.
 
-**Recoleta:** I couldn't understand why. So, I resolved that I would see him in person to find out.
+<strong>Recoleta:</strong> I couldn't understand why. So, I resolved that I would see him in person to find out.
 
-**Jailer:** Again with this story about your uncanny pen pal. I've already told you a dozen times.
+<strong>Jailer:</strong> Again with this story about your uncanny pen pal. I've already told you a dozen times.
 
-**Jailer:** It's all very moving, but it still doesn't justify your actions.
+<strong>Jailer:</strong> It's all very moving, but it still doesn't justify your actions.
 
-**Jailer:** Writers experience mental blocks all the time. Yet you don't see them trying to break into a prison over it.
+<strong>Jailer:</strong> Writers experience mental blocks all the time. Yet you don't see them trying to break into a prison over it.
 
-**Vertin:** She does have a point.
+<strong>Vertin:</strong> She does have a point.
 
-**Recoleta:** Please, Vertin, Jailer! Have a little mercy, will you?
+<strong>Recoleta:</strong> Please, Vertin, Jailer! Have a little mercy, will you?
 
-**Vertin:** Hold on. I've been meaning to ask—why are you only calling her "Jailer"?
+<strong>Vertin:</strong> Hold on. I've been meaning to ask—why are you only calling her "Jailer"?
 
-**Vertin:** Don't you know her name? Or do you just prefer addressing people by their occupation?
+<strong>Vertin:</strong> Don't you know her name? Or do you just prefer addressing people by their occupation?
 
-**Recoleta:** Oh, about that—
+<strong>Recoleta:</strong> Oh, about that—
 
-Unexpectedly, it is the jaguar herself that speaks up.
+<em>Unexpectedly, it is the jaguar herself that speaks up.</em>
 
-**Jailer:** It's okay, Ms. Vertin. I don't mind being called by my job title. I take pride in what I do.
+<strong>Jailer:</strong> It's okay, Ms. Vertin. I don't mind being called by my job title. I take pride in what I do.
 
-**Jailer:** I'm perfectly fine with just being "the jailer."
+<strong>Jailer:</strong> I'm perfectly fine with just being "the jailer."
 
-**Recoleta:** Exactly! A researcher is a researcher, and a jailer is a jailer.
+<strong>Recoleta:</strong> Exactly! A researcher is a researcher, and a jailer is a jailer.
 
-**Vertin:** ...?
+<strong>Vertin:</strong> ...?
 
-**Recoleta:** Titles and code names often tell us more about people than their ordinary given names, don't you think? Take Sonetto, for example.
+<strong>Recoleta:</strong> Titles and code names often tell us more about people than their ordinary given names, don't you think? Take Sonetto, for example.
 
-**Recoleta:** Your name comes from sonnets, doesn't it? That great poetic form from Italy.
+<strong>Recoleta:</strong> Your name comes from sonnets, doesn't it? That great poetic form from Italy.
 
-**Recoleta:** Some people mistakenly think Shakespeare invented it; some say it was Petrarca ... Though no one really knows when the first sonnet was written.
+<strong>Recoleta:</strong> Some people mistakenly think Shakespeare invented it; some say it was Petrarca ... Though no one really knows when the first sonnet was written.
 
-**Recoleta:** Sorry, I'm straying from my point. You're Italian, aren't you, Sonetto? Is that your real name, or just a code name? Were your parents poets?
+<strong>Recoleta:</strong> Sorry, I'm straying from my point. You're Italian, aren't you, Sonetto? Is that your real name, or just a code name? Were your parents poets?
 
-**Sonetto:** Umm. As much as I'd like to be able to answer your question, I never knew my parents.
+<strong>Sonetto:</strong> Umm. As much as I'd like to be able to answer your question, I never knew my parents.
 
-**Sonetto:** My earliest memories were of the School of Primary Defense of Mankind. I've lived there since I was a small child.
+<strong>Sonetto:</strong> My earliest memories were of the School of Primary Defense of Mankind. I've lived there since I was a small child.
 
-**Recoleta:** Ah. My apologies. That was thoughtless of me.
+<strong>Recoleta:</strong> Ah. My apologies. That was thoughtless of me.
 
-**Sonetto:** It's fine. You meant no ill intent, I'm sure.
+<strong>Sonetto:</strong> It's fine. You meant no ill intent, I'm sure.
 
-**Sonetto:** Timekeeper, if Ms. Recoleta was right about Dr. Dores's whereabouts, perhaps the jailer is keeping things from us, or perhaps Dr. Dores visited the Panopticon without her knowledge. Either way, we need to do some digging here.
+<strong>Sonetto:</strong> Timekeeper, if Ms. Recoleta was right about Dr. Dores's whereabouts, perhaps the jailer is keeping things from us, or perhaps Dr. Dores visited the Panopticon without her knowledge. Either way, we need to do some digging here.
 
-**Vertin:** I agree. Let's see if we can talk to some of the inmates and find out what they know.
+<strong>Vertin:</strong> I agree. Let's see if we can talk to some of the inmates and find out what they know.
 
-As they chat, the corridors—until now endless—reach a terminal point, with voices echoing ahead.
+<em>As they chat, the corridors—until now endless—reach a terminal point, with voices echoing ahead.</em>
 
-**Jailer:** Ladies, we're about to enter the main hall of the Panopticon.
+<strong>Jailer:</strong> Ladies, we're about to enter the main hall of the Panopticon.
 
-**Jailer:** This is one of the places where the inmates spend their recreation time. At this hour, they're supposed to be in their cells. But what's all that noise?
+<strong>Jailer:</strong> This is one of the places where the inmates spend their recreation time. At this hour, they're supposed to be in their cells. But what's all that noise?
 
-The jailer seems to be tense with the apparently unusual amount of noise.
+<em>The jailer seems to be tense with the apparently unusual amount of noise.</em>
 
-**Jailer:** Ms. Vertin, could you keep an eye on Recoleta if anything happens?
+<strong>Jailer:</strong> Ms. Vertin, could you keep an eye on Recoleta if anything happens?
 
-Recoleta tries her best to avoid the hard stare of the feline jailer by blending into the Foundation team.
+<em>Recoleta tries her best to avoid the hard stare of the feline jailer by blending into the Foundation team.</em>
 
-**Vertin:** Certainly.
+<strong>Vertin:</strong> Certainly.
 
-**Recoleta:** What do you take me for? I'm not going to run away!
+<strong>Recoleta:</strong> What do you take me for? I'm not going to run away!
 
-**Recoleta:** That'd be a pretty cheesy way to start a story!
+<strong>Recoleta:</strong> That'd be a pretty cheesy way to start a story!
 
-**Jailer:** ...
+<strong>Jailer:</strong> ...
 
-**Jailer:** Please just stay close to me.
+<strong>Jailer:</strong> Please just stay close to me.
 <!-- reader-body:end -->
-
-
 
 ### Trail · The Weaving of Shadows, Volume I
 
@@ -1260,9 +1030,6 @@ Recoleta tries her best to avoid the hard stare of the feline jailer by blending
 
 The Weaving of Shadows, Volume I
 
-
-[The Weaving of Shadows](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002901)
-
 ### Trail · To the Pen Pal I Never Met
 
 - Element：`1090402`
@@ -1273,9 +1040,25 @@ The Weaving of Shadows, Volume I
 
 To the Pen Pal I Never Met
 
-Aleph, my dear pen pal, enclosed is the latest revision of my novel. In your last letter, you suggested the role of a bank clerk, marking Amalfitano with the stamp of the capitalist production model—an excellent idea! In this revision, I have incorporated some of my own thoughts as well. ... That is everything about my novel that I was impatient to share with you. Perhaps you won't mind me discussing something else? Throughout my creative journey, your encouragement and validation have been my greatest comfort when facing the countless closed doors of publishers. The long, futile efforts feel insignificant in the face of your understanding. Oh, my dear pen pal, I say this sincerely—though I suppose such explanations are unnecessary. Perhaps I do not need to waste more ink describing just how much your letters mean to me. So, I ask, with both sincerity and trepidation: may we speak in person—about the dead, the desert, fate, the ending that troubles me so much, and the tides of imagination and insight that carry us both? Recoleta, At the poetry gathering in Santafé de Bogotá's open-air theater, Colombia Miss Recoleta, as I have mentioned several times in my letters—and as you may have already surmised—I reside in a prison. This is why I have never met my pen pals in person. Due to its remote location and cold climate, Ushuaia is not a place people readily visit. People would rather sip a hot drink in one of Buenos Aires's century-old cafés than travel such a distance. ... Finally, I still wish you the best on your creative path. Aleph, At the Comala Prison in Ushuaia
+Aleph, my dear pen pal, enclosed is the latest revision of my novel. In your last letter, you suggested the role of a bank clerk, marking Amalfitano with the stamp of the capitalist production model—an excellent idea! In this revision, I have incorporated some of my own thoughts as well.
 
+...
 
+That is everything about my novel that I was impatient to share with you. Perhaps you won't mind me discussing something else? Throughout my creative journey, your encouragement and validation have been my greatest comfort when facing the countless closed doors of publishers. The long, futile efforts feel insignificant in the face of your understanding. Oh, my dear pen pal, I say this sincerely—though I suppose such explanations are unnecessary. Perhaps I do not need to waste more ink describing just how much your letters mean to me. So, I ask, with both sincerity and trepidation: may we speak in person—about the dead, the desert, fate, the ending that troubles me so much, and the tides of imagination and insight that carry us both?
+
+Recoleta,
+
+At the poetry gathering in Santafé de Bogotá's open-air theater, Colombia
+
+Miss Recoleta, as I have mentioned several times in my letters—and as you may have already surmised—I reside in a prison. This is why I have never met my pen pals in person. Due to its remote location and cold climate, Ushuaia is not a place people readily visit. People would rather sip a hot drink in one of Buenos Aires's century-old cafés than travel such a distance.
+
+...
+
+Finally, I still wish you the best on your creative path.
+
+Aleph,
+
+At the Comala Prison in Ushuaia
 
 ---
 
@@ -1287,201 +1070,201 @@ Aleph, my dear pen pal, enclosed is the latest revision of my novel. In your las
 <!-- reader-body:start -->
 Hall of New Encounters
 
-**Sonetto:** I didn't expect any of this from what we saw outside.
+<strong>Sonetto:</strong> I didn't expect any of this from what we saw outside.
 
-The mottled yet pristine walls, the still waters, the silent white tower standing within the labyrinth.
+<em>The mottled yet pristine walls, the still waters, the silent white tower standing within the labyrinth.</em>
 
-Nearby, several prisoners form a circle, some standing, some sitting, engaged in conversation.
+<em>Nearby, several prisoners form a circle, some standing, some sitting, engaged in conversation.</em>
 
-**Jailer:** \*sigh\* Excuse me for a moment. I have duties that I must attend to.
+<strong>Jailer:</strong> \*sigh\* Excuse me for a moment. I have duties that I must attend to.
 
-With a sigh, the jailer steps into the gathering, causing a strangely subdued reaction from the prisoners.
+<em>With a sigh, the jailer steps into the gathering, causing a strangely subdued reaction from the prisoners.</em>
 
-**Sonetto:** They don't seem intimidated by her at all.
+<strong>Sonetto:</strong> They don't seem intimidated by her at all.
 
-**Recoleta:** Yeah, they just look like a bunch of artists having a chat in the garden. And the jailer seems to be like a grumpy neighbor coming over to ask them to keep it down.
+<strong>Recoleta:</strong> Yeah, they just look like a bunch of artists having a chat in the garden. And the jailer seems to be like a grumpy neighbor coming over to ask them to keep it down.
 
-The "grumpy neighbor" continues her chastising.
+<em>The "grumpy neighbor" continues her chastising.</em>
 
-**Jailer:** Everyone, you know the rules. There are to be no after-hours gatherings here without the Physician's approval.
+<strong>Jailer:</strong> Everyone, you know the rules. There are to be no after-hours gatherings here without the Physician's approval.
 
-**Inmate I:** You sound softer and softer each time you come to warn us. Why not just join us? Isn't it better than circling around the Panopticon all day?
+<strong>Inmate I:</strong> You sound softer and softer each time you come to warn us. Why not just join us? Isn't it better than circling around the Panopticon all day?
 
-**Inmate I:** And look around you. We're in the Hall of New Encounters. What better place to host a salon?
+<strong>Inmate I:</strong> And look around you. We're in the Hall of New Encounters. What better place to host a salon?
 
-**Inmate II:** You're missing out in Comala if you don't even get a taste of our literature.
+<strong>Inmate II:</strong> You're missing out in Comala if you don't even get a taste of our literature.
 
-**Inmate I:** Exactly. Even those oil-dripping musicians drop by from time to time. Not that they're the kind to care about the beauty of words.
+<strong>Inmate I:</strong> Exactly. Even those oil-dripping musicians drop by from time to time. Not that they're the kind to care about the beauty of words.
 
-**Sonetto:** Oil-dripping musicians? Timekeeper, could they mean—
+<strong>Sonetto:</strong> Oil-dripping musicians? Timekeeper, could they mean—
 
-Before the jailer can say anything else, two of the prisoners simultaneously gesture for her to stay silent, pointing to the center of their gathering.
+<em>Before the jailer can say anything else, two of the prisoners simultaneously gesture for her to stay silent, pointing to the center of their gathering.</em>
 
-**Inmate I:** Quiet now, please! The Idealist's salon is about to start.
+<strong>Inmate I:</strong> Quiet now, please! The Idealist's salon is about to start.
 
-**Jailer:** ...
+<strong>Jailer:</strong> ...
 
-**Vertin:** These people seem friendly enough. Why don't we see what this is about?
+<strong>Vertin:</strong> These people seem friendly enough. Why don't we see what this is about?
 
-**Gathering Participant I:** In deserts, in stars, within labyrinths,
+<strong>Gathering Participant I:</strong> In deserts, in stars, within labyrinths,
 
-**Gathering Participant II:** In waters, in mirrors, within reflections,
+<strong>Gathering Participant II:</strong> In waters, in mirrors, within reflections,
 
-**Gathering Participant III:** We dream on death's straw pillow.
+<strong>Gathering Participant III:</strong> We dream on death's straw pillow.
 
-**Gathering Participant IV:** Here we are, paying tribute to the ghosts,
+<strong>Gathering Participant IV:</strong> Here we are, paying tribute to the ghosts,
 
-**Gathering Participant V:** To give it all up again.
+<strong>Gathering Participant V:</strong> To give it all up again.
 
-**All Participants:** To give it all up again.
+<strong>All Participants:</strong> To give it all up again.
 
-**The Idealist:** My dear friends, we face a difficult truth: the movement of visceral realism still stumbles in the dark.
+<strong>The Idealist:</strong> My dear friends, we face a difficult truth: the movement of visceral realism still stumbles in the dark.
 
-**The Idealist:** Our poems, our language, our minds are tangled by a stifling vine—a mundane, stale vision shared among all bourgeoisie.
+<strong>The Idealist:</strong> Our poems, our language, our minds are tangled by a stifling vine—a mundane, stale vision shared among all bourgeoisie.
 
-**The Idealist:** We follow this vision blindly, clinging to the comfort brought by logic and conventional wisdom, and by it, we nip every branch of new art in the bud.
+<strong>The Idealist:</strong> We follow this vision blindly, clinging to the comfort brought by logic and conventional wisdom, and by it, we nip every branch of new art in the bud.
 
-**The Idealist:** Poems are perhaps too fragile an outgrowth to develop one's life upon. But here, we may light them like candles at our funerals.
+<strong>The Idealist:</strong> Poems are perhaps too fragile an outgrowth to develop one's life upon. But here, we may light them like candles at our funerals.
 
-**The Idealist:** Let poetry become the bridge between us and the world.
+<strong>The Idealist:</strong> Let poetry become the bridge between us and the world.
 
-A lone clap breaks the silence. It comes earlier than all the other cheers from the audience.
+<em>A lone clap breaks the silence. It comes earlier than all the other cheers from the audience.</em>
 
-**Recoleta:** As we come back and forth over the boundaries of life and death, the old obstacles begin to take on a new look. With the eyes of poets, we may see behind them.
+<strong>Recoleta:</strong> As we come back and forth over the boundaries of life and death, the old obstacles begin to take on a new look. With the eyes of poets, we may see behind them.
 
-**Recoleta:** You're a visceral realist.
+<strong>Recoleta:</strong> You're a visceral realist.
 
-**Recoleta:** I can't be mistaken. You must be—
+<strong>Recoleta:</strong> I can't be mistaken. You must be—
 
-The Idealist's eyes pierce through the grove of literary enthusiasts, reaching a distant, drifting new world.
+<em>The Idealist's eyes pierce through the grove of literary enthusiasts, reaching a distant, drifting new world.</em>
 
-**The Idealist:** A lonely cowboy. Finally home.
+<strong>The Idealist:</strong> A lonely cowboy. Finally home.
 
-**The Idealist:** What a wonder.
+<strong>The Idealist:</strong> What a wonder.
 
-**The Idealist:** You're in time. The salon has just begun. And La Sociedad de Poetas de las Américas isn't like those salons that care more about who's invited than the art. All are welcome here.
+<strong>The Idealist:</strong> You're in time. The salon has just begun. And La Sociedad de Poetas de las Américas isn't like those salons that care more about who's invited than the art. All are welcome here.
 
-**Sonetto:** A literary salon in a prison? Though so far it seems to have more dancing than poems.
+<strong>Sonetto:</strong> A literary salon in a prison? Though so far it seems to have more dancing than poems.
 
-**Vertin:** Did you understand what that man just said?
+<strong>Vertin:</strong> Did you understand what that man just said?
 
-**Sonetto:** No, sorry, Timekeeper. I need a moment to think it through.
+<strong>Sonetto:</strong> No, sorry, Timekeeper. I need a moment to think it through.
 
-**Vertin:** Don't worry, Sonetto. I would guess we're not the only ones who are confused here.
+<strong>Vertin:</strong> Don't worry, Sonetto. I would guess we're not the only ones who are confused here.
 
-**Vertin:** Ms. Jailer, is this that peculiarity about Comala you mentioned earlier?
+<strong>Vertin:</strong> Ms. Jailer, is this that peculiarity about Comala you mentioned earlier?
 
-**Jailer:** ...
+<strong>Jailer:</strong> ...
 
-**Jailer:** Enough, Idealist. You're still an inmate here, and you're walking a very fine line right now.
+<strong>Jailer:</strong> Enough, Idealist. You're still an inmate here, and you're walking a very fine line right now.
 
-**The Idealist:** Oh, I'm quite aware of where I am and what lines I tread.
+<strong>The Idealist:</strong> Oh, I'm quite aware of where I am and what lines I tread.
 
-**The Idealist:** This is a prison. The safest place for poets in this part of the continent. One cannot be arrested twice, after all.
+<strong>The Idealist:</strong> This is a prison. The safest place for poets in this part of the continent. One cannot be arrested twice, after all.
 
-The man's words draw laughter from the other prisoners as they turn to discuss the speech with excitement.
+<em>The man's words draw laughter from the other prisoners as they turn to discuss the speech with excitement.</em>
 
-**The Idealist:** But please, don't trouble yourself with our little farce. What harm could a few poets possibly do?
+<strong>The Idealist:</strong> But please, don't trouble yourself with our little farce. What harm could a few poets possibly do?
 
-All the irregular rhymes and wild contradictions of aesthetics converge into a chaotic countercurrent, crashing against the newcomers.
+<em>All the irregular rhymes and wild contradictions of aesthetics converge into a chaotic countercurrent, crashing against the newcomers.</em>
 
-Recoleta clenches her fists in shock—certain that the man before her is her mysterious pen pal.
+<em>Recoleta clenches her fists in shock—certain that the man before her is her mysterious pen pal.</em>
 
-**Recoleta:** Mr. Idealist? Might I ask you something?
+<strong>Recoleta:</strong> Mr. Idealist? Might I ask you something?
 
-**Jailer:** Hold on, Recoleta. All forms of communication with the inmates must conform to our regulations. We will need to record the conversation and submit it to higher authorities for review.
+<strong>Jailer:</strong> Hold on, Recoleta. All forms of communication with the inmates must conform to our regulations. We will need to record the conversation and submit it to higher authorities for review.
 
-**Vertin:** I have some questions for the gentleman as well, but we're more than willing to follow the rules.
+<strong>Vertin:</strong> I have some questions for the gentleman as well, but we're more than willing to follow the rules.
 
-**Vertin:** I think the person I'm looking for might have attended this literary salon, or at least talked to some of its members.
+<strong>Vertin:</strong> I think the person I'm looking for might have attended this literary salon, or at least talked to some of its members.
 
-**Vertin:** I'd wager she's spoken to that gentleman. That is ... if she has been here at all.
+<strong>Vertin:</strong> I'd wager she's spoken to that gentleman. That is ... if she has been here at all.
 
-**Jailer:** I see. Go ahead then. Just watch the time.
+<strong>Jailer:</strong> I see. Go ahead then. Just watch the time.
 
-As the visitors petition the jailer, Recoleta pushes past the bustling crowd and takes a deep breath.
+<em>As the visitors petition the jailer, Recoleta pushes past the bustling crowd and takes a deep breath.</em>
 
-**Recoleta:** \*deep breath\* Are you Aleph?
+<strong>Recoleta:</strong> \*deep breath\* Are you Aleph?
 
-The noisy atmosphere plunges into silence, just like the still waters nearby.
+<em>The noisy atmosphere plunges into silence, just like the still waters nearby.</em>
 
-The Idealist is evidently taken aback by the name.
+<em>The Idealist is evidently taken aback by the name.</em>
 
-**The Idealist:** Oh! \*chuckle\* Another visitor looking for Aleph.
+<strong>The Idealist:</strong> Oh! \*chuckle\* Another visitor looking for Aleph.
 
-**Recoleta:** So you know him!
+<strong>Recoleta:</strong> So you know him!
 
-**The Idealist:** Naturally. But I'm not obliged to speak of him to one who does not, stranger.
+<strong>The Idealist:</strong> Naturally. But I'm not obliged to speak of him to one who does not, stranger.
 
-The salon host is noncommittal, turning toward Recoleta's companions.
+<em>The salon host is noncommittal, turning toward Recoleta's companions.</em>
 
-**The Idealist:** And you, young lady in the hat? Are you here for Aleph as well? What a lively day this is!
+<strong>The Idealist:</strong> And you, young lady in the hat? Are you here for Aleph as well? What a lively day this is!
 
-**Vertin:** No. I'm looking for a blind woman. Her name is Dores.
+<strong>Vertin:</strong> No. I'm looking for a blind woman. Her name is Dores.
 
-**The Idealist:** Ah, yes. I remember. Her writing was impeccable, like an exquisite crocodile-skin handbag in a shop window, elegant, yet condescending.
+<strong>The Idealist:</strong> Ah, yes. I remember. Her writing was impeccable, like an exquisite crocodile-skin handbag in a shop window, elegant, yet condescending.
 
-**Vertin:** Do you know where she is now?
+<strong>Vertin:</strong> Do you know where she is now?
 
-**The Idealist:** I'm not able to keep track of every inmate here, Miss.
+<strong>The Idealist:</strong> I'm not able to keep track of every inmate here, Miss.
 
-**The Idealist:** Perhaps you should ask those who have seen everything from above.
+<strong>The Idealist:</strong> Perhaps you should ask those who have seen everything from above.
 
-**The Idealist:** Through the glass, where the scrutinizing eyes of power look down on us.
+<strong>The Idealist:</strong> Through the glass, where the scrutinizing eyes of power look down on us.
 
-**Recoleta:** Eyes?
+<strong>Recoleta:</strong> Eyes?
 
-She scans the prison hall. The walls, the great tower, and the pool remain unchanged. Nothing appears amiss.
+<em>She scans the prison hall. The walls, the great tower, and the pool remain unchanged. Nothing appears amiss.</em>
 
-All the prisoners present nod in agreement, prompting a weary sigh from the jailer.
+<em>All the prisoners present nod in agreement, prompting a weary sigh from the jailer.</em>
 
-**Jailer:** Have you taken your medicine today, Idealist?
+<strong>Jailer:</strong> Have you taken your medicine today, Idealist?
 
-**The Idealist:** I'm feeling marvelous! Today, I require no help from them!
+<strong>The Idealist:</strong> I'm feeling marvelous! Today, I require no help from them!
 
-**Jailer:** I've warned you. It's unwise to act against the Physician's orders.
+<strong>Jailer:</strong> I've warned you. It's unwise to act against the Physician's orders.
 
-**The Idealist:** Act against him? No one may act against him here.
+<strong>The Idealist:</strong> Act against him? No one may act against him here.
 
-**The Idealist:** The Physician must have misunderstood us. I suspect he doesn't understand half of what we say. I'd like to know how he got his medical degree. Not by cracking open skulls, I should hope.
+<strong>The Idealist:</strong> The Physician must have misunderstood us. I suspect he doesn't understand half of what we say. I'd like to know how he got his medical degree. Not by cracking open skulls, I should hope.
 
-The prisoners exchange knowing smiles.
+<em>The prisoners exchange knowing smiles.</em>
 
-**The Idealist:** What a pity, Jailer! You know, I've always believed you had the soul of a poet, just like us.
+<strong>The Idealist:</strong> What a pity, Jailer! You know, I've always believed you had the soul of a poet, just like us.
 
-**The Idealist:** We've already spoken enough "rebellious thoughts" outside of Comala. How else do you think we ended up in your nuthouse?
+<strong>The Idealist:</strong> We've already spoken enough "rebellious thoughts" outside of Comala. How else do you think we ended up in your nuthouse?
 
-**The Idealist:** We've been here far too long, long after the Junta was removed from office,
+<strong>The Idealist:</strong> We've been here far too long, long after the Junta was removed from office,
 
-**The Idealist:** after our home became a deserted wasteland in the aftermath of the Latin American Boom.
+<strong>The Idealist:</strong> after our home became a deserted wasteland in the aftermath of the Latin American Boom.
 
-**Jailer:** What are you getting at?
+<strong>Jailer:</strong> What are you getting at?
 
-**Recoleta:** That power is boring, meaningless. Nothing holds onto power forever.
+<strong>Recoleta:</strong> That power is boring, meaningless. Nothing holds onto power forever.
 
-**Recoleta:** And the one true connection we have to life is poetry.
+<strong>Recoleta:</strong> And the one true connection we have to life is poetry.
 
-**The Idealist:** See, Jailer? Even an outsider understands our ideas better than you. It's time to open your eyes to reality.
+<strong>The Idealist:</strong> See, Jailer? Even an outsider understands our ideas better than you. It's time to open your eyes to reality.
 
-**The Idealist:** La Sociedad is the only way for us to feel truly alive in here, beneath the gaze of those prying, ever-vigilant eyes.
+<strong>The Idealist:</strong> La Sociedad is the only way for us to feel truly alive in here, beneath the gaze of those prying, ever-vigilant eyes.
 
-**Jailer:** Idealist! Last warning. Stop this now.
+<strong>Jailer:</strong> Idealist! Last warning. Stop this now.
 
-**The Idealist:** Fine, fine! Alright, companions. Sadly, the salon must come to an end, as our jailer insists.
+<strong>The Idealist:</strong> Fine, fine! Alright, companions. Sadly, the salon must come to an end, as our jailer insists.
 
-The crowd murmurs and grumbles as they begin to disperse.
+<em>The crowd murmurs and grumbles as they begin to disperse.</em>
 
-**The Idealist:** Dear friends, I do not mean to abuse the power of suspense. I sincerely invite you to come with me to the heart of La Sociedad de Poetas de las Américas.
+<strong>The Idealist:</strong> Dear friends, I do not mean to abuse the power of suspense. I sincerely invite you to come with me to the heart of La Sociedad de Poetas de las Américas.
 
-**The Idealist:** Perhaps you'll find the person you look for there.
+<strong>The Idealist:</strong> Perhaps you'll find the person you look for there.
 
-The man strikes a gesture somehow equally comedic and solemn.
+<em>The man strikes a gesture somehow equally comedic and solemn.</em>
 
-**Vertin:** We'd love to. Umm, only if that's okay with you, Ms. Jailer?
+<strong>Vertin:</strong> We'd love to. Umm, only if that's okay with you, Ms. Jailer?
 
-**Jailer:** I suppose that's alright. You're already here; we can call it part of your tour. But, please, ladies, take none of their ramblings seriously.
+<strong>Jailer:</strong> I suppose that's alright. You're already here; we can call it part of your tour. But, please, ladies, take none of their ramblings seriously.
 
-**The Idealist:** Thank you, Jailer! Please, follow me.
+<strong>The Idealist:</strong> Thank you, Jailer! Please, follow me.
 
 ***
 
@@ -1489,227 +1272,18 @@ COMBAT:
 
 ***
 
-Wait, this isn't the way to the gallery.
+<em>Wait, this isn't the way to the gallery.</em>
 
-It isn't the USUAL way. It's a shortcut. We call it the "Reptilian Complex and Primal Hunger" route—much faster than the "Limbic System and Postmodern Anxiety" route, let me tell you!
+<em>It isn't the USUAL way. It's a shortcut. We call it the "Reptilian Complex and Primal Hunger" route—much faster than the "Limbic System and Postmodern Anxiety" route, let me tell you!</em>
 
-But this passageway has long been abandoned, and entry is prohibited. It's extremely dangerous to—
+<em>But this passageway has long been abandoned, and entry is prohibited. It's extremely dangerous to—</em>
 
-Relax, Jailer. No one—not even you—knows this prison better than I!
+<em>Relax, Jailer. No one—not even you—knows this prison better than I!</em>
 
-But, Timekeeper ... I think we've just gone in a circle ...
+<em>But, Timekeeper ... I think we've just gone in a circle ...</em>
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A salute to a literary society born within a prison—no, a tribute to an impossible miracle.
-
-> **Title card：** A Latin American Fable
-
-> **Title card：** Hall of New Encounters
-
-**Sonetto**：I didn't expect any of this from what we saw outside.
-
-The mottled yet pristine walls, the still waters, the silent white tower standing within the labyrinth.
-
-Nearby, several prisoners form a circle, some standing, some sitting, engaged in conversation.
-
-**Jailer**：*sigh* Excuse me for a moment. I have duties that I must attend to.
-
-With a sigh, the jailer steps into the gathering, causing a strangely subdued reaction from the prisoners.
-
-**Sonetto**：They don't seem intimidated by her at all.
-
-**Recoleta**：Yeah, they just look like a bunch of artists having a chat in the garden. And the jailer seems to be like a grumpy neighbor coming over to ask them to keep it down.
-
-The "grumpy neighbor" continues her chastising.
-
-**Jailer**：Everyone, you know the rules. There are to be no after-hours gatherings here without the Physician's approval.
-
-**Inmate I**：You sound softer and softer each time you come to warn us. Why not just join us? Isn't it better than circling around the Panopticon all day?
-
-**Inmate I**：And look around you. We're in the <glitch>Hall of New Encounters</glitch>. What better place to host a salon?
-
-**Inmate II**：You're missing out in Comala if you don't even get a taste of our literature.
-
-**Inmate I**：Exactly. Even those oil-dripping musicians drop by from time to time. Not that they're the kind to care about the beauty of words.
-
-**Sonetto**：Oil-dripping musicians? Timekeeper, could they mean—
-
-Before the jailer can say anything else, two of the prisoners simultaneously gesture for her to stay silent, pointing to the center of their gathering.
-
-**Inmate I**：Quiet now, please! The <glitch>Idealist</glitch>'s salon is about to start.
-
-**Jailer**：...
-
-**Vertin**：These people seem friendly enough. Why don't we see what this is about?
-
-**Gathering Participant I**：In deserts, in stars, within labyrinths,
-
-**Gathering Participant II**：In waters, in mirrors, within reflections,
-
-**Gathering Participant III**：We dream on death's straw pillow.
-
-**Gathering Participant IV**：Here we are, paying tribute to the ghosts,
-
-**Gathering Participant V**：To give it all up again.
-
-**All Participants**：To give it all up again.
-
-**The Idealist**：My dear friends, we face a difficult truth: the movement of visceral realism still stumbles in the dark.
-
-**The Idealist**：Our poems, our language, our minds are tangled by a stifling vine—a mundane, stale vision shared among all bourgeoisie.
-
-**The Idealist**：We follow this vision blindly, clinging to the comfort brought by logic and conventional wisdom, and by it, we nip every branch of new art in the bud.
-
-**The Idealist**：Poems are perhaps too fragile an outgrowth to develop one's life upon. But here, we may light them like candles at our funerals.
-
-**The Idealist**：Let poetry become the bridge between us and the world.
-
-A lone clap breaks the silence. It comes earlier than all the other cheers from the audience.
-
-**Recoleta**：As we come back and forth over the boundaries of life and death, the old obstacles begin to take on a new look. With the eyes of poets, we may see behind them.
-
-**Recoleta**：You're a visceral realist.
-
-**Recoleta**：I can't be mistaken. You must be—
-
-The Idealist's eyes pierce through the grove of literary enthusiasts, reaching a distant, drifting new world.
-
-**The Idealist**：A lonely cowboy. Finally home.
-
-**The Idealist**：What a wonder.
-
-**The Idealist**：You're in time. The salon has just begun. And La Sociedad de Poetas de las Américas isn't like those salons that care more about who's invited than the art. All are welcome here.
-
-**Sonetto**：A literary salon in a prison? Though so far it seems to have more dancing than poems.
-
-**Vertin**：Did you understand what that man just said?
-
-**Sonetto**：No, sorry, Timekeeper. I need a moment to think it through.
-
-**Vertin**：Don't worry, Sonetto. I would guess we're not the only ones who are confused here.
-
-**Vertin**：Ms. Jailer, is this that peculiarity about Comala you mentioned earlier?
-
-**Jailer**：...
-
-**Jailer**：Enough, Idealist. You're still an inmate here, and you're walking a very fine line right now.
-
-**The Idealist**：Oh, I'm quite aware of where I am and what lines I tread.
-
-**The Idealist**：This is a prison. The safest place for poets in this part of the continent. One cannot be arrested twice, after all.
-
-The man's words draw laughter from the other prisoners as they turn to discuss the speech with excitement.
-
-**The Idealist**：But please, don't trouble yourself with our little farce. What harm could a few poets possibly do?
-
-All the irregular rhymes and wild contradictions of aesthetics converge into a chaotic countercurrent, crashing against the newcomers.
-
-Recoleta clenches her fists in shock—certain that the man before her is her mysterious pen pal.
-
-**Recoleta**：Mr. Idealist? Might I ask you something?
-
-**Jailer**：Hold on, Recoleta. All forms of communication with the inmates must conform to our regulations. We will need to record the conversation and submit it to higher authorities for review.
-
-**Vertin**：I have some questions for the gentleman as well, but we're more than willing to follow the rules.
-
-**Vertin**：I think the person I'm looking for might have attended this literary salon, or at least talked to some of its members.
-
-**Vertin**：I'd wager she's spoken to that gentleman. That is ... if she has been here at all.
-
-**Jailer**：I see. Go ahead then. Just watch the time.
-
-As the visitors petition the jailer, Recoleta pushes past the bustling crowd and takes a deep breath.
-
-**Recoleta**：*deep breath* Are you Aleph?
-
-The noisy atmosphere plunges into silence, just like the still waters nearby.
-
-The Idealist is evidently taken aback by the name.
-
-**The Idealist**：Oh! *chuckle* Another visitor looking for Aleph.
-
-**Recoleta**：So you know him!
-
-**The Idealist**：Naturally. But I'm not obliged to speak of him to one who does not, stranger.
-
-The salon host is noncommittal, turning toward Recoleta's companions.
-
-**The Idealist**：And you, young lady in the hat? Are you here for Aleph as well? What a lively day this is!
-
-**Vertin**：No. I'm looking for a blind woman. Her name is Dores.
-
-**The Idealist**：Ah, yes. I remember. Her writing was impeccable, like an exquisite crocodile-skin handbag in a shop window, elegant, yet condescending.
-
-**Vertin**：Do you know where she is now?
-
-**The Idealist**：I'm not able to keep track of every inmate here, Miss.
-
-**The Idealist**：Perhaps you should ask those who have seen everything from above.
-
-**The Idealist**：Through the glass, where the scrutinizing eyes of power look down on us.
-
-**Recoleta**：Eyes?
-
-She scans the prison hall. The walls, the great tower, and the pool remain unchanged. Nothing appears amiss.
-
-All the prisoners present nod in agreement, prompting a weary sigh from the jailer.
-
-**Jailer**：Have you taken your medicine today, Idealist?
-
-**The Idealist**：I'm feeling marvelous! Today, I require no help from them!
-
-**Jailer**：I've warned you. It's unwise to act against the Physician's orders.
-
-**The Idealist**：Act against him? No one may act against him here.
-
-**The Idealist**：The Physician must have misunderstood us. I suspect he doesn't understand half of what we say. I'd like to know how he got his medical degree. Not by cracking open skulls, I should hope.
-
-The prisoners exchange knowing smiles.
-
-**The Idealist**：What a pity, Jailer! You know, I've always believed you had the soul of a poet, just like us.
-
-**The Idealist**：We've already spoken enough "rebellious thoughts" outside of Comala. <br>How else do you think we ended up in your <glitch>nuthouse</glitch>?
-
-**The Idealist**：We've been here far too long, long after the Junta was removed from office,
-
-**The Idealist**：after our home became a deserted wasteland in the aftermath of the Latin American Boom.
-
-**Jailer**：What are you getting at?
-
-**Recoleta**：That power is boring, meaningless. Nothing holds onto power forever.
-
-**Recoleta**：And the one true connection we have to life is poetry.
-
-**The Idealist**：See, Jailer? Even an outsider understands our ideas better than you. It's time to open your eyes to reality.
-
-**The Idealist**：La Sociedad is the only way for us to feel truly alive in here, beneath the gaze of those prying, ever-vigilant eyes.
-
-**Jailer**：Idealist! Last warning. Stop this now.
-
-**The Idealist**：Fine, fine! Alright, companions. Sadly, the salon must come to an end, as our jailer insists.
-
-The crowd murmurs and grumbles as they begin to disperse.
-
-**The Idealist**：Dear friends, I do not mean to abuse the power of suspense. I sincerely invite you to come with me to the heart of La Sociedad de Poetas de las Américas.
-
-**The Idealist**：Perhaps you'll find the person you look for there.
-
-The man strikes a gesture somehow equally comedic and solemn.
-
-**Vertin**：We'd love to. Umm, only if that's okay with you, Ms. Jailer?
-
-**Jailer**：I suppose that's alright. You're already here; we can call it part of your tour. But, please, ladies, take none of their ramblings seriously.
-
-**The Idealist**：Thank you, Jailer! Please, follow me.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · El Sur También Existe
 
@@ -1781,9 +1355,6 @@ El Sur También Existe
 
 The Weaving of Shadows, Volume II
 
-
-[The Weaving of Shadows](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002902)
-
 ---
 
 <a id="episode-10906"></a>
@@ -1802,13 +1373,9 @@ una y otra vez, cada uno de estos carretes giratorios hablaba
 
 de historias sobre esa cabaña con techo azul.
 
+<em>The Researcher awakens in her dune cave, which felt to her as hollow as a tomb. It was a little before dawn.</em>
 
-
-> **Title card：** Shadows of the Living
-
-The Researcher awakens in her dune cave, which felt to her as hollow as a tomb. It was a little before dawn.
-
-Stacks of tapes had eaten up her living space, climbing up again and again, each of these spinning reels speaking of stories about that cottage with a blue roof.
+<em>Stacks of tapes had eaten up her living space, climbing up again and again, each of these spinning reels speaking of stories about that cottage with a blue roof.</em>
 
 Oyó la voz del Asesinado Conductor de
 
@@ -1842,11 +1409,11 @@ haber estado llena de deudas que nadie
 
 reclamaría."
 
-She heard the voice of the Murdered Donkey Driver behind her: "I hear them all, the laughter and voices of generations past. Like dry leaves caught in the cracks of old walls, rustling only when the wind blows through. I wouldn't set foot in that house if I were you."
+<em>She heard the voice of the Murdered Donkey Driver behind her: "I hear them all, the laughter and voices of generations past. Like dry leaves caught in the cracks of old walls, rustling only when the wind blows through. I wouldn't set foot in that house if I were you."</em>
 
-The Door-Side Beggar spoke too: "I sleep on the porch every night. Each morning, a dim light glows through the window. But no one ever leaves through that door ... and no one has ever entered."
+<em>The Door-Side Beggar spoke too: "I sleep on the porch every night. Each morning, a dim light glows through the window. But no one ever leaves through that door ... and no one has ever entered."</em>
 
-Then the Bank Clerk's voice: "It's the story of the 'alter ego.' That house must've been filled with debts no one would return to claim."
+<em>Then the Bank Clerk's voice: "It's the story of the 'alter ego.' That house must've been filled with debts no one would return to claim."</em>
 
 La anciana enferma, luchando en su cama,
 
@@ -1866,239 +1433,239 @@ quedaba el traqueteo del Dado de Babilonia
 
 resonando en su cueva vacía.
 
-The sick old lady, struggling in her bed, whispered: "The house remembers those days, when people vanished in the darkness of night and children were stolen by the storms."
+<em>The sick old lady, struggling in her bed, whispered: "The house remembers those days, when people vanished in the darkness of night and children were stolen by the storms."</em>
 
-The Paracausality Researcher had heard enough and drifted back to sleep again. There was only the rattling of the Die of Babylon echoing in her hollow cave.
+<em>The Paracausality Researcher had heard enough and drifted back to sleep again. There was only the rattling of the Die of Babylon echoing in her hollow cave.</em>
 
 Gallery of Bewilderment
 
-In a deteriorating activity hall, thousands of floating slips of paper form a blurred, colossal face. It is hard to imagine how the prisoners managed to transform this place into what it is now.
+<em>In a deteriorating activity hall, thousands of floating slips of paper form a blurred, colossal face. It is hard to imagine how the prisoners managed to transform this place into what it is now.</em>
 
-**García:** I've always wanted to use the element of fantasy to better establish our theme. And I was right.
+<strong>García:</strong> I've always wanted to use the element of fantasy to better establish our theme. And I was right.
 
-**García:** Now the stage is captivating, the timing is perfect, and the audience is ideally placed.
+<strong>García:</strong> Now the stage is captivating, the timing is perfect, and the audience is ideally placed.
 
-**García:** Only one imperfect element remains in the scene—the creator, who hasn't stepped away from his creation.
+<strong>García:</strong> Only one imperfect element remains in the scene—the creator, who hasn't stepped away from his creation.
 
-**García:** No, there's another thing.
+<strong>García:</strong> No, there's another thing.
 
-García, the curator of the exhibition, stands beneath his work, deep in thought, agonizing over every minute imperfection.
+<em>García, the curator of the exhibition, stands beneath his work, deep in thought, agonizing over every minute imperfection.</em>
 
-His fellow poets whisper to one another.
+<em>His fellow poets whisper to one another.</em>
 
-**Roberta:** Can you even tell any difference between today's setup and yesterday's?
+<strong>Roberta:</strong> Can you even tell any difference between today's setup and yesterday's?
 
-**La Sociedad Member I:** Seriously, Roberta? That's a rude question!
+<strong>La Sociedad Member I:</strong> Seriously, Roberta? That's a rude question!
 
-**Roberta:** Well, what's the difference, then?
+<strong>Roberta:</strong> Well, what's the difference, then?
 
-**La Sociedad Member I:** Well, I can't see one either. But you should never judge art by how much it changes in a day! It's a creative process.
+<strong>La Sociedad Member I:</strong> Well, I can't see one either. But you should never judge art by how much it changes in a day! It's a creative process.
 
-**La Sociedad Member I:** We might be standing at the edge of the world, but art has no boundaries! We have to show him our support.
+<strong>La Sociedad Member I:</strong> We might be standing at the edge of the world, but art has no boundaries! We have to show him our support.
 
-**Roberta:** Easy for you to say. He's been tinkering and tweaking for over three months.
+<strong>Roberta:</strong> Easy for you to say. He's been tinkering and tweaking for over three months.
 
-**Roberta:** Even if the Idealist himself entrusted him with this exhibition, he can still be wrong sometimes. This gallery is turning into a dump!
+<strong>Roberta:</strong> Even if the Idealist himself entrusted him with this exhibition, he can still be wrong sometimes. This gallery is turning into a dump!
 
-**???:** I'm seeing ghosts, all with the same faces, García. All too many. It's easy to get lost in them.
+<strong>???:</strong> I'm seeing ghosts, all with the same faces, García. All too many. It's easy to get lost in them.
 
-Having navigated through the labyrinth, the Idealist—the leader of La Sociedad—arrives at the exhibit's entrance, accompanied by several new faces and the jailer.
+<em>Having navigated through the labyrinth, the Idealist—the leader of La Sociedad—arrives at the exhibit's entrance, accompanied by several new faces and the jailer.</em>
 
-**García:** Idealist! You're back. Are these new recruits for La Sociedad? You must have had a very successful day!
+<strong>García:</strong> Idealist! You're back. Are these new recruits for La Sociedad? You must have had a very successful day!
 
-**The Idealist:** It is good to see you, García. How has your vision progressed today?
+<strong>The Idealist:</strong> It is good to see you, García. How has your vision progressed today?
 
-**Recoleta:** First a salon, and now an art gallery? Is this really a prison?
+<strong>Recoleta:</strong> First a salon, and now an art gallery? Is this really a prison?
 
-Her shock is evident on her face, but her words are ignored as García begins to vent his frustrations.
+<em>Her shock is evident on her face, but her words are ignored as García begins to vent his frustrations.</em>
 
-**García:** As you can see, I've strived to push the element of fantasy in my work so that it might reach perfection.
+<strong>García:</strong> As you can see, I've strived to push the element of fantasy in my work so that it might reach perfection.
 
-**García:** But why doesn't it look like what I imagined?
+<strong>García:</strong> But why doesn't it look like what I imagined?
 
-**García:** It's like I'm trying to work on a shadow—some shapeless thing that morphs and shifts by the hour. Idealist, am I losing it again? I took my medicine as instructed.
+<strong>García:</strong> It's like I'm trying to work on a shadow—some shapeless thing that morphs and shifts by the hour. Idealist, am I losing it again? I took my medicine as instructed.
 
-**The Idealist:** It was never the pills that blinded you, my dear García.
+<strong>The Idealist:</strong> It was never the pills that blinded you, my dear García.
 
-**The Idealist:** You mustn't let tedious routine stifle what's truly alive. Remember, like those old poems, your exhibition must have a timeless rhythm that's never lost to the changing of minds.
+<strong>The Idealist:</strong> You mustn't let tedious routine stifle what's truly alive. Remember, like those old poems, your exhibition must have a timeless rhythm that's never lost to the changing of minds.
 
-García holds out his hands as if grasping something fleeting but fails to hold onto it.
+<em>García holds out his hands as if grasping something fleeting but fails to hold onto it.</em>
 
-**García:** Sorry, maybe I'm just not getting it.
+<strong>García:</strong> Sorry, maybe I'm just not getting it.
 
-**The Idealist:** Look up! There's your answer. Though the sun rises the same way every day, the multitudes of shadows it casts are ever-changing.
+<strong>The Idealist:</strong> Look up! There's your answer. Though the sun rises the same way every day, the multitudes of shadows it casts are ever-changing.
 
-**The Idealist:** Isn't that the only constant in life—change?
+<strong>The Idealist:</strong> Isn't that the only constant in life—change?
 
-**The Idealist:** We foolishly pursue stability and constancy, but our very world denies it. Take a step back—take several—and see the truth for yourself, lest you too become lost among the shifting shadows.
+<strong>The Idealist:</strong> We foolishly pursue stability and constancy, but our very world denies it. Take a step back—take several—and see the truth for yourself, lest you too become lost among the shifting shadows.
 
-**García:** I get it now! It's the changing light that makes the exhibits seem different from what I expected.
+<strong>García:</strong> I get it now! It's the changing light that makes the exhibits seem different from what I expected.
 
-**García:** I shouldn't waste my time on freezing things in one perfect moment. Instead, I need to embrace change as it comes.
+<strong>García:</strong> I shouldn't waste my time on freezing things in one perfect moment. Instead, I need to embrace change as it comes.
 
-**García:** I don't know how to thank you! I won't let you down. I must complete this exhibition.
+<strong>García:</strong> I don't know how to thank you! I won't let you down. I must complete this exhibition.
 
-**García:** Complete my "alter ego."
+<strong>García:</strong> Complete my "alter ego."
 
-The choice of word widens the writer's eyes.
+<em>The choice of word widens the writer's eyes.</em>
 
-**Recoleta:** Did you say "alter ego"?
+<strong>Recoleta:</strong> Did you say "alter ego"?
 
-**Recoleta:** And he called you García. Is that your name?
+<strong>Recoleta:</strong> And he called you García. Is that your name?
 
-**Recoleta:** García, where did you learn about this "alter ego"? Do you happen to write under the name—
+<strong>Recoleta:</strong> García, where did you learn about this "alter ego"? Do you happen to write under the name—
 
-But the curator has already returned to his work, uninterested or oblivious to his visitors.
+<em>But the curator has already returned to his work, uninterested or oblivious to his visitors.</em>
 
-**The Idealist:** Please, Recoleta! Give our artist some space. Can't you see? He's already returned to his own time and space. He can't hear a thing you say.
+<strong>The Idealist:</strong> Please, Recoleta! Give our artist some space. Can't you see? He's already returned to his own time and space. He can't hear a thing you say.
 
-**Roberta:** He's right. García is deep in his own head now. He won't hear a thing until he's done with whatever he has to do.
+<strong>Roberta:</strong> He's right. García is deep in his own head now. He won't hear a thing until he's done with whatever he has to do.
 
-**Roberta:** Even if the floor were to collapse out under us, I think he would be left standing in the air without even noticing.
+<strong>Roberta:</strong> Even if the floor were to collapse out under us, I think he would be left standing in the air without even noticing.
 
-**Recoleta:** Ah. Pardon me then.
+<strong>Recoleta:</strong> Ah. Pardon me then.
 
-She takes a step back out of respect.
+<em>She takes a step back out of respect.</em>
 
-**The Idealist:** Alright. My dear guests! Please forgive my late introduction. Welcome to the Gallery of Bewilderment.
+<strong>The Idealist:</strong> Alright. My dear guests! Please forgive my late introduction. Welcome to the Gallery of Bewilderment.
 
-**Vertin:** Thank you for inviting me here, Mr. Idealist.
+<strong>Vertin:</strong> Thank you for inviting me here, Mr. Idealist.
 
-The Foundation's investigators have been carefully observing each prisoner's movements since they arrived. But unfortunately, there is no sign of Ms. Dores.
+<em>The Foundation's investigators have been carefully observing each prisoner's movements since they arrived. But unfortunately, there is no sign of Ms. Dores.</em>
 
-**The Idealist:** I imagine you're curious about what we do here, in the heart of La Sociedad de Poetas de las Américas.
+<strong>The Idealist:</strong> I imagine you're curious about what we do here, in the heart of La Sociedad de Poetas de las Américas.
 
-**The Idealist:** We're putting together a magazine—a collection of poems from Comala, our very own Casa de las Américas.
+<strong>The Idealist:</strong> We're putting together a magazine—a collection of poems from Comala, our very own Casa de las Américas.
 
-**Recoleta:** Casa de las Américas?!
+<strong>Recoleta:</strong> Casa de las Américas?!
 
-The Idealist nods with a smile.
+<em>The Idealist nods with a smile.</em>
 
-**The Idealist:** Exactly. Named after its great predecessor! You're a fine mind indeed! At this very moment, all our companions are working on it.
+<strong>The Idealist:</strong> Exactly. Named after its great predecessor! You're a fine mind indeed! At this very moment, all our companions are working on it.
 
-**The Idealist:** García's exhibition, "Alter Ego," is centered around the birth of this magazine.
+<strong>The Idealist:</strong> García's exhibition, "Alter Ego," is centered around the birth of this magazine.
 
-**The Idealist:** And here, you can see the signatures from all the poets involved, along with a few words they've written for it.
+<strong>The Idealist:</strong> And here, you can see the signatures from all the poets involved, along with a few words they've written for it.
 
-**The Idealist:** Reading it is like looking into the soul of our society.
+<strong>The Idealist:</strong> Reading it is like looking into the soul of our society.
 
-**Sonetto:** All these signatures ...
+<strong>Sonetto:</strong> All these signatures ...
 
-Sonetto steps forward to examine the perplexing "artwork." In the dim lighting, the enormous face appears to be looming watchfully over the entire room.
+<em>Sonetto steps forward to examine the perplexing "artwork." In the dim lighting, the enormous face appears to be looming watchfully over the entire room.</em>
 
-A floating slip of paper catches her attention.
+<em>A floating slip of paper catches her attention.</em>
 
-**Sonetto:** Timekeeper, here! It's Dr. Dores's pseudonym—Urd!
+<strong>Sonetto:</strong> Timekeeper, here! It's Dr. Dores's pseudonym—Urd!
 
-**Vertin:** Then she was here.
+<strong>Vertin:</strong> Then she was here.
 
-Sonetto pockets the slip of paper dutifully.
+<em>Sonetto pockets the slip of paper dutifully.</em>
 
-**The Idealist:** Precisely. She used to be one of us, and still is, if I may correct myself.
+<strong>The Idealist:</strong> Precisely. She used to be one of us, and still is, if I may correct myself.
 
-**The Idealist:** You can ask around here. Maybe some of our members know where she went.
+<strong>The Idealist:</strong> You can ask around here. Maybe some of our members know where she went.
 
-**The Idealist:** Don't we all miss the familiar faces of old friends? I'm sure they'll do everything they can to help you find yours.
+<strong>The Idealist:</strong> Don't we all miss the familiar faces of old friends? I'm sure they'll do everything they can to help you find yours.
 
-As he finishes speaking, several enthusiastic prisoners come forward to greet the Idealist.
+<em>As he finishes speaking, several enthusiastic prisoners come forward to greet the Idealist.</em>
 
-**La Sociedad Member II:** Mr. Idealist, I've finished my short story. It's called "Weightlessness." It drifts around the subject like a sheep floating in space! The readers can start anywhere in the story or read it in any order they like!
+<strong>La Sociedad Member II:</strong> Mr. Idealist, I've finished my short story. It's called "Weightlessness." It drifts around the subject like a sheep floating in space! The readers can start anywhere in the story or read it in any order they like!
 
-**La Sociedad Member III:** And please take a look at my piece, "Off Limits!" Every word that has been forbidden is either erased or replaced with symbols. It's a one-of-a-kind jarring experience!
+<strong>La Sociedad Member III:</strong> And please take a look at my piece, "Off Limits!" Every word that has been forbidden is either erased or replaced with symbols. It's a one-of-a-kind jarring experience!
 
-**La Sociedad Member IV:** And I've finished a new paragraph! Just wrote it today.
+<strong>La Sociedad Member IV:</strong> And I've finished a new paragraph! Just wrote it today.
 
-A prisoner, wrapped in several meters of manuscript paper, like a strange sort of mummy, squeezes into the crowd.
+<em>A prisoner, wrapped in several meters of manuscript paper, like a strange sort of mummy, squeezes into the crowd.</em>
 
-**La Sociedad Member IV:** Oh! New faces! Welcome!
+<strong>La Sociedad Member IV:</strong> Oh! New faces! Welcome!
 
-Without any warning, he calmly tears the manuscript to shreds.
+<em>Without any warning, he calmly tears the manuscript to shreds.</em>
 
-The fluttering fragments fall like trailing sparks from a fireworks show.
+<em>The fluttering fragments fall like trailing sparks from a fireworks show.</em>
 
-The abrupt "welcome ceremony" leaves the newcomers stunned, while the "natives" share knowing smiles.
+<em>The abrupt "welcome ceremony" leaves the newcomers stunned, while the "natives" share knowing smiles.</em>
 
-**Recoleta:** Idealist! Did he just ...?
+<strong>Recoleta:</strong> Idealist! Did he just ...?
 
-**The Idealist:** This is the writer for the prologue of our magazine.
+<strong>The Idealist:</strong> This is the writer for the prologue of our magazine.
 
-The leader of La Sociedad, either misunderstanding or evading the question, responds with enthusiasm.
+<em>The leader of La Sociedad, either misunderstanding or evading the question, responds with enthusiasm.</em>
 
-**The Idealist:** The prologue consists of a two-thousand-line poem and an introduction that is written in 86 languages to avoid misinterpretation. It represents every second we spend here.
+<strong>The Idealist:</strong> The prologue consists of a two-thousand-line poem and an introduction that is written in 86 languages to avoid misinterpretation. It represents every second we spend here.
 
-**The Idealist:** Naturally, the arrival of new members disrupts its structure, and so we must begin again from scratch.
+<strong>The Idealist:</strong> Naturally, the arrival of new members disrupts its structure, and so we must begin again from scratch.
 
-**Recoleta:** So he just tore it all up like that because he thought we were joining?
+<strong>Recoleta:</strong> So he just tore it all up like that because he thought we were joining?
 
-**Recoleta:** With all due respect, isn't this a little excessive? Heaven knows I'm not one to judge. I've torn up plenty of writing for my novel.
+<strong>Recoleta:</strong> With all due respect, isn't this a little excessive? Heaven knows I'm not one to judge. I've torn up plenty of writing for my novel.
 
-**The Idealist:** Please pay it no mind. It may not be an easy task, but he's doing his part.
+<strong>The Idealist:</strong> Please pay it no mind. It may not be an easy task, but he's doing his part.
 
-**The Idealist:** Destruction is hard, but more necessary than you think. Without it, we'd all be stuck in a still and stagnant pond, with all the smells that entail.
+<strong>The Idealist:</strong> Destruction is hard, but more necessary than you think. Without it, we'd all be stuck in a still and stagnant pond, with all the smells that entail.
 
-**Vertin:** This all sounds very complicated. When will your magazine be finished then?
+<strong>Vertin:</strong> This all sounds very complicated. When will your magazine be finished then?
 
-**Vertin:** Forgive me, but I'm not sure what a floating sheep, a jarring reading experience, and all this constant rewriting are meant to express.
+<strong>Vertin:</strong> Forgive me, but I'm not sure what a floating sheep, a jarring reading experience, and all this constant rewriting are meant to express.
 
-The jailer, having remained silent, takes a deep breath and interrupts.
+<em>The jailer, having remained silent, takes a deep breath and interrupts.</em>
 
-**Jailer:** As I've said, Comala is unlike any other prison.
+<strong>Jailer:</strong> As I've said, Comala is unlike any other prison.
 
-**Vertin:** Ms. Jailer, do you mean ...
+<strong>Vertin:</strong> Ms. Jailer, do you mean ...
 
-**Jailer:** This place also serves as a research center. And the prisoners here, for all they claim, are not just "poets."
+<strong>Jailer:</strong> This place also serves as a research center. And the prisoners here, for all they claim, are not just "poets."
 
-**Jailer:** They are arcanist criminals, and each one of them has been diagnosed as mentally ill.
+<strong>Jailer:</strong> They are arcanist criminals, and each one of them has been diagnosed as mentally ill.
 
-The leader of La Sociedad remains composed, like an island in a rough sea,
+<em>The leader of La Sociedad remains composed, like an island in a rough sea,</em>
 
-leaving the onlookers to question whether he is entirely mad or the sanest of them all.
+<em>leaving the onlookers to question whether he is entirely mad or the sanest of them all.</em>
 
-**The Idealist:** You're quite right, Jailer. But let's not forget that mental illness is merely a deviation from the norm. And who decides the norm? You? The Physician? Or the ones outside these walls?
+<strong>The Idealist:</strong> You're quite right, Jailer. But let's not forget that mental illness is merely a deviation from the norm. And who decides the norm? You? The Physician? Or the ones outside these walls?
 
-**The Idealist:** We've been exiled here by the standards of our time, deprived of our roles in the outside world. So please, as we agreed before, I ask you not to interfere with the affairs of La Sociedad!
+<strong>The Idealist:</strong> We've been exiled here by the standards of our time, deprived of our roles in the outside world. So please, as we agreed before, I ask you not to interfere with the affairs of La Sociedad!
 
-**Jailer:** These people are visitors, not your new recruits.
+<strong>Jailer:</strong> These people are visitors, not your new recruits.
 
-**The Idealist:** But should we not hear their thoughts first?
+<strong>The Idealist:</strong> But should we not hear their thoughts first?
 
-The Idealist turns toward the visitors with an urgent plea.
+<em>The Idealist turns toward the visitors with an urgent plea.</em>
 
-**The Idealist:** My friends! No one escapes the Eye of Power. We must resist. Stand with us. Pick up your pen and take poetry as your shield before it is too late!
+<strong>The Idealist:</strong> My friends! No one escapes the Eye of Power. We must resist. Stand with us. Pick up your pen and take poetry as your shield before it is too late!
 
-**Recoleta:** Idealist, I admire your fight. But I came here with a different goal.
+<strong>Recoleta:</strong> Idealist, I admire your fight. But I came here with a different goal.
 
-The leader of La Sociedad, caught in his fervor, ignores her words and carries on.
+<em>The leader of La Sociedad, caught in his fervor, ignores her words and carries on.</em>
 
-**The Idealist:** "We're the last true owners of an old legend, words now only remembered as myth."
+<strong>The Idealist:</strong> "We're the last true owners of an old legend, words now only remembered as myth."
 
-**The Idealist:** We must stay on the path of literature until I find that transcendental solution ...
+<strong>The Idealist:</strong> We must stay on the path of literature until I find that transcendental solution ...
 
-**The Idealist:** To invent an idiom that is generic, all-encompassing, yet precise. My poem will be written in this language, leaving no room for doubt or misinterpretation!
+<strong>The Idealist:</strong> To invent an idiom that is generic, all-encompassing, yet precise. My poem will be written in this language, leaving no room for doubt or misinterpretation!
 
-**The Idealist:** How blessed is a man with infallible memory! He holds the finer details of each object within him, more vivid than anyone else. In the end, he'll have all the answers, if time allows him!
+<strong>The Idealist:</strong> How blessed is a man with infallible memory! He holds the finer details of each object within him, more vivid than anyone else. In the end, he'll have all the answers, if time allows him!
 
-A dream-like expression crosses his face. It briefly seems as if he has become an entirely different person. But his vision is soon interrupted.
+<em>A dream-like expression crosses his face. It briefly seems as if he has become an entirely different person. But his vision is soon interrupted.</em>
 
-**La Sociedad Member IV:** Sweet tank! Sister ... howls! Hermaphrodite—Tango ...!
+<strong>La Sociedad Member IV:</strong> Sweet tank! Sister ... howls! Hermaphrodite—Tango ...!
 
-**La Sociedad Member IV:** They put the whole city ... in the nuthouse!
+<strong>La Sociedad Member IV:</strong> They put the whole city ... in the nuthouse!
 
-**Sonetto:** Timekeeper, look over there!
+<strong>Sonetto:</strong> Timekeeper, look over there!
 
-**Vertin:** Isn't that the prologue writer?!
+<strong>Vertin:</strong> Isn't that the prologue writer?!
 
-**Sonetto:** There's something off about him. Please, Timekeeper, stay away from him!
+<strong>Sonetto:</strong> There's something off about him. Please, Timekeeper, stay away from him!
 
-**The Idealist:** What's happening?
+<strong>The Idealist:</strong> What's happening?
 
-**Roberta:** Idealist! Pablo is having another episode!
+<strong>Roberta:</strong> Idealist! Pablo is having another episode!
 
-**La Sociedad Member IV:** Multiples of ... us! You make reality sick!
+<strong>La Sociedad Member IV:</strong> Multiples of ... us! You make reality sick!
 
-A flash of arcane energy flares up, and the jailer steps into the crowd reactively.
+<em>A flash of arcane energy flares up, and the jailer steps into the crowd reactively.</em>
 
-**Jailer:** I could use your help, ladies!
+<strong>Jailer:</strong> I could use your help, ladies!
 
 ***
 
@@ -2106,52 +1673,50 @@ COMBAT:
 
 ***
 
-The frenzied prisoner is subdued. He lies convulsing in the center of the exhibit hall.
+<em>The frenzied prisoner is subdued. He lies convulsing in the center of the exhibit hall.</em>
 
-**Roberta:** Poor soul. I'll bring him to bed.
+<strong>Roberta:</strong> Poor soul. I'll bring him to bed.
 
-**Roberta:** Well done, ladies. Aren't you full of surprises!
+<strong>Roberta:</strong> Well done, ladies. Aren't you full of surprises!
 
-**Jailer:** What was all that?
+<strong>Jailer:</strong> What was all that?
 
-**Vertin:** It seems he had a mental breakdown and lost control of his arcane skill. It appears that every line he recited carried unbridled power.
+<strong>Vertin:</strong> It seems he had a mental breakdown and lost control of his arcane skill. It appears that every line he recited carried unbridled power.
 
-**Sonetto:** Usually, only specific lines can channel arcane energy. You can't just force the power into words or craft a poem to serve your purpose.
+<strong>Sonetto:</strong> Usually, only specific lines can channel arcane energy. You can't just force the power into words or craft a poem to serve your purpose.
 
-**Sonetto:** Pablo must have a rare gift for identifying empowered lines. When he recited them all aloud, they overwhelmed him.
+<strong>Sonetto:</strong> Pablo must have a rare gift for identifying empowered lines. When he recited them all aloud, they overwhelmed him.
 
-**Roberta:** That's right. He's a genius who rides the tides of emotion, just like Arthur Rimbaud.
+<strong>Roberta:</strong> That's right. He's a genius who rides the tides of emotion, just like Arthur Rimbaud.
 
-**Roberta:** We always keep a close eye on him to make sure he doesn't recite anything while reading or writing.
+<strong>Roberta:</strong> We always keep a close eye on him to make sure he doesn't recite anything while reading or writing.
 
-Roberta trades glances between the tense jailer and her visitors.
+<em>Roberta trades glances between the tense jailer and her visitors.</em>
 
-**Roberta:** But, sometimes, things slip through.
+<strong>Roberta:</strong> But, sometimes, things slip through.
 
-**The Idealist:** You must understand how difficult it is for a poet to never taste the words on his own lips.
+<strong>The Idealist:</strong> You must understand how difficult it is for a poet to never taste the words on his own lips.
 
-**Jailer:** So, then this isn't the first time. And you're all fully aware of it.
+<strong>Jailer:</strong> So, then this isn't the first time. And you're all fully aware of it.
 
-**Jailer:** Do I understand you right? Did you just admit that you've been hiding an inmate with a dangerous condition from us?
+<strong>Jailer:</strong> Do I understand you right? Did you just admit that you've been hiding an inmate with a dangerous condition from us?
 
-**Jailer:** According to the Safety Regulations for the Panopticon of Comala, he must be sent to the Physician for immediate treatment.
+<strong>Jailer:</strong> According to the Safety Regulations for the Panopticon of Comala, he must be sent to the Physician for immediate treatment.
 
-The jailer's command causes a dramatic shift in the room.
+<em>The jailer's command causes a dramatic shift in the room.</em>
 
-**Roberta:** No, no! Wait, we can explain!
+<strong>Roberta:</strong> No, no! Wait, we can explain!
 
-**Roberta:** He's doing fine! We know how to help him. This was just an accident. We-We got distracted by the new members.
+<strong>Roberta:</strong> He's doing fine! We know how to help him. This was just an accident. We-We got distracted by the new members.
 
-**The Idealist:** We won't be handing him over to the Physician.
+<strong>The Idealist:</strong> We won't be handing him over to the Physician.
 
-**The Idealist:** No true writer would allow their mind—the most sacred palace of their thoughts—to be opened up to that cold-hearted, ignorant butcher. Even one who believes their inspiration flows from a source beyond the mere substance of a brain would refuse it!
+<strong>The Idealist:</strong> No true writer would allow their mind—the most sacred palace of their thoughts—to be opened up to that cold-hearted, ignorant butcher. Even one who believes their inspiration flows from a source beyond the mere substance of a brain would refuse it!
 
-**Jailer:** ...
+<strong>Jailer:</strong> ...
 
-The jailer furrows her brows and pulls out her weapon. The air tightens into an invisible thread.
+<em>The jailer furrows her brows and pulls out her weapon. The air tightens into an invisible thread.</em>
 <!-- reader-body:end -->
-
-
 
 ### Trail · The Weaving of Shadows, Volume III
 
@@ -2163,9 +1728,6 @@ The jailer furrows her brows and pulls out her weapon. The air tightens into an 
 
 The Weaving of Shadows, Volume III
 
-
-[The Weaving of Shadows](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002903)
-
 ### Trail · Typewriter Record #P5
 
 - Element：`1090602`
@@ -2176,9 +1738,17 @@ The Weaving of Shadows, Volume III
 
 Typewriter Record #P5
 
-... Even though they refuse to discuss the outside world, spending even a few days inside the prison makes clear that the reason they are here is precisely what they avoid speaking about. Ushuaia is a cold town on the tip of Argentina's southernmost territory. The polar night, the frozen sea, the proximity to Antarctica, the endless winter—it all makes the place seem buried by time and forgotten. It possesses all the necessary qualities of a prison, making it an ideal place to send arcanist suspects diagnosed with mental illness, a place to be forgotten. Setting aside the true definition of madness and their status as prisoners, what I see in this prison are former poets, writers, and social activists. In their era, some spoke of poetry—then disappeared from society for owning a book by Jean-Paul Sartre. Some incited grassroots rebellion against hierarchical structures—only to be exiled. They were repeatedly questioned, "Why do you read these books? Why do you write these poems?" They were branded "thought organizers" and eventually sent here to partake in an experiment conducted under the names of Foucault and psychoanalysis. It is nearly impossible to determine whether their "madness" was defined by society because they resisted order, or if it was induced through relentless electric shocks and torture. Or perhaps all of these reasons are one and the same. This reason is often avoided, sanitized, or ignored—because deep down, we all know how deeply it is woven into the fabric of all our lives. ... At first, they said nothing, but this very act of deliberate avoidance was what truly conveyed their grief and fear.
+...
 
+Even though they refuse to discuss the outside world, spending even a few days inside the prison makes clear that the reason they are here is precisely what they avoid speaking about.
 
+Ushuaia is a cold town on the tip of Argentina's southernmost territory. The polar night, the frozen sea, the proximity to Antarctica, the endless winter—it all makes the place seem buried by time and forgotten. It possesses all the necessary qualities of a prison, making it an ideal place to send arcanist suspects diagnosed with mental illness, a place to be forgotten.
+
+Setting aside the true definition of madness and their status as prisoners, what I see in this prison are former poets, writers, and social activists. In their era, some spoke of poetry—then disappeared from society for owning a book by Jean-Paul Sartre. Some incited grassroots rebellion against hierarchical structures—only to be exiled. They were repeatedly questioned, "Why do you read these books? Why do you write these poems?" They were branded "thought organizers" and eventually sent here to partake in an experiment conducted under the names of Foucault and psychoanalysis. It is nearly impossible to determine whether their "madness" was defined by society because they resisted order, or if it was induced through relentless electric shocks and torture. Or perhaps all of these reasons are one and the same. This reason is often avoided, sanitized, or ignored—because deep down, we all know how deeply it is woven into the fabric of all our lives.
+
+...
+
+At first, they said nothing, but this very act of deliberate avoidance was what truly conveyed their grief and fear.
 
 ---
 
@@ -2188,89 +1758,89 @@ Typewriter Record #P5
 > Open your eyes to see the night. Close them to see the light.
 
 <!-- reader-body:start -->
-**Jailer:** This is a serious violation of the rules. I'll have to report this to the Physician, and all of your treatments will need to be reassessed.
+<strong>Jailer:</strong> This is a serious violation of the rules. I'll have to report this to the Physician, and all of your treatments will need to be reassessed.
 
-**Jailer:** Until a new treatment plan is in place, all members of La Sociedad are confined to their cells without any of their usual privileges.
+<strong>Jailer:</strong> Until a new treatment plan is in place, all members of La Sociedad are confined to their cells without any of their usual privileges.
 
-The jailer heavily emphasizes "La Sociedad," triggering a commotion among the prisoners.
+<em>The jailer heavily emphasizes "La Sociedad," triggering a commotion among the prisoners.</em>
 
-**La Sociedad Member II:** This is not what we agreed to!
+<strong>La Sociedad Member II:</strong> This is not what we agreed to!
 
-**La Sociedad Member III:** You gave us your word! Affairs within La Sociedad were not to be disturbed!
+<strong>La Sociedad Member III:</strong> You gave us your word! Affairs within La Sociedad were not to be disturbed!
 
-**Roberta:** Please don't do this!
+<strong>Roberta:</strong> Please don't do this!
 
-**Roberta:** Please, he doesn't deserve this. No one does! We don't wanna lose our friend.
+<strong>Roberta:</strong> Please, he doesn't deserve this. No one does! We don't wanna lose our friend.
 
-The previously convulsing prisoner struggles to his feet.
+<em>The previously convulsing prisoner struggles to his feet.</em>
 
-**La Sociedad Member IV:** Please, madam! I swear it won't happen again. I'll take the medicine on time as instructed.
+<strong>La Sociedad Member IV:</strong> Please, madam! I swear it won't happen again. I'll take the medicine on time as instructed.
 
-**La Sociedad Member IV:** I promise I won't hurt anyone.
+<strong>La Sociedad Member IV:</strong> I promise I won't hurt anyone.
 
-**Jailer:** I'm sorry, Mr. Pablo, but rules are rules.
+<strong>Jailer:</strong> I'm sorry, Mr. Pablo, but rules are rules.
 
-**The Idealist:** Before you take this poor man from his friends, may I ask you something?
+<strong>The Idealist:</strong> Before you take this poor man from his friends, may I ask you something?
 
-**The Idealist:** Do you know where these inmates go after they see the Physician?
+<strong>The Idealist:</strong> Do you know where these inmates go after they see the Physician?
 
-**Jailer:** ...
+<strong>Jailer:</strong> ...
 
-**Jailer:** My duty is to keep order here. What happens beyond these walls is not my concern.
+<strong>Jailer:</strong> My duty is to keep order here. What happens beyond these walls is not my concern.
 
-**Jailer:** Perhaps they've recovered from the Physician's treatment and were returned to society.
+<strong>Jailer:</strong> Perhaps they've recovered from the Physician's treatment and were returned to society.
 
-The jailer's expression relaxes.
+<em>The jailer's expression relaxes.</em>
 
-**The Idealist:** Within these walls, the only truth we know is this: no one returns from the clinic of the Physician of Comala.
+<strong>The Idealist:</strong> Within these walls, the only truth we know is this: no one returns from the clinic of the Physician of Comala.
 
-**The Idealist:** Are you certain this "treatment" they received is really a cure?
+<strong>The Idealist:</strong> Are you certain this "treatment" they received is really a cure?
 
-**Roberta:** Pablo is harmless. He-He's just a writer who has a talent for finding words and poems. That's all.
+<strong>Roberta:</strong> Pablo is harmless. He-He's just a writer who has a talent for finding words and poems. That's all.
 
-**Roberta:** Please, let him stay. We'll look after him. He can have our share of the medicine. We'll keep him in check.
+<strong>Roberta:</strong> Please, let him stay. We'll look after him. He can have our share of the medicine. We'll keep him in check.
 
-**Jailer:** But this doesn't conform to our regulations.
+<strong>Jailer:</strong> But this doesn't conform to our regulations.
 
-**???:** Still as arrogant as ever, Idealist.
+<strong>???:</strong> Still as arrogant as ever, Idealist.
 
-**???:** One day, you'll get us all killed.
+<strong>???:</strong> One day, you'll get us all killed.
 
-A stranger enters the exhibition hall. As she arrives, the jailer exhales with relief.
+<em>A stranger enters the exhibition hall. As she arrives, the jailer exhales with relief.</em>
 
-**Jailer:** Ah, it's you. I'm glad to see you here.
+<strong>Jailer:</strong> Ah, it's you. I'm glad to see you here.
 
-**Vertin:** Who is that?
+<strong>Vertin:</strong> Who is that?
 
-**Jailer:** That's Octavia, one of our model inmates. She's been a great help in the past.
+<strong>Jailer:</strong> That's Octavia, one of our model inmates. She's been a great help in the past.
 
-**Jailer:** If you're interested in prison literature, I'd suggest talking to her instead of the Idealist.
+<strong>Jailer:</strong> If you're interested in prison literature, I'd suggest talking to her instead of the Idealist.
 
-**Vertin:** So, she's a writer, too.
+<strong>Vertin:</strong> So, she's a writer, too.
 
-**Recoleta:** Who would've thought! This place has got writers coming out of the woodwork!
+<strong>Recoleta:</strong> Who would've thought! This place has got writers coming out of the woodwork!
 
-**Recoleta:** I thought it would be easy to find my writer friend in a prison. But what are the odds that I'd break into a place absolutely lousy with them?
+<strong>Recoleta:</strong> I thought it would be easy to find my writer friend in a prison. But what are the odds that I'd break into a place absolutely lousy with them?
 
-**Jailer:** She used to be in their gatherings, until she got tired of their nonsense and started her own faction.
+<strong>Jailer:</strong> She used to be in their gatherings, until she got tired of their nonsense and started her own faction.
 
-The new arrival brings out a change in the Idealist. He clicks his tongue imperceptibly.
+<em>The new arrival brings out a change in the Idealist. He clicks his tongue imperceptibly.</em>
 
-**The Idealist:** What are you doing here, Octavia? Haven't you heard? The era of chieftains, ghosts, and plantation stories is over. Visceral realism is the future!
+<strong>The Idealist:</strong> What are you doing here, Octavia? Haven't you heard? The era of chieftains, ghosts, and plantation stories is over. Visceral realism is the future!
 
-**Octavia:** Ha. And has this brilliant "visceral realism" helped you finish any of these poems?
+<strong>Octavia:</strong> Ha. And has this brilliant "visceral realism" helped you finish any of these poems?
 
-**Octavia:** What a waste of time. I'm not interested in your movement or arguing with you.
+<strong>Octavia:</strong> What a waste of time. I'm not interested in your movement or arguing with you.
 
-**Octavia:** I just walked by and happened to witness another episode of your brutal arrogance.
+<strong>Octavia:</strong> I just walked by and happened to witness another episode of your brutal arrogance.
 
-**Octavia:** And I'm not about to just stand aside and watch you repeat your mistakes!
+<strong>Octavia:</strong> And I'm not about to just stand aside and watch you repeat your mistakes!
 
-**Octavia:** I'm taking Pablo to the Physician. Care to lend a hand, Ms. Jailer?
+<strong>Octavia:</strong> I'm taking Pablo to the Physician. Care to lend a hand, Ms. Jailer?
 
-**The Idealist:** We agreed to mind our own business. Are you breaking our agreement?
+<strong>The Idealist:</strong> We agreed to mind our own business. Are you breaking our agreement?
 
-**The Idealist:** No one, no one will be allowed to erase a word from our poems!
+<strong>The Idealist:</strong> No one, no one will be allowed to erase a word from our poems!
 
 ***
 
@@ -2278,377 +1848,146 @@ COMBAT:
 
 ***
 
-Haven't you let your ego cause enough trouble, Idealist?
+<em>Haven't you let your ego cause enough trouble, Idealist?</em>
 
-Better that than siding with the devil like you!
+<em>Better that than siding with the devil like you!</em>
 
-Enough! This pointless arguing ends now.
+<em>Enough! This pointless arguing ends now.</em>
 
 ***
 
-**Jailer:** Stand down, both of you!
+<strong>Jailer:</strong> Stand down, both of you!
 
-Their heated debate continues without any concern for the jailer's warning.
+<em>Their heated debate continues without any concern for the jailer's warning.</em>
 
-**Octavia:** You've never listened. I pity your followers—to be led by such a reckless megalomaniac! Do you even think about the consequences of your actions?
+<strong>Octavia:</strong> You've never listened. I pity your followers—to be led by such a reckless megalomaniac! Do you even think about the consequences of your actions?
 
-**Octavia:** We fought hard to earn the freedom to discuss literature under their watch. Your impulsive ego threatens to destroy everything we've built here.
+<strong>Octavia:</strong> We fought hard to earn the freedom to discuss literature under their watch. Your impulsive ego threatens to destroy everything we've built here.
 
-**The Idealist:** Spare me the lecture, Octavia. We don't need permission to do as we please.
+<strong>The Idealist:</strong> Spare me the lecture, Octavia. We don't need permission to do as we please.
 
-**The Idealist:** You're just another puppet of power, kneeling to the eyes behind those glass walls.
+<strong>The Idealist:</strong> You're just another puppet of power, kneeling to the eyes behind those glass walls.
 
-**The Idealist:** They have trained you to believe it was your own decision: to be good and conform. Who could've done a better job?
+<strong>The Idealist:</strong> They have trained you to believe it was your own decision: to be good and conform. Who could've done a better job?
 
-**The Idealist:** When I look at you, all I see is a sheep, docile and obedient, just the way the tower wants! What kind of work could someone like you create? Literature isn't defended by those lounging in cozy rooms, scribbling to soothing music.
+<strong>The Idealist:</strong> When I look at you, all I see is a sheep, docile and obedient, just the way the tower wants! What kind of work could someone like you create? Literature isn't defended by those lounging in cozy rooms, scribbling to soothing music.
 
-**Octavia:** Have you looked in a mirror, Idealist? You've become a pathetic, windmill-tilting fool, a monster tearing down everything around you!
+<strong>Octavia:</strong> Have you looked in a mirror, Idealist? You've become a pathetic, windmill-tilting fool, a monster tearing down everything around you!
 
-**The Idealist:** A beast of prey, you mean? Naturally, a sheep would be appalled by the mere thought of such a creature.
+<strong>The Idealist:</strong> A beast of prey, you mean? Naturally, a sheep would be appalled by the mere thought of such a creature.
 
-**The Idealist:** A fearful sheep caught in a vine, confusing the blade that would set it free with the jaws of a tiger!
+<strong>The Idealist:</strong> A fearful sheep caught in a vine, confusing the blade that would set it free with the jaws of a tiger!
 
-**Octavia:** Such a master of metaphor! But I beg you—learn to distinguish right from wrong, fantasy from reality. Only then can you truly lead our people toward what's right.
+<strong>Octavia:</strong> Such a master of metaphor! But I beg you—learn to distinguish right from wrong, fantasy from reality. Only then can you truly lead our people toward what's right.
 
-**The Idealist:** "Distinguish right from wrong." Don't make me laugh. Is that the limit of your vision?
+<strong>The Idealist:</strong> "Distinguish right from wrong." Don't make me laugh. Is that the limit of your vision?
 
-**Octavia:** You ... You ...
+<strong>Octavia:</strong> You ... You ...
 
-The impassioned leader jumps onto a nearby bench, striking a dramatic pose before the crowd.
+<em>The impassioned leader jumps onto a nearby bench, striking a dramatic pose before the crowd.</em>
 
-He raises his arms and launches into a speech.
+<em>He raises his arms and launches into a speech.</em>
 
-**The Idealist:** Companions! Friends! Listen to me!
+<strong>The Idealist:</strong> Companions! Friends! Listen to me!
 
-**The Idealist:** There is no truer home to literature than a prison—
+<strong>The Idealist:</strong> There is no truer home to literature than a prison—
 
-A blast of deafening sound and all words fall from the air.
+<em>A blast of deafening sound and all words fall from the air.</em>
 
-The Idealist's expression freezes. His eyes search down from a frozen face to a dark red hole in his chest.
+<em>The Idealist's expression freezes. His eyes search down from a frozen face to a dark red hole in his chest.</em>
 
-An ominous shade of crimson seeps out.
+<em>An ominous shade of crimson seeps out.</em>
 
-**Octavia:** No! NO!
+<strong>Octavia:</strong> No! NO!
 
-The horrified arcanist stumbles back, screaming.
+<em>The horrified arcanist stumbles back, screaming.</em>
 
-**Jailer:** Who did this?! Hands behind your head and drop to your knees, all of you, now!
+<strong>Jailer:</strong> Who did this?! Hands behind your head and drop to your knees, all of you, now!
 
-**Jailer:** This is your last warning!!
+<strong>Jailer:</strong> This is your last warning!!
 
-The prisoners show no reaction to the jailer's final ultimatum. They stare at the Idealist, unmoving.
+<em>The prisoners show no reaction to the jailer's final ultimatum. They stare at the Idealist, unmoving.</em>
 
-**Roberta:** Idealist, you-you're bleeding. It's in your chest.
+<strong>Roberta:</strong> Idealist, you-you're bleeding. It's in your chest.
 
-As his life drains away, the Idealist appears unsurprised. He simply turns his gaze toward Recoleta.
+<em>As his life drains away, the Idealist appears unsurprised. He simply turns his gaze toward Recoleta.</em>
 
-**The Idealist:** You must ...
+<strong>The Idealist:</strong> You must ...
 
-**Recoleta:** Yes, Idealist?
+<strong>Recoleta:</strong> Yes, Idealist?
 
-Unfinished words dissolve into silence as the prison itself begins to tremble.
+<em>Unfinished words dissolve into silence as the prison itself begins to tremble.</em>
 
-The entire exhibition hall twists and contorts, its surroundings warping beyond comprehension, as if dissolving and expanding freely.
+<em>The entire exhibition hall twists and contorts, its surroundings warping beyond comprehension, as if dissolving and expanding freely.</em>
 
-**Recoleta:** What's going on?
+<strong>Recoleta:</strong> What's going on?
 
 Garden of Forking Paths
 
-The hall is still. Time seems frozen in place, until someone utters the first words.
+<em>The hall is still. Time seems frozen in place, until someone utters the first words.</em>
 
-**Octavia:** Was he shot? Where did the bullet come from?
+<strong>Octavia:</strong> Was he shot? Where did the bullet come from?
 
-**Octavia:** Ms. Jailer, and you ladies over there, come give me a hand! We need to get him to the Physician!
+<strong>Octavia:</strong> Ms. Jailer, and you ladies over there, come give me a hand! We need to get him to the Physician!
 
-Her words ignite the first spark.
+<em>Her words ignite the first spark.</em>
 
-**La Sociedad Member II:** Did you do this, Octavia? You couldn't face the burning truth of his words, so you pierced his very heart instead, just as it was blazing with the fire of justice!
+<strong>La Sociedad Member II:</strong> Did you do this, Octavia? You couldn't face the burning truth of his words, so you pierced his very heart instead, just as it was blazing with the fire of justice!
 
-**La Sociedad Member II:** Or was it you, Jailer? Did you intend to crush the voice of poetry beneath your wheel of power?
+<strong>La Sociedad Member II:</strong> Or was it you, Jailer? Did you intend to crush the voice of poetry beneath your wheel of power?
 
-**La Sociedad Member II:** It has to be one of you. Devils in disguise! Beasts in human skin!
+<strong>La Sociedad Member II:</strong> It has to be one of you. Devils in disguise! Beasts in human skin!
 
-**Octavia:** Can't you see? I had nothing to do with this. I'm as innocent as any of you.
+<strong>Octavia:</strong> Can't you see? I had nothing to do with this. I'm as innocent as any of you.
 
-**Octavia:** I've been trying to keep order here, to protect everyone. And now you blame me?
+<strong>Octavia:</strong> I've been trying to keep order here, to protect everyone. And now you blame me?
 
-**La Sociedad Member III:** Don't listen to her! The Idealist made it very clear. She's trying to get us punished for her own gain!
+<strong>La Sociedad Member III:</strong> Don't listen to her! The Idealist made it very clear. She's trying to get us punished for her own gain!
 
-**La Sociedad Member III:** You're a murderer, Octavia!
+<strong>La Sociedad Member III:</strong> You're a murderer, Octavia!
 
-The prisoners' fury erupts.
+<em>The prisoners' fury erupts.</em>
 
-In the chaos, Sonetto blocks an arcane skill that pierces the air.
+<em>In the chaos, Sonetto blocks an arcane skill that pierces the air.</em>
 
-**Octavia:** This is mad. You're accusing me without proof. It wasn't me.
+<strong>Octavia:</strong> This is mad. You're accusing me without proof. It wasn't me.
 
-**Jailer:** This is getting out of hand. I suggest you ladies leave now.
+<strong>Jailer:</strong> This is getting out of hand. I suggest you ladies leave now.
 
-**Recoleta:** No, wait.
+<strong>Recoleta:</strong> No, wait.
 
-**Recoleta:** It all happened too fast. What happened to the Idealist? Is he alright?
+<strong>Recoleta:</strong> It all happened too fast. What happened to the Idealist? Is he alright?
 
-**Recoleta:** I ... I didn't even get a chance to ask about Aleph.
+<strong>Recoleta:</strong> I ... I didn't even get a chance to ask about Aleph.
 
-As the tide of people surges around them, the line between life and death blurs beyond recognition.
+<em>As the tide of people surges around them, the line between life and death blurs beyond recognition.</em>
 
-**Sonetto:** I agree with the jailer.
+<strong>Sonetto:</strong> I agree with the jailer.
 
-**Sonetto:** Timekeeper, Ms. Recoleta, let's get out of here.
+<strong>Sonetto:</strong> Timekeeper, Ms. Recoleta, let's get out of here.
 
-The violent conflict rages on, and everything else becomes meaningless.
+<em>The violent conflict rages on, and everything else becomes meaningless.</em>
 
-The illusion of time dissolves, its flow unknown.
+<em>The illusion of time dissolves, its flow unknown.</em>
 
-Under the garden's influence, the frenzy of prisoners begins to resemble an unreadable, chaotic epic.
+<em>Under the garden's influence, the frenzy of prisoners begins to resemble an unreadable, chaotic epic.</em>
 
-At this moment, an unidentifiable figure enters their midst, though no one takes notice.
+<em>At this moment, an unidentifiable figure enters their midst, though no one takes notice.</em>
 
-The newcomer scrutinizes the motionless corpse.
+<em>The newcomer scrutinizes the motionless corpse.</em>
 
-**???:** His vitals are gone. At last, some peace and quiet.
+<strong>???:</strong> His vitals are gone. At last, some peace and quiet.
 
-**???:** Well. For a liar and a thief like him, there's hardly a better end than this.
+<strong>???:</strong> Well. For a liar and a thief like him, there's hardly a better end than this.
 
-He reaches into the Idealist's coat pocket and pulls out a die.
+<em>He reaches into the Idealist's coat pocket and pulls out a die.</em>
 
-It is an artifact marked by patterns veiled in smoke, an object seemingly not meant to exist in this world, a twenty-sided die known only through an omniscient perspective.
+<em>It is an artifact marked by patterns veiled in smoke, an object seemingly not meant to exist in this world, a twenty-sided die known only through an omniscient perspective.</em>
 
-And now, it is stained in an utterly corrupted blackness.
+<em>And now, it is stained in an utterly corrupted blackness.</em>
 
-**???:** Heh. Just as I thought. You had it all along.
+<strong>???:</strong> Heh. Just as I thought. You had it all along.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Open your eyes to see the night. Close them to see the light.
-
-### Segment 1 · `script 100910`
-
-> **Title card：** Passion and Delirium
-
-**Jailer**：This is a serious violation of the rules. I'll have to report this to the Physician, and all of your treatments will need to be reassessed.
-
-**Jailer**：Until a new treatment plan is in place, all members of La Sociedad are confined to their cells without any of their usual privileges.
-
-The jailer heavily emphasizes "La Sociedad," triggering a commotion among the prisoners.
-
-**La Sociedad Member II**：This is not what we agreed to!
-
-**La Sociedad Member III**：You gave us your word! Affairs within La Sociedad were not to be disturbed!
-
-**Roberta**：Please don't do this!
-
-**Roberta**：Please, he doesn't deserve this. No one does! We don't wanna lose our friend.
-
-The previously convulsing prisoner struggles to his feet.
-
-**La Sociedad Member IV**：Please, madam! I swear it won't happen again. I'll take the medicine on time as instructed.
-
-**La Sociedad Member IV**：I promise I won't hurt anyone.
-
-**Jailer**：I'm sorry, Mr. Pablo, but rules are rules.
-
-**The Idealist**：Before you take this poor man from his friends, may I ask you something?
-
-**The Idealist**：Do you know where these inmates go after they see the Physician?
-
-**Jailer**：...
-
-**Jailer**：My duty is to keep order here. What happens beyond these walls is not my concern.
-
-**Jailer**：Perhaps they've recovered from the Physician's treatment and were returned to society.
-
-The jailer's expression relaxes.
-
-**The Idealist**：Within these walls, the only truth we know is this: no one returns from the clinic of the Physician of Comala.
-
-**The Idealist**：Are you certain this "treatment" they received is really a cure?
-
-**Roberta**：Pablo is harmless. He-He's just a writer who has a talent for finding words and poems. That's all.
-
-**Roberta**：Please, let him stay. We'll look after him. He can have our share of the medicine. We'll keep him in check.
-
-**Jailer**：But this doesn't conform to our regulations.
-
-**???**：Still as arrogant as ever, Idealist.
-
-**???**：One day, you'll get us all killed.
-
-A stranger enters the exhibition hall. As she arrives, the jailer exhales with relief.
-
-**Jailer**：Ah, it's you. I'm glad to see you here.
-
-**Vertin**：Who is that?
-
-**Jailer**：That's Octavia, one of our model inmates. She's been a great help in the past.
-
-**Jailer**：If you're interested in prison literature, I'd suggest talking to her instead of the Idealist.
-
-**Vertin**：So, she's a writer, too.
-
-**Recoleta**：Who would've thought! This place has got writers coming out of the woodwork!
-
-**Recoleta**：I thought it would be easy to find my writer friend in a prison. But what are the odds that I'd break into a place absolutely lousy with them?
-
-**Jailer**：She used to be in their gatherings, until she got tired of their nonsense and started her own faction.
-
-The new arrival brings out a change in the Idealist. He clicks his tongue imperceptibly.
-
-**The Idealist**：What are you doing here, Octavia? Haven't you heard? The era of chieftains, ghosts, and plantation stories is over. Visceral realism is the future!
-
-**Octavia**：Ha. And has this brilliant "visceral realism" helped you finish any of these poems?
-
-**Octavia**：What a waste of time. I'm not interested in your movement or arguing with you.
-
-**Octavia**：I just walked by and happened to witness another episode of your brutal arrogance.
-
-**Octavia**：And I'm not about to just stand aside and watch you repeat your mistakes!
-
-**Octavia**：I'm taking Pablo to the Physician. Care to lend a hand, Ms. Jailer?
-
-**The Idealist**：We agreed to mind our own business. Are you breaking our agreement?
-
-**The Idealist**：No one, no one will be allowed to erase a word from our poems!
-
-### Segment 2 · `script 100911`
-
-**Jailer**：Stand down, both of you!
-
-Their heated debate continues without any concern for the jailer's warning.
-
-**Octavia**：You've never listened. I pity your followers—to be led by such a reckless megalomaniac! Do you even think about the consequences of your actions?
-
-**Octavia**：We fought hard to earn the freedom to discuss literature under their watch. Your impulsive ego threatens to destroy everything we've built here.
-
-**The Idealist**：Spare me the lecture, Octavia. We don't need permission to do as we please.
-
-**The Idealist**：You're just another puppet of power, kneeling to the eyes behind those glass walls.
-
-**The Idealist**：They have trained you to believe it was your own decision: to be good and conform. Who could've done a better job?
-
-**The Idealist**：When I look at you, all I see is a sheep, docile and obedient, just the way the tower wants! What kind of work could someone like you create? Literature isn't defended by those lounging in cozy rooms, scribbling to soothing music.
-
-**Octavia**：Have you looked in a mirror, Idealist? You've become a pathetic, windmill-tilting fool, a monster tearing down everything around you!
-
-**The Idealist**：A beast of prey, you mean? Naturally, a sheep would be appalled by the mere thought of such a creature.
-
-**The Idealist**：A fearful sheep caught in a vine, confusing the blade that would set it free with the jaws of a tiger!
-
-**Octavia**：Such a master of metaphor! But I beg you—learn to distinguish right from wrong, fantasy from reality. Only then can you truly lead our people toward what's right.
-
-**The Idealist**："Distinguish right from wrong." Don't make me laugh. Is that the limit of your vision?
-
-**Octavia**：You ... You ...
-
-The impassioned leader jumps onto a nearby bench, striking a dramatic pose before the crowd.
-
-He raises his arms and launches into a speech.
-
-**The Idealist**：Companions! Friends! Listen to me!
-
-**The Idealist**：There is no truer home to literature than a prison—
-
-A blast of deafening sound and all words fall from the air.
-
-**The Idealist**：The Idealist's expression freezes. His eyes search down from a frozen face to a dark red hole in his chest.
-
-An ominous shade of crimson seeps out.
-
-**Octavia**：No! NO!
-
-The horrified arcanist stumbles back, screaming.
-
-**Jailer**：Who did this?! Hands behind your head and drop to your knees, all of you, now!
-
-**Jailer**：This is your last warning!!
-
-The prisoners show no reaction to the jailer's final ultimatum. They stare at the Idealist, unmoving.
-
-**Roberta**：Idealist, you-you're bleeding. It's in your chest.
-
-As his life drains away, the Idealist appears unsurprised. He simply turns his gaze toward Recoleta.
-
-**The Idealist**：You must ...
-
-**Recoleta**：Yes, Idealist?
-
-Unfinished words dissolve into silence as the prison itself begins to tremble.
-
-The entire exhibition hall twists and contorts, its surroundings warping beyond comprehension, as if dissolving and expanding freely.
-
-**Recoleta**：What's going on?
-
-> **Title card：** Garden of Forking Paths
-
-The hall is still. Time seems frozen in place, until someone utters the first words.
-
-**Octavia**：Was he shot? Where did the bullet come from?
-
-**Octavia**：Ms. Jailer, and you ladies over there, come give me a hand! We need to get him to the Physician!
-
-Her words ignite the first spark.
-
-**La Sociedad Member II**：Did you do this, Octavia? You couldn't face the burning truth of his words, so you pierced his very heart instead, just as it was blazing with the fire of justice!
-
-**La Sociedad Member II**：Or was it you, Jailer? Did you intend to crush the voice of poetry beneath your wheel of power?
-
-**La Sociedad Member II**：It has to be one of you. Devils in disguise! Beasts in human skin!
-
-**Octavia**：Can't you see? I had nothing to do with this. I'm as innocent as any of you.
-
-**Octavia**：I've been trying to keep order here, to protect everyone. And now you blame me?
-
-**La Sociedad Member III**：Don't listen to her! The Idealist made it very clear. She's trying to get us punished for her own gain!
-
-**La Sociedad Member III**：You're a murderer, Octavia!
-
-The prisoners' fury erupts.
-
-In the chaos, Sonetto blocks an arcane skill that pierces the air.
-
-**Octavia**：This is mad. You're accusing me without proof. It wasn't me.
-
-**Jailer**：This is getting out of hand. I suggest you ladies leave now.
-
-**Recoleta**：No, wait.
-
-**Recoleta**：It all happened too fast. What happened to the Idealist? Is he alright?
-
-**Recoleta**：I ... I didn't even get a chance to ask about Aleph.
-
-As the tide of people surges around them, the line between life and death blurs beyond recognition.
-
-**Sonetto**：I agree with the jailer.
-
-**Sonetto**：Timekeeper, Ms. Recoleta, let's get out of here.
-
-The violent conflict rages on, and everything else becomes meaningless.
-
-The illusion of time dissolves, its flow unknown.
-
-Under the garden's influence, the frenzy of prisoners begins to resemble an unreadable, chaotic epic.
-
-At this moment, an unidentifiable figure enters their midst, though no one takes notice.
-
-The newcomer scrutinizes the motionless corpse.
-
-**???**：His vitals are gone. At last, some peace and quiet.
-
-**???**：Well. For a liar and a thief like him, there's hardly a better end than this.
-
-He reaches into the Idealist's coat pocket and pulls out a die.
-
-It is an artifact marked by patterns veiled in smoke, an object seemingly not meant to exist in this world, a twenty-sided die known only through an omniscient perspective.
-
-And now, it is stained in an utterly corrupted blackness.
-
-**???**：Heh. Just as I thought. You had it all along.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · The Weaving of Shadows, Volume IV
 
@@ -2660,9 +1999,6 @@ And now, it is stained in an utterly corrupted blackness.
 
 The Weaving of Shadows, Volume IV
 
-
-[The Weaving of Shadows](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002904)
-
 ---
 
 <a id="episode-10908"></a>
@@ -2671,277 +2007,277 @@ The Weaving of Shadows, Volume IV
 > Open it, reread it. Witness firsthand the events that transpired within the desert.
 
 <!-- reader-body:start -->
-**Jailer:** Ladies, I must apologize for what happened back there.
+<strong>Jailer:</strong> Ladies, I must apologize for what happened back there.
 
-**Jailer:** We were caught off guard. There has never been a commotion of that scale before. I must report this to the Physician.
+<strong>Jailer:</strong> We were caught off guard. There has never been a commotion of that scale before. I must report this to the Physician.
 
-**Vertin:** Don't worry, Ms. Jailer. We made it out in one piece.
+<strong>Vertin:</strong> Don't worry, Ms. Jailer. We made it out in one piece.
 
-**Jailer:** Thank you for your understanding. Ordinarily, I would arrange to escort you to a safer location, but I'm afraid at this hour, you'll have missed the last train. And the roads are icy at night.
+<strong>Jailer:</strong> Thank you for your understanding. Ordinarily, I would arrange to escort you to a safer location, but I'm afraid at this hour, you'll have missed the last train. And the roads are icy at night.
 
-Hearing this, Recoleta exchanges a quick but meaningful expression with her companions.
+<em>Hearing this, Recoleta exchanges a quick but meaningful expression with her companions.</em>
 
-**Recoleta:** Psst, Vertin. We can't leave like this.
+<strong>Recoleta:</strong> Psst, Vertin. We can't leave like this.
 
-**Vertin:** We appreciate your kind consideration, Ms. Jailer, but we still have some unfinished business here.
+<strong>Vertin:</strong> We appreciate your kind consideration, Ms. Jailer, but we still have some unfinished business here.
 
-**Jailer:** I see. I'll arrange a clean room in a safer section for you.
+<strong>Jailer:</strong> I see. I'll arrange a clean room in a safer section for you.
 
-**Jailer:** We'll do our best to ensure your safety tonight.
+<strong>Jailer:</strong> We'll do our best to ensure your safety tonight.
 
 Cell, Comala Prison
 
-Night falls as the girls huddle together, scrutinizing their unfamiliar surroundings.
+<em>Night falls as the girls huddle together, scrutinizing their unfamiliar surroundings.</em>
 
-**Sonetto:** They actually found us a spare room.
+<strong>Sonetto:</strong> They actually found us a spare room.
 
-**Recoleta:** Bleak, quiet, and somber. It's a cell like all the others.
+<strong>Recoleta:</strong> Bleak, quiet, and somber. It's a cell like all the others.
 
-**Vertin:** Don't worry. This isn't the first time we've ended up on the wrong side of the bars.
+<strong>Vertin:</strong> Don't worry. This isn't the first time we've ended up on the wrong side of the bars.
 
-**Sonetto:** At least this time we're just here for the night, not a full sentence.
+<strong>Sonetto:</strong> At least this time we're just here for the night, not a full sentence.
 
-Sonetto lets out a whisper-thin protest.
+<em>Sonetto lets out a whisper-thin protest.</em>
 
-**Vertin:** Though, this cell is quite different from the ones we've been in before.
+<strong>Vertin:</strong> Though, this cell is quite different from the ones we've been in before.
 
-**Recoleta:** Not just this cell. The whole prison is unlike anything I've seen.
+<strong>Recoleta:</strong> Not just this cell. The whole prison is unlike anything I've seen.
 
-**Recoleta:** And this society they've been running here isn't some mere pastime. They're having real discussions about meaningful topics, even though the rest of the world has been cut off from them.
+<strong>Recoleta:</strong> And this society they've been running here isn't some mere pastime. They're having real discussions about meaningful topics, even though the rest of the world has been cut off from them.
 
-**Sonetto:** But we're still in an arcanist prison, a place where conflicts and violence can erupt at any moment. Let's not forget that.
+<strong>Sonetto:</strong> But we're still in an arcanist prison, a place where conflicts and violence can erupt at any moment. Let's not forget that.
 
-**Sonetto:** Ms. Jailer warned us from the start. These prisoners are mentally unstable and potentially dangerous.
+<strong>Sonetto:</strong> Ms. Jailer warned us from the start. These prisoners are mentally unstable and potentially dangerous.
 
-**Sonetto:** Ms. Recoleta, with all due respect, we can't afford to see this place through rose-colored glasses. We'd be overlooking the risks, as we did earlier.
+<strong>Sonetto:</strong> Ms. Recoleta, with all due respect, we can't afford to see this place through rose-colored glasses. We'd be overlooking the risks, as we did earlier.
 
-**Recoleta:** And with all due respect, Sonetto, we didn't overlook any danger. At least I didn't. A writer must be observant if she is to accurately reflect the world in her writing.
+<strong>Recoleta:</strong> And with all due respect, Sonetto, we didn't overlook any danger. At least I didn't. A writer must be observant if she is to accurately reflect the world in her writing.
 
-**Sonetto:** But you—
+<strong>Sonetto:</strong> But you—
 
-**Vertin:** We came here with different goals, and still, none of them have been accomplished.
+<strong>Vertin:</strong> We came here with different goals, and still, none of them have been accomplished.
 
-**Vertin:** I suggest we focus on our respective missions instead of fighting with one another.
+<strong>Vertin:</strong> I suggest we focus on our respective missions instead of fighting with one another.
 
-**Sonetto:** Apologies, Timekeeper. Ms. Recoleta, I take back everything I said.
+<strong>Sonetto:</strong> Apologies, Timekeeper. Ms. Recoleta, I take back everything I said.
 
-**Recoleta:** Don't apologize, Sonetto. I'm at fault, too. Sometimes I forget that words can be as sharp as swords. You were only thinking about our safety. I shouldn't have been so rude.
+<strong>Recoleta:</strong> Don't apologize, Sonetto. I'm at fault, too. Sometimes I forget that words can be as sharp as swords. You were only thinking about our safety. I shouldn't have been so rude.
 
-**Recoleta:** I actually really admire how you fought back there! If you'd allow me, I'd like to write a poem for you, once my novel's finished.
+<strong>Recoleta:</strong> I actually really admire how you fought back there! If you'd allow me, I'd like to write a poem for you, once my novel's finished.
 
-**Sonetto:** Ah ...
+<strong>Sonetto:</strong> Ah ...
 
-**Vertin:** That's terribly kind of you. But honestly, I think we've had enough poetry today to last a lifetime.
+<strong>Vertin:</strong> That's terribly kind of you. But honestly, I think we've had enough poetry today to last a lifetime.
 
-**Recoleta:** Let me know if you change your mind. By the way, did either of you see what happened to the Idealist?
+<strong>Recoleta:</strong> Let me know if you change your mind. By the way, did either of you see what happened to the Idealist?
 
-Recalling their recent conflict, the indomitable girl finally hesitates.
+<em>Recalling their recent conflict, the indomitable girl finally hesitates.</em>
 
-**Vertin:** The jailer told me she went back to the gallery once everything calmed down.
+<strong>Vertin:</strong> The jailer told me she went back to the gallery once everything calmed down.
 
-**Vertin:** She found nothing: no blood, no shell cases, not even a trace of the Idealist.
+<strong>Vertin:</strong> She found nothing: no blood, no shell cases, not even a trace of the Idealist.
 
-**Sonetto:** Timekeeper, now's really not the time for ghost stories.
+<strong>Sonetto:</strong> Timekeeper, now's really not the time for ghost stories.
 
-**Recoleta:** Do you mean that maybe the Idealist somehow managed to get out of there on his own?
+<strong>Recoleta:</strong> Do you mean that maybe the Idealist somehow managed to get out of there on his own?
 
-**Recoleta:** Or perhaps someone else helped him.
+<strong>Recoleta:</strong> Or perhaps someone else helped him.
 
-**Vertin:** Well, according to the Idealist and our jailer, any inmates who are unwell will be taken to the Physician.
+<strong>Vertin:</strong> Well, according to the Idealist and our jailer, any inmates who are unwell will be taken to the Physician.
 
-**Vertin:** It's possible someone brought him there while everyone else was shouting and running about.
+<strong>Vertin:</strong> It's possible someone brought him there while everyone else was shouting and running about.
 
-**Recoleta:** You're right. It could be that he's with the Physician right now. I'm relieved! That was a sudden plot twist, but a visionary of his magnitude doesn't deserve to die in silence like that.
+<strong>Recoleta:</strong> You're right. It could be that he's with the Physician right now. I'm relieved! That was a sudden plot twist, but a visionary of his magnitude doesn't deserve to die in silence like that.
 
-**Vertin:** To be fair, the gunshot was quite loud, as was the ensuing commotion.
+<strong>Vertin:</strong> To be fair, the gunshot was quite loud, as was the ensuing commotion.
 
-**Recoleta:** ...
+<strong>Recoleta:</strong> ...
 
-**Recoleta:** Nonetheless, he couldn't have just died like that! I mean, the readers would riot if a writer were to kill off a character so abruptly!
+<strong>Recoleta:</strong> Nonetheless, he couldn't have just died like that! I mean, the readers would riot if a writer were to kill off a character so abruptly!
 
-**Recoleta:** But, you believe he's still alive, too. Am I right?
+<strong>Recoleta:</strong> But, you believe he's still alive, too. Am I right?
 
-She knows her words are merely a cover. She needs an answer—a real, undeniable answer.
+<em>She knows her words are merely a cover. She needs an answer—a real, undeniable answer.</em>
 
-**Vertin:** There's nothing that we can be certain of for now. But on a brighter note, we didn't come back empty-handed from our mission either, Sonetto.
+<strong>Vertin:</strong> There's nothing that we can be certain of for now. But on a brighter note, we didn't come back empty-handed from our mission either, Sonetto.
 
-**Vertin:** We found Dr. Dores's signature in the gallery. You were right all along, Recoleta. She was here.
+<strong>Vertin:</strong> We found Dr. Dores's signature in the gallery. You were right all along, Recoleta. She was here.
 
-**Sonetto:** But we didn't see her at the gathering. Could something have happened to her, like with the Idealist?
+<strong>Sonetto:</strong> But we didn't see her at the gathering. Could something have happened to her, like with the Idealist?
 
-**Recoleta:** Do you think she was also sent to the Physician and never made it back?
+<strong>Recoleta:</strong> Do you think she was also sent to the Physician and never made it back?
 
-**Vertin:** This is all just speculation. If we want to find the Idealist or Dr. Dores ...
+<strong>Vertin:</strong> This is all just speculation. If we want to find the Idealist or Dr. Dores ...
 
-**Vertin:** We need to speak to this Physician first.
+<strong>Vertin:</strong> We need to speak to this Physician first.
 
-**Vertin:** Ms. Recoleta, do you believe that the Idealist could be your pen pal, Aleph?
+<strong>Vertin:</strong> Ms. Recoleta, do you believe that the Idealist could be your pen pal, Aleph?
 
-**Recoleta:** Whether he is or not, he's still my best lead.
+<strong>Recoleta:</strong> Whether he is or not, he's still my best lead.
 
-That name touches a nerve once again.
+<em>That name touches a nerve once again.</em>
 
-**Recoleta:** Friends, I've had this strange feeling in my gut since we got here. Something is slowing us down.
+<strong>Recoleta:</strong> Friends, I've had this strange feeling in my gut since we got here. Something is slowing us down.
 
-**Recoleta:** Now to figure out what it is ...
+<strong>Recoleta:</strong> Now to figure out what it is ...
 
-A silent fear grips her, like ripples suddenly appearing on a once-still lake, unsettling in its quiet disturbance.
+<em>A silent fear grips her, like ripples suddenly appearing on a once-still lake, unsettling in its quiet disturbance.</em>
 
-**Recoleta:** Look, it's a wild guess, but just wait till I finish.
+<strong>Recoleta:</strong> Look, it's a wild guess, but just wait till I finish.
 
-**Recoleta:** It feels like everything happening in this prison is somehow connected to my novel, The Rise and Fall of Sanity.
+<strong>Recoleta:</strong> It feels like everything happening in this prison is somehow connected to my novel, The Rise and Fall of Sanity.
 
-**Vertin:** We're no strangers to wild guesses, and sometimes they're closer to the truth than you'd think. So this ...
+<strong>Vertin:</strong> We're no strangers to wild guesses, and sometimes they're closer to the truth than you'd think. So this ...
 
-**Recoleta:** The Rise and Fall of Sanity.
+<strong>Recoleta:</strong> The Rise and Fall of Sanity.
 
-**Vertin:** Sorry. What exactly is your story about?
+<strong>Vertin:</strong> Sorry. What exactly is your story about?
 
-The question scatters the midnight gloom. Outside, moonlight spills over gray-white snow.
+<em>The question scatters the midnight gloom. Outside, moonlight spills over gray-white snow.</em>
 
-**Recoleta:** Hah! I never thought that you'd be interested!
+<strong>Recoleta:</strong> Hah! I never thought that you'd be interested!
 
-**Recoleta:** It starts—sorry, it's been a while since I told it from the beginning: A few, a few years ago, I worked, worked as a forest ranger. It happened in a desert town called Amalfitano, in Sonora back in 1975 ...
+<strong>Recoleta:</strong> It starts—sorry, it's been a while since I told it from the beginning: A few, a few years ago, I worked, worked as a forest ranger. It happened in a desert town called Amalfitano, in Sonora back in 1975 ...
 
-Two patient listeners watch the stammering girl, waiting for the next part of her story.
+<em>Two patient listeners watch the stammering girl, waiting for the next part of her story.</em>
 
-**Recoleta:** Ah, you know what? Most people say the beginning's a bit hard to get into, except for Aleph. I'm thinking of rewriting it.
+<strong>Recoleta:</strong> Ah, you know what? Most people say the beginning's a bit hard to get into, except for Aleph. I'm thinking of rewriting it.
 
-**Recoleta:** But if you like the sound of it so far, maybe I could read you the latest part I just finished?
+<strong>Recoleta:</strong> But if you like the sound of it so far, maybe I could read you the latest part I just finished?
 
-She studies her readers' expressions, guessing madly at their responses.
+<em>She studies her readers' expressions, guessing madly at their responses.</em>
 
-**Vertin:** Please.
+<strong>Vertin:</strong> Please.
 
-**Recoleta:** "It all started with the frequency data from the tapes."
+<strong>Recoleta:</strong> "It all started with the frequency data from the tapes."
 
-**Recoleta:** "The general pattern seemed to have changed. At first, the Paracausality Researcher chalked it up to a statistical error—a glitch, perhaps."—Oh, sorry.
+<strong>Recoleta:</strong> "The general pattern seemed to have changed. At first, the Paracausality Researcher chalked it up to a statistical error—a glitch, perhaps."—Oh, sorry.
 
-**Recoleta:** But after a few days and long nights of meticulous calculations, that explanation only became less and less plausible. The odds of success and failure kept shifting, and the chance of repeating the previous result kept growing. It was as if someone had tampered with the rules and tweaked it to their liking.
+<strong>Recoleta:</strong> But after a few days and long nights of meticulous calculations, that explanation only became less and less plausible. The odds of success and failure kept shifting, and the chance of repeating the previous result kept growing. It was as if someone had tampered with the rules and tweaked it to their liking.
 
-**Recoleta:** She took her findings to Amalfitano, "the town of nothing," as they called it then.
+<strong>Recoleta:</strong> She took her findings to Amalfitano, "the town of nothing," as they called it then.
 
-**Recoleta:** Near the old looms, she met a blind weaver who spoke softly of an old tale:
+<strong>Recoleta:</strong> Near the old looms, she met a blind weaver who spoke softly of an old tale:
 
-**Recoleta:** "I heard a strange rustling at dawn, like a die rolling along a wooden floor. Then the morning light dimmed and died. That was the last time I saw the sun, my own hands, or the threads I worked with."
+<strong>Recoleta:</strong> "I heard a strange rustling at dawn, like a die rolling along a wooden floor. Then the morning light dimmed and died. That was the last time I saw the sun, my own hands, or the threads I worked with."
 
-**Recoleta:** "The second time I heard the die roll, I was told the oxen in the field sank to their knees and never stood again."
+<strong>Recoleta:</strong> "The second time I heard the die roll, I was told the oxen in the field sank to their knees and never stood again."
 
-**Recoleta:** "By the third roll, the fields were crawling with frogs. Plows ran over them, and some still writhed, squeezing themselves deeper into the cracks in the earth."
+<strong>Recoleta:</strong> "By the third roll, the fields were crawling with frogs. Plows ran over them, and some still writhed, squeezing themselves deeper into the cracks in the earth."
 
-**Recoleta:** "The fourth time the die rolled, ten dormice plunged into the sea in a strange sleepwalk, and ten bears feasted for the last time before winter arrived."
+<strong>Recoleta:</strong> "The fourth time the die rolled, ten dormice plunged into the sea in a strange sleepwalk, and ten bears feasted for the last time before winter arrived."
 
-**Recoleta:** "The final roll of the die was cast in a cage, during a duel, before a crowd of eager eyes. The winner left with ten pounds of gold, and the loser left with ten flies which fell on him to feast."
+<strong>Recoleta:</strong> "The final roll of the die was cast in a cage, during a duel, before a crowd of eager eyes. The winner left with ten pounds of gold, and the loser left with ten flies which fell on him to feast."
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-The quiet spreads through their cell like a rolling tide.
+<em>The quiet spreads through their cell like a rolling tide.</em>
 
-**Vertin:** Is that all?
+<strong>Vertin:</strong> Is that all?
 
-**Sonetto:** Emm. Seems like it.
+<strong>Sonetto:</strong> Emm. Seems like it.
 
-**Recoleta:** Well, there's more, but I haven't quite figured those parts out yet.
+<strong>Recoleta:</strong> Well, there's more, but I haven't quite figured those parts out yet.
 
-**Recoleta:** Any thoughts? Anything? I can take it. Please. I really need some feedback.
+<strong>Recoleta:</strong> Any thoughts? Anything? I can take it. Please. I really need some feedback.
 
-**Vertin:** I ... I wonder if the protagonist ever finds this "Die of Babylon" in the end.
+<strong>Vertin:</strong> I ... I wonder if the protagonist ever finds this "Die of Babylon" in the end.
 
-**Recoleta:** Oh, Vertin, it isn't a real die. It's just a metaphor!
+<strong>Recoleta:</strong> Oh, Vertin, it isn't a real die. It's just a metaphor!
 
-**Vertin:** Oh, I see. I must've missed that. Sorry. Still, it's a beautiful story. Sad, but beautiful.
+<strong>Vertin:</strong> Oh, I see. I must've missed that. Sorry. Still, it's a beautiful story. Sad, but beautiful.
 
-**Recoleta:** The story is still too obscure, isn't it? \*sigh\* Aleph warned me about this. In our last correspondence, he suggested adding the Blind Weaver to shed light on the hidden theme.
+<strong>Recoleta:</strong> The story is still too obscure, isn't it? \*sigh\* Aleph warned me about this. In our last correspondence, he suggested adding the Blind Weaver to shed light on the hidden theme.
 
-**Recoleta:** It helped at first. But even with this sage advice, no matter how hard I tried, the plot just didn't seem to move forward.
+<strong>Recoleta:</strong> It helped at first. But even with this sage advice, no matter how hard I tried, the plot just didn't seem to move forward.
 
-**Recoleta:** I feel stuck in that village with them—lost, dazed, isolated inside their small, disconnected moments. Something crucial is missing, leaving gaps between the characters and scenes.
+<strong>Recoleta:</strong> I feel stuck in that village with them—lost, dazed, isolated inside their small, disconnected moments. Something crucial is missing, leaving gaps between the characters and scenes.
 
-**Recoleta:** Should I change the storyteller's perspective? Start a different angle? Or maybe rewrite the characters completely? What should I do?
+<strong>Recoleta:</strong> Should I change the storyteller's perspective? Start a different angle? Or maybe rewrite the characters completely? What should I do?
 
-Before the writer sinks into a swirling vortex of self-doubt, someone decides to push for something tangible.
+<em>Before the writer sinks into a swirling vortex of self-doubt, someone decides to push for something tangible.</em>
 
-**Sonetto:** Apologies, but you said your story somehow connects to what's happening here in the Panopticon. What makes you think that?
+<strong>Sonetto:</strong> Apologies, but you said your story somehow connects to what's happening here in the Panopticon. What makes you think that?
 
-**Recoleta:** It's a strange feeling. Like everything here belongs to a dream I once had, only I can't remember it.
+<strong>Recoleta:</strong> It's a strange feeling. Like everything here belongs to a dream I once had, only I can't remember it.
 
-**Sonetto:** Do you mean that you have a sense of déjà vu?
+<strong>Sonetto:</strong> Do you mean that you have a sense of déjà vu?
 
-**Sonetto:** It's nothing to worry about. Our psychiatrist friend, Kakania, told me those moments are often the result of a dysfunctional connection between two parts of the brain, like a little glitch in our heads.
+<strong>Sonetto:</strong> It's nothing to worry about. Our psychiatrist friend, Kakania, told me those moments are often the result of a dysfunctional connection between two parts of the brain, like a little glitch in our heads.
 
-**Recoleta:** No, it's nothing like déjà vu!
+<strong>Recoleta:</strong> No, it's nothing like déjà vu!
 
-The storyteller snaps back, politely agitated.
+<em>The storyteller snaps back, politely agitated.</em>
 
-**Recoleta:** Déjà vu is a single moment, a specific situation. But here it's everything! La Sociedad, the rules, the Idealist, even the incidents in the gallery! Each one unfolds in a similar pattern, like the grooves on a record, telling a story I feel I've listened to before.
+<strong>Recoleta:</strong> Déjà vu is a single moment, a specific situation. But here it's everything! La Sociedad, the rules, the Idealist, even the incidents in the gallery! Each one unfolds in a similar pattern, like the grooves on a record, telling a story I feel I've listened to before.
 
-**Recoleta:** Amalfitano and Comala. They're two sides of that same record, playing out the same tune. Whatever happens in my story seems to be happening here too.
+<strong>Recoleta:</strong> Amalfitano and Comala. They're two sides of that same record, playing out the same tune. Whatever happens in my story seems to be happening here too.
 
-**Recoleta:** I had that feeling when I met you as well, Ms. Vertin.
+<strong>Recoleta:</strong> I had that feeling when I met you as well, Ms. Vertin.
 
-**Recoleta:** At first, I thought it was only an interesting coincidence. You're much like the first character in my story—a traveler with a suitcase.
+<strong>Recoleta:</strong> At first, I thought it was only an interesting coincidence. You're much like the first character in my story—a traveler with a suitcase.
 
-The girl rambles on, desperately relating to her characters.
+<em>The girl rambles on, desperately relating to her characters.</em>
 
-**Recoleta:** But then I realized, the doctor, your Dores—she's like the Blind Weaver, who lost her sight to the die despite having always been faithful to it.
+<strong>Recoleta:</strong> But then I realized, the doctor, your Dores—she's like the Blind Weaver, who lost her sight to the die despite having always been faithful to it.
 
-**Recoleta:** And the jailer—she's the Bank Clerk who assisted the corporation in taking over the town in order to escape her past.
+<strong>Recoleta:</strong> And the jailer—she's the Bank Clerk who assisted the corporation in taking over the town in order to escape her past.
 
-**Recoleta:** And the Idealist? He's the Murdered Donkey Driver. And the Die of Babylon ... No ...
+<strong>Recoleta:</strong> And the Idealist? He's the Murdered Donkey Driver. And the Die of Babylon ... No ...
 
-**Recoleta:** My dear fictional friends ... What on earth is happening to you?
+<strong>Recoleta:</strong> My dear fictional friends ... What on earth is happening to you?
 
-**Vertin:** Wait. Are you saying that everyone we've met here matches a character from your story, like some kind of archetype?
+<strong>Vertin:</strong> Wait. Are you saying that everyone we've met here matches a character from your story, like some kind of archetype?
 
-**Vertin:** That sounds unbelievable. But, then again, maybe you're onto something.
+<strong>Vertin:</strong> That sounds unbelievable. But, then again, maybe you're onto something.
 
-**Vertin:** You see the world through a different lens that none of us share.
+<strong>Vertin:</strong> You see the world through a different lens that none of us share.
 
-**Recoleta:** Not just the characters! The events here are mirroring my story, too.
+<strong>Recoleta:</strong> Not just the characters! The events here are mirroring my story, too.
 
-**Recoleta:** Aleph—he's the only one who truly understood my story. If things are playing out just like my novel, then ...
+<strong>Recoleta:</strong> Aleph—he's the only one who truly understood my story. If things are playing out just like my novel, then ...
 
-**Recoleta:** Maybe Aleph is in fact still here.
+<strong>Recoleta:</strong> Maybe Aleph is in fact still here.
 
-**Vertin:** Are you suggesting that someone is controlling the Panopticon in order to make it follow the same plot as your story?
+<strong>Vertin:</strong> Are you suggesting that someone is controlling the Panopticon in order to make it follow the same plot as your story?
 
-**Vertin:** That they've set the rules, started the poetry group, planned the attack on the Idealist, and tried to prevent us from finding Dr. Dores?
+<strong>Vertin:</strong> That they've set the rules, started the poetry group, planned the attack on the Idealist, and tried to prevent us from finding Dr. Dores?
 
-**Vertin:** If that's true, Ms. Recoleta, it's very likely that the one acting against us is in fact Aleph himself.
+<strong>Vertin:</strong> If that's true, Ms. Recoleta, it's very likely that the one acting against us is in fact Aleph himself.
 
-Recoleta never expected the chain of reasoning to unravel this way.
+<em>Recoleta never expected the chain of reasoning to unravel this way.</em>
 
-**Recoleta:** But I ... No ... How could that be possible?!
+<strong>Recoleta:</strong> But I ... No ... How could that be possible?!
 
-She interrupts, only for confusion to creep onto her face moments later.
+<em>She interrupts, only for confusion to creep onto her face moments later.</em>
 
-**Recoleta:** Why? Why would he do this?
+<strong>Recoleta:</strong> Why? Why would he do this?
 
-**Recoleta:** I don't see any reason why he'd be connected. He's an intelligent, cultured, and profound person, not a common killer.
+<strong>Recoleta:</strong> I don't see any reason why he'd be connected. He's an intelligent, cultured, and profound person, not a common killer.
 
-**Recoleta:** No, none of this adds up.
+<strong>Recoleta:</strong> No, none of this adds up.
 
-**Sonetto:** Remember, Dr. Dores was brought to Ushuaia by the Zeno rebels.
+<strong>Sonetto:</strong> Remember, Dr. Dores was brought to Ushuaia by the Zeno rebels.
 
-**Sonetto:** And we know they're connected to Manus Vindictae.
+<strong>Sonetto:</strong> And we know they're connected to Manus Vindictae.
 
-**Sonetto:** If this Aleph really is hiding Dores from us, he may be working with them.
+<strong>Sonetto:</strong> If this Aleph really is hiding Dores from us, he may be working with them.
 
-Recoleta stares blankly for a time before clumsily shifting the topic.
+<em>Recoleta stares blankly for a time before clumsily shifting the topic.</em>
 
-**Recoleta:** Oh my, Sonetto! I didn't know you had such a flair for stories! Maybe you should join us and become a visceral realist too.
+<strong>Recoleta:</strong> Oh my, Sonetto! I didn't know you had such a flair for stories! Maybe you should join us and become a visceral realist too.
 
-**Recoleta:** I think you're only imagining things. Perhaps you were inspired by this strange prison? Haha.
+<strong>Recoleta:</strong> I think you're only imagining things. Perhaps you were inspired by this strange prison? Haha.
 
-**Vertin:** Perhaps we all need to start writing our own stories.
+<strong>Vertin:</strong> Perhaps we all need to start writing our own stories.
 
-**Vertin:** Come out, now. Whoever's out there, speak up.
+<strong>Vertin:</strong> Come out, now. Whoever's out there, speak up.
 
-**Vertin:** How can we help you?
+<strong>Vertin:</strong> How can we help you?
 
-**Sonetto:** Who's there?
+<strong>Sonetto:</strong> Who's there?
 
 ***
 
@@ -2949,289 +2285,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Open it, reread it. Witness firsthand the events that transpired within the desert.
-
-> **Title card：** The Spider's Web
-
-**Jailer**：Ladies, I must apologize for what happened back there.
-
-**Jailer**：We were caught off guard. There has never been a commotion of that scale before. I must report this to the Physician.
-
-**Vertin**：Don't worry, Ms. Jailer. We made it out in one piece.
-
-**Jailer**：Thank you for your understanding. Ordinarily, I would arrange to escort you to a safer location, but I'm afraid at this hour, you'll have missed the last train. And the roads are icy at night.
-
-Hearing this, Recoleta exchanges a quick but meaningful expression with her companions.
-
-**Recoleta**：Psst, Vertin. We can't leave like this.
-
-**Vertin**：We appreciate your kind consideration, Ms. Jailer, but we still have some unfinished business here.
-
-**Jailer**：I see. I'll arrange a clean room in a safer section for you.
-
-**Jailer**：We'll do our best to ensure your safety tonight.
-
-> **Title card：** Cell, Comala Prison
-
-Night falls as the girls huddle together, scrutinizing their unfamiliar surroundings.
-
-**Sonetto**：They actually found us a spare room.
-
-**Recoleta**：Bleak, quiet, and somber. It's a cell like all the others.
-
-**Vertin**：Don't worry. This isn't the first time we've ended up on the wrong side of the bars.
-
-**Sonetto**：At least this time we're just here for the night, not a full sentence.
-
-Sonetto lets out a whisper-thin protest.
-
-**Vertin**：Though, this cell is quite different from the ones we've been in before.
-
-**Recoleta**：Not just this cell. The whole prison is unlike anything I've seen.
-
-**Recoleta**：And this society they've been running here isn't some mere pastime. They're having real discussions about meaningful topics, even though the rest of the world has been cut off from them.
-
-**Sonetto**：But we're still in an arcanist prison, a place where conflicts and violence can erupt at any moment. Let's not forget that.
-
-**Sonetto**：Ms. Jailer warned us from the start. These prisoners are mentally unstable and potentially dangerous.
-
-**Sonetto**：Ms. Recoleta, with all due respect, we can't afford to see this place through rose-colored glasses. We'd be overlooking the risks, as we did earlier.
-
-**Recoleta**：And with all due respect, Sonetto, we didn't overlook any danger. At least I didn't. A writer must be observant if she is to accurately reflect the world in her writing.
-
-**Sonetto**：But you—
-
-**Vertin**：We came here with different goals, and still, none of them have been accomplished.
-
-**Vertin**：I suggest we focus on our respective missions instead of fighting with one another.
-
-**Sonetto**：Apologies, Timekeeper. Ms. Recoleta, I take back everything I said.
-
-**Recoleta**：Don't apologize, Sonetto. I'm at fault, too. Sometimes I forget that words can be as sharp as swords. You were only thinking about our safety. I shouldn't have been so rude.
-
-**Recoleta**：I actually really admire how you fought back there! If you'd allow me, I'd like to write a poem for you, once my novel's finished.
-
-**Sonetto**：Ah ...
-
-**Vertin**：That's terribly kind of you. But honestly, I think we've had enough poetry today to last a lifetime.
-
-**Recoleta**：Let me know if you change your mind. By the way, did either of you see what happened to the Idealist?
-
-Recalling their recent conflict, the indomitable girl finally hesitates.
-
-**Vertin**：The jailer told me she went back to the gallery once everything calmed down.
-
-**Vertin**：She found nothing: no blood, no shell cases, not even a trace of the Idealist.
-
-**Sonetto**：Timekeeper, now's really not the time for ghost stories.
-
-**Recoleta**：Do you mean that maybe the Idealist somehow managed to get out of there on his own?
-
-**Recoleta**：Or perhaps someone else helped him.
-
-**Vertin**：Well, according to the Idealist and our jailer, any inmates who are unwell will be taken to the Physician.
-
-**Vertin**：It's possible someone brought him there while everyone else was shouting and running about.
-
-**Recoleta**：You're right. It could be that he's with the Physician right now. I'm relieved! That was a sudden plot twist, but a visionary of his magnitude doesn't deserve to die in silence like that.
-
-**Vertin**：To be fair, the gunshot was quite loud, as was the ensuing commotion.
-
-**Recoleta**：...
-
-**Recoleta**：Nonetheless, he couldn't have just died like that! I mean, the readers would riot if a writer were to kill off a character so abruptly!
-
-**Recoleta**：But, you believe he's still alive, too. Am I right?
-
-She knows her words are merely a cover. She needs an answer—a real, undeniable answer.
-
-**Vertin**：There's nothing that we can be certain of for now. But on a brighter note, we didn't come back empty-handed from our mission either, Sonetto.
-
-**Vertin**：We found Dr. Dores's signature in the gallery. You were right all along, Recoleta. She was here.
-
-**Sonetto**：But we didn't see her at the gathering. Could something have happened to her, like with the Idealist?
-
-**Recoleta**：Do you think she was also sent to the Physician and never made it back?
-
-**Vertin**：This is all just speculation. If we want to find the Idealist or Dr. Dores ...
-
-**Vertin**：We need to speak to this Physician first.
-
-**Vertin**：Ms. Recoleta, do you believe that the Idealist could be your pen pal, Aleph?
-
-**Recoleta**：Whether he is or not, he's still my best lead.
-
-That name touches a nerve once again.
-
-**Recoleta**：Friends, I've had this strange feeling in my gut since we got here. Something is slowing us down.
-
-**Recoleta**：Now to figure out what it is ...
-
-A silent fear grips her, like ripples suddenly appearing on a once-still lake, unsettling in its quiet disturbance.
-
-**Recoleta**：Look, it's a wild guess, but just wait till I finish.
-
-**Recoleta**：It feels like everything happening in this prison is somehow connected to my novel, The Rise and Fall of Sanity.
-
-**Vertin**：We're no strangers to wild guesses, and sometimes they're closer to the truth than you'd think. So this ...
-
-**Recoleta**：The Rise and Fall of Sanity.
-
-**Vertin**：Sorry. What exactly is your story about?
-
-The question scatters the midnight gloom. Outside, moonlight spills over gray-white snow.
-
-**Recoleta**：Hah! I never thought that you'd be interested!
-
-**Recoleta**：It starts—sorry, it's been a while since I told it from the beginning: A few, a few years ago, I worked, worked as a forest ranger. It happened in a desert town called Amalfitano, in Sonora back in 1975 ...
-
-Two patient listeners watch the stammering girl, waiting for the next part of her story.
-
-**Recoleta**：Ah, you know what? Most people say the beginning's a bit hard to get into, except for Aleph. I'm thinking of rewriting it.
-
-**Recoleta**：But if you like the sound of it so far, maybe I could read you the latest part I just finished?
-
-She studies her readers' expressions, guessing madly at their responses.
-
-**Vertin**：Please.
-
-**Recoleta**："It all started with the frequency data from the tapes."
-
-**Recoleta**："The general pattern seemed to have changed. At first, the Paracausality Researcher chalked it up to a statistical error—a glitch, perhaps."—Oh, sorry.
-
-**Recoleta**：But after a few days and long nights of meticulous calculations, that explanation only became less and less plausible. The odds of success and failure kept shifting, and the chance of repeating the previous result kept growing. It was as if someone had tampered with the rules and tweaked it to their liking.
-
-**Recoleta**：She took her findings to Amalfitano, "the town of nothing," as they called it then.
-
-**Recoleta**：Near the old looms, she met a blind weaver who spoke softly of an old tale:
-
-**Recoleta**："I heard a strange rustling at dawn, like a die rolling along a wooden floor. Then the morning light dimmed and died. That was the last time I saw the sun, my own hands, or the threads I worked with."
-
-**Recoleta**："The second time I heard the die roll, I was told the oxen in the field sank to their knees and never stood again."
-
-**Recoleta**："By the third roll, the fields were crawling with frogs. Plows ran over them, and some still writhed, squeezing themselves deeper into the cracks in the earth."
-
-**Recoleta**："The fourth time the die rolled, ten dormice plunged into the sea in a strange sleepwalk, and ten bears feasted for the last time before winter arrived."
-
-**Recoleta**："The final roll of the die was cast in a cage, during a duel, before a crowd of eager eyes. The winner left with ten pounds of gold, and the loser left with ten flies which fell on him to feast."
-
-**Vertin**：...
-
-**Sonetto**：...
-
-The quiet spreads through their cell like a rolling tide.
-
-**Vertin**：Is that all?
-
-**Sonetto**：Emm. Seems like it.
-
-**Recoleta**：Well, there's more, but I haven't quite figured those parts out yet.
-
-**Recoleta**：Any thoughts? Anything? I can take it. Please. I really need some feedback.
-
-**Vertin**：I ... I wonder if the protagonist ever finds this "Die of Babylon" in the end.
-
-**Recoleta**：Oh, Vertin, it isn't a real die. It's just a metaphor!
-
-**Vertin**：Oh, I see. I must've missed that. Sorry. Still, it's a beautiful story. Sad, but beautiful.
-
-**Recoleta**：The story is still too obscure, isn't it? *sigh* Aleph warned me about this. In our last correspondence, he suggested adding the Blind Weaver to shed light on the hidden theme.
-
-**Recoleta**：It helped at first. But even with this sage advice, no matter how hard I tried, the plot just didn't seem to move forward.
-
-**Recoleta**：I feel stuck in that village with them—lost, dazed, isolated inside their small, disconnected moments. Something crucial is missing, leaving gaps between the characters and scenes.
-
-**Recoleta**：Should I change the storyteller's perspective? Start a different angle? Or maybe rewrite the characters completely? What should I do?
-
-Before the writer sinks into a swirling vortex of self-doubt, someone decides to push for something tangible.
-
-**Sonetto**：Apologies, but you said your story somehow connects to what's happening here in the Panopticon. What makes you think that?
-
-**Recoleta**：It's a strange feeling. Like everything here belongs to a dream I once had, only I can't remember it.
-
-**Sonetto**：Do you mean that you have a sense of déjà vu?
-
-**Sonetto**：It's nothing to worry about. Our psychiatrist friend, Kakania, told me those moments are often the result of a dysfunctional connection between two parts of the brain, like a little glitch in our heads.
-
-**Recoleta**：No, it's nothing like déjà vu!
-
-The storyteller snaps back, politely agitated.
-
-**Recoleta**：Déjà vu is a single moment, a specific situation. But here it's everything! La Sociedad, the rules, the Idealist, even the incidents in the gallery! Each one unfolds in a similar pattern, like the grooves on a record, telling a story I feel I've listened to before.
-
-**Recoleta**：Amalfitano and Comala. They're two sides of that same record, playing out the same tune. Whatever happens in my story seems to be happening here too.
-
-**Recoleta**：I had that feeling when I met you as well, Ms. Vertin.
-
-**Recoleta**：At first, I thought it was only an interesting coincidence. You're much like the first character in my story—a traveler with a suitcase.
-
-The girl rambles on, desperately relating to her characters.
-
-**Recoleta**：But then I realized, the doctor, your Dores—she's like the Blind Weaver, who lost her sight to the die despite having always been faithful to it.
-
-**Recoleta**：And the jailer—she's the Bank Clerk who assisted the corporation in taking over the town in order to escape her past.
-
-**Recoleta**：And the Idealist? He's the Murdered Donkey Driver. And the Die of Babylon ... No ...
-
-**Recoleta**：My dear fictional friends ... What on earth is happening to you?
-
-**Vertin**：Wait. Are you saying that everyone we've met here matches a character from your story, like some kind of archetype?
-
-**Vertin**：That sounds unbelievable. But, then again, maybe you're onto something.
-
-**Vertin**：You see the world through a different lens that none of us share.
-
-**Recoleta**：Not just the characters! The events here are mirroring my story, too.
-
-**Recoleta**：Aleph—he's the only one who truly understood my story. If things are playing out just like my novel, then ...
-
-**Recoleta**：Maybe Aleph is in fact still here.
-
-**Vertin**：Are you suggesting that someone is controlling the Panopticon in order to make it follow the same plot as your story?
-
-**Vertin**：That they've set the rules, started the poetry group, planned the attack on the Idealist, and tried to prevent us from finding Dr. Dores?
-
-**Vertin**：If that's true, Ms. Recoleta, it's very likely that the one acting against us is in fact Aleph himself.
-
-Recoleta never expected the chain of reasoning to unravel this way.
-
-**Recoleta**：But I ... No ... How could that be possible?!
-
-She interrupts, only for confusion to creep onto her face moments later.
-
-**Recoleta**：Why? Why would he do this?
-
-**Recoleta**：I don't see any reason why he'd be connected. He's an intelligent, cultured, and profound person, not a common killer.
-
-**Recoleta**：No, none of this adds up.
-
-**Sonetto**：Remember, Dr. Dores was brought to Ushuaia by the Zeno rebels.
-
-**Sonetto**：And we know they're connected to Manus Vindictae.
-
-**Sonetto**：If this Aleph really is hiding Dores from us, he may be working with them.
-
-Recoleta stares blankly for a time before clumsily shifting the topic.
-
-**Recoleta**：Oh my, Sonetto! I didn't know you had such a flair for stories! Maybe you should join us and become a visceral realist too.
-
-**Recoleta**：I think you're only imagining things. Perhaps you were inspired by this strange prison? Haha.
-
-**Vertin**：Perhaps we all need to start writing our own stories.
-
-**Vertin**：Come out, now. Whoever's out there, speak up.
-
-**Vertin**：How can we help you?
-
-**Sonetto**：Who's there?
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Typewriter Record #P12
 
@@ -3243,9 +2296,11 @@ Recoleta stares blankly for a time before clumsily shifting the topic.
 
 Typewriter Record #P12
 
-When they speak of "Manus Vindictae," their tone is always light, often laced with jokes—colorful descriptions like "a greasy-headed musician smearing tiles like a drunk Edward Goya" frequently crop up in their poetry. Even though I have never "seen" such a scene myself, I can still grasp their attitude toward Manus Vindictae—it was an oppression surpassing even their past sufferings. Yet, subconsciously, they "ignored" this similarity—perhaps out of denial, or perhaps because this prison had already taught them to obey, also subconsciously. But as far as I know, Manus Vindictae did bring their terror here. Those masks drove arcanists to insanity and caused unbearable suffering, as if they were caught in an inescapable snare. After prolonged torment, they lost the ability to utter even a single phrase of their own language, reduced to slaves of this underground faction—left with only a singular thought, their souls having left the empty husk of their former selves. And as for humans—it seems they were driven to death en masse. At night, they were not allowed prolonged sleep, woken by their companions every hour to sit beneath the watchtower and chant prayers. And by dawn, high-intensity training and interrogations that did not require or expect any answers would begin again ... The purpose of Manus Vindictae is buried beneath these cruel methods, as clear as the deepest crevasse in the ice field—it is nothing but destruction. They seek to "completely destroy" humanity.
+When they speak of "Manus Vindictae," their tone is always light, often laced with jokes—colorful descriptions like "a greasy-headed musician smearing tiles like a drunk Edward Goya" frequently crop up in their poetry. Even though I have never "seen" such a scene myself, I can still grasp their attitude toward Manus Vindictae—it was an oppression surpassing even their past sufferings. Yet, subconsciously, they "ignored" this similarity—perhaps out of denial, or perhaps because this prison had already taught them to obey, also subconsciously.
 
+But as far as I know, Manus Vindictae did bring their terror here. Those masks drove arcanists to insanity and caused unbearable suffering, as if they were caught in an inescapable snare. After prolonged torment, they lost the ability to utter even a single phrase of their own language, reduced to slaves of this underground faction—left with only a singular thought, their souls having left the empty husk of their former selves.
 
+And as for humans—it seems they were driven to death en masse. At night, they were not allowed prolonged sleep, woken by their companions every hour to sit beneath the watchtower and chant prayers. And by dawn, high-intensity training and interrogations that did not require or expect any answers would begin again ... The purpose of Manus Vindictae is buried beneath these cruel methods, as clear as the deepest crevasse in the ice field—it is nothing but destruction. They seek to "completely destroy" humanity.
 
 ---
 
@@ -3255,241 +2310,241 @@ When they speak of "Manus Vindictae," their tone is always light, often laced wi
 > A silent and merciless order of ideals.
 
 <!-- reader-body:start -->
-**García:** Easy, easy! It's me, García! We met at the gallery earlier.
+<strong>García:</strong> Easy, easy! It's me, García! We met at the gallery earlier.
 
-**García:** Please. I come in peace.
+<strong>García:</strong> Please. I come in peace.
 
-Recoleta pays no mind to the young man's explanations; her focus holds on the woman beside him.
+<em>Recoleta pays no mind to the young man's explanations; her focus holds on the woman beside him.</em>
 
-**Recoleta:** It's you, Octavia! The murderer herself!
+<strong>Recoleta:</strong> It's you, Octavia! The murderer herself!
 
-**Vertin:** Please, calm yourself, Ms. Recoleta.
+<strong>Vertin:</strong> Please, calm yourself, Ms. Recoleta.
 
-**Vertin:** The jailer has already confirmed that she wasn't the one to fire at the Idealist. The shot came from somewhere else in the room.
+<strong>Vertin:</strong> The jailer has already confirmed that she wasn't the one to fire at the Idealist. The shot came from somewhere else in the room.
 
-**Recoleta:** Hmph.
+<strong>Recoleta:</strong> Hmph.
 
-Recoleta bites her lip, giving up a little space to the intruders.
+<em>Recoleta bites her lip, giving up a little space to the intruders.</em>
 
-**Vertin:** Ms. Octavia, what brings you here at this hour?
+<strong>Vertin:</strong> Ms. Octavia, what brings you here at this hour?
 
-**Octavia:** I come here out of goodwill. Believe me, I didn't want any bloodshed either.
+<strong>Octavia:</strong> I come here out of goodwill. Believe me, I didn't want any bloodshed either.
 
-**Octavia:** I understand you just arrived today. There's something you need to know about the inmates here.
+<strong>Octavia:</strong> I understand you just arrived today. There's something you need to know about the inmates here.
 
-Their visitor's expression is weary and low.
+<em>Their visitor's expression is weary and low.</em>
 
-**Octavia:** We're outcasts rejected by society and literature, and our privileges are limited within these walls. But before I started my own literature group, I struck a deal with the Panopticon authorities.
+<strong>Octavia:</strong> We're outcasts rejected by society and literature, and our privileges are limited within these walls. But before I started my own literature group, I struck a deal with the Panopticon authorities.
 
-**Octavia:** If we cooperate and stay out of trouble, they'd leave us be. We could discuss literature freely and openly in Comala. Such a thing may seem trivial to you, but this is of immense importance to us.
+<strong>Octavia:</strong> If we cooperate and stay out of trouble, they'd leave us be. We could discuss literature freely and openly in Comala. Such a thing may seem trivial to you, but this is of immense importance to us.
 
-**Recoleta:** Oh, there's no happier thing in this world than discussing literature! No one should ever put limits on it!
+<strong>Recoleta:</strong> Oh, there's no happier thing in this world than discussing literature! No one should ever put limits on it!
 
-**Octavia:** You're right, Recoleta. But we're prisoners here. There are certain rules we have to follow.
+<strong>Octavia:</strong> You're right, Recoleta. But we're prisoners here. There are certain rules we have to follow.
 
-**Octavia:** Except, the Idealist didn't see it our way. He refused to compromise, believing that the long poem and his so-called "-ism" could break us free from the cage of the ever-watchful eye.
+<strong>Octavia:</strong> Except, the Idealist didn't see it our way. He refused to compromise, believing that the long poem and his so-called "-ism" could break us free from the cage of the ever-watchful eye.
 
-**Recoleta:** Perhaps he was right. You might've achieved more if you'd listened to him. After all, visceral realism keeps us connected to who we are.
+<strong>Recoleta:</strong> Perhaps he was right. You might've achieved more if you'd listened to him. After all, visceral realism keeps us connected to who we are.
 
-**Recoleta:** You have to believe in the truth of visceral realism! Because out there, beyond these walls, many of us still do!
+<strong>Recoleta:</strong> You have to believe in the truth of visceral realism! Because out there, beyond these walls, many of us still do!
 
-**Octavia:** And what has it changed? García, you're the latest inmate here. Tell us, three months ago, before they arrested you and took you here ...
+<strong>Octavia:</strong> And what has it changed? García, you're the latest inmate here. Tell us, three months ago, before they arrested you and took you here ...
 
-**Octavia:** What has the visceral realism movement accomplished out there?
+<strong>Octavia:</strong> What has the visceral realism movement accomplished out there?
 
-Beside them, García, who had been patiently leaning against the railing, produces a metallic vibration on its grates. A rough paper roll burns between his lips.
+<em>Beside them, García, who had been patiently leaning against the railing, produces a metallic vibration on its grates. A rough paper roll burns between his lips.</em>
 
-**García:** At first, it was revolutionary. Young poets joined in droves. We held gatherings, and the literary world seemed alive again.
+<strong>García:</strong> At first, it was revolutionary. Young poets joined in droves. We held gatherings, and the literary world seemed alive again.
 
-**García:** I was just a kid when the leading poets left the city. Everyone thought it was only temporary. But they didn't come back, and nothing has happened since.
+<strong>García:</strong> I was just a kid when the leading poets left the city. Everyone thought it was only temporary. But they didn't come back, and nothing has happened since.
 
-**García:** No one says it, but we all know: visceral realism died in 1977.
+<strong>García:</strong> No one says it, but we all know: visceral realism died in 1977.
 
-**Recoleta:** No. Not for me.
+<strong>Recoleta:</strong> No. Not for me.
 
-**Recoleta:** It's not dead as long as people still believe in it. I believe in it!
+<strong>Recoleta:</strong> It's not dead as long as people still believe in it. I believe in it!
 
-Octavia ignores the childish remark. She knows that "conviction" can be as fragile as a spider's web.
+<em>Octavia ignores the childish remark. She knows that "conviction" can be as fragile as a spider's web.</em>
 
-**Octavia:** Belief, faith—what is this obsession with the "true self"?
+<strong>Octavia:</strong> Belief, faith—what is this obsession with the "true self"?
 
-**Octavia:** Why does your type always insist on there being a true self hiding beneath our roles in society, our disciplines?
+<strong>Octavia:</strong> Why does your type always insist on there being a true self hiding beneath our roles in society, our disciplines?
 
-**Recoleta:** Look at the Idealist! He never once stopped fighting for what he believed in, even long after he was put behind these bars.
+<strong>Recoleta:</strong> Look at the Idealist! He never once stopped fighting for what he believed in, even long after he was put behind these bars.
 
-**Octavia:** "Idealist," what a name he gave himself. Who will he be when he finally breaks free from the eyes of the central tower? When he's left without his willful audience? A nobody, that's what.
+<strong>Octavia:</strong> "Idealist," what a name he gave himself. Who will he be when he finally breaks free from the eyes of the central tower? When he's left without his willful audience? A nobody, that's what.
 
-**Octavia:** And that is a truth even he is terrified of.
+<strong>Octavia:</strong> And that is a truth even he is terrified of.
 
-**Vertin:** Ms. Octavia. I hope you've come with something more important to share than just some criticism of the Idealist.
+<strong>Vertin:</strong> Ms. Octavia. I hope you've come with something more important to share than just some criticism of the Idealist.
 
-**Octavia:** You're right. I have an important message for you.
+<strong>Octavia:</strong> You're right. I have an important message for you.
 
-**Octavia:** Dr. Dores—I heard you were looking for her. The woman from the São Paulo Veterans' Residence. She used to write under the name "Urd," didn't she?
+<strong>Octavia:</strong> Dr. Dores—I heard you were looking for her. The woman from the São Paulo Veterans' Residence. She used to write under the name "Urd," didn't she?
 
-**Vertin:** Yes, that's right. Do you know her? You're the first person I've met here to speak plainly about her.
+<strong>Vertin:</strong> Yes, that's right. Do you know her? You're the first person I've met here to speak plainly about her.
 
-**Vertin:** Do you know where she might be?
+<strong>Vertin:</strong> Do you know where she might be?
 
-**Octavia:** We crossed paths, but only briefly. I'm not sure where she's gone. Maybe the authorities know.
+<strong>Octavia:</strong> We crossed paths, but only briefly. I'm not sure where she's gone. Maybe the authorities know.
 
-**Octavia:** However, she left this with me. I think you'll need it more than I do.
+<strong>Octavia:</strong> However, she left this with me. I think you'll need it more than I do.
 
-Octavia hands over her personal folder.
+<em>Octavia hands over her personal folder.</em>
 
-Before they might open it, she has already turned to leave.
+<em>Before they might open it, she has already turned to leave.</em>
 
-**Octavia:** We have other matters to attend to. I'll leave you to your business. García, shall we?
+<strong>Octavia:</strong> We have other matters to attend to. I'll leave you to your business. García, shall we?
 
-Their visitors leave in haste, their faces and expressions obscured by the night's shadows.
+<em>Their visitors leave in haste, their faces and expressions obscured by the night's shadows.</em>
 
-The Foundation's investigators open the worn manuscript folder with caution.
+<em>The Foundation's investigators open the worn manuscript folder with caution.</em>
 
-**Vertin:** "The Physician told me the horrifying truth about the Panopticon of Comala and the power behind it—Manus Vindictae."
+<strong>Vertin:</strong> "The Physician told me the horrifying truth about the Panopticon of Comala and the power behind it—Manus Vindictae."
 
-**Vertin:** "By becoming the Panopticon's sole patron, they seized control of the resources and the allocation system, turning this place into a living hell. I suspect that the Physician, the current highest authority here, is responsible for this situation."
+<strong>Vertin:</strong> "By becoming the Panopticon's sole patron, they seized control of the resources and the allocation system, turning this place into a living hell. I suspect that the Physician, the current highest authority here, is responsible for this situation."
 
-**Vertin:** "... I discovered that the inmates were put through brutal training, even when they were too sick to carry out their tasks. They also forced pure-blood arcanist inmates to wear their masks, effectively turning them into murmuring puppets ..."
+<strong>Vertin:</strong> "... I discovered that the inmates were put through brutal training, even when they were too sick to carry out their tasks. They also forced pure-blood arcanist inmates to wear their masks, effectively turning them into murmuring puppets ..."
 
-**Sonetto:** Just as we suspected, Manus Vindictae is orchestrating everything.
+<strong>Sonetto:</strong> Just as we suspected, Manus Vindictae is orchestrating everything.
 
-**Sonetto:** No wonder we didn't find them in the city. They've been hiding here all along.
+<strong>Sonetto:</strong> No wonder we didn't find them in the city. They've been hiding here all along.
 
-**Vertin:** No one would've thought to come looking for them here.
+<strong>Vertin:</strong> No one would've thought to come looking for them here.
 
-They snap the folder shut.
+<em>They snap the folder shut.</em>
 
-A familiar signature, seen on the foreword page of UTTU magazine, and the receipt found in São Paulo's Heartfelt Home.
+<em>A familiar signature, seen on the foreword page of UTTU magazine, and the receipt found in São Paulo's Heartfelt Home.</em>
 
-**Sonetto:** But why would Ms. Octavia bring this to us? What's in it for her?
+<strong>Sonetto:</strong> But why would Ms. Octavia bring this to us? What's in it for her?
 
-**Sonetto:** Do you think she's trying to mislead us, Timekeeper?
+<strong>Sonetto:</strong> Do you think she's trying to mislead us, Timekeeper?
 
-**Vertin:** Maybe. But the handwriting in that notebook is most certainly Urd's.
+<strong>Vertin:</strong> Maybe. But the handwriting in that notebook is most certainly Urd's.
 
-**Vertin:** If she's leading us astray on purpose, why? Ms. Recoleta, what do you think? Could she be Aleph?
+<strong>Vertin:</strong> If she's leading us astray on purpose, why? Ms. Recoleta, what do you think? Could she be Aleph?
 
-**Recoleta:** Not a chance! Haven't you seen how she denies everything beautiful in the world? Aleph would never be so biased.
+<strong>Recoleta:</strong> Not a chance! Haven't you seen how she denies everything beautiful in the world? Aleph would never be so biased.
 
-**Recoleta:** No, Aleph is like a mirror. He reflects both light and shadow.
+<strong>Recoleta:</strong> No, Aleph is like a mirror. He reflects both light and shadow.
 
-**Recoleta:** But Octavia ... Maybe she hasn't looked at the shadow within for a long time.
+<strong>Recoleta:</strong> But Octavia ... Maybe she hasn't looked at the shadow within for a long time.
 
-**Recoleta:** I know that look on her face. It's the look of a writer.
+<strong>Recoleta:</strong> I know that look on her face. It's the look of a writer.
 
-**Recoleta:** I've seen so many like her during my trip—the faces of a lost, struggling generation.
+<strong>Recoleta:</strong> I've seen so many like her during my trip—the faces of a lost, struggling generation.
 
-Under the night sky, Comala Prison stands like a forgotten gravestone covered by fine, cold snow.
+<em>Under the night sky, Comala Prison stands like a forgotten gravestone covered by fine, cold snow.</em>
 
-In a room repurposed from a prison cell, three girls in search of someone share an absurd, bizarre tale. Meanwhile, at the entrance of the central watchtower, a jaguar knocks on a secure door.
+<em>In a room repurposed from a prison cell, three girls in search of someone share an absurd, bizarre tale. Meanwhile, at the entrance of the central watchtower, a jaguar knocks on a secure door.</em>
 
-**Jailer:** \*deep breath\* Dr. Merlin, I'm here to report on today's events.
+<strong>Jailer:</strong> \*deep breath\* Dr. Merlin, I'm here to report on today's events.
 
-**???:** Come in.
+<strong>???:</strong> Come in.
 
 Central Tower Waiting Area
 
-Frantic writing breaks the quiet of the room.
+<em>Frantic writing breaks the quiet of the room.</em>
 
-The jailer's visit does not deter the man behind the desk. He continues writing, wholly absorbed, as if each letter were filling the world around him.
+<em>The jailer's visit does not deter the man behind the desk. He continues writing, wholly absorbed, as if each letter were filling the world around him.</em>
 
-**Jailer:** There was a commotion in the gallery today, sir.
+<strong>Jailer:</strong> There was a commotion in the gallery today, sir.
 
-**Jailer:** An inmate known as the Idealist was severely injured. The inmates nearby said he lost consciousness from blood loss.
+<strong>Jailer:</strong> An inmate known as the Idealist was severely injured. The inmates nearby said he lost consciousness from blood loss.
 
-**Jailer:** However, after we put everyone back in their cell, the Idealist was gone. I made a sweep of the grounds, but there was no trace of him.
+<strong>Jailer:</strong> However, after we put everyone back in their cell, the Idealist was gone. I made a sweep of the grounds, but there was no trace of him.
 
-**Jailer:** It's possible that he regained consciousness and went into hiding. I'll perform a full search tomorrow.
+<strong>Jailer:</strong> It's possible that he regained consciousness and went into hiding. I'll perform a full search tomorrow.
 
-The jaguar finds herself quite unexpectedly concealing the truth about Pablo.
+<em>The jaguar finds herself quite unexpectedly concealing the truth about Pablo.</em>
 
-**The Physician:** No need.
+<strong>The Physician:</strong> No need.
 
-**Jailer:** Sir?
+<strong>Jailer:</strong> Sir?
 
-**The Physician:** He knew the consequences of breaking the rules, did he not?
+<strong>The Physician:</strong> He knew the consequences of breaking the rules, did he not?
 
-**Jailer:** Sir, with all due respect, I think today's incident proved just how dangerous it is to let the inmates keep their weapons.
+<strong>Jailer:</strong> Sir, with all due respect, I think today's incident proved just how dangerous it is to let the inmates keep their weapons.
 
-**Jailer:** We never should've let them walk around with deadly weapons! Even if we had to, we should've doubled the guards. We can't expect them to follow their own rules simply out of fear of the central tower.
+<strong>Jailer:</strong> We never should've let them walk around with deadly weapons! Even if we had to, we should've doubled the guards. We can't expect them to follow their own rules simply out of fear of the central tower.
 
-The Physician interrupts her sharply, with no hint of concern.
+<em>The Physician interrupts her sharply, with no hint of concern.</em>
 
-**The Physician:** Such matters fall beyond your purview, Jailer. You only need to do what's required of your title.
+<strong>The Physician:</strong> Such matters fall beyond your purview, Jailer. You only need to do what's required of your title.
 
-**The Physician:** Is there anything else?
+<strong>The Physician:</strong> Is there anything else?
 
-**Jailer:** There is another thing. Two guests from the Foundation came through today. They said they were looking for someone named Dores.
+<strong>Jailer:</strong> There is another thing. Two guests from the Foundation came through today. They said they were looking for someone named Dores.
 
-**Jailer:** They've shown a willingness to cooperate. Though, they were involved with the incident in Corridor Zero.
+<strong>Jailer:</strong> They've shown a willingness to cooperate. Though, they were involved with the incident in Corridor Zero.
 
-The sound of writing continues. Her report is disregarded. The jailer takes a deep breath. The next part is difficult to say.
+<em>The sound of writing continues. Her report is disregarded. The jailer takes a deep breath. The next part is difficult to say.</em>
 
-**Jailer:** Sir, there is one more thing.
+<strong>Jailer:</strong> Sir, there is one more thing.
 
-**Jailer:** I told Ms. Octavia we're short on rations, and she's adjusted the inmates' portions accordingly. But that won't last long.
+<strong>Jailer:</strong> I told Ms. Octavia we're short on rations, and she's adjusted the inmates' portions accordingly. But that won't last long.
 
-**Jailer:** Manus Vindictae stopped providing supplies back in March, and Zeno has collected all the prisoners they had previously placed in our custody.
+<strong>Jailer:</strong> Manus Vindictae stopped providing supplies back in March, and Zeno has collected all the prisoners they had previously placed in our custody.
 
-**Jailer:** I just wonder why they have so suddenly withdrawn from Ushuaia and brought all their prisoners with them.
+<strong>Jailer:</strong> I just wonder why they have so suddenly withdrawn from Ushuaia and brought all their prisoners with them.
 
-**Jailer:** I also noticed that we haven't received any orders from the government since Warden Tartuffe was transferred.
+<strong>Jailer:</strong> I also noticed that we haven't received any orders from the government since Warden Tartuffe was transferred.
 
-**Jailer:** In fact, we haven't had any communication with them at all.
+<strong>Jailer:</strong> In fact, we haven't had any communication with them at all.
 
-**Jailer:** Sir, in frank terms, we're facing down a serious shortage of medicine, food, and basic supplies. At this rate, the Panopticon will soon be unable to operate. Where will our inmates go then?
+<strong>Jailer:</strong> Sir, in frank terms, we're facing down a serious shortage of medicine, food, and basic supplies. At this rate, the Panopticon will soon be unable to operate. Where will our inmates go then?
 
-The man before her says nothing for a long time, his pen still flickering over the page.
+<em>The man before her says nothing for a long time, his pen still flickering over the page.</em>
 
-**Jailer:** Can we ask the Foundation for help? Th-They've sent their people here. Maybe they're interested in the Panopticon?
+<strong>Jailer:</strong> Can we ask the Foundation for help? Th-They've sent their people here. Maybe they're interested in the Panopticon?
 
-**Jailer:** I could arrange a meeting if you like.
+<strong>Jailer:</strong> I could arrange a meeting if you like.
 
-**The Physician:** You're unusually talkative today.
+<strong>The Physician:</strong> You're unusually talkative today.
 
-The man finally stops writing and looks up.
+<em>The man finally stops writing and looks up.</em>
 
-**Jailer:** Pardon, sir?
+<strong>Jailer:</strong> Pardon, sir?
 
-**The Physician:** It's fascinating, you know. You've become so much more concerned about this place and its inmates than when you first started. You are now dictated by your title.
+<strong>The Physician:</strong> It's fascinating, you know. You've become so much more concerned about this place and its inmates than when you first started. You are now dictated by your title.
 
-**Jailer:** I didn't mean to overstep. I'm sorry.
+<strong>Jailer:</strong> I didn't mean to overstep. I'm sorry.
 
-**The Physician:** You can go now. I have a great deal of work to do. Oh, and one more thing.
+<strong>The Physician:</strong> You can go now. I have a great deal of work to do. Oh, and one more thing.
 
-He beckons the jailer back before she leaves.
+<em>He beckons the jailer back before she leaves.</em>
 
-**The Physician:** Make sure this month's Comala Congress is held according to schedule.
+<strong>The Physician:</strong> Make sure this month's Comala Congress is held according to schedule.
 
-**Jailer:** Yes, sir.
+<strong>Jailer:</strong> Yes, sir.
 
-The jaguar disappears beyond the door, metallic footsteps fading into the distance. Only then does the Physician allow his suppressed frustration to surface.
+<em>The jaguar disappears beyond the door, metallic footsteps fading into the distance. Only then does the Physician allow his suppressed frustration to surface.</em>
 
-**The Physician:** How many times have I warned you about this? The Idealist has to go. He's nothing but trouble for us! You're too soft on him, Aleph. Look at the mess he has us in now!
+<strong>The Physician:</strong> How many times have I warned you about this? The Idealist has to go. He's nothing but trouble for us! You're too soft on him, Aleph. Look at the mess he has us in now!
 
-**Aleph:** Calm down.
+<strong>Aleph:</strong> Calm down.
 
-**The Physician:** He's a rabble-rousing thief, a self-destructive maniac, a snake in the grass.
+<strong>The Physician:</strong> He's a rabble-rousing thief, a self-destructive maniac, a snake in the grass.
 
-**The Physician:** He even stole the Tear of Comala from me. He's nearly ruined everything we've worked for!
+<strong>The Physician:</strong> He even stole the Tear of Comala from me. He's nearly ruined everything we've worked for!
 
-The man angrily raises the once-lost and now-found die.
+<em>The man angrily raises the once-lost and now-found die.</em>
 
-In the dim room, it flickers with a comforting glow.
+<em>In the dim room, it flickers with a comforting glow.</em>
 
-**Aleph:** It's only a die, Merlin. It does nothing more than a die can do.
+<strong>Aleph:</strong> It's only a die, Merlin. It does nothing more than a die can do.
 
-**The Physician:** You were there today. You saw what he did. He managed to change the Panopticon with this die, even if only for a second.
+<strong>The Physician:</strong> You were there today. You saw what he did. He managed to change the Panopticon with this die, even if only for a second.
 
-**The Physician:** He'll ruin my work, Aleph. He's a slave to his passion; his head is filled with impulsive thoughts. I don't trust him. We can't trust him!
+<strong>The Physician:</strong> He'll ruin my work, Aleph. He's a slave to his passion; his head is filled with impulsive thoughts. I don't trust him. We can't trust him!
 
-**The Physician:** I've done everything you've asked. Now it's time to do your part.
+<strong>The Physician:</strong> I've done everything you've asked. Now it's time to do your part.
 
-Aleph responds with indifference to the Physician's frustration, continuing his writing without pause.
+<em>Aleph responds with indifference to the Physician's frustration, continuing his writing without pause.</em>
 
-**The Physician:** Time's ticking down. I can't afford any further mistakes. No one can be permitted to stop my experiment in the Panopticon.
+<strong>The Physician:</strong> Time's ticking down. I can't afford any further mistakes. No one can be permitted to stop my experiment in the Panopticon.
 
-**The Physician:** I'll prove it to them that we've found the path to the ultimate answer.
+<strong>The Physician:</strong> I'll prove it to them that we've found the path to the ultimate answer.
 <!-- reader-body:end -->
 
 ### Trail · Prison Reform Notes
@@ -3502,8 +2557,23 @@ Aleph responds with indifference to the Physician's frustration, continuing his 
 
 Prison Reform Notes
 
-During the third Comala Congress, ███'s daily dose of diazepam was reduced from two and three-quarter tablets to none, replaced with two classified poetry collections (A1675) and sixty chlorpromazine tablets, to be taken one and a half per day. 1. Two days, eleven hours, eight minutes, and four seconds later, an eight-millimeter crack appeared on a bar of his cell, which is on the second floor, near the third staircase, and is the eighth cell from the left. He scraped off a four-by-three-millimeter fragment from the thirty-second tile. 2. Mentions of "the other me" increased from three times in 48 hours to twenty-five times in 48 hours. 3. Four days, three hours, seven minutes, and eight seconds later, he transitioned from merely collecting manuscript paper to collecting manuscript paper and mirror fragments. Within the next twenty-four hours, he collected eleven mirrors, which totaled one hundred and three shards. ... During the sixth Comala Congress, ████'s supply of fluoxetine and valproate was completely discontinued, replaced with four classified L6759 literary selections and four rolls of 400 cm bandages. 1. ... Averaged thirty-two bangs against bars and walls per hour. The bandages were all used up within four days, fourteen hours, twenty minutes, and nine seconds, with 89.3 cm lost in the water due to excessive ripping. 2. ... Wrote fifteen pages of poetry over ten days, six hours, eight minutes, and three seconds. Tore up fourteen of those pages and swallowed the remaining one. ...
+During the third Comala Congress, ███'s daily dose of diazepam was reduced from two and three-quarter tablets to none, replaced with two classified poetry collections (A1675) and sixty chlorpromazine tablets, to be taken one and a half per day.
 
+<em>1. Two days, eleven hours, eight minutes, and four seconds later, an eight-millimeter crack appeared on a bar of his cell, which is on the second floor, near the third staircase, and is the eighth cell from the left. He scraped off a four-by-three-millimeter fragment from the thirty-second tile.</em>
+
+<em>2. Mentions of "the other me" increased from three times in 48 hours to twenty-five times in 48 hours.</em>
+
+<em>3. Four days, three hours, seven minutes, and eight seconds later, he transitioned from merely collecting manuscript paper to collecting manuscript paper and mirror fragments. Within the next twenty-four hours, he collected eleven mirrors, which totaled one hundred and three shards.</em>
+
+...
+
+During the sixth Comala Congress, ████'s supply of fluoxetine and valproate was completely discontinued, replaced with four classified L6759 literary selections and four rolls of 400 cm bandages.
+
+<em>1. ... Averaged thirty-two bangs against bars and walls per hour. The bandages were all used up within four days, fourteen hours, twenty minutes, and nine seconds, with 89.3 cm lost in the water due to excessive ripping.</em>
+
+<em>2. ... Wrote fifteen pages of poetry over ten days, six hours, eight minutes, and three seconds. Tore up fourteen of those pages and swallowed the remaining one.</em>
+
+...
 
 ### Trail · On Zeno Defectors
 
@@ -3515,9 +2585,11 @@ During the third Comala Congress, ███'s daily dose of diazepam was reduced
 
 On Zeno Defectors
 
-... Based on the above information and recent intelligence from the Timekeeper's squad, it is confirmed that Zeno's defector unit had entered Comala Prison, which held numerous arcanists, and withdrew from Ushuaia on March 2nd. The operation clearly involved cooperation with Manus Vindictae. The current whereabouts of the defectors remains unclear, pending further intelligence from the Timekeeper's squad. \*The information is fragmented and primarily inferential. For the full reasoning behind the operation and additional details, please refer to Attachments 4-28.
+...
 
+Based on the above information and recent intelligence from the Timekeeper's squad, it is confirmed that Zeno's defector unit had entered Comala Prison, which held numerous arcanists, and withdrew from Ushuaia on March 2nd. The operation clearly involved cooperation with Manus Vindictae. The current whereabouts of the defectors remains unclear, pending further intelligence from the Timekeeper's squad.
 
+<em>\*The information is fragmented and primarily inferential. For the full reasoning behind the operation and additional details, please refer to Attachments 4-28.</em>
 
 ---
 
@@ -3551,17 +2623,13 @@ contrario, afirman su existencia. ¡Solo
 
 pregúntale al gran Heráclito.
 
+<em>The cottage with the blue roof was silent as always.</em>
 
+<em>In a fleeting dream, the Paracausality Researcher uncovered the truth behind the Die of Babylon.</em>
 
-> **Title card：** The Ant Mill
+<em>She carefully examined hidden patterns, much like an astute astrologer tracks the movements of the stars.</em>
 
-The cottage with the blue roof was silent as always.
-
-In a fleeting dream, the Paracausality Researcher uncovered the truth behind the Die of Babylon.
-
-She carefully examined hidden patterns, much like an astute astrologer tracks the movements of the stars.
-
-What may seem like errors or accidents doesn't negate the verities of destiny. On the contrary, they affirm its very existence. Just ask the great Heraclitus!
+<em>What may seem like errors or accidents doesn't negate the verities of destiny. On the contrary, they affirm its very existence. Just ask the great Heraclitus!</em>
 
 En un universo no observado, el Dado de
 
@@ -3587,101 +2655,101 @@ vagaría para siempre como un fantasma en el
 
 olvido.
 
-In an unobserved universe, the Die of Babylon spins in perpetuity, dictating the fate of all in time that is both infinitely long and infinitely short.
+<em>In an unobserved universe, the Die of Babylon spins in perpetuity, dictating the fate of all in time that is both infinitely long and infinitely short.</em>
 
-Look, she closed her eyes! She respected the randomness of numbers and destiny. She respected the Die's judgment.
+<em>Look, she closed her eyes! She respected the randomness of numbers and destiny. She respected the Die's judgment.</em>
 
-Otherwise, she would have acquiescently lost herself in the gaps of time and wandered forever as a ghost in oblivion.
+<em>Otherwise, she would have acquiescently lost herself in the gaps of time and wandered forever as a ghost in oblivion.</em>
 
 Hall of New Encounters
 
-In the solemn prison hall, under the half-light of the next day, the prisoners of Comala gather.
+<em>In the solemn prison hall, under the half-light of the next day, the prisoners of Comala gather.</em>
 
-Octavia steps onto the podium with a stern expression.
+<em>Octavia steps onto the podium with a stern expression.</em>
 
-**Octavia:** First, allow me to make one thing clear: I had absolutely nothing to do with what happened to the Idealist yesterday. I swear it on my career as a writer!
+<strong>Octavia:</strong> First, allow me to make one thing clear: I had absolutely nothing to do with what happened to the Idealist yesterday. I swear it on my career as a writer!
 
-**Octavia:** As you all know, the Idealist and I are the representatives of the two factions of La Sociedad de Poetas de las Américas. As you also know, we have been at peace since the Let Sleeping Dogs Lie agreement was signed a few months ago.
+<strong>Octavia:</strong> As you all know, the Idealist and I are the representatives of the two factions of La Sociedad de Poetas de las Américas. As you also know, we have been at peace since the Let Sleeping Dogs Lie agreement was signed a few months ago.
 
-**Octavia:** Despite our differing views, we have coexisted to this day under the watchful gaze of the central tower. Rest assured that we will work tirelessly to locate the missing Idealist.
+<strong>Octavia:</strong> Despite our differing views, we have coexisted to this day under the watchful gaze of the central tower. Rest assured that we will work tirelessly to locate the missing Idealist.
 
-**Inmate III:** Don't put so much pressure on yourself, Ms. Octavia. His death wasn't your fault!
+<strong>Inmate III:</strong> Don't put so much pressure on yourself, Ms. Octavia. His death wasn't your fault!
 
-**Inmate III:** After all, he was the one who threw the first verbal dagger!
+<strong>Inmate III:</strong> After all, he was the one who threw the first verbal dagger!
 
-The murmurs cascading below reach the ears of the prisoners from another faction.
+<em>The murmurs cascading below reach the ears of the prisoners from another faction.</em>
 
-**Roberta:** Show some respect, you morons!
+<strong>Roberta:</strong> Show some respect, you morons!
 
-**Roberta:** The Idealist is missing, not dead! I'm sure he'll show up in one piece before we know it!
+<strong>Roberta:</strong> The Idealist is missing, not dead! I'm sure he'll show up in one piece before we know it!
 
-**Inmate III:** Better face the hard truth now, Roberta. Though I have to say, it won't be easy for you to find a new leader as mad as him!
+<strong>Inmate III:</strong> Better face the hard truth now, Roberta. Though I have to say, it won't be easy for you to find a new leader as mad as him!
 
-A polite cough from the hostess pauses the heated debate.
+<em>A polite cough from the hostess pauses the heated debate.</em>
 
-**Octavia:** Please, everyone, quiet down!
+<strong>Octavia:</strong> Please, everyone, quiet down!
 
-**Octavia:** According to the agreement, today's congress should've been chaired by the Idealist. Since he is still missing, I will be acting on his—
+<strong>Octavia:</strong> According to the agreement, today's congress should've been chaired by the Idealist. Since he is still missing, I will be acting on his—
 
-**???:** Pardon my lateness. Go ahead. I'm ready to moderate.
+<strong>???:</strong> Pardon my lateness. Go ahead. I'm ready to moderate.
 
-Unfamiliar footsteps break the regular pattern of events. The jailer leads her visitors to the entrance of the prison hall.
+<em>Unfamiliar footsteps break the regular pattern of events. The jailer leads her visitors to the entrance of the prison hall.</em>
 
-**Jailer:** Ms. Vertin, I looked over the incarceration and visitor records from the past six months.
+<strong>Jailer:</strong> Ms. Vertin, I looked over the incarceration and visitor records from the past six months.
 
-**Jailer:** There was no mention of anyone named Dores.
+<strong>Jailer:</strong> There was no mention of anyone named Dores.
 
-**Vertin:** Then it seems only the Physician knows the whereabouts of Dr. Dores. Ms. Jailer, we need to meet with the Physician. It's important.
+<strong>Vertin:</strong> Then it seems only the Physician knows the whereabouts of Dr. Dores. Ms. Jailer, we need to meet with the Physician. It's important.
 
-**Jailer:** Listen, you really shouldn't take the inmates' ramblings too seriously.
+<strong>Jailer:</strong> Listen, you really shouldn't take the inmates' ramblings too seriously.
 
-Considering the identity of the person before her, the jailer softens her tone.
+<em>Considering the identity of the person before her, the jailer softens her tone.</em>
 
-**Jailer:** But, if it's as critical as you say, I'll make another request later.
+<strong>Jailer:</strong> But, if it's as critical as you say, I'll make another request later.
 
-**Jailer:** That said, I'm afraid the meeting won't happen for at least a few days.
+<strong>Jailer:</strong> That said, I'm afraid the meeting won't happen for at least a few days.
 
-**Vertin:** Understood.
+<strong>Vertin:</strong> Understood.
 
-**Jailer:** For now, please join us for today's congress.
+<strong>Jailer:</strong> For now, please join us for today's congress.
 
-**Recoleta:** Spectacular! Do you hold literary salons like this every day? This place is practically a writer's paradise.
+<strong>Recoleta:</strong> Spectacular! Do you hold literary salons like this every day? This place is practically a writer's paradise.
 
-**Recoleta:** So, you're the host of the salon, Octavia?
+<strong>Recoleta:</strong> So, you're the host of the salon, Octavia?
 
-**Recoleta:** I say we set aside our differences and have a titillating literary discussion!
+<strong>Recoleta:</strong> I say we set aside our differences and have a titillating literary discussion!
 
-**Octavia:** You've come at the right time. You may serve as witnesses for the congress alongside the jailer, like a citizens' jury in a court.
+<strong>Octavia:</strong> You've come at the right time. You may serve as witnesses for the congress alongside the jailer, like a citizens' jury in a court.
 
-**Jailer:** Your suggestion aligns with the congressional rules. Very well.
+<strong>Jailer:</strong> Your suggestion aligns with the congressional rules. Very well.
 
-**Recoleta:** Huh? Congress? Witnesses?
+<strong>Recoleta:</strong> Huh? Congress? Witnesses?
 
-**Recoleta:** Isn't this a salon? Which topic are we discussing? Literary theories, schools, principles, languages, oh, narrative perspectives?
+<strong>Recoleta:</strong> Isn't this a salon? Which topic are we discussing? Literary theories, schools, principles, languages, oh, narrative perspectives?
 
-**Octavia:** None of those.
+<strong>Octavia:</strong> None of those.
 
-Octavia lowers her head, giving her questioner a long and deep look.
+<em>Octavia lowers her head, giving her questioner a long and deep look.</em>
 
-**Octavia:** This congress is about the randomness of fate, Ms. Recoleta.
+<strong>Octavia:</strong> This congress is about the randomness of fate, Ms. Recoleta.
 
-**Recoleta:** Randomness of fate?
+<strong>Recoleta:</strong> Randomness of fate?
 
-As she sinks into confusion and bewilderment, the jailer's voice rises into a triumphant introduction.
+<em>As she sinks into confusion and bewilderment, the jailer's voice rises into a triumphant introduction.</em>
 
-**Jailer:** Dear visitors from the Foundation, allow me to introduce the Comala Congress.
+<strong>Jailer:</strong> Dear visitors from the Foundation, allow me to introduce the Comala Congress.
 
-**Jailer:** What happened yesterday was merely a brief anomaly. In the Panopticon, spontaneous order among the inmates is the norm, and the Comala Congress serves as its truest reflection.
+<strong>Jailer:</strong> What happened yesterday was merely a brief anomaly. In the Panopticon, spontaneous order among the inmates is the norm, and the Comala Congress serves as its truest reflection.
 
-**Vertin:** Spontaneous order?
+<strong>Vertin:</strong> Spontaneous order?
 
-**Jailer:** Yes. Through the congress, the inmates assign and distribute medication, communal duties, and rest periods. They are entirely self-regulated.
+<strong>Jailer:</strong> Yes. Through the congress, the inmates assign and distribute medication, communal duties, and rest periods. They are entirely self-regulated.
 
-Her tone is filled with pride.
+<em>Her tone is filled with pride.</em>
 
-**Octavia:** I hereby announce the commencement of the seventh Comala Congress!
+<strong>Octavia:</strong> I hereby announce the commencement of the seventh Comala Congress!
 
-As her words fall, Octavia takes out a worn lottery box and a small trinket from her hand. The prisoners move in perfect order like a swarm of ants.
+<em>As her words fall, Octavia takes out a worn lottery box and a small trinket from her hand. The prisoners move in perfect order like a swarm of ants.</em>
 
 Otherwise,
 
@@ -3691,136 +2759,134 @@ in the gaps of time and wander forever
 
 as ghosts in oblivion.
 
-**Sonetto:** A cardboard box and—is that a paper die? Hmm. It has 20 sides.
+<strong>Sonetto:</strong> A cardboard box and—is that a paper die? Hmm. It has 20 sides.
 
-**Recoleta:** ...?
+<strong>Recoleta:</strong> ...?
 
-**Octavia:** We carefully examine hidden patterns, much like an astute astrologer tracks the movements of the stars.
+<strong>Octavia:</strong> We carefully examine hidden patterns, much like an astute astrologer tracks the movements of the stars.
 
-**Recoleta:** Isn't this ...?!
+<strong>Recoleta:</strong> Isn't this ...?!
 
-From somewhere in the audience, the girl unconsciously mumbles a revelation.
+<em>From somewhere in the audience, the girl unconsciously mumbles a revelation.</em>
 
-**Recoleta:** Isn't this just like the Die of Babylon?! The MacGuffin that weaves through the entire plot, the infinite symbiote of fate, and the symbol that compresses time into a shriveled circle?
+<strong>Recoleta:</strong> Isn't this just like the Die of Babylon?! The MacGuffin that weaves through the entire plot, the infinite symbiote of fate, and the symbol that compresses time into a shriveled circle?
 
-**Octavia:** What may seem like errors or accidents doesn't negate the verities of destiny. On the contrary, they affirm its very existence. Just ask the great Heraclitus!
+<strong>Octavia:</strong> What may seem like errors or accidents doesn't negate the verities of destiny. On the contrary, they affirm its very existence. Just ask the great Heraclitus!
 
-**Octavia:** In an unobserved universe, the Die spins in perpetuity ...
+<strong>Octavia:</strong> In an unobserved universe, the Die spins in perpetuity ...
 
-**Recoleta:** "Dictating the fate of all in time that is both infinitely long and infinitely short"?
+<strong>Recoleta:</strong> "Dictating the fate of all in time that is both infinitely long and infinitely short"?
 
-**Vertin:** ...?!
+<strong>Vertin:</strong> ...?!
 
-**Inmates:** Look, I've closed my eyes! I respect the randomness of numbers and destiny. I respect the Die's judgment.
+<strong>Inmates:</strong> Look, I've closed my eyes! I respect the randomness of numbers and destiny. I respect the Die's judgment.
 
-As the prisoners recite their announcements, the author's voice becomes more and more sluggish.
+<em>As the prisoners recite their announcements, the author's voice becomes more and more sluggish.</em>
 
-**Recoleta:** "Otherwise, we will acquiescently lose ourselves in the gaps of time and wander forever as ghosts in oblivion."
+<strong>Recoleta:</strong> "Otherwise, we will acquiescently lose ourselves in the gaps of time and wander forever as ghosts in oblivion."
 
-**Recoleta:** I-I don't understand what's going on.
+<strong>Recoleta:</strong> I-I don't understand what's going on.
 
-**Recoleta:** Oh, but the irony's that I probably have more idea what's going on than anyone here.
+<strong>Recoleta:</strong> Oh, but the irony's that I probably have more idea what's going on than anyone here.
 
-**Vertin:** Ms. Recoleta, this is all in your novel, isn't it?
+<strong>Vertin:</strong> Ms. Recoleta, this is all in your novel, isn't it?
 
-**Recoleta:** I'm afraid so. The recitations, the references to an astrologer, and Heraclitus—they couldn't possibly be just a coincidence.
+<strong>Recoleta:</strong> I'm afraid so. The recitations, the references to an astrologer, and Heraclitus—they couldn't possibly be just a coincidence.
 
-**Recoleta:** Then, could it be? Will they look to the die to dictate their fate?
+<strong>Recoleta:</strong> Then, could it be? Will they look to the die to dictate their fate?
 
-The girls' audible shock does not affect the proceedings on stage; the congress continues.
+<em>The girls' audible shock does not affect the proceedings on stage; the congress continues.</em>
 
-**Octavia:** I shall perform the first roll. Its result will determine the subsequent roll order for this congress.
+<strong>Octavia:</strong> I shall perform the first roll. Its result will determine the subsequent roll order for this congress.
 
-The hostess tosses the twenty-sided die into the cardboard box and begins shaking it rhythmically.
+<em>The hostess tosses the twenty-sided die into the cardboard box and begins shaking it rhythmically.</em>
 
-**Octavia:** The result is 5. This check complies with the prerequisite conditions of the Ruling of the Die, and the standard roll order has been established.
+<strong>Octavia:</strong> The result is 5. This check complies with the prerequisite conditions of the Ruling of the Die, and the standard roll order has been established.
 
-**Octavia:** Inmate José, please come forth.
+<strong>Octavia:</strong> Inmate José, please come forth.
 
-**Octavia:** You are the first in the initiative order. Therefore, fate's judgment shall fall upon you before all else.
+<strong>Octavia:</strong> You are the first in the initiative order. Therefore, fate's judgment shall fall upon you before all else.
 
-**Inmate III:** Me? O-Okay ...
+<strong>Inmate III:</strong> Me? O-Okay ...
 
-The prisoner steps forward, taking the fragile box in his hands, shaking it to roll the die of absurd fate inside.
+<em>The prisoner steps forward, taking the fragile box in his hands, shaking it to roll the die of absurd fate inside.</em>
 
-The die stops, and just like that, a simple number decides his fate.
+<em>The die stops, and just like that, a simple number decides his fate.</em>
 
-**Inmate III:** 17! It's 17! Ah, what a wonderful number, 17! Like an oasis in an endless desert!
+<strong>Inmate III:</strong> 17! It's 17! Ah, what a wonderful number, 17! Like an oasis in an endless desert!
 
-**Octavia:** The result is 17, and the score combination 6+4+4+3. According to the Ruling of the Die, he shall receive 60 risperidone tablets, 40 clozapine tablets, and 40 diazepam tablets. Additionally, he will assume the role of cultural manager of the Comala Congress.
+<strong>Octavia:</strong> The result is 17, and the score combination 6+4+4+3. According to the Ruling of the Die, he shall receive 60 risperidone tablets, 40 clozapine tablets, and 40 diazepam tablets. Additionally, he will assume the role of cultural manager of the Comala Congress.
 
-**Octavia:** Before he takes office, Inmate José must clean the first restroom for the next seven days.
+<strong>Octavia:</strong> Before he takes office, Inmate José must clean the first restroom for the next seven days.
 
-**Inmate III:** W-Wonderful! I'll gladly clean the toilet! I've got the brooms here, the toilet detergent, oh, and the toilet brush, too!
+<strong>Inmate III:</strong> W-Wonderful! I'll gladly clean the toilet! I've got the brooms here, the toilet detergent, oh, and the toilet brush, too!
 
-**Inmate III:** I have been waiting for this opportunity! As cultural manager, I will speak with every inmate and complete the Comala Memoir, finally capturing the moments when literary sparks ignite and explode.
+<strong>Inmate III:</strong> I have been waiting for this opportunity! As cultural manager, I will speak with every inmate and complete the Comala Memoir, finally capturing the moments when literary sparks ignite and explode.
 
-**Octavia:** Next is Inmate Edoardo. Please come forth.
+<strong>Octavia:</strong> Next is Inmate Edoardo. Please come forth.
 
-The man in question is a nervous mess. His gaze flickers, his eyebrows fight for space on his forehead, and his teeth clash against each other in turmoil.
+<em>The man in question is a nervous mess. His gaze flickers, his eyebrows fight for space on his forehead, and his teeth clash against each other in turmoil.</em>
 
-**Inmate IV:** B-But I can't remember the Ruling of the Die. I can't remember anything. Damn it!
+<strong>Inmate IV:</strong> B-But I can't remember the Ruling of the Die. I can't remember anything. Damn it!
 
-**Inmate IV:** Sorry, Ms. Octavia, but I-I don't think I can do this! I didn't get any medication in the last congress. I've had multiple episodes. It's like ... like my brain's jammed or something!
+<strong>Inmate IV:</strong> Sorry, Ms. Octavia, but I-I don't think I can do this! I didn't get any medication in the last congress. I've had multiple episodes. It's like ... like my brain's jammed or something!
 
-**Octavia:** It's alright, Inmate Edoardo. It's easy. You don't need to know the rules to roll the Die. Give me your hand. I'll help you.
+<strong>Octavia:</strong> It's alright, Inmate Edoardo. It's easy. You don't need to know the rules to roll the Die. Give me your hand. I'll help you.
 
-The prisoner follows suit, hands trembling as he shakes the box—the only thing he can do.
+<em>The prisoner follows suit, hands trembling as he shakes the box—the only thing he can do.</em>
 
-**Octavia:** My sincerest apologies, Inmate Edoardo. The Die dictates that you must voluntarily descend into the sewers and write the thematic keyword that currently causes you the most anxiety on the walls.
+<strong>Octavia:</strong> My sincerest apologies, Inmate Edoardo. The Die dictates that you must voluntarily descend into the sewers and write the thematic keyword that currently causes you the most anxiety on the walls.
 
-**Inmate IV:** I ... Th-Thank you very much, Ms. Octavia.
+<strong>Inmate IV:</strong> I ... Th-Thank you very much, Ms. Octavia.
 
-**Inmate IV:** Agh. I think my head's about to split in half. I ... I need a moment to rest before I head down there ...
+<strong>Inmate IV:</strong> Agh. I think my head's about to split in half. I ... I need a moment to rest before I head down there ...
 
-**Inmate IV:** ... and fulfill my destiny.
+<strong>Inmate IV:</strong> ... and fulfill my destiny.
 
-Clutching his head, the prisoner leaves. His steps heavy, his hands empty, but his brow finally falling at ease.
+<em>Clutching his head, the prisoner leaves. His steps heavy, his hands empty, but his brow finally falling at ease.</em>
 
-**Recoleta:** Jailer, are you really letting them make every decision with the roll of a die?
+<strong>Recoleta:</strong> Jailer, are you really letting them make every decision with the roll of a die?
 
-**Recoleta:** Edoardo is clearly in a much more dire condition than José. The medication should've been given to him!
+<strong>Recoleta:</strong> Edoardo is clearly in a much more dire condition than José. The medication should've been given to him!
 
-**Jailer:** As I said, this is how the inmates of the Panopticon maintain order. The Physician periodically provides medication, food, and other necessities, and the inmates distribute them in this spontaneous and efficient manner.
+<strong>Jailer:</strong> As I said, this is how the inmates of the Panopticon maintain order. The Physician periodically provides medication, food, and other necessities, and the inmates distribute them in this spontaneous and efficient manner.
 
-**Jailer:** Neither authority nor violence is involved in this process. This is what sets Comala apart from all other custodial facilities.
+<strong>Jailer:</strong> Neither authority nor violence is involved in this process. This is what sets Comala apart from all other custodial facilities.
 
-**Recoleta:** Is that it? You abdicate all agency to the roll of a paper die and call it the "randomness of fate"? What kind of sick joke is this?!
+<strong>Recoleta:</strong> Is that it? You abdicate all agency to the roll of a paper die and call it the "randomness of fate"? What kind of sick joke is this?!
 
-**Jailer:** Please calm down, Recoleta. This is the method that the inmates have collectively decided to recognize. They're prepared to face the possible sacrifices that it brings.
+<strong>Jailer:</strong> Please calm down, Recoleta. This is the method that the inmates have collectively decided to recognize. They're prepared to face the possible sacrifices that it brings.
 
-**Jailer:** This isn't about you or me. It's not our place to interfere with a procedure that has been proven both pragmatic and effective.
+<strong>Jailer:</strong> This isn't about you or me. It's not our place to interfere with a procedure that has been proven both pragmatic and effective.
 
-**Jailer:** My duty is to assist the inmates in maintaining order through the methods that they have established, and yours is to witness their self-governance, not judge it.
+<strong>Jailer:</strong> My duty is to assist the inmates in maintaining order through the methods that they have established, and yours is to witness their self-governance, not judge it.
 
-The jailer takes a deep breath. Her words clearly meant to convince herself as much as anyone listening.
+<em>The jailer takes a deep breath. Her words clearly meant to convince herself as much as anyone listening.</em>
 
-**Recoleta:** If everything somehow unfolds as it does in my novel, then every roll is already predetermined.
+<strong>Recoleta:</strong> If everything somehow unfolds as it does in my novel, then every roll is already predetermined.
 
-**Recoleta:** Vertin, do you remember the story I told you last night? The odds of both success and failure were consecutively multiplied.
+<strong>Recoleta:</strong> Vertin, do you remember the story I told you last night? The odds of both success and failure were consecutively multiplied.
 
-**Vertin:** I remember.
+<strong>Vertin:</strong> I remember.
 
-**Recoleta:** As soon as a character experiences a failure, they continue to suffer failures in an endless chain reaction.
+<strong>Recoleta:</strong> As soon as a character experiences a failure, they continue to suffer failures in an endless chain reaction.
 
-**Recoleta:** None of Edoardo's future dice rolls will ever result in a number higher than 10.
+<strong>Recoleta:</strong> None of Edoardo's future dice rolls will ever result in a number higher than 10.
 
-**Recoleta:** At this rate, this system ... this Sociedad ruled by the Dice of Babylon, is bound to collapse.
+<strong>Recoleta:</strong> At this rate, this system ... this Sociedad ruled by the Dice of Babylon, is bound to collapse.
 
-She looks around, realizing that her words—weighty as they seem to her—have garnered no attention.
+<em>She looks around, realizing that her words—weighty as they seem to her—have garnered no attention.</em>
 
-**Recoleta:** Edoardo will never receive any medication.
+<strong>Recoleta:</strong> Edoardo will never receive any medication.
 
-**Recoleta:** The moment he writes the keyword on the wall could very well be the moment he spells out his own death!
+<strong>Recoleta:</strong> The moment he writes the keyword on the wall could very well be the moment he spells out his own death!
 
-**Recoleta:** No, I can't let this happen. I have to do something!
+<strong>Recoleta:</strong> No, I can't let this happen. I have to do something!
 
-Recoleta rushes to the stage.
+<em>Recoleta rushes to the stage.</em>
 
-**Jailer:** Wait, Ms. Recoleta! What are you doing?
+<strong>Jailer:</strong> Wait, Ms. Recoleta! What are you doing?
 <!-- reader-body:end -->
-
-
 
 ### Trail · Gamble of Fate
 
@@ -3884,9 +2950,25 @@ Gamble of Fate
 
 Treatments, Entry 303
 
-December 1 Numbers 704-733 Each person is uniformly allocated 1 dose of chlorpromazine and 1 dose of thalidomide. December 3 Numbers 704-710, 712-730, 732-733 Each person is uniformly allocated 3 doses of chlorpromazine and 3 doses of thalidomide. December 7 Numbers 706-708, 712-717, 722-730, 732 Each person is uniformly allocated 6 doses of chlorpromazine and 11 doses of Veronal. ...
+December 1
 
+Numbers 704-733
 
+Each person is uniformly allocated 1 dose of chlorpromazine and 1 dose of thalidomide.
+
+December 3
+
+Numbers 704-710, 712-730, 732-733
+
+Each person is uniformly allocated 3 doses of chlorpromazine and 3 doses of thalidomide.
+
+December 7
+
+Numbers 706-708, 712-717, 722-730, 732
+
+Each person is uniformly allocated 6 doses of chlorpromazine and 11 doses of Veronal.
+
+...
 
 ---
 
@@ -3896,31 +2978,31 @@ December 1 Numbers 704-733 Each person is uniformly allocated 1 dose of chlorpro
 > The goddess delights in toying with the piety of her believers.
 
 <!-- reader-body:start -->
-On the stage, Octavia remains the picture of serenity as she orchestrates the congress.
+<em>On the stage, Octavia remains the picture of serenity as she orchestrates the congress.</em>
 
-**Octavia:** Ms. Recoleta, as a witness to the congress, you have the right to express your doubts—calmly.
+<strong>Octavia:</strong> Ms. Recoleta, as a witness to the congress, you have the right to express your doubts—calmly.
 
-**Recoleta:** Listen, you—
+<strong>Recoleta:</strong> Listen, you—
 
-She recalls the complaints of her two former companions, the jailer's dismissals, and the confused expressions of every editor she has ever faced.
+<em>She recalls the complaints of her two former companions, the jailer's dismissals, and the confused expressions of every editor she has ever faced.</em>
 
-If she were to lay out every detail of her novel here and now, she would only get the same response.
+<em>If she were to lay out every detail of her novel here and now, she would only get the same response.</em>
 
-**Recoleta:** \*huff\* No, it's nothing. It's just that I'd like to participate in the dice-rolling ceremony. May I?
+<strong>Recoleta:</strong> \*huff\* No, it's nothing. It's just that I'd like to participate in the dice-rolling ceremony. May I?
 
-**Octavia:** Of course! The very fact that you're standing here in the Panopticon proves that you share a common fate with it.
+<strong>Octavia:</strong> Of course! The very fact that you're standing here in the Panopticon proves that you share a common fate with it.
 
-Recoleta surveys the prisoners waiting to cast their die. Their expressions are serene, untroubled, calmly awaiting their fate. The joys and misfortunes of those before them do not affect the long, winding queue in the slightest.
+<em>Recoleta surveys the prisoners waiting to cast their die. Their expressions are serene, untroubled, calmly awaiting their fate. The joys and misfortunes of those before them do not affect the long, winding queue in the slightest.</em>
 
-She takes a deep breath.
+<em>She takes a deep breath.</em>
 
-**Recoleta:** It doesn't matter when I roll the Die, since the rolls are simply a reflection of the randomness of fate, right?
+<strong>Recoleta:</strong> It doesn't matter when I roll the Die, since the rolls are simply a reflection of the randomness of fate, right?
 
-**Octavia:** Precisely.
+<strong>Octavia:</strong> Precisely.
 
-**Recoleta:** Then, I'd like to perform my roll after the 27th inmate. Is that alright?
+<strong>Recoleta:</strong> Then, I'd like to perform my roll after the 27th inmate. Is that alright?
 
-**Octavia:** As you wish, Ms. Recoleta.
+<strong>Octavia:</strong> As you wish, Ms. Recoleta.
 
 ***
 
@@ -3928,463 +3010,214 @@ COMBAT:
 
 ***
 
-**Octavia:** It seems fate favors you, Ms. Recoleta.
+<strong>Octavia:</strong> It seems fate favors you, Ms. Recoleta.
 
-**Octavia:** Here are your supplies.
+<strong>Octavia:</strong> Here are your supplies.
 
-**Octavia:** Please be sure to follow the distribution rules of the congress. This is an essential structure of Comala and a belief shared by all its inmates. Honor it.
+<strong>Octavia:</strong> Please be sure to follow the distribution rules of the congress. This is an essential structure of Comala and a belief shared by all its inmates. Honor it.
 
-**Recoleta:** Just as I suspected.
+<strong>Recoleta:</strong> Just as I suspected.
 
-**Recoleta:** These supplies belong to me now, Octavia. I'm free to use them however I please.
+<strong>Recoleta:</strong> These supplies belong to me now, Octavia. I'm free to use them however I please.
 
-Recoleta strides toward Edoardo, who has curled up in a distant corner, clutching his head, as his body trembles in silence.
+<em>Recoleta strides toward Edoardo, who has curled up in a distant corner, clutching his head, as his body trembles in silence.</em>
 
-**Recoleta:** Here, Edoardo, take them.
+<strong>Recoleta:</strong> Here, Edoardo, take them.
 
-**Inmate IV:** ...?
+<strong>Inmate IV:</strong> ...?
 
-**Inmate IV:** B-But I haven't fulfilled my destiny yet.
+<strong>Inmate IV:</strong> B-But I haven't fulfilled my destiny yet.
 
-**Inmate IV:** These precious tablets and capsules ... I can't accept them. They are gifts from fate. The Die has placed them in your palm.
+<strong>Inmate IV:</strong> These precious tablets and capsules ... I can't accept them. They are gifts from fate. The Die has placed them in your palm.
 
-**Recoleta:** But I don't need them; you do.
+<strong>Recoleta:</strong> But I don't need them; you do.
 
-**Inmate IV:** Th-Thank you, kind miss.
+<strong>Inmate IV:</strong> Th-Thank you, kind miss.
 
-The prisoner's trembling stops. He blankly pinches his arm, as if trying to distinguish reality from dream.
+<em>The prisoner's trembling stops. He blankly pinches his arm, as if trying to distinguish reality from dream.</em>
 
-Then, all at once, he snatches the medication from her hands and shoves it into his mouth.
+<em>Then, all at once, he snatches the medication from her hands and shoves it into his mouth.</em>
 
-**Recoleta:** Edoardo?! What's wrong? A-Are you taking the medicine right now?
+<strong>Recoleta:</strong> Edoardo?! What's wrong? A-Are you taking the medicine right now?
 
-**Recoleta:** There's no need to rush. There's plenty of it. You can have it all.
+<strong>Recoleta:</strong> There's no need to rush. There's plenty of it. You can have it all.
 
-**Inmate I:** For goodness' sake, Edoardo! How could you squander fate's gifts like this?
+<strong>Inmate I:</strong> For goodness' sake, Edoardo! How could you squander fate's gifts like this?
 
-**Inmate I:** Kind miss, please, give me the medication. I need them more than anyone else.
+<strong>Inmate I:</strong> Kind miss, please, give me the medication. I need them more than anyone else.
 
-**Inmate II:** No, I'm the one who needs them most. Give me the medication. I beg of you.
+<strong>Inmate II:</strong> No, I'm the one who needs them most. Give me the medication. I beg of you.
 
-**Inmate II:** With the protection of these amulets, I might finally be able to get a peaceful night's sleep, no more trembling floors and wailing ghosts.
+<strong>Inmate II:</strong> With the protection of these amulets, I might finally be able to get a peaceful night's sleep, no more trembling floors and wailing ghosts.
 
-The prisoners shove and struggle, countless hands reaching toward the hapless writer, trying to snatch the small round pills of salvation.
+<em>The prisoners shove and struggle, countless hands reaching toward the hapless writer, trying to snatch the small round pills of salvation.</em>
 
-**Octavia:** Enough! Enough!!
+<strong>Octavia:</strong> Enough! Enough!!
 
-A blue glow spreads through the room, forcing the prisoners to clutch their heads and fall down to their knees. Their riot comes to an abrupt halt.
+<em>A blue glow spreads through the room, forcing the prisoners to clutch their heads and fall down to their knees. Their riot comes to an abrupt halt.</em>
 
-**Octavia:** You shouldn't have done that, Ms. Recoleta.
+<strong>Octavia:</strong> You shouldn't have done that, Ms. Recoleta.
 
-**Octavia:** Your ignorant generosity could shatter the very basis of our survival.
+<strong>Octavia:</strong> Your ignorant generosity could shatter the very basis of our survival.
 
-She steps toward Edoardo, now writhing in pain, and picks up a few stray capsules scattered at his feet.
+<em>She steps toward Edoardo, now writhing in pain, and picks up a few stray capsules scattered at his feet.</em>
 
-The pills dissolve into a stream of voided sand, vanishing as it pours through her fingers.
+<em>The pills dissolve into a stream of voided sand, vanishing as it pours through her fingers.</em>
 
-**Octavia:** We have never had such chaos at the congress. Understand this: We rely only on the randomness of fate to distribute supplies and assign responsibilities.
+<strong>Octavia:</strong> We have never had such chaos at the congress. Understand this: We rely only on the randomness of fate to distribute supplies and assign responsibilities.
 
-**Octavia:** If you disrupt this status quo, the entire system of the Panopticon will collapse beyond repair.
+<strong>Octavia:</strong> If you disrupt this status quo, the entire system of the Panopticon will collapse beyond repair.
 
-**Octavia:** It is only by respecting the arbitrariness of fate and adhering to the rules of the Die of Babylon that we have kept this place functioning all this time.
+<strong>Octavia:</strong> It is only by respecting the arbitrariness of fate and adhering to the rules of the Die of Babylon that we have kept this place functioning all this time.
 
-**Recoleta:** The Die of Babylon?!
+<strong>Recoleta:</strong> The Die of Babylon?!
 
-**Recoleta:** Tell me, how did you know this name? Are you the one orchestrating this whole thing?
+<strong>Recoleta:</strong> Tell me, how did you know this name? Are you the one orchestrating this whole thing?
 
-Recoleta, equally confused and furious, grabs the hostess's collar.
+<em>Recoleta, equally confused and furious, grabs the hostess's collar.</em>
 
-**Recoleta:** C-Could it be? Are you Aleph, just as Vertin suspected?
+<strong>Recoleta:</strong> C-Could it be? Are you Aleph, just as Vertin suspected?
 
-**Octavia:** Let go of me, Ms. Recoleta! Have you gone mad?
+<strong>Octavia:</strong> Let go of me, Ms. Recoleta! Have you gone mad?
 
-**Octavia:** The roll of the Die is absolutely random. I'm not orchestrating anything. Before the congress began, I made an oath. I intend to keep it.
+<strong>Octavia:</strong> The roll of the Die is absolutely random. I'm not orchestrating anything. Before the congress began, I made an oath. I intend to keep it.
 
-**Vertin:** Please, calm down, Ms. Recoleta. I think she's telling the truth.
+<strong>Vertin:</strong> Please, calm down, Ms. Recoleta. I think she's telling the truth.
 
-She lets go of her grip as the reality of their situation dawns on her.
+<em>She lets go of her grip as the reality of their situation dawns on her.</em>
 
-**Recoleta:** S-Sorry, Octavia, but, please, you have to tell me how you learned about the Die of Babylon.
+<strong>Recoleta:</strong> S-Sorry, Octavia, but, please, you have to tell me how you learned about the Die of Babylon.
 
-**Recoleta:** I must know. Only my pen pal and I should have any knowledge about this die.
+<strong>Recoleta:</strong> I must know. Only my pen pal and I should have any knowledge about this die.
 
-**Octavia:** I heard about it from the Physician. He described it as a symbol of collective consciousness that we could harness to maintain immaculate order in the Panopticon.
+<strong>Octavia:</strong> I heard about it from the Physician. He described it as a symbol of collective consciousness that we could harness to maintain immaculate order in the Panopticon.
 
-**Octavia:** The Comala Congress was coined, iterated, and perfected by the Physician based on this concept.
+<strong>Octavia:</strong> The Comala Congress was coined, iterated, and perfected by the Physician based on this concept.
 
-**Vertin:** The Physician again. Everything eventually leads back to him, just as we suspected.
+<strong>Vertin:</strong> The Physician again. Everything eventually leads back to him, just as we suspected.
 
-**Recoleta:** I see.
+<strong>Recoleta:</strong> I see.
 
-Recoleta casts her eyes over to the silent jaguar, who has remained wordless from beginning to end, watching it all unfold.
+<em>Recoleta casts her eyes over to the silent jaguar, who has remained wordless from beginning to end, watching it all unfold.</em>
 
-**Recoleta:** Jailer, we have to meet with the Physician in person, now.
+<strong>Recoleta:</strong> Jailer, we have to meet with the Physician in person, now.
 
-**Jailer:** As I've told you many times, Dr. Merlin is too busy at the moment.
+<strong>Jailer:</strong> As I've told you many times, Dr. Merlin is too busy at the moment.
 
-**Jailer:** I couldn't possibly trouble him over a novel and a pen pal. They're just fantasies.
+<strong>Jailer:</strong> I couldn't possibly trouble him over a novel and a pen pal. They're just fantasies.
 
-**Vertin:** Couldn't you make an exception?
+<strong>Vertin:</strong> Couldn't you make an exception?
 
-**Vertin:** What if they're not just fantasies? What if they're tied to the very survival of this place?
+<strong>Vertin:</strong> What if they're not just fantasies? What if they're tied to the very survival of this place?
 
-**Vertin:** Ms. Recoleta said the Panopticon could collapse because of the Die of Babylon.
+<strong>Vertin:</strong> Ms. Recoleta said the Panopticon could collapse because of the Die of Babylon.
 
-**Jailer:** Are you seriously telling me you believe that nonsense?
+<strong>Jailer:</strong> Are you seriously telling me you believe that nonsense?
 
-**Recoleta:** It wasn't nonsense, nor are they fantasies! You saw with your own eyes how I won the die roll!
+<strong>Recoleta:</strong> It wasn't nonsense, nor are they fantasies! You saw with your own eyes how I won the die roll!
 
-**Jailer:** It was just a coincidence.
+<strong>Jailer:</strong> It was just a coincidence.
 
-The jailer's words are at odds with the subtle motions of her eyes and face. The Foundation's investigators seize on a prime opportunity to apply pressure.
+<em>The jailer's words are at odds with the subtle motions of her eyes and face. The Foundation's investigators seize on a prime opportunity to apply pressure.</em>
 
-**Vertin:** What if we present you with stronger evidence to prove it's more than just a coincidence?
+<strong>Vertin:</strong> What if we present you with stronger evidence to prove it's more than just a coincidence?
 
-**Vertin:** If everything in the Panopticon proceeds according to Ms. Recoleta's novel, as she says, she should be able to predict what happens next.
+<strong>Vertin:</strong> If everything in the Panopticon proceeds according to Ms. Recoleta's novel, as she says, she should be able to predict what happens next.
 
-**Vertin:** Including the roll results of the "absolutely random" Die.
+<strong>Vertin:</strong> Including the roll results of the "absolutely random" Die.
 
-**Recoleta:** That's right! The Die of Babylon isn't random at all. It's nothing but a supercilious fraud veiled under the guise of fate, an enactor of the inescapable loop of history, and—
+<strong>Recoleta:</strong> That's right! The Die of Babylon isn't random at all. It's nothing but a supercilious fraud veiled under the guise of fate, an enactor of the inescapable loop of history, and—
 
-**Recoleta:** And not one of you is paying attention to me whatsoever. Ugh, to hell with this era of ignoring unknown writers.
+<strong>Recoleta:</strong> And not one of you is paying attention to me whatsoever. Ugh, to hell with this era of ignoring unknown writers.
 
-**Vertin:** Ms. Recoleta, please make your prediction for the next inmate's die roll.
+<strong>Vertin:</strong> Ms. Recoleta, please make your prediction for the next inmate's die roll.
 
-**Vertin:** This way, you can prove to Ms. Jailer the irrefutable connection between Comala and your novel, The Rise and Fall of Sanity.
+<strong>Vertin:</strong> This way, you can prove to Ms. Jailer the irrefutable connection between Comala and your novel, The Rise and Fall of Sanity.
 
-**Recoleta:** You finally remembered its name! Oh, what sweet balm to my spirit!
+<strong>Recoleta:</strong> You finally remembered its name! Oh, what sweet balm to my spirit!
 
-**Vertin:** Ms. Octavia, please continue the congress, and let the next inmate perform their roll. Then Ms. Recoleta's statement will be proven true.
+<strong>Vertin:</strong> Ms. Octavia, please continue the congress, and let the next inmate perform their roll. Then Ms. Recoleta's statement will be proven true.
 
-The hostess of the congress remains noncommittal.
+<em>The hostess of the congress remains noncommittal.</em>
 
-**Octavia:** I appreciate the reminder. No matter the interruption, the Comala Congress must go on, though not for Ms. Recoleta's sake, of course.
+<strong>Octavia:</strong> I appreciate the reminder. No matter the interruption, the Comala Congress must go on, though not for Ms. Recoleta's sake, of course.
 
-**Octavia:** Next inmate, please.
+<strong>Octavia:</strong> Next inmate, please.
 
-Following the die's designated order, the next prisoner steps forward to roll.
+<em>Following the die's designated order, the next prisoner steps forward to roll.</em>
 
-**Octavia:** Hello, Inmate García. You know what to do.
+<strong>Octavia:</strong> Hello, Inmate García. You know what to do.
 
-**García:** Of course.
+<strong>García:</strong> Of course.
 
-**Recoleta:** "The 6th face. A broken pillar. The conflux of fortune and calamity."
+<strong>Recoleta:</strong> "The 6th face. A broken pillar. The conflux of fortune and calamity."
 
-**Recoleta:** So, the result of the next roll will be a 6.
+<strong>Recoleta:</strong> So, the result of the next roll will be a 6.
 
-Her prophetic precision plunges the Hall of New Encounters into breathless silence.
+<em>Her prophetic precision plunges the Hall of New Encounters into breathless silence.</em>
 
-**Octavia:** As fate reveals, the number is 6.
+<strong>Octavia:</strong> As fate reveals, the number is 6.
 
-**Vertin:** Just as Ms. Recoleta predicted.
+<strong>Vertin:</strong> Just as Ms. Recoleta predicted.
 
-**Jailer:** That could still be a coincidence. Do it again.
+<strong>Jailer:</strong> That could still be a coincidence. Do it again.
 
-**Recoleta:** "The 13th face. A bewildering cadenza lacking a true beginning or end."
+<strong>Recoleta:</strong> "The 13th face. A bewildering cadenza lacking a true beginning or end."
 
-**Recoleta:** "The 4th face. A drowning man used the last of his strength to swim to safety, only to discover he'd mistaken a mirror for the surface of the water."
+<strong>Recoleta:</strong> "The 4th face. A drowning man used the last of his strength to swim to safety, only to discover he'd mistaken a mirror for the surface of the water."
 
-**Recoleta:** "The 17th face. He limped toward the distant oasis, only for the faint moisture and eerie stillness to cruelly reveal it as a mirage."
+<strong>Recoleta:</strong> "The 17th face. He limped toward the distant oasis, only for the faint moisture and eerie stillness to cruelly reveal it as a mirage."
 
-**Recoleta:** "The 6th face. Another broken pillar, with identical cracks to the last. It confirmed the Paracausality Researcher's hypothesis—this place used to be a circular building."
+<strong>Recoleta:</strong> "The 6th face. Another broken pillar, with identical cracks to the last. It confirmed the Paracausality Researcher's hypothesis—this place used to be a circular building."
 
-**Recoleta:** Is that enough? I've almost finished the entire chapter.
+<strong>Recoleta:</strong> Is that enough? I've almost finished the entire chapter.
 
-**Octavia:** It's not possible.
+<strong>Octavia:</strong> It's not possible.
 
-One "coincidence" after another begins to stir into an uproar.
+<em>One "coincidence" after another begins to stir into an uproar.</em>
 
-The coincidences appear endless.
+<em>The coincidences appear endless.</em>
 
-**Octavia:** Who are you?
+<strong>Octavia:</strong> Who are you?
 
-**Recoleta:** I'm sorry if this comes as a shock to you, but I did warn you, Octavia.
+<strong>Recoleta:</strong> I'm sorry if this comes as a shock to you, but I did warn you, Octavia.
 
-**Recoleta:** Now, it's proven. The Die of Babylon is anything but the so-called "randomness of fate."
+<strong>Recoleta:</strong> Now, it's proven. The Die of Babylon is anything but the so-called "randomness of fate."
 
-**Octavia:** Have you been sent here by some god, or are you a Hopi prophet?
+<strong>Octavia:</strong> Have you been sent here by some god, or are you a Hopi prophet?
 
-**Octavia:** Have you brought this knowledge to save us, or to shatter our beliefs, our world?
+<strong>Octavia:</strong> Have you brought this knowledge to save us, or to shatter our beliefs, our world?
 
-A question destined never to need an answer. She lets her eyes fall into the cardboard box and onto the twenty-sided die. The ridiculousness of its nature becomes starkly visible.
+<em>A question destined never to need an answer. She lets her eyes fall into the cardboard box and onto the twenty-sided die. The ridiculousness of its nature becomes starkly visible.</em>
 
-**Octavia:** What is this thing in my hand? What are we? What is this prison?
+<strong>Octavia:</strong> What is this thing in my hand? What are we? What is this prison?
 
-**Jailer:** I don't know if it's some kind of sorcery or arcane skill, but it's unfathomable.
+<strong>Jailer:</strong> I don't know if it's some kind of sorcery or arcane skill, but it's unfathomable.
 
-**Jailer:** I'll take you to the Physician. Not because of your earlier request, but because the situation has escalated beyond my means.
+<strong>Jailer:</strong> I'll take you to the Physician. Not because of your earlier request, but because the situation has escalated beyond my means.
 
-**Jailer:** The overseer of the Panopticon will decide how to handle your situation.
+<strong>Jailer:</strong> The overseer of the Panopticon will decide how to handle your situation.
 
-**Vertin:** To be honest, Ms. Recoleta. I wasn't sure you'd be able to correctly predict everything.
+<strong>Vertin:</strong> To be honest, Ms. Recoleta. I wasn't sure you'd be able to correctly predict everything.
 
-**Sonetto:** Timekeeper, are you saying that you risked everything on a hunch?
+<strong>Sonetto:</strong> Timekeeper, are you saying that you risked everything on a hunch?
 
-**Vertin:** It worked, didn't it?
+<strong>Vertin:</strong> It worked, didn't it?
 
-**Jailer:** Come with me. Dr. Merlin's office is in the central tower.
+<strong>Jailer:</strong> Come with me. Dr. Merlin's office is in the central tower.
 
-For her part, the now vindicated writer follows at the end of the line, letting her mind race like a bullet train.
+<em>For her part, the now vindicated writer follows at the end of the line, letting her mind race like a bullet train.</em>
 
-**Recoleta:** In the sixth version of my novel, everyone in the town dies because of the Die of Babylon, for only death can close the loop of history.
+<strong>Recoleta:</strong> In the sixth version of my novel, everyone in the town dies because of the Die of Babylon, for only death can close the loop of history.
 
-**Recoleta:** And Jailer, you're the Bank Clerk, right?
+<strong>Recoleta:</strong> And Jailer, you're the Bank Clerk, right?
 
-**Recoleta:** So, in the end, will you also have a meltdown, like the Bank Clerk does, when he realizes that he and the Dune Piscator are the same person?
+<strong>Recoleta:</strong> So, in the end, will you also have a meltdown, like the Bank Clerk does, when he realizes that he and the Dune Piscator are the same person?
 
-**Recoleta:** If all of this is tied to The Rise and Fall of Sanity, then, as its creator ...
+<strong>Recoleta:</strong> If all of this is tied to The Rise and Fall of Sanity, then, as its creator ...
 
-**Recoleta:** I will get to the bottom of this.
+<strong>Recoleta:</strong> I will get to the bottom of this.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The goddess delights in toying with the piety of her believers.
-
-### Segment 1 · `script 100915`
-
-> **Title card：** Soothsayer, Worldmaker
-
-On the stage, Octavia remains the picture of serenity as she orchestrates the congress.
-
-**Octavia**：Ms. Recoleta, as a witness to the congress, you have the right to express your doubts—calmly.
-
-**Recoleta**：Listen, you—
-
-She recalls the complaints of her two former companions, the jailer's dismissals, and the confused expressions of every editor she has ever faced.
-
-If she were to lay out every detail of her novel here and now, she would only get the same response.
-
-**Recoleta**：*huff* No, it's nothing. It's just that I'd like to participate in the dice-rolling ceremony. May I?
-
-**Octavia**：Of course! The very fact that you're standing here in the Panopticon proves that you share a common fate with it.
-
-Recoleta surveys the prisoners waiting to cast their die. Their expressions are serene, untroubled, calmly awaiting their fate. The joys and misfortunes of those before them do not affect the long, winding queue in the slightest.
-
-She takes a deep breath.
-
-**Recoleta**：It doesn't matter when I roll the Die, since the rolls are simply a reflection of the randomness of fate, right?
-
-**Octavia**：Precisely.
-
-**Recoleta**：Then, I'd like to perform my roll after the 27th inmate. Is that alright?
-
-**Octavia**：As you wish, Ms. Recoleta.
-
-### Segment 2 · `script 100916`
-
-**Octavia**：It seems fate favors you, Ms. Recoleta.
-
-**Octavia**：Here are your supplies.
-
-**Octavia**：Please be sure to follow the distribution rules of the congress. This is an essential structure of Comala and a belief shared by all its inmates. Honor it.
-
-**Recoleta**：Just as I suspected.
-
-**Recoleta**：These supplies belong to me now, Octavia. I'm free to use them however I please.
-
-Recoleta strides toward Edoardo, who has curled up in a distant corner, clutching his head, as his body trembles in silence.
-
-**Recoleta**：Here, Edoardo, take them.
-
-**Inmate IV**：...?
-
-**Inmate IV**：B-But I haven't fulfilled my destiny yet.
-
-**Inmate IV**：These precious tablets and capsules ... I can't accept them. They are gifts from fate. The Die has placed them in your palm.
-
-**Recoleta**：But I don't need them; you do.
-
-**Inmate IV**：Th-Thank you, kind miss.
-
-The prisoner's trembling stops. He blankly pinches his arm, as if trying to distinguish reality from dream.
-
-Then, all at once, he snatches the medication from her hands and shoves it into his mouth.
-
-**Recoleta**：Edoardo?! What's wrong? A-Are you taking the medicine right now?
-
-**Recoleta**：There's no need to rush. There's plenty of it. You can have it all.
-
-**Inmate I**：For goodness' sake, Edoardo! How could you squander fate's gifts like this?
-
-**Inmate I**：Kind miss, please, give me the medication. I need them more than anyone else.
-
-**Inmate II**：No, I'm the one who needs them most. Give me the medication. I beg of you.
-
-**Inmate II**：With the protection of these <glitch>amulets</glitch>, I might finally be able to get a peaceful night's sleep, no more trembling floors and wailing ghosts.
-
-The prisoners shove and struggle, countless hands reaching toward the hapless writer, trying to snatch the small round pills of salvation.
-
-**Octavia**：Enough! Enough!!
-
-A blue glow spreads through the room, forcing the prisoners to clutch their heads and fall down to their knees. Their riot comes to an abrupt halt.
-
-**Octavia**：You shouldn't have done that, Ms. Recoleta.
-
-**Octavia**：Your ignorant generosity could shatter the very basis of our survival.
-
-She steps toward Edoardo, now writhing in pain, and picks up a few stray capsules scattered at his feet.
-
-The pills dissolve into a stream of voided sand, vanishing as it pours through her fingers.
-
-**Octavia**：We have never had such chaos at the congress. Understand this: We rely only on the randomness of fate to distribute supplies and assign responsibilities.
-
-**Octavia**：If you disrupt this status quo, the entire system of the Panopticon will collapse beyond repair.
-
-**Octavia**：It is only by respecting the arbitrariness of fate and adhering to the rules of the <glitch>Die of Babylon</glitch> that we have kept this place functioning all this time.
-
-**Recoleta**：The Die of Babylon?!
-
-**Recoleta**：Tell me, how did you know this name? Are you the one orchestrating this whole thing?
-
-Recoleta, equally confused and furious, grabs the hostess's collar.
-
-**Recoleta**：C-Could it be? Are you Aleph, just as Vertin suspected?
-
-**Octavia**：Let go of me, Ms. Recoleta! Have you gone mad?
-
-**Octavia**：The roll of the Die is absolutely random. I'm not orchestrating anything. Before the congress began, I made an oath. I intend to keep it.
-
-**Vertin**：Please, calm down, Ms. Recoleta. I think she's telling the truth.
-
-She lets go of her grip as the reality of their situation dawns on her.
-
-**Recoleta**：S-Sorry, Octavia, but, please, you have to tell me how you learned about the Die of Babylon.
-
-**Recoleta**：I must know. Only my pen pal and I should have any knowledge about this die.
-
-**Octavia**：I heard about it from the Physician. He described it as a symbol of collective consciousness that we could harness to maintain immaculate order in the Panopticon.
-
-**Octavia**：The Comala Congress was coined, iterated, and perfected by the Physician based on this concept.
-
-**Vertin**：The Physician again. Everything eventually leads back to him, just as we suspected.
-
-**Recoleta**：I see.
-
-Recoleta casts her eyes over to the silent jaguar, who has remained wordless from beginning to end, watching it all unfold.
-
-**Recoleta**：Jailer, we have to meet with the Physician in person, now.
-
-**Jailer**：As I've told you many times, Dr. Merlin is too busy at the moment.
-
-**Jailer**：I couldn't possibly trouble him over a novel and a pen pal. They're just fantasies.
-
-**Vertin**：Couldn't you make an exception?
-
-**Vertin**：What if they're not just fantasies? What if they're tied to the very survival of this place?
-
-**Vertin**：Ms. Recoleta said the Panopticon could collapse because of the Die of Babylon.
-
-**Jailer**：Are you seriously telling me you believe that nonsense?
-
-**Recoleta**：It wasn't nonsense, nor are they fantasies! You saw with your own eyes how I won the die roll!
-
-**Jailer**：It was just a coincidence.
-
-The jailer's words are at odds with the subtle motions of her eyes and face. The Foundation's investigators seize on a prime opportunity to apply pressure.
-
-**Vertin**：What if we present you with stronger evidence to prove it's more than just a coincidence?
-
-**Vertin**：If everything in the Panopticon proceeds according to Ms. Recoleta's novel, as she says, she should be able to predict what happens next.
-
-**Vertin**：Including the roll results of the "absolutely random" Die.
-
-**Recoleta**：That's right! The <glitch>Die of Babylon</glitch> isn't random at all. It's nothing but a supercilious fraud veiled under the guise of fate, an enactor of the inescapable loop of history, and—
-
-**Recoleta**：And not one of you is paying attention to me whatsoever. Ugh, to hell with this era of ignoring unknown writers.
-
-**Vertin**：Ms. Recoleta, please make your prediction for the next inmate's die roll.
-
-**Vertin**：This way, you can prove to Ms. Jailer the irrefutable connection between Comala and your novel, The Rise and Fall of Sanity.
-
-**Recoleta**：You finally remembered its name! Oh, what sweet balm to my spirit!
-
-**Vertin**：Ms. Octavia, please continue the congress, and let the next inmate perform their roll. Then Ms. Recoleta's statement will be proven true.
-
-The hostess of the congress remains noncommittal.
-
-**Octavia**：I appreciate the reminder. No matter the interruption, the Comala Congress must go on, though not for Ms. Recoleta's sake, of course.
-
-**Octavia**：Next inmate, please.
-
-Following the die's designated order, the next prisoner steps forward to roll.
-
-**Octavia**：Hello, Inmate García. You know what to do.
-
-**García**：Of course.
-
-**Recoleta**："The 6th face. A broken pillar. The conflux of fortune and calamity."
-
-**Recoleta**：So, the result of the next roll will be a 6.
-
-Her prophetic precision plunges the Hall of New Encounters into breathless silence.
-
-**Octavia**：As fate reveals, the number is 6.
-
-**Vertin**：Just as Ms. Recoleta predicted.
-
-**Jailer**：That could still be a coincidence. Do it again.
-
-**Recoleta**："The 13th face. A bewildering cadenza lacking a true beginning or end."
-
-**Recoleta**："The 4th face. A drowning man used the last of his strength to swim to safety, only to discover he'd mistaken a mirror for the surface of the water."
-
-**Recoleta**："The 17th face. He limped toward the distant oasis, only for the faint moisture and eerie stillness to cruelly reveal it as a mirage."
-
-**Recoleta**："The 6th face. Another broken pillar, with identical cracks to the last. It confirmed the Paracausality Researcher's hypothesis—this place used to be a circular building."
-
-**Recoleta**：Is that enough? I've almost finished the entire chapter.
-
-**Octavia**：It's not possible.
-
-One "coincidence" after another begins to stir into an uproar.
-
-The coincidences appear endless.
-
-**Octavia**：Who are you?
-
-**Recoleta**：I'm sorry if this comes as a shock to you, but I did warn you, Octavia.
-
-**Recoleta**：Now, it's proven. The Die of Babylon is anything but the so-called "randomness of fate."
-
-**Octavia**：Have you been sent here by some god, or are you a Hopi prophet?
-
-**Octavia**：Have you brought this knowledge to save us, or to shatter our beliefs, our world?
-
-A question destined never to need an answer. She lets her eyes fall into the cardboard box and onto the twenty-sided die. The ridiculousness of its nature becomes starkly visible.
-
-**Octavia**：What is this thing in my hand? What are we? What is this prison?
-
-**Jailer**：I don't know if it's some kind of sorcery or arcane skill, but it's unfathomable.
-
-**Jailer**：I'll take you to the Physician. Not because of your earlier request, but because the situation has escalated beyond my means.
-
-**Jailer**：The overseer of the Panopticon will decide how to handle your situation.
-
-**Vertin**：To be honest, Ms. Recoleta. I wasn't sure you'd be able to correctly predict everything.
-
-**Sonetto**：Timekeeper, are you saying that you risked everything on a hunch?
-
-**Vertin**：It worked, didn't it?
-
-**Jailer**：Come with me. Dr. Merlin's office is in the central tower.
-
-For her part, the now vindicated writer follows at the end of the line, letting her mind race like a bullet train.
-
-**Recoleta**：In the sixth version of my novel, everyone in the town dies because of the Die of Babylon, for only death can close the loop of history.
-
-**Recoleta**：And Jailer, you're the Bank Clerk, right?
-
-**Recoleta**：So, in the end, will you also have a meltdown, like the Bank Clerk does, when he realizes that he and the Dune Piscator are the same person?
-
-**Recoleta**：If all of this is tied to The Rise and Fall of Sanity, then, as its creator ...
-
-**Recoleta**：I will get to the bottom of this.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · The Weaving of Shadows, Volume V
 
@@ -4396,9 +3229,6 @@ For her part, the now vindicated writer follows at the end of the line, letting 
 
 The Weaving of Shadows, Volume V
 
-
-[The Weaving of Shadows](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002905)
-
 ---
 
 <a id="episode-10912"></a>
@@ -4409,59 +3239,55 @@ The Weaving of Shadows, Volume V
 <!-- reader-body:start -->
 Central Tower Waiting Area
 
+<em>An otherwise tidy room is covered in fine scratches and small unidentifiable stains. The smell of disinfectant lingers in the air, mixed with mildew.</em>
 
+<strong>Jailer:</strong> Wait here a moment.
 
-> **Title card：** Behind the Operating Curtain
+<strong>Jailer:</strong> I'll report the situation and your request to Dr. Merlin.
 
-An otherwise tidy room is covered in fine scratches and small unidentifiable stains. The smell of disinfectant lingers in the air, mixed with mildew.
+<strong>Jailer:</strong> However, since he's always busy, I can't guarantee he'll agree to meet you, but I'll do my best to persuade him.
 
-**Jailer:** Wait here a moment.
+<em>The jaguar's figure slinks out through the inner door.</em>
 
-**Jailer:** I'll report the situation and your request to Dr. Merlin.
+<strong>Vertin:</strong> Now's our chance, Sonetto.
 
-**Jailer:** However, since he's always busy, I can't guarantee he'll agree to meet you, but I'll do my best to persuade him.
+<strong>Sonetto:</strong> Our chance? What do you mean, Timekeeper?
 
-The jaguar's figure slinks out through the inner door.
+<strong>Vertin:</strong> It's unlikely that the jailer will let us search the central tower, even in this situation. We should take the initiative and look for clues while she's away.
 
-**Vertin:** Now's our chance, Sonetto.
+<strong>Sonetto:</strong> I-I see, Timekeeper. I will do my best.
 
-**Sonetto:** Our chance? What do you mean, Timekeeper?
+<em>Sonetto swiftly conducts a thoroughly unauthorized search.</em>
 
-**Vertin:** It's unlikely that the jailer will let us search the central tower, even in this situation. We should take the initiative and look for clues while she's away.
+<strong>Vertin:</strong> Thank you for your assistance, Ms. Recoleta. Without your precise predictions, we wouldn't be standing here now.
 
-**Sonetto:** I-I see, Timekeeper. I will do my best.
+<strong>Vertin:</strong> I haven't yet grasped the connection between the Die, your novel, and what's happening in this place, but ...
 
-Sonetto swiftly conducts a thoroughly unauthorized search.
+<strong>Vertin:</strong> By process of elimination, it's almost certain that your pen pal, Aleph, is right behind this door.
 
-**Vertin:** Thank you for your assistance, Ms. Recoleta. Without your precise predictions, we wouldn't be standing here now.
+<strong>Recoleta:</strong> Sometimes I envy your decisiveness, Vertin. I'm sure many people have praised the special talent of yours.
 
-**Vertin:** I haven't yet grasped the connection between the Die, your novel, and what's happening in this place, but ...
+<strong>Vertin:</strong> Are you alright? You don't seem as excited as when we first entered Comala.
 
-**Vertin:** By process of elimination, it's almost certain that your pen pal, Aleph, is right behind this door.
+<em>Recoleta holds her gaze on the tightly shut door, uncertain whether she hopes it will open now or ever again.</em>
 
-**Recoleta:** Sometimes I envy your decisiveness, Vertin. I'm sure many people have praised the special talent of yours.
+<strong>Recoleta:</strong> The all-seeing sentinel of the Panopticon, veiled within the central tower ... If it truly is Aleph, I—
 
-**Vertin:** Are you alright? You don't seem as excited as when we first entered Comala.
+<strong>Recoleta:</strong> I don't know how to face such a terrifying and increasingly plausible reality.
 
-Recoleta holds her gaze on the tightly shut door, uncertain whether she hopes it will open now or ever again.
+<strong>Sonetto:</strong> Sorry to interrupt, but, Timekeeper, I think you'll want to see these.
 
-**Recoleta:** The all-seeing sentinel of the Panopticon, veiled within the central tower ... If it truly is Aleph, I—
+<strong>Vertin:</strong> Signed "Urd." This is a letter from Dr. Dores.
 
-**Recoleta:** I don't know how to face such a terrifying and increasingly plausible reality.
+<em>The delicate signature matches the one in the manuscript folder.</em>
 
-**Sonetto:** Sorry to interrupt, but, Timekeeper, I think you'll want to see these.
+<strong>Recoleta:</strong> Her handwriting—It's as beautiful as I'd imagined. Who is it addressed to?
 
-**Vertin:** Signed "Urd." This is a letter from Dr. Dores.
+<strong>Recoleta:</strong> "Dear Mr. Aleph ..." Aleph?!
 
-The delicate signature matches the one in the manuscript folder.
+<strong>Vertin:</strong> Looks like Dores and Aleph are acquaintances. Or, at least, they've had some correspondence.
 
-**Recoleta:** Her handwriting—It's as beautiful as I'd imagined. Who is it addressed to?
-
-**Recoleta:** "Dear Mr. Aleph ..." Aleph?!
-
-**Vertin:** Looks like Dores and Aleph are acquaintances. Or, at least, they've had some correspondence.
-
-**Vertin:** "Dear Mr. Aleph, my apologies if this reaches you at an inconvenient time. I am Dores, pen name 'Urd,' an ordinary inmate of the Panopticon of Comala. I write seeking your guidance, if you wouldn't mind offering it to me."
+<strong>Vertin:</strong> "Dear Mr. Aleph, my apologies if this reaches you at an inconvenient time. I am Dores, pen name 'Urd,' an ordinary inmate of the Panopticon of Comala. I write seeking your guidance, if you wouldn't mind offering it to me."
 
 Dear Mr. Aleph,
 
@@ -4471,13 +3297,13 @@ I heard from the Physician, Dr. Merlin, that you have the answer to every questi
 
 I have something I wish to ask you. What exactly is your role at the prison? Chief warden? A secret backer? An observer who dominates the prison? Are you truly the supreme ruler of the Panopticon of Comala?
 
-**Dores:** "I heard from the Physician, Dr. Merlin, that ..."
+<strong>Dores:</strong> "I heard from the Physician, Dr. Merlin, that ..."
 
-**Dores:** You have the answer to every question—a statement which has been echoed by the Idealist and the other inmates.
+<strong>Dores:</strong> You have the answer to every question—a statement which has been echoed by the Idealist and the other inmates.
 
-**Dores:** I have something I wish to ask you. What exactly is your role at the prison? Chief warden? A secret backer? An observer who dominates the prison? Are you truly the supreme ruler of the Panopticon of Comala?
+<strong>Dores:</strong> I have something I wish to ask you. What exactly is your role at the prison? Chief warden? A secret backer? An observer who dominates the prison? Are you truly the supreme ruler of the Panopticon of Comala?
 
-They tear open the next letter, eager to read on.
+<em>They tear open the next letter, eager to read on.</em>
 
 Dear Urd,
 
@@ -4485,186 +3311,184 @@ I do indeed have answers for every question, including yours. I'm afraid every o
 
 And allow me to point out that your identity isn't as ordinary as you claim. Why is it that you, my fellow inmate and guest of Manus Vindictae, are so interested in Comala?
 
-**Aleph:** Dear Urd,
+<strong>Aleph:</strong> Dear Urd,
 
-**Aleph:** I do indeed have answers for every question, including yours. I'm afraid every one of your speculations is off the mark. I am merely an inmate who chose to imprison himself here.
+<strong>Aleph:</strong> I do indeed have answers for every question, including yours. I'm afraid every one of your speculations is off the mark. I am merely an inmate who chose to imprison himself here.
 
-**Aleph:** And allow me to point out that your identity isn't as ordinary as you claim. Why is it that you, my fellow inmate and guest of Manus Vindictae, are so interested in Comala?
+<strong>Aleph:</strong> And allow me to point out that your identity isn't as ordinary as you claim. Why is it that you, my fellow inmate and guest of Manus Vindictae, are so interested in Comala?
 
-**Vertin:** Dr. Dores, a guest of Manus Vindictae?
+<strong>Vertin:</strong> Dr. Dores, a guest of Manus Vindictae?
 
-A muffled shattering of glass interrupts their reading.
+<em>A muffled shattering of glass interrupts their reading.</em>
 
-**Sonetto:** It came from inside the room. Do you think they're okay?
+<strong>Sonetto:</strong> It came from inside the room. Do you think they're okay?
 
-**Recoleta:** The jailer and the Physician! What happened?
+<strong>Recoleta:</strong> The jailer and the Physician! What happened?
 
-The door defies any attempt at an answer, sealing all the events from view.
+<em>The door defies any attempt at an answer, sealing all the events from view.</em>
 
-**Vertin:** I'm not sure, but it could be bad. Come on. Let's go in and see if they're alright.
+<strong>Vertin:</strong> I'm not sure, but it could be bad. Come on. Let's go in and see if they're alright.
 
 Central Tower Surgical Theater
 
-The unlocked door leads to another room, more decrepit and oppressive than the last.
+<em>The unlocked door leads to another room, more decrepit and oppressive than the last.</em>
 
-A cold operating table lies in the center, surrounded by scattered bottles and medical instruments.
+<em>A cold operating table lies in the center, surrounded by scattered bottles and medical instruments.</em>
 
-**Vertin:** It seems we've stumbled upon the Physician's—
+<strong>Vertin:</strong> It seems we've stumbled upon the Physician's—
 
-**Recoleta:** The Physician's office. I should've known. But, is this an operating room?
+<strong>Recoleta:</strong> The Physician's office. I should've known. But, is this an operating room?
 
-**Recoleta:** As if this prison wasn't bizarre enough already.
+<strong>Recoleta:</strong> As if this prison wasn't bizarre enough already.
 
-Inside the narrow operating room, the jaguar reacts badly to their intrusion.
+<em>Inside the narrow operating room, the jaguar reacts badly to their intrusion.</em>
 
-**Jailer:** Didn't I tell you to wait outside? What do you think you're doing, barging in like this?
+<strong>Jailer:</strong> Didn't I tell you to wait outside? What do you think you're doing, barging in like this?
 
-**Recoleta:** We were just worried about your safety, Jailer.
+<strong>Recoleta:</strong> We were just worried about your safety, Jailer.
 
-**Jailer:** Enough. Get out of—
+<strong>Jailer:</strong> Enough. Get out of—
 
-**???:** Quiet!
+<strong>???:</strong> Quiet!
 
-**The Physician:** The reptilian complex governs all our fundamental functions.
+<strong>The Physician:</strong> The reptilian complex governs all our fundamental functions.
 
-**The Physician:** Our heartbeat, breathing, fight-or-flight responses, and our territory and hierarchy awareness—our primitive ancestors, like reptiles and birds, followed such instincts to survive.
+<strong>The Physician:</strong> Our heartbeat, breathing, fight-or-flight responses, and our territory and hierarchy awareness—our primitive ancestors, like reptiles and birds, followed such instincts to survive.
 
-**The Physician:** Through millions of years of evolution, we developed the limbic system.
+<strong>The Physician:</strong> Through millions of years of evolution, we developed the limbic system.
 
-**The Physician:** This processes emotions and forms memories. It allows us to feel—fear, sadness, anger, joy—our behaviors are given "meaning."
+<strong>The Physician:</strong> This processes emotions and forms memories. It allows us to feel—fear, sadness, anger, joy—our behaviors are given "meaning."
 
-**The Physician:** Now, it's the neocortex that makes up more than two-thirds of our total brain volume.
+<strong>The Physician:</strong> Now, it's the neocortex that makes up more than two-thirds of our total brain volume.
 
-**The Physician:** Language, perception, logical reasoning, abstract thought—this is what forms the complexity of human nature. We read, create, perceive. We try to understand both the world and ourselves. We are forever setting goals, one after another.
+<strong>The Physician:</strong> Language, perception, logical reasoning, abstract thought—this is what forms the complexity of human nature. We read, create, perceive. We try to understand both the world and ourselves. We are forever setting goals, one after another.
 
-**The Physician:** And all this—these multitudes—happens within the confines of the skull, in the tight folds of the crowded cerebral cortex.
+<strong>The Physician:</strong> And all this—these multitudes—happens within the confines of the skull, in the tight folds of the crowded cerebral cortex.
 
-**Vertin:** Is he performing surgery?
+<strong>Vertin:</strong> Is he performing surgery?
 
-**The Physician:** Such a delicate and elaborate organ.
+<strong>The Physician:</strong> Such a delicate and elaborate organ.
 
-**The Physician:** Were it unable to forget, what would come of it?
+<strong>The Physician:</strong> Were it unable to forget, what would come of it?
 
-**The Physician:** Can this space, no larger than the palm of my hand, truly accommodate dozens of people at once?
+<strong>The Physician:</strong> Can this space, no larger than the palm of my hand, truly accommodate dozens of people at once?
 
-At last, the Physician sets down his operating scissors and needle, signaling the end of the surgery. Yet at the same time, the old machine issues an alarm, signaling that his patient's vital signs are wavering.
+<em>At last, the Physician sets down his operating scissors and needle, signaling the end of the surgery. Yet at the same time, the old machine issues an alarm, signaling that his patient's vital signs are wavering.</em>
 
-**Recoleta:** What's happened to the patient? It looks like he's dying.
+<strong>Recoleta:</strong> What's happened to the patient? It looks like he's dying.
 
-Her anxiety rises as the question goes unanswered. On the screen, the last waveforms disappear, leaving only a constant flat tone.
+<em>Her anxiety rises as the question goes unanswered. On the screen, the last waveforms disappear, leaving only a constant flat tone.</em>
 
-**Recoleta:** Did the surgery fail?
+<strong>Recoleta:</strong> Did the surgery fail?
 
-**The Physician:** Nonsense! The surgery was a tremendous success.
+<strong>The Physician:</strong> Nonsense! The surgery was a tremendous success.
 
-**The Physician:** I have erased his debilitating hysteria and restored order to the Panopticon.
+<strong>The Physician:</strong> I have erased his debilitating hysteria and restored order to the Panopticon.
 
-**The Physician:** What are you trying to achieve by barging in here?
+<strong>The Physician:</strong> What are you trying to achieve by barging in here?
 
-The man behind the operating table stares at the uninvited guests expectantly but does not give them a chance to respond.
+<em>The man behind the operating table stares at the uninvited guests expectantly but does not give them a chance to respond.</em>
 
-**The Physician:** Forget it. The next operation requires my attention.
+<strong>The Physician:</strong> Forget it. The next operation requires my attention.
 
-**The Physician:** Jailer, show them out. Bring me the next patient in 15 minutes.
+<strong>The Physician:</strong> Jailer, show them out. Bring me the next patient in 15 minutes.
 
-**Jailer:** I'm sorry, Ms. Vertin. I'm afraid you have to leave now.
+<strong>Jailer:</strong> I'm sorry, Ms. Vertin. I'm afraid you have to leave now.
 
-Recoleta steps forward, blocking their path. There is a hint of pleading in her voice.
+<em>Recoleta steps forward, blocking their path. There is a hint of pleading in her voice.</em>
 
-**Recoleta:** Please, just let us speak with you! It'll only take a moment! I have something very important I need to ask.
+<strong>Recoleta:</strong> Please, just let us speak with you! It'll only take a moment! I have something very important I need to ask.
 
-Her question is not given time to take shape.
+<em>Her question is not given time to take shape.</em>
 
-**The Physician:** Important? Nothing is of greater importance than my experiments in the Panopticon, outsiders.
+<strong>The Physician:</strong> Important? Nothing is of greater importance than my experiments in the Panopticon, outsiders.
 
-**The Physician:** To ensure they continue, the stability of time and schedule is absolutely paramount.
+<strong>The Physician:</strong> To ensure they continue, the stability of time and schedule is absolutely paramount.
 
-**Recoleta:** Experiments in the Panopticon? So you really are the controller of the prison, then?
+<strong>Recoleta:</strong> Experiments in the Panopticon? So you really are the controller of the prison, then?
 
-**The Physician:** Controller? What an outdated notion—superficial, really.
+<strong>The Physician:</strong> Controller? What an outdated notion—superficial, really.
 
-**The Physician:** The Panopticon has no need for such a power. Regardless of who occupies the central tower—or even if no one's there at all—every inmate is both the observer and the observed, both wielders and subjects of power.
+<strong>The Physician:</strong> The Panopticon has no need for such a power. Regardless of who occupies the central tower—or even if no one's there at all—every inmate is both the observer and the observed, both wielders and subjects of power.
 
-**The Physician:** Achieving such a state requires no physical or violent measures; the structure of the Panopticon itself is the mechanism which sustains it. Comala is simply a manifestation of this model.
+<strong>The Physician:</strong> Achieving such a state requires no physical or violent measures; the structure of the Panopticon itself is the mechanism which sustains it. Comala is simply a manifestation of this model.
 
-**The Physician:** Once I confirm its feasibility and adaptability, this model can be applied to any functional setting with only minor modifications.
+<strong>The Physician:</strong> Once I confirm its feasibility and adaptability, this model can be applied to any functional setting with only minor modifications.
 
-**The Physician:** So far, it has proven to be far superior to any current system of governance in our world—transcendental, even.
+<strong>The Physician:</strong> So far, it has proven to be far superior to any current system of governance in our world—transcendental, even.
 
-**The Physician:** Curse it! Why am I wasting time explaining this to you? Time is running out.
+<strong>The Physician:</strong> Curse it! Why am I wasting time explaining this to you? Time is running out.
 
-The investigator keenly senses the key within his words.
+<em>The investigator keenly senses the key within his words.</em>
 
-**Vertin:** Dr. Merlin, you keep mentioning "time." What exactly do you mean by that?
+<strong>Vertin:</strong> Dr. Merlin, you keep mentioning "time." What exactly do you mean by that?
 
-**The Physician:** Really? You need to ask? Even those oily-headed lunatics know it.
+<strong>The Physician:</strong> Really? You need to ask? Even those oily-headed lunatics know it.
 
-**The Physician:** The end of this era is imminent, is it not?
+<strong>The Physician:</strong> The end of this era is imminent, is it not?
 
-Indeed—the word that was so close to being spoken.
+<em>Indeed—the word that was so close to being spoken.</em>
 
-**Vertin:** You know about the "Storm."
+<strong>Vertin:</strong> You know about the "Storm."
 
-**The Physician:** That's what you call it, is it? A "Storm" that washes everything away?
+<strong>The Physician:</strong> That's what you call it, is it? A "Storm" that washes everything away?
 
-**The Physician:** You employees of the St. Pavlov Foundation should know better than I. Soon, this era and everything in it will cease to exist.
+<strong>The Physician:</strong> You employees of the St. Pavlov Foundation should know better than I. Soon, this era and everything in it will cease to exist.
 
-**The Physician:** I must prove the feasibility of the Panopticon model before this place is turned to ruins, or something even more unrecognizable.
+<strong>The Physician:</strong> I must prove the feasibility of the Panopticon model before this place is turned to ruins, or something even more unrecognizable.
 
-**Recoleta:** A "Storm" that washes everything away? Vertin, what on earth are you two talking about?
+<strong>Recoleta:</strong> A "Storm" that washes everything away? Vertin, what on earth are you two talking about?
 
-The conversation extends beyond even the most imaginative creations of the aspiring writer.
+<em>The conversation extends beyond even the most imaginative creations of the aspiring writer.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**The Physician:** No one can predict the era to which we'll be reversed.
+<strong>The Physician:</strong> No one can predict the era to which we'll be reversed.
 
-**The Physician:** I've seen the eras change time and time again—the transformation of this place over and over.
+<strong>The Physician:</strong> I've seen the eras change time and time again—the transformation of this place over and over.
 
-**The Physician:** But no matter which era each of these nine "Storms," as you call them, has taken us back to, caudillismo continues to plague this land.
+<strong>The Physician:</strong> But no matter which era each of these nine "Storms," as you call them, has taken us back to, caudillismo continues to plague this land.
 
-**The Physician:** Dependency theorists, martyred revolutionists ... I've seen them all. You, young writer, are no different from those intellectuals who were swept away in the rain.
+<strong>The Physician:</strong> Dependency theorists, martyred revolutionists ... I've seen them all. You, young writer, are no different from those intellectuals who were swept away in the rain.
 
-**The Physician:** There is no romance in this era, only the repeated cycles of madness and brutality—an endless, meaningless struggle.
+<strong>The Physician:</strong> There is no romance in this era, only the repeated cycles of madness and brutality—an endless, meaningless struggle.
 
-**The Physician:** Only in this forgotten corner can we momentarily escape the plundering of the marauders and the chaos they unleash.
+<strong>The Physician:</strong> Only in this forgotten corner can we momentarily escape the plundering of the marauders and the chaos they unleash.
 
-**The Physician:** Although, it won't be long before this place is looted by those oily-headed lunatics.
+<strong>The Physician:</strong> Although, it won't be long before this place is looted by those oily-headed lunatics.
 
-**The Physician:** Just as it has countless times before on this land as rich as silver.
+<strong>The Physician:</strong> Just as it has countless times before on this land as rich as silver.
 
-He mutters to himself.
+<em>He mutters to himself.</em>
 
-**The Physician:** But there is still hope. Even in a wasteland, we may still be saved.
+<strong>The Physician:</strong> But there is still hope. Even in a wasteland, we may still be saved.
 
-**The Physician:** As long as I uncover the path to transcendentality, I will find the ultimate answer.
+<strong>The Physician:</strong> As long as I uncover the path to transcendentality, I will find the ultimate answer.
 
-**The Physician:** Ugh, I've already wasted far too much time on you! Leave. Now!
+<strong>The Physician:</strong> Ugh, I've already wasted far too much time on you! Leave. Now!
 
-The Physician turns away, beginning preparations for the next surgery, organizing his worn-out instruments.
+<em>The Physician turns away, beginning preparations for the next surgery, organizing his worn-out instruments.</em>
 
-**Jailer:** You heard him. Please don't press things any further.
+<strong>Jailer:</strong> You heard him. Please don't press things any further.
 
-**Recoleta:** Alright, sir, I get it. Obviously, you don't want to discuss my novel with me anymore, so I won't insist upon it.
+<strong>Recoleta:</strong> Alright, sir, I get it. Obviously, you don't want to discuss my novel with me anymore, so I won't insist upon it.
 
-**Recoleta:** All the letters we wrote to one another, all those inspiring revisions and suggestions ... I guess they meant nothing to you.
+<strong>Recoleta:</strong> All the letters we wrote to one another, all those inspiring revisions and suggestions ... I guess they meant nothing to you.
 
-Her voice wavers. Rejections, closed doors, harsh critiques—this proves more devastating than all of them together.
+<em>Her voice wavers. Rejections, closed doors, harsh critiques—this proves more devastating than all of them together.</em>
 
-**Recoleta:** But there's still something I must tell you. Jailer, could you please allow us a private conversation with the Physi—no ...
+<strong>Recoleta:</strong> But there's still something I must tell you. Jailer, could you please allow us a private conversation with the Physi—no ...
 
-**Recoleta:** With Aleph.
+<strong>Recoleta:</strong> With Aleph.
 
-Hearing this, the Physician stops.
+<em>Hearing this, the Physician stops.</em>
 
-**The Physician:** Leave us, Jailer. I'll spare these outsiders five minutes.
+<strong>The Physician:</strong> Leave us, Jailer. I'll spare these outsiders five minutes.
 
-**Jailer:** ...
+<strong>Jailer:</strong> ...
 
-The jaguar turns to leave, her face revealing an uncharacteristic sorrow as she lingers on the girls one last time. This time, she offers no words.
+<em>The jaguar turns to leave, her face revealing an uncharacteristic sorrow as she lingers on the girls one last time. This time, she offers no words.</em>
 <!-- reader-body:end -->
-
-
 
 ### Trail · A Clipping
 
@@ -4676,9 +3500,13 @@ The jaguar turns to leave, her face revealing an uncharacteristic sorrow as she 
 
 A Clipping
 
-In 1935, Professor António from Portugal became intrigued by a medical study documenting how gorillas became docile after the removal of their frontal lobes. Inspired by this, he successfully performed the world's first human frontal lobotomy, known as leukotomy. The surgery was remarkably successful, paving the way for significant breakthroughs in research. In 1949, Professor António was awarded the Nobel Prize in Medicine for his work. Through continuous practice and refinement, he and others eventually improved and perfected the procedure, even developing a specialized leukotome. However, the surgical technique required a high level of expertise, and as a result, it was never widely adopted. In 1945, American doctor Walter Freeman modified the procedure, which became infamously known as the "ice pick lobotomy." The technique involved rendering patients unconscious with electroshock or anesthesia, and then hammering a steel pick—roughly the thickness of a chopstick—through the upper part of the eye socket into the brain. The pick was then manually rotated to destroy the frontal lobe. In 1950, following strong recommendations from psychiatric pathologist Vasily Gayanovsky, the Soviet government became the first to announce a complete ban on frontal lobotomies. Over the next two decades, most countries, including the United States, followed suit and passed laws prohibiting the procedure.
+In 1935, Professor António from Portugal became intrigued by a medical study documenting how gorillas became docile after the removal of their frontal lobes. Inspired by this, he successfully performed the world's first human frontal lobotomy, known as leukotomy. The surgery was remarkably successful, paving the way for significant breakthroughs in research. In 1949, Professor António was awarded the Nobel Prize in Medicine for his work.
 
+Through continuous practice and refinement, he and others eventually improved and perfected the procedure, even developing a specialized leukotome. However, the surgical technique required a high level of expertise, and as a result, it was never widely adopted.
 
+In 1945, American doctor Walter Freeman modified the procedure, which became infamously known as the "ice pick lobotomy." The technique involved rendering patients unconscious with electroshock or anesthesia, and then hammering a steel pick—roughly the thickness of a chopstick—through the upper part of the eye socket into the brain. The pick was then manually rotated to destroy the frontal lobe.
+
+In 1950, following strong recommendations from psychiatric pathologist Vasily Gayanovsky, the Soviet government became the first to announce a complete ban on frontal lobotomies. Over the next two decades, most countries, including the United States, followed suit and passed laws prohibiting the procedure.
 
 ---
 
@@ -4688,81 +3516,81 @@ In 1935, Professor António from Portugal became intrigued by a medical study do
 > Within the corpse of the labyrinth's builder, he proclaims: it is and has always been perfect.
 
 <!-- reader-body:start -->
-Only the steady beeping of a heart monitor keeps the eerie silence at bay.
+<em>Only the steady beeping of a heart monitor keeps the eerie silence at bay.</em>
 
-**Recoleta:** \*deep breath\*
+<strong>Recoleta:</strong> \*deep breath\*
 
-**Recoleta:** Dr. Merlin, or should I say Aleph? I don't know why you're using my novel to manipulate the Panopticon.
+<strong>Recoleta:</strong> Dr. Merlin, or should I say Aleph? I don't know why you're using my novel to manipulate the Panopticon.
 
-**Recoleta:** But you need to know that it won't serve your purpose, whether in fiction or reality.
+<strong>Recoleta:</strong> But you need to know that it won't serve your purpose, whether in fiction or reality.
 
-**Recoleta:** You claim that the inmates are "both the observer and the observed" and "both wielders and subjects of power." How could you be so blind as to not see the true state of the Panopticon?
+<strong>Recoleta:</strong> You claim that the inmates are "both the observer and the observed" and "both wielders and subjects of power." How could you be so blind as to not see the true state of the Panopticon?
 
-**Recoleta:** The inmates haven't achieved any "perfect order." No, they've devolved into pitiful caricatures of themselves—performers in some endless pantomime to be watched from the central tower.
+<strong>Recoleta:</strong> The inmates haven't achieved any "perfect order." No, they've devolved into pitiful caricatures of themselves—performers in some endless pantomime to be watched from the central tower.
 
-**Recoleta:** Even their medication has become a prop to demonstrate the so-called "randomness of fate" in the theater that is the Panopticon.
+<strong>Recoleta:</strong> Even their medication has become a prop to demonstrate the so-called "randomness of fate" in the theater that is the Panopticon.
 
-**Recoleta:** This farce hasn't made the Panopticon a better place. No, it has warped it into a twisted theater of cruelty where the sick are denied treatment and left to quietly perish in the dark corners of its halls.
+<strong>Recoleta:</strong> This farce hasn't made the Panopticon a better place. No, it has warped it into a twisted theater of cruelty where the sick are denied treatment and left to quietly perish in the dark corners of its halls.
 
-**Recoleta:** And literature has died alongside them.
+<strong>Recoleta:</strong> And literature has died alongside them.
 
-**Recoleta:** This prison is a monster born under the gaze of this "all-seeing power."
+<strong>Recoleta:</strong> This prison is a monster born under the gaze of this "all-seeing power."
 
-**Recoleta:** Aleph, is this truly the ultimate answer you've been searching for?
+<strong>Recoleta:</strong> Aleph, is this truly the ultimate answer you've been searching for?
 
-The Physician suddenly seems startled, stepping back and accidentally knocking over his tools.
+<em>The Physician suddenly seems startled, stepping back and accidentally knocking over his tools.</em>
 
-**The Physician:** What?!
+<strong>The Physician:</strong> What?!
 
-**The Physician:** Are you suggesting that this is the answer I've reached?
+<strong>The Physician:</strong> Are you suggesting that this is the answer I've reached?
 
-**The Physician:** That my experiment has been a failure all along, and I've been too blind to see it?
+<strong>The Physician:</strong> That my experiment has been a failure all along, and I've been too blind to see it?
 
-**The Physician:** No, impossible. Foucault's theory is flawless!
+<strong>The Physician:</strong> No, impossible. Foucault's theory is flawless!
 
-Having his life's work denied is something he cannot tolerate. The man searches the tabletop with feigned composure, but in doing so, he unintentionally sweeps all the surgical tools onto the floor.
+<em>Having his life's work denied is something he cannot tolerate. The man searches the tabletop with feigned composure, but in doing so, he unintentionally sweeps all the surgical tools onto the floor.</em>
 
-**The Physician:** I have removed every obstacle to the running of this prison. It is pure, sacrosanct.
+<strong>The Physician:</strong> I have removed every obstacle to the running of this prison. It is pure, sacrosanct.
 
-**The Physician:** I have constantly re-evaluated the system, adjusting my instructions to my subordinates to ensure the most efficient maintenance of the established order.
+<strong>The Physician:</strong> I have constantly re-evaluated the system, adjusting my instructions to my subordinates to ensure the most efficient maintenance of the established order.
 
-**The Physician:** And now, you stand here and tell me that everything I've done has been meaningless from the very beginning?
+<strong>The Physician:</strong> And now, you stand here and tell me that everything I've done has been meaningless from the very beginning?
 
-**The Physician:** That the power model I have implemented has already been replaced by an alternative?
+<strong>The Physician:</strong> That the power model I have implemented has already been replaced by an alternative?
 
-**The Physician:** No, outsiders. The perfect order of the Panopticon shall not be disrupted. I will not be swayed by your lies!
+<strong>The Physician:</strong> No, outsiders. The perfect order of the Panopticon shall not be disrupted. I will not be swayed by your lies!
 
-**The Physician:** This facility is superior to all others. Nothing here escapes my notice.
+<strong>The Physician:</strong> This facility is superior to all others. Nothing here escapes my notice.
 
-At last, in a barely noticeable corner, he finds the twenty-sided die wreathed in black mist.
+<em>At last, in a barely noticeable corner, he finds the twenty-sided die wreathed in black mist.</em>
 
-**The Physician:** That said, it isn't easy to work a miracle, as we all know.
+<strong>The Physician:</strong> That said, it isn't easy to work a miracle, as we all know.
 
-**The Physician:** I shall personally verify it all myself.
+<strong>The Physician:</strong> I shall personally verify it all myself.
 
-All of his emotions dissolve as he grips the die.
+<em>All of his emotions dissolve as he grips the die.</em>
 
-The narrow operating room shakes, as if responding to him, emitting a distorted screech.
+<em>The narrow operating room shakes, as if responding to him, emitting a distorted screech.</em>
 
-**Vertin:** What's happening?
+<strong>Vertin:</strong> What's happening?
 
-**The Physician:** Visitors from another era, you have come here with plagued ideologies in an attempt to break the subtle balance of the Panopticon.
+<strong>The Physician:</strong> Visitors from another era, you have come here with plagued ideologies in an attempt to break the subtle balance of the Panopticon.
 
-**The Physician:** But did you not notice the tiles beneath your feet, the cracks, and water stains on the walls constantly changing right before your eyes?
+<strong>The Physician:</strong> But did you not notice the tiles beneath your feet, the cracks, and water stains on the walls constantly changing right before your eyes?
 
-**The Physician:** This room, the previous room, every room.
+<strong>The Physician:</strong> This room, the previous room, every room.
 
-**The Physician:** You have blindly wandered through them, seeing them as nothing more than the building blocks of a monotonous labyrinth.
+<strong>The Physician:</strong> You have blindly wandered through them, seeing them as nothing more than the building blocks of a monotonous labyrinth.
 
-**The Physician:** But this place was not born from the chaotic imaginings of a madman. No, every inch has been crafted through the meticulous harnessing of order and power.
+<strong>The Physician:</strong> But this place was not born from the chaotic imaginings of a madman. No, every inch has been crafted through the meticulous harnessing of order and power.
 
-**The Physician:** Every wisp of spider silk drifting in the wind, every speck of rust on the gallery rail,
+<strong>The Physician:</strong> Every wisp of spider silk drifting in the wind, every speck of rust on the gallery rail,
 
-**The Physician:** every detail of the Panopticon has been built by my own hands.
+<strong>The Physician:</strong> every detail of the Panopticon has been built by my own hands.
 
-**The Physician:** With this ever-shifting die, concepts may be transformed into reality, and ideals into substance.
+<strong>The Physician:</strong> With this ever-shifting die, concepts may be transformed into reality, and ideals into substance.
 
-**The Physician:** I observe the movement of every entity—the passage of every second. The moment you entered this realm, you, too, became subjects of my experiment.
+<strong>The Physician:</strong> I observe the movement of every entity—the passage of every second. The moment you entered this realm, you, too, became subjects of my experiment.
 
 ***
 
@@ -4770,293 +3598,112 @@ COMBAT:
 
 ***
 
-Admit it. This is all getting out of hand.
+<em>Admit it. This is all getting out of hand.</em>
 
-Impossible! All is under the Die's control.
+<em>Impossible! All is under the Die's control.</em>
 
-What may appear to be chaos is nothing more than a temporary deviation.
-
-***
-
-It's special. Precise. Perfect!
-
-It is far from perfect—you know that as well as I.
-
-Why else would we be conducting this experiment?
+<em>What may appear to be chaos is nothing more than a temporary deviation.</em>
 
 ***
 
-**Recoleta:** This happened when the Idealist was attacked, too!
+<em>It's special. Precise. Perfect!</em>
 
-**Sonetto:** To think we've been trapped in a prison fabricated by a die all this time ...
+<em>It is far from perfect—you know that as well as I.</em>
 
-**Sonetto:** Did the Physician really build all this with such a small, simple object?
+<em>Why else would we be conducting this experiment?</em>
 
-**Vertin:** The distortion is getting worse. Prepare yourselves to fight or flee.
+***
 
-The situation begins to spiral out of control. Now everything in the room screeches and twists until they become a mess of meaningless black-and-white lines.
+<strong>Recoleta:</strong> This happened when the Idealist was attacked, too!
 
-**Recoleta:** Please, Dr. Merlin. Stop this!
+<strong>Sonetto:</strong> To think we've been trapped in a prison fabricated by a die all this time ...
 
-**The Physician:** No. You're asking for the impossible.
+<strong>Sonetto:</strong> Did the Physician really build all this with such a small, simple object?
 
-**The Physician:** Power model of the Panopticon is destined to permeate all of society. Such insignificant interferences could never plunge it into chaos.
+<strong>Vertin:</strong> The distortion is getting worse. Prepare yourselves to fight or flee.
 
-**The Physician:** But it already has, Merlin. You've failed.
+<em>The situation begins to spiral out of control. Now everything in the room screeches and twists until they become a mess of meaningless black-and-white lines.</em>
 
-**The Physician:** I have not failed! As long as I keep the prison running ...
+<strong>Recoleta:</strong> Please, Dr. Merlin. Stop this!
 
-The Physician fiddles with the die, muttering baffling and incoherent words to himself.
+<strong>The Physician:</strong> No. You're asking for the impossible.
 
-**The Physician:** It isn't your power model running the prison. It's the die.
+<strong>The Physician:</strong> Power model of the Panopticon is destined to permeate all of society. Such insignificant interferences could never plunge it into chaos.
 
-**The Physician:** It's simply a form of magic, unrelated to the microphysics of power you seek. It provides no aid in your experimentation with power.
+<strong>The Physician:</strong> But it already has, Merlin. You've failed.
 
-**The Physician:** It's a false hope, a castle in the sky given to you by the military Junta and Manus Vindictae.
+<strong>The Physician:</strong> I have not failed! As long as I keep the prison running ...
 
-**Sonetto:** Manus Vindictae?
+<em>The Physician fiddles with the die, muttering baffling and incoherent words to himself.</em>
 
-**Sonetto:** So you really are working with them. What exactly do you intend to do?
+<strong>The Physician:</strong> It isn't your power model running the prison. It's the die.
 
-**The Physician:** I ...
+<strong>The Physician:</strong> It's simply a form of magic, unrelated to the microphysics of power you seek. It provides no aid in your experimentation with power.
 
-**The Physician:** Then, I've also failed?
+<strong>The Physician:</strong> It's a false hope, a castle in the sky given to you by the military Junta and Manus Vindictae.
 
-**The Physician:** I've ended up a pathetic fool, lost in the chaos of reality, just like the Idealist chasing visceral realism, Paracelsus seeking the Fountain of Youth, and Zahir obsessing over the one-sided coin.
+<strong>Sonetto:</strong> Manus Vindictae?
 
-**The Physician:** When did it all start falling apart, Aleph?
+<strong>Sonetto:</strong> So you really are working with them. What exactly do you intend to do?
 
-**The Physician:** When the doorknob loosened? When the prisoners' wounds started to fester? Or when the daily disinfectant concentration reached 28 mg, or the crack in the second gray brick on the wall expanded to 6 mm?
+<strong>The Physician:</strong> I ...
 
-**The Physician:** Or was it when Warden Tartuffe left Ushuaia with news of the Foucault Association's dissolution?
+<strong>The Physician:</strong> Then, I've also failed?
 
-**The Physician:** This place should've been the ideal ground for psychoanalytic practice. Why did they halt all research, all discussion?
+<strong>The Physician:</strong> I've ended up a pathetic fool, lost in the chaos of reality, just like the Idealist chasing visceral realism, Paracelsus seeking the Fountain of Youth, and Zahir obsessing over the one-sided coin.
 
-**The Physician:** We've been abandoned, haven't we? By eras old and new.
+<strong>The Physician:</strong> When did it all start falling apart, Aleph?
 
-**Aleph:** You designed and have maintained everything in Comala, right down to the smallest detail.
+<strong>The Physician:</strong> When the doorknob loosened? When the prisoners' wounds started to fester? Or when the daily disinfectant concentration reached 28 mg, or the crack in the second gray brick on the wall expanded to 6 mm?
 
-**Aleph:** But it is these details that trap you. And, as the bars close around you, you are losing your name, Merlin, and you are becoming the Physician, a man forever imprisoned within these walls.
+<strong>The Physician:</strong> Or was it when Warden Tartuffe left Ushuaia with news of the Foucault Association's dissolution?
 
-**The Physician:** I don't understand.
+<strong>The Physician:</strong> This place should've been the ideal ground for psychoanalytic practice. Why did they halt all research, all discussion?
 
-**Aleph:** All these false eras are like a dreadful novel with no conclusion. Trying to find answers within such things is, in itself, a mistake.
+<strong>The Physician:</strong> We've been abandoned, haven't we? By eras old and new.
 
-**Aleph:** Much like them, you are destined never to attain transcendentality.
+<strong>Aleph:</strong> You designed and have maintained everything in Comala, right down to the smallest detail.
 
-**The Physician:** ...
+<strong>Aleph:</strong> But it is these details that trap you. And, as the bars close around you, you are losing your name, Merlin, and you are becoming the Physician, a man forever imprisoned within these walls.
 
-**The Physician:** Tell me, Aleph. Does the ultimate answer even exist?
+<strong>The Physician:</strong> I don't understand.
 
-The die becomes too heavy for him to hold any longer. It drops to the floor.
+<strong>Aleph:</strong> All these false eras are like a dreadful novel with no conclusion. Trying to find answers within such things is, in itself, a mistake.
 
-The distortions and tremors of the prison finally subside, as if the pulse of a massive heart had stopped for an instant.
+<strong>Aleph:</strong> Much like them, you are destined never to attain transcendentality.
 
-Amid the swirling dust, the girls help each other stand but fail to notice the truth revealing itself before them.
+<strong>The Physician:</strong> ...
 
-**Sonetto:** \*cough\* Timekeeper, are you alright?
+<strong>The Physician:</strong> Tell me, Aleph. Does the ultimate answer even exist?
 
-**Vertin:** \*cough\* Yes, and you? And Ms. Recoleta, are you okay?
+<em>The die becomes too heavy for him to hold any longer. It drops to the floor.</em>
 
-**Vertin:** Ms. Recoleta?
+<em>The distortions and tremors of the prison finally subside, as if the pulse of a massive heart had stopped for an instant.</em>
 
-The smoke clears, but no one responds. The named girl simply stares in shock at the figure before her.
+<em>Amid the swirling dust, the girls help each other stand but fail to notice the truth revealing itself before them.</em>
 
-**Recoleta:** Y-You're ...
+<strong>Sonetto:</strong> \*cough\* Timekeeper, are you alright?
 
-**???:** The word "utopia" derives from Greek. It means "no place."
+<strong>Vertin:</strong> \*cough\* Yes, and you? And Ms. Recoleta, are you okay?
 
-**???:** People cannot understand the structure of the labyrinth, yet they continue to follow its paths.
+<strong>Vertin:</strong> Ms. Recoleta?
 
-**???:** They cannot comprehend the mechanics of fate, yet they believe in its jurisdiction.
+<em>The smoke clears, but no one responds. The named girl simply stares in shock at the figure before her.</em>
 
-**???:** As if, by doing so, everything will naturally fall into place.
+<strong>Recoleta:</strong> Y-You're ...
 
-**Aleph:** And now, the polar night approaches.
+<strong>???:</strong> The word "utopia" derives from Greek. It means "no place."
 
-**Aleph:** How good it is to see you, pen pal.
+<strong>???:</strong> People cannot understand the structure of the labyrinth, yet they continue to follow its paths.
+
+<strong>???:</strong> They cannot comprehend the mechanics of fate, yet they believe in its jurisdiction.
+
+<strong>???:</strong> As if, by doing so, everything will naturally fall into place.
+
+<strong>Aleph:</strong> And now, the polar night approaches.
+
+<strong>Aleph:</strong> How good it is to see you, pen pal.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Within the corpse of the labyrinth's builder, he proclaims: it is and has always been perfect.
-
-### Segment 1 · `script 100918`
-
-> **Title card：** Master of the Labyrinth
-
-Only the steady beeping of a heart monitor keeps the eerie silence at bay.
-
-**Recoleta**：*deep breath*
-
-**Recoleta**：Dr. Merlin, or should I say Aleph? I don't know why you're using my novel to manipulate the Panopticon.
-
-**Recoleta**：But you need to know that it won't serve your purpose, whether in fiction or reality.
-
-**Recoleta**：You claim that the inmates are "both the observer and the observed" and "both wielders and subjects of power." How could you be so blind as to not see the true state of the Panopticon?
-
-**Recoleta**：The inmates haven't achieved any "perfect order." No, they've devolved into pitiful caricatures of themselves—performers in some endless pantomime to be watched from the central tower.
-
-**Recoleta**：Even their medication has become a prop to demonstrate the so-called "randomness of fate" in the theater that is the Panopticon.
-
-**Recoleta**：This farce hasn't made the Panopticon a better place. No, it has warped it into a twisted theater of cruelty where the sick are denied treatment and left to quietly perish in the dark corners of its halls.
-
-**Recoleta**：And literature has died alongside them.
-
-**Recoleta**：This prison is a monster born under the gaze of this "all-seeing power."
-
-**Recoleta**：Aleph, is this truly the ultimate answer you've been searching for?
-
-The Physician suddenly seems startled, stepping back and accidentally knocking over his tools.
-
-**The Physician**：What?!
-
-**The Physician**：Are you suggesting that this is the answer I've reached?
-
-**The Physician**：That my experiment has been a failure all along, and I've been too blind to see it?
-
-**The Physician**：No, impossible. Foucault's theory is flawless!
-
-Having his life's work denied is something he cannot tolerate. The man searches the tabletop with feigned composure, but in doing so, he unintentionally sweeps all the surgical tools onto the floor.
-
-**The Physician**：I have removed every obstacle to the running of this prison. It is pure, sacrosanct.
-
-**The Physician**：I have constantly re-evaluated the system, adjusting my instructions to my subordinates to ensure the most efficient maintenance of the established order.
-
-**The Physician**：And now, you stand here and tell me that everything I've done has been meaningless from the very beginning?
-
-**The Physician**：That the power model I have implemented has already been replaced by an alternative?
-
-**The Physician**：No, outsiders. The perfect order of the Panopticon shall not be disrupted. I will not be swayed by your lies!
-
-**The Physician**：This facility is superior to all others. Nothing here escapes my notice.
-
-At last, in a barely noticeable corner, he finds the twenty-sided die wreathed in black mist.
-
-**The Physician**：That said, it isn't easy to work a miracle, as we all know.
-
-**The Physician**：I shall personally verify it all myself.
-
-All of his emotions dissolve as he grips the die.
-
-The narrow operating room shakes, as if responding to him, emitting a distorted screech.
-
-**Vertin**：What's happening?
-
-**The Physician**：Visitors from another era, you have come here with plagued ideologies in an attempt to break the subtle balance of the Panopticon.
-
-**The Physician**：But did you not notice the tiles beneath your feet, the cracks, and water stains on the walls constantly changing right before your eyes?
-
-**The Physician**：This room, the previous room, every room.
-
-**The Physician**：You have blindly wandered through them, seeing them as nothing more than the building blocks of a monotonous labyrinth.
-
-**The Physician**：But this place was not born from the chaotic imaginings of a madman. No, every inch has been crafted through the meticulous harnessing of order and power.
-
-**The Physician**：Every wisp of spider silk drifting in the wind, every speck of rust on the gallery rail,
-
-**The Physician**：every detail of the Panopticon has been built by my own hands.
-
-**The Physician**：With this ever-shifting die, concepts may be transformed into reality, and ideals into substance.
-
-**The Physician**：I observe the movement of every entity—the passage of every second. The moment you entered this realm, you, too, became subjects of my experiment.
-
-### Segment 2 · `script 100919`
-
-**Recoleta**：This happened when the Idealist was attacked, too!
-
-**Sonetto**：To think we've been trapped in a prison fabricated by a die all this time ...
-
-**Sonetto**：Did the Physician really build all this with such a small, simple object?
-
-**Vertin**：The distortion is getting worse. Prepare yourselves to fight or flee.
-
-The situation begins to spiral out of control. Now everything in the room screeches and twists until they become a mess of meaningless black-and-white lines.
-
-**Recoleta**：Please, Dr. Merlin. Stop this!
-
-**The Physician**：No. You're asking for the impossible.
-
-**The Physician**：Power model of the Panopticon is destined to permeate all of society. Such insignificant interferences could never plunge it into chaos.
-
-**The Physician**：But it already has, Merlin. You've failed.
-
-**The Physician**：I have not failed! As long as I keep the prison running ...
-
-The Physician fiddles with the die, muttering baffling and incoherent words to himself.
-
-**The Physician**：It isn't your power model running the prison. It's the die.
-
-**The Physician**：It's simply a form of magic, unrelated to the microphysics of power you seek. It provides no aid in your experimentation with power.
-
-**The Physician**：It's a false hope, a castle in the sky given to you by the military Junta and Manus Vindictae.
-
-**Sonetto**：Manus Vindictae?
-
-**Sonetto**：So you really are working with them. What exactly do you intend to do?
-
-**The Physician**：I ...
-
-**The Physician**：Then, I've also failed?
-
-**The Physician**：I've ended up a pathetic fool, lost in the chaos of reality, just like the Idealist chasing visceral realism, Paracelsus seeking the Fountain of Youth, and Zahir obsessing over the one-sided coin.
-
-**The Physician**：When did it all start falling apart, Aleph?
-
-**The Physician**：When the doorknob loosened? When the prisoners' wounds started to fester? Or when the daily disinfectant concentration reached 28 mg, or the crack in the second gray brick on the wall expanded to 6 mm?
-
-**The Physician**：Or was it when Warden Tartuffe left Ushuaia with news of the Foucault Association's dissolution?
-
-**The Physician**：This place should've been the ideal ground for psychoanalytic practice. Why did they halt all research, all discussion?
-
-**The Physician**：We've been abandoned, haven't we? By eras old and new.
-
-**Aleph**：You designed and have maintained everything in Comala, right down to the smallest detail.
-
-**Aleph**：But it is these details that trap you. And, as the bars close around you, you are losing your name, Merlin, and you are becoming the Physician, a man forever imprisoned within these walls.
-
-**The Physician**：I don't understand.
-
-**Aleph**：All these false eras are like a dreadful novel with no conclusion. Trying to find answers within such things is, in itself, a mistake.
-
-**Aleph**：Much like them, you are destined never to attain transcendentality.
-
-**The Physician**：...
-
-**The Physician**：Tell me, Aleph. Does the ultimate answer even exist?
-
-The die becomes too heavy for him to hold any longer. It drops to the floor.
-
-The distortions and tremors of the prison finally subside, as if the pulse of a massive heart had stopped for an instant.
-
-Amid the swirling dust, the girls help each other stand but fail to notice the truth revealing itself before them.
-
-**Sonetto**：*cough* Timekeeper, are you alright?
-
-**Vertin**：*cough* Yes, and you? And Ms. Recoleta, are you okay?
-
-**Vertin**：Ms. Recoleta?
-
-The smoke clears, but no one responds. The named girl simply stares in shock at the figure before her.
-
-**Recoleta**：Y-You're ...
-
-**???**：The word "<glitch>utopia</glitch>" derives from Greek. It means "no place."
-
-**???**：People cannot understand the structure of the labyrinth, yet they continue to follow its paths.
-
-**???**：They cannot comprehend the mechanics of fate, yet they believe in its jurisdiction.
-
-**???**：As if, by doing so, everything will naturally fall into place.
-
-**Aleph**：And now, the polar night approaches.
-
-**Aleph**：How good it is to see you, pen pal.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Philosophy in Motion
 
@@ -5102,8 +3749,6 @@ The smoke clears, but no one responds. The named girl simply stares in shock at 
 
 END OF DIALOGUE
 
-
-
 ---
 
 <a id="episode-10914"></a>
@@ -5112,305 +3757,150 @@ END OF DIALOGUE
 > Between two mirrors hangs a single object. One face, two faces ... cascading into the infinite.
 
 <!-- reader-body:start -->
-**Vertin:** Where did the Physician go? Wait.
+<strong>Vertin:</strong> Where did the Physician go? Wait.
 
-**Vertin:** Sir, are you ...?
+<strong>Vertin:</strong> Sir, are you ...?
 
-No one notices when the unfamiliar prisoner appears.
+<em>No one notices when the unfamiliar prisoner appears.</em>
 
-He seems calm and almost ordinary, like an unchanging mirror that has stood here all along—in this room, in this labyrinth, passed unseen by everyone.
+<em>He seems calm and almost ordinary, like an unchanging mirror that has stood here all along—in this room, in this labyrinth, passed unseen by everyone.</em>
 
-**Recoleta:** \*pant\*
+<strong>Recoleta:</strong> \*pant\*
 
-The answer she now sees plainly makes her step back in a panic.
+<em>The answer she now sees plainly makes her step back in a panic.</em>
 
-But in the end, she says the name out loud. Its sound is heavy, cold, and leaves her at a loss.
+<em>But in the end, she says the name out loud. Its sound is heavy, cold, and leaves her at a loss.</em>
 
-**Recoleta:** Aleph.
+<strong>Recoleta:</strong> Aleph.
 
-**Recoleta:** It's you, my pen pal.
+<strong>Recoleta:</strong> It's you, my pen pal.
 
-**Recoleta:** You are in fact in Comala.
+<strong>Recoleta:</strong> You are in fact in Comala.
 
-**Recoleta:** All those letters, all the ideas we shared—they weren't just my imagination or some prank. Vertin, Sonetto, it's all just as I told you!
+<strong>Recoleta:</strong> All those letters, all the ideas we shared—they weren't just my imagination or some prank. Vertin, Sonetto, it's all just as I told you!
 
-**Recoleta:** They weren't meaningless. \*pant\* They're all real.
+<strong>Recoleta:</strong> They weren't meaningless. \*pant\* They're all real.
 
-Yet, why does she feel no joy?
+<em>Yet, why does she feel no joy?</em>
 
-**Vertin:** So, sir, are you Aleph, the ruler of this prison?
+<strong>Vertin:</strong> So, sir, are you Aleph, the ruler of this prison?
 
-**Vertin:** Are you the one controlling the Panopticon with a die? The one hiding Ms. Dores's whereabouts?
+<strong>Vertin:</strong> Are you the one controlling the Panopticon with a die? The one hiding Ms. Dores's whereabouts?
 
-**Aleph:** What curious inquiries, quite different from the last 2666 questions I've received.
+<strong>Aleph:</strong> What curious inquiries, quite different from the last 2666 questions I've received.
 
-**Aleph:** My guests, you may call me Aleph, or by any other name, be it a symbol of god's oneness or a farcical epithet.
+<strong>Aleph:</strong> My guests, you may call me Aleph, or by any other name, be it a symbol of god's oneness or a farcical epithet.
 
-**Aleph:** I am merely one of the many prisoners who voluntarily reside here—a single letter in the alphabet of the Panopticon.
+<strong>Aleph:</strong> I am merely one of the many prisoners who voluntarily reside here—a single letter in the alphabet of the Panopticon.
 
-**Vertin:** A letter ... The way you speak is quite different from Dr. Merlin.
+<strong>Vertin:</strong> A letter ... The way you speak is quite different from Dr. Merlin.
 
-**Vertin:** Still, I wonder what your relationship is with him.
+<strong>Vertin:</strong> Still, I wonder what your relationship is with him.
 
-Under the dim lighting, the man looks drained of all energy.
+<em>Under the dim lighting, the man looks drained of all energy.</em>
 
-**Vertin:** But allow me to make a guess: You're Dr. Merlin, aren't you?
+<strong>Vertin:</strong> But allow me to make a guess: You're Dr. Merlin, aren't you?
 
-**Aleph:** I'm afraid that's not entirely accurate, but you may think of it that way.
+<strong>Aleph:</strong> I'm afraid that's not entirely accurate, but you may think of it that way.
 
-**Aleph:** Merlin is a figment born of my mind, an incomplete reenactment. He is me, yes, but not entirely.
+<strong>Aleph:</strong> Merlin is a figment born of my mind, an incomplete reenactment. He is me, yes, but not entirely.
 
-**Aleph:** He—or rather, they—failed to find their answers.
+<strong>Aleph:</strong> He—or rather, they—failed to find their answers.
 
-**Aleph:** They fought against their predestined fates, only to be inevitably crushed under their weight. I simply stood by and watched it all unfold. That was the extent of our relationship.
+<strong>Aleph:</strong> They fought against their predestined fates, only to be inevitably crushed under their weight. I simply stood by and watched it all unfold. That was the extent of our relationship.
 
-**Vertin:** "They"?
+<strong>Vertin:</strong> "They"?
 
-**Aleph:** You've already met Merlin and the Idealist—even witnessed their demise.
+<strong>Aleph:</strong> You've already met Merlin and the Idealist—even witnessed their demise.
 
-**Aleph:** Shackled by the delusions of verses, the Idealist lost his own name. Merlin, too, imprisoned himself within the system of the Panopticon.
+<strong>Aleph:</strong> Shackled by the delusions of verses, the Idealist lost his own name. Merlin, too, imprisoned himself within the system of the Panopticon.
 
-**Aleph:** I'm sure their desperate pursuits caused you some trouble.
+<strong>Aleph:</strong> I'm sure their desperate pursuits caused you some trouble.
 
-**Aleph:** Please forgive them. After all, your fleeting encounters led to the demise of them both.
+<strong>Aleph:</strong> Please forgive them. After all, your fleeting encounters led to the demise of them both.
 
-**Vertin:** I think I understand now. The Idealist and the Physician are both parts of you, or, to put it another way, they're your alter egos.
+<strong>Vertin:</strong> I think I understand now. The Idealist and the Physician are both parts of you, or, to put it another way, they're your alter egos.
 
-It seems the jailer's diagnosis, that the whole prison is mad, has been shown to be more accurate than anyone could have imagined.
+<em>It seems the jailer's diagnosis, that the whole prison is mad, has been shown to be more accurate than anyone could have imagined.</em>
 
-**Sonetto:** The Physician mentioned Manus Vindictae. What's the relationship between this prison and the Manus?
+<strong>Sonetto:</strong> The Physician mentioned Manus Vindictae. What's the relationship between this prison and the Manus?
 
-**Aleph:** Visitors from the Foundation, we all witnessed those eras perish.
+<strong>Aleph:</strong> Visitors from the Foundation, we all witnessed those eras perish.
 
-**Aleph:** In 1977, not long before the fourth "Storm," I arrived in Ushuaia. Shortly after, some members of the National Foucault Studies Association reached out to me.
+<strong>Aleph:</strong> In 1977, not long before the fourth "Storm," I arrived in Ushuaia. Shortly after, some members of the National Foucault Studies Association reached out to me.
 
-**Aleph:** But it wasn't just them. An arcanist organization called Manus Vindictae also approached me. Each of them wanted answers. They named me their "advisor."
+<strong>Aleph:</strong> But it wasn't just them. An arcanist organization called Manus Vindictae also approached me. Each of them wanted answers. They named me their "advisor."
 
-**Sonetto:** You acted as an "advisor" to the Manus?
+<strong>Sonetto:</strong> You acted as an "advisor" to the Manus?
 
-**Aleph:** The two parties presented me with a concept and a parable, respectively.
+<strong>Aleph:</strong> The two parties presented me with a concept and a parable, respectively.
 
-**Sonetto:** A concept and a parable?
+<strong>Sonetto:</strong> A concept and a parable?
 
-**Aleph:** The Foucault Association sought to explore the feasibility of the Panopticon concept here.
+<strong>Aleph:</strong> The Foucault Association sought to explore the feasibility of the Panopticon concept here.
 
-**Aleph:** While Manus Vindictae showed me a parable of the past and future.
+<strong>Aleph:</strong> While Manus Vindictae showed me a parable of the past and future.
 
-**Aleph:** Day and night, I wandered through endless texts, endless realities, as I searched for answers. And thus, Merlin was born. He was both an experiment and a price I paid.
+<strong>Aleph:</strong> Day and night, I wandered through endless texts, endless realities, as I searched for answers. And thus, Merlin was born. He was both an experiment and a price I paid.
 
-**Aleph:** A new concept, a new direction ... Pursuing such things always leaves me confined by the limitations of human knowledge.
+<strong>Aleph:</strong> A new concept, a new direction ... Pursuing such things always leaves me confined by the limitations of human knowledge.
 
-**Aleph:** Merlin spent his entire life exploring Foucault's theories in pursuit of that singular yet infinite answer.
+<strong>Aleph:</strong> Merlin spent his entire life exploring Foucault's theories in pursuit of that singular yet infinite answer.
 
-**Vertin:** What about the Manus, Mr. Aleph? You didn't explain why you helped them.
+<strong>Vertin:</strong> What about the Manus, Mr. Aleph? You didn't explain why you helped them.
 
-**Aleph:** Explain why?
+<strong>Aleph:</strong> Explain why?
 
-**Aleph:** Because they asked me to, just as you have.
+<strong>Aleph:</strong> Because they asked me to, just as you have.
 
-**Aleph:** I simply worked to answer their questions.
+<strong>Aleph:</strong> I simply worked to answer their questions.
 
-**Vertin:** So you're saying that, to you, we're no different from Manus Vindictae?
+<strong>Vertin:</strong> So you're saying that, to you, we're no different from Manus Vindictae?
 
-**Vertin:** And if we ask, you'll answer us, without holding anything back?
+<strong>Vertin:</strong> And if we ask, you'll answer us, without holding anything back?
 
-**Aleph:** Is that not precisely what is happening this very moment?
+<strong>Aleph:</strong> Is that not precisely what is happening this very moment?
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-Aleph picks up the fallen die. It flickers with a familiar, comforting glow.
+<em>Aleph picks up the fallen die. It flickers with a familiar, comforting glow.</em>
 
-**Aleph:** This is what the Manus gave Merlin, a magical die named the Tear of Comala.
+<strong>Aleph:</strong> This is what the Manus gave Merlin, a magical die named the Tear of Comala.
 
-**Aleph:** It was once a gemstone that belonged to a god. At the beginning of the century, explorers plucked it from an ancient gate they discovered in Antarctica.
+<strong>Aleph:</strong> It was once a gemstone that belonged to a god. At the beginning of the century, explorers plucked it from an ancient gate they discovered in Antarctica.
 
-**Aleph:** To the explorers' amazement, the gemstone could turn human desires into reality.
+<strong>Aleph:</strong> To the explorers' amazement, the gemstone could turn human desires into reality.
 
-**Aleph:** So, they cut it into a die, a symbol of fate, and used it to build a sanatorium, which was later transformed into the Panopticon you are standing in right now.
+<strong>Aleph:</strong> So, they cut it into a die, a symbol of fate, and used it to build a sanatorium, which was later transformed into the Panopticon you are standing in right now.
 
-His words are direct, yet they still leave the outsiders perplexed.
+<em>His words are direct, yet they still leave the outsiders perplexed.</em>
 
-**Recoleta:** Then, Aleph, you really are the mastermind behind the Panopticon?
+<strong>Recoleta:</strong> Then, Aleph, you really are the mastermind behind the Panopticon?
 
-The silent girl grips her notebook. Her knuckles turn white from the pressure.
+<em>The silent girl grips her notebook. Her knuckles turn white from the pressure.</em>
 
-The draft of an unpublished novel, with words that only she knows—the countless hours spent at her desk, the self-reflections, the meticulous questioning, revisions, and scrutiny of every word.
+<em>The draft of an unpublished novel, with words that only she knows—the countless hours spent at her desk, the self-reflections, the meticulous questioning, revisions, and scrutiny of every word.</em>
 
-That book holds the life of its writer.
+<em>That book holds the life of its writer.</em>
 
-**Recoleta:** You said Merlin used the Panopticon to seek his answer. W-What does that have to do with my novel?
+<strong>Recoleta:</strong> You said Merlin used the Panopticon to seek his answer. W-What does that have to do with my novel?
 
-**Recoleta:** I don't get it, Aleph. Why would you use my novel to manipulate this place?
+<strong>Recoleta:</strong> I don't get it, Aleph. Why would you use my novel to manipulate this place?
 
-**Recoleta:** Roberta, García, Octavia, Pablo, the jailer, everyone ... Not one of them deserved to be trapped in a deadly loop in which everyone's fate is already predestined.
+<strong>Recoleta:</strong> Roberta, García, Octavia, Pablo, the jailer, everyone ... Not one of them deserved to be trapped in a deadly loop in which everyone's fate is already predestined.
 
-**Recoleta:** They're just like the ghosts in Amalfitano, inescapably trapped within the ruins.
+<strong>Recoleta:</strong> They're just like the ghosts in Amalfitano, inescapably trapped within the ruins.
 
-**Recoleta:** Tell me, what is it you really want?
+<strong>Recoleta:</strong> Tell me, what is it you really want?
 
-Hearing this, the lonely prisoner fidgets with the die, looking puzzled.
+<em>Hearing this, the lonely prisoner fidgets with the die, looking puzzled.</em>
 
-**Aleph:** It's not about what I want. It's about what you want.
+<strong>Aleph:</strong> It's not about what I want. It's about what you want.
 
-**Aleph:** The third line of your first letter.
+<strong>Aleph:</strong> The third line of your first letter.
 
-**Aleph:** You said you wanted to give The Rise and Fall of Sanity an ending.
+<strong>Aleph:</strong> You said you wanted to give The Rise and Fall of Sanity an ending.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Between two mirrors hangs a single object. One face, two faces ... cascading into the infinite.
-
-> **Title card：** The Mask in the Mirror
-
-**Vertin**：Where did the Physician go? Wait.
-
-**Vertin**：Sir, are you ...?
-
-No one notices when the unfamiliar prisoner appears.
-
-He seems calm and almost ordinary, like an unchanging mirror that has stood here all along—in this room, in this labyrinth, passed unseen by everyone.
-
-**Recoleta**：*pant*
-
-The answer she now sees plainly makes her step back in a panic.
-
-But in the end, she says the name out loud. Its sound is heavy, cold, and leaves her at a loss.
-
-**Recoleta**：Aleph.
-
-**Recoleta**：It's you, my pen pal.
-
-**Recoleta**：You are in fact in Comala.
-
-**Recoleta**：All those letters, all the ideas we shared—they weren't just my imagination or some prank. Vertin, Sonetto, it's all just as I told you!
-
-**Recoleta**：They weren't meaningless. *pant* They're all real.
-
-Yet, why does she feel no joy?
-
-**Vertin**：So, sir, are you Aleph, the ruler of this prison?
-
-**Vertin**：Are you the one controlling the Panopticon with a die? The one hiding Ms. Dores's whereabouts?
-
-**Aleph**：What curious inquiries, quite different from the last 2666 questions I've received.
-
-**Aleph**：My guests, you may call me Aleph, or by any other name, be it a symbol of god's oneness or a farcical epithet.
-
-**Aleph**：I am merely one of the many prisoners who voluntarily reside here—a single letter in the alphabet of the Panopticon.
-
-**Vertin**：A letter ... The way you speak is quite different from Dr. Merlin.
-
-**Vertin**：Still, I wonder what your relationship is with him.
-
-Under the dim lighting, the man looks drained of all energy.
-
-**Vertin**：But allow me to make a guess: You're Dr. Merlin, aren't you?
-
-**Aleph**：I'm afraid that's not entirely accurate, but you may think of it that way.
-
-**Aleph**：Merlin is a figment born of my mind, an incomplete reenactment. He is me, yes, but not entirely.
-
-**Aleph**：He—or rather, they—failed to find their answers.
-
-**Aleph**：They fought against their predestined fates, only to be inevitably crushed under their weight. I simply stood by and watched it all unfold. That was the extent of our relationship.
-
-**Vertin**："They"?
-
-**Aleph**：You've already met Merlin and the Idealist—even witnessed their demise.
-
-**Aleph**：Shackled by the delusions of verses, the Idealist lost his own name. Merlin, too, imprisoned himself within the system of the Panopticon.
-
-**Aleph**：I'm sure their desperate pursuits caused you some trouble.
-
-**Aleph**：Please forgive them. After all, your fleeting encounters led to the demise of them both.
-
-**Vertin**：I think I understand now. The Idealist and the Physician are both parts of you, or, to put it another way, they're your alter egos.
-
-It seems the jailer's diagnosis, that the whole prison is mad, has been shown to be more accurate than anyone could have imagined.
-
-**Sonetto**：The Physician mentioned Manus Vindictae. What's the relationship between this prison and the Manus?
-
-**Aleph**：Visitors from the Foundation, we all witnessed those eras perish.
-
-**Aleph**：In 1977, not long before the fourth "Storm," I arrived in Ushuaia. Shortly after, some members of the National Foucault Studies Association reached out to me.
-
-**Aleph**：But it wasn't just them. An arcanist organization called Manus Vindictae also approached me. Each of them wanted answers. They named me their "advisor."
-
-**Sonetto**：You acted as an "advisor" to the Manus?
-
-**Aleph**：The two parties presented me with a concept and a parable, respectively.
-
-**Sonetto**：A concept and a parable?
-
-**Aleph**：The Foucault Association sought to explore the feasibility of the Panopticon concept here.
-
-**Aleph**：While Manus Vindictae showed me a parable of the past and future.
-
-**Aleph**：Day and night, I wandered through endless texts, endless realities, as I searched for answers. And thus, Merlin was born. He was both an experiment and a price I paid.
-
-**Aleph**：A new concept, a new direction ... Pursuing such things always leaves me confined by the limitations of human knowledge.
-
-**Aleph**：Merlin spent his entire life exploring Foucault's theories in pursuit of that singular yet infinite answer.
-
-**Vertin**：What about the Manus, Mr. Aleph? You didn't explain why you helped them.
-
-**Aleph**：Explain why?
-
-**Aleph**：Because they asked me to, just as you have.
-
-**Aleph**：I simply worked to answer their questions.
-
-**Vertin**：So you're saying that, to you, we're no different from Manus Vindictae?
-
-**Vertin**：And if we ask, you'll answer us, without holding anything back?
-
-**Aleph**：Is that not precisely what is happening this very moment?
-
-**Vertin**：...
-
-Aleph picks up the fallen die. It flickers with a familiar, comforting glow.
-
-**Aleph**：This is what the Manus gave Merlin, a magical die named the <br><glitch>Tear of Comala</glitch>.
-
-**Aleph**：It was once a gemstone that belonged to a god. At the beginning of the century, explorers plucked it from an ancient gate they discovered in Antarctica.
-
-**Aleph**：To the explorers' amazement, the gemstone could turn human desires into reality.
-
-**Aleph**：So, they cut it into a die, a symbol of fate, and used it to build a sanatorium, which was later transformed into the Panopticon you are standing in right now.
-
-His words are direct, yet they still leave the outsiders perplexed.
-
-**Recoleta**：Then, Aleph, you really are the mastermind behind the Panopticon?
-
-The silent girl grips her notebook. Her knuckles turn white from the pressure.
-
-The draft of an unpublished novel, with words that only she knows—the countless hours spent at her desk, the self-reflections, the meticulous questioning, revisions, and scrutiny of every word.
-
-That book holds the life of its writer.
-
-**Recoleta**：You said Merlin used the Panopticon to seek his answer. W-What does that have to do with my novel?
-
-**Recoleta**：I don't get it, Aleph. Why would you use my novel to manipulate this place?
-
-**Recoleta**：Roberta, García, Octavia, Pablo, the jailer, everyone ... Not one of them deserved to be trapped in a deadly loop in which everyone's fate is already predestined.
-
-**Recoleta**：They're just like the ghosts in Amalfitano, inescapably trapped within the ruins.
-
-**Recoleta**：Tell me, what is it you really want?
-
-Hearing this, the lonely prisoner fidgets with the die, looking puzzled.
-
-**Aleph**：It's not about what I want. It's about what you want.
-
-**Aleph**：The third line of your first letter.
-
-**Aleph**：You said you wanted to give The Rise and Fall of Sanity an ending.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · A Tattered Invitation
 
@@ -5422,8 +3912,15 @@ Hearing this, the lonely prisoner fidgets with the die, looking puzzled.
 
 A Tattered Invitation
 
-Dear Mr. Aleph, The National Foucault Studies Association extends a formal invitation for you to join our organization. Our mission is to guide society and the world toward a more structured and enlightened future. We believe your exceptional abilities will be instrumental in achieving this vision. We eagerly await your response. Sincerely, José Tartuffe Comala Prison, Ushuaia
+Dear Mr. Aleph,
 
+The National Foucault Studies Association extends a formal invitation for you to join our organization. Our mission is to guide society and the world toward a more structured and enlightened future. We believe your exceptional abilities will be instrumental in achieving this vision. We eagerly await your response.
+
+Sincerely,
+
+José Tartuffe
+
+Comala Prison, Ushuaia
 
 ### Trail · Draft of a Strange Incantation
 
@@ -5435,9 +3932,13 @@ Dear Mr. Aleph, The National Foucault Studies Association extends a formal invit
 
 Draft of a Strange Incantation
 
-Regarding the ... (blurred by water stains) ritual: 1. A large number of Arcanists—this should be an easily achievable goal for Manus Vindictae. Young people capable of lifting bricks and setting sail are plentiful. Devotion remains the best catalyst. 2. Roar Lion's Tail, Sacred Scarab Wings, Nukutaeao Shell—when combined with the Fountain of Immortality, it seems likely that Manus Vindictae aims to achieve something extraordinary. Given the shell's properties, it can withstand an immense amount of energy, ensuring the ritual's success. This is indeed an incantation requiring considerable meticulous preparation. 3. The location ... (blurred by water stains)—remains an excellent choice, but for the ritual itself, timing is of paramount importance. The "time" referred to here is not our traditional understanding, but time "itself."
+Regarding the ... (blurred by water stains) ritual:
 
+1. A large number of Arcanists—this should be an easily achievable goal for Manus Vindictae. Young people capable of lifting bricks and setting sail are plentiful. Devotion remains the best catalyst.
 
+2. Roar Lion's Tail, Sacred Scarab Wings, Nukutaeao Shell—when combined with the Fountain of Immortality, it seems likely that Manus Vindictae aims to achieve something extraordinary. Given the shell's properties, it can withstand an immense amount of energy, ensuring the ritual's success. This is indeed an incantation requiring considerable meticulous preparation.
+
+3. The location ... (blurred by water stains)—remains an excellent choice, but for the ritual itself, timing is of paramount importance. The "time" referred to here is not our traditional understanding, but time "itself."
 
 ---
 
@@ -5475,21 +3976,21 @@ noticia de que una corporación multinacional iba a construir una
 
 fábrica de jabón de galletas en Amalfitano.
 
-**Recoleta:** "Historical records of the Die of Babylon can still be found in the library of Santa Teresa University."
+<strong>Recoleta:</strong> "Historical records of the Die of Babylon can still be found in the library of Santa Teresa University."
 
-**Recoleta:** No, no, no. An opening like this would make the story too ambiguous.
+<strong>Recoleta:</strong> No, no, no. An opening like this would make the story too ambiguous.
 
-**Recoleta:** "In 1975, in the town of Amalfitano, Sonora, Mexico, something terrible and eerie took place in the cottage with the blue roof. It all began with the peculiar customs of the loc—"
+<strong>Recoleta:</strong> "In 1975, in the town of Amalfitano, Sonora, Mexico, something terrible and eerie took place in the cottage with the blue roof. It all began with the peculiar customs of the loc—"
 
-**Recoleta:** Wait, how did I learn about all this? I need to add a role for the narrator—the storyteller!
+<strong>Recoleta:</strong> Wait, how did I learn about all this? I need to add a role for the narrator—the storyteller!
 
-**Recoleta:** "A surrealist poet from Mexico told me this story. An old woman walked into the bar she frequented in town. At the same moment ..."
+<strong>Recoleta:</strong> "A surrealist poet from Mexico told me this story. An old woman walked into the bar she frequented in town. At the same moment ..."
 
-**Aleph:** "... the Bank Clerk entered the bar, too, bringing news that a multinational corporation was going to build a cookie soap factory in Amalfitano."
+<strong>Aleph:</strong> "... the Bank Clerk entered the bar, too, bringing news that a multinational corporation was going to build a cookie soap factory in Amalfitano."
 
-**Recoleta:** Wait, "Bank Clerk"? I didn't know there were banks in Amalfitano.
+<strong>Recoleta:</strong> Wait, "Bank Clerk"? I didn't know there were banks in Amalfitano.
 
-**Recoleta:** But it does make sense! Commercial banks are no doubt a hallmark of capitalism. Thanks, pen pal!
+<strong>Recoleta:</strong> But it does make sense! Commercial banks are no doubt a hallmark of capitalism. Thanks, pen pal!
 
 Antes de convertirse en Empleado
 
@@ -5509,13 +4010,13 @@ y los ciclos ocultos dentro de la infinita
 
 aleatoriedad.
 
-**Recoleta:** "Before he became a Bank Clerk, he was an advocate of the town's ancient customs."
+<strong>Recoleta:</strong> "Before he became a Bank Clerk, he was an advocate of the town's ancient customs."
 
-**Recoleta:** "He was a Dune Piscator."
+<strong>Recoleta:</strong> "He was a Dune Piscator."
 
-**Aleph:** "After accepting the fate bestowed by the Die of Babylon, he chose to leave everything behind: the sad horrifying village, and the cycles hidden within infinite randomness."
+<strong>Aleph:</strong> "After accepting the fate bestowed by the Die of Babylon, he chose to leave everything behind: the sad horrifying village, and the cycles hidden within infinite randomness."
 
-**Recoleta:** Oh, how ironic. But it's still realistic, too. Now we just need a contrasting character—a believer in fate.
+<strong>Recoleta:</strong> Oh, how ironic. But it's still realistic, too. Now we just need a contrasting character—a believer in fate.
 
 Una anciana tejedora se sentó en su antiguo
 
@@ -5529,141 +4030,141 @@ La Tejedora Ciega relató suavemente todo
 
 lo que había vivido.
 
-**Recoleta:** "An elderly weaver sat in her ancient workshop, tirelessly spinning her wheel, a precious gift bestowed to her by the Die of Babylon."
+<strong>Recoleta:</strong> "An elderly weaver sat in her ancient workshop, tirelessly spinning her wheel, a precious gift bestowed to her by the Die of Babylon."
 
-**Aleph:** "The Blind Weaver softly recounted all she had experienced."
+<strong>Aleph:</strong> "The Blind Weaver softly recounted all she had experienced."
 
-**Recoleta:** What a brilliant idea, Aleph! A blind weaver couldn't possibly witness the murder!
+<strong>Recoleta:</strong> What a brilliant idea, Aleph! A blind weaver couldn't possibly witness the murder!
 
-**Recoleta:** Fantastic! In that case, I'll add a donkey driver who gets murdered in this chapter.
+<strong>Recoleta:</strong> Fantastic! In that case, I'll add a donkey driver who gets murdered in this chapter.
 
-**Recoleta:** With each of your suggestions, the story takes a step forward. Thanks, Aleph.
+<strong>Recoleta:</strong> With each of your suggestions, the story takes a step forward. Thanks, Aleph.
 
-**Recoleta:** But I still can't see any sign of the ending.
+<strong>Recoleta:</strong> But I still can't see any sign of the ending.
 
-**Recoleta:** It's like no matter how many new characters we add, there's still something missing in the desert town. It lacks a key figure.
+<strong>Recoleta:</strong> It's like no matter how many new characters we add, there's still something missing in the desert town. It lacks a key figure.
 
-**Recoleta:** Aleph, what should I do? How do I give this story an ending?
+<strong>Recoleta:</strong> Aleph, what should I do? How do I give this story an ending?
 
-**Aleph:** You asked me yourself, "How do I give this story an ending?"
+<strong>Aleph:</strong> You asked me yourself, "How do I give this story an ending?"
 
-**Aleph:** You described to me how your words had transformed into an immoderate, infinite puzzle—an unrecognizable language, a collection of ambiguous information, and a parable that had lost all meaning.
+<strong>Aleph:</strong> You described to me how your words had transformed into an immoderate, infinite puzzle—an unrecognizable language, a collection of ambiguous information, and a parable that had lost all meaning.
 
-**Aleph:** The absence of an ending still gnaws at you, forever trapping you in that scorching desert town.
+<strong>Aleph:</strong> The absence of an ending still gnaws at you, forever trapping you in that scorching desert town.
 
-**Aleph:** All I'm doing is trying to find it for you.
+<strong>Aleph:</strong> All I'm doing is trying to find it for you.
 
-**Recoleta:** A-Are you saying you've been manipulating the happenings in the Panopticon like this ever since we first exchanged letters last September?
+<strong>Recoleta:</strong> A-Are you saying you've been manipulating the happenings in the Panopticon like this ever since we first exchanged letters last September?
 
-She struggles, vainly hoping for him to deny it.
+<em>She struggles, vainly hoping for him to deny it.</em>
 
-**Aleph:** Yes. Every time you revised the novel, corresponding adjustments were made in the Panopticon. Faithfully reflecting the intricacies of every detail was key to ensuring the story proceeds smoothly.
+<strong>Aleph:</strong> Yes. Every time you revised the novel, corresponding adjustments were made in the Panopticon. Faithfully reflecting the intricacies of every detail was key to ensuring the story proceeds smoothly.
 
-**Aleph:** Such adjustments were handled by Merlin mostly; sometimes, the Idealist; and before them, Zahir and Paracelsus.
+<strong>Aleph:</strong> Such adjustments were handled by Merlin mostly; sometimes, the Idealist; and before them, Zahir and Paracelsus.
 
-**Recoleta:** "Every time"?
+<strong>Recoleta:</strong> "Every time"?
 
-**Aleph:** Six versions of the Amalfitano story have played out in the Panopticon already.
+<strong>Aleph:</strong> Six versions of the Amalfitano story have played out in the Panopticon already.
 
-**Recoleta:** Does that mean ... the frog crushed in the mud, the cow dying of old age, the dormouse falling into the sea,
+<strong>Recoleta:</strong> Does that mean ... the frog crushed in the mud, the cow dying of old age, the dormouse falling into the sea,
 
-**Recoleta:** the ghost killed in the duel, and the sudden changes to the Die of Babylon ...
+<strong>Recoleta:</strong> the ghost killed in the duel, and the sudden changes to the Die of Babylon ...
 
-**Recoleta:** All the revisions you suggested—all the deaths, chaos, and madness—they all actually happened right here?
+<strong>Recoleta:</strong> All the revisions you suggested—all the deaths, chaos, and madness—they all actually happened right here?
 
-The ever-knowing prisoner falls into a long, dark silence. He will not answer a question when the one asking already knows the answer.
+<em>The ever-knowing prisoner falls into a long, dark silence. He will not answer a question when the one asking already knows the answer.</em>
 
-**Aleph:** Even eternity has its limits, Recoleta.
+<strong>Aleph:</strong> Even eternity has its limits, Recoleta.
 
-**Aleph:** In the sixth revision, we added the Blind Weaver, an extraordinary figure.
+<strong>Aleph:</strong> In the sixth revision, we added the Blind Weaver, an extraordinary figure.
 
-**Aleph:** Just like the Paracausality Researcher who carries a suitcase that you introduced in your seventh letter.
+<strong>Aleph:</strong> Just like the Paracausality Researcher who carries a suitcase that you introduced in your seventh letter.
 
-**Sonetto:** The Paracausality Researcher carrying a suitcase?
+<strong>Sonetto:</strong> The Paracausality Researcher carrying a suitcase?
 
-**Sonetto:** Ms. Recoleta, is this character really based on the Timekeeper?
+<strong>Sonetto:</strong> Ms. Recoleta, is this character really based on the Timekeeper?
 
-**Recoleta:** What? Of course not! The Paracausality Researcher is an entirely different character!
+<strong>Recoleta:</strong> What? Of course not! The Paracausality Researcher is an entirely different character!
 
-**Aleph:** Don't you understand? We are only one die roll away from the ending.
+<strong>Aleph:</strong> Don't you understand? We are only one die roll away from the ending.
 
-Aleph lifts the core of the Infinite Labyrinth. The Tear of Comala swirls slowly in his hand.
+<em>Aleph lifts the core of the Infinite Labyrinth. The Tear of Comala swirls slowly in his hand.</em>
 
-**Recoleta:** I-I don't ... What on earth are you trying to do?
+<strong>Recoleta:</strong> I-I don't ... What on earth are you trying to do?
 
-The filament lamps of the operating room dim in time with his motions. The walls ripple like water, then transform into countless mirrors.
+<em>The filament lamps of the operating room dim in time with his motions. The walls ripple like water, then transform into countless mirrors.</em>
 
-Within the mirrors, an endless stream of information appears.
+<em>Within the mirrors, an endless stream of information appears.</em>
 
-A seemingly possessed telephone babbles, an old radio sings, a flickering slide projector whirs and cracks, a muted film projector spins, a timetable opens, and dictionaries of countless languages flow past.
+<em>A seemingly possessed telephone babbles, an old radio sings, a flickering slide projector whirs and cracks, a muted film projector spins, a timetable opens, and dictionaries of countless languages flow past.</em>
 
-A room without an exit, an eternal predicament, a prisoner's dwelling.
+<em>A room without an exit, an eternal predicament, a prisoner's dwelling.</em>
 
-**Aleph:** Recoleta, it is the cycle of fate that has brought you to the Panopticon of Comala in Ushuaia.
+<strong>Aleph:</strong> Recoleta, it is the cycle of fate that has brought you to the Panopticon of Comala in Ushuaia.
 
-**Aleph:** Now, return to The Rise and Fall of Sanity. Return and become a character once more.
+<strong>Aleph:</strong> Now, return to The Rise and Fall of Sanity. Return and become a character once more.
 
-**Aleph:** You've been searching for its ending, but how could you possibly find it when you're no longer inside the story?
+<strong>Aleph:</strong> You've been searching for its ending, but how could you possibly find it when you're no longer inside the story?
 
-**Aleph:** I believe that this time, you will witness the grand finale with your own two eyes. No more sadness. No more loneliness.
+<strong>Aleph:</strong> I believe that this time, you will witness the grand finale with your own two eyes. No more sadness. No more loneliness.
 
-**Aleph:** The answer you've long sought lies in the inevitable final roll of the Die.
+<strong>Aleph:</strong> The answer you've long sought lies in the inevitable final roll of the Die.
 
-**Recoleta:** So the jailer is the Bank Clerk and Urd is the Blind Weaver. But what about Roberta, García, and Octavia?
+<strong>Recoleta:</strong> So the jailer is the Bank Clerk and Urd is the Blind Weaver. But what about Roberta, García, and Octavia?
 
-**Recoleta:** They weren't even assigned roles! They were just playthings, helpless in the face of "fate."
+<strong>Recoleta:</strong> They weren't even assigned roles! They were just playthings, helpless in the face of "fate."
 
-**Recoleta:** What right do you or I have to decide what happens to them, to dictate their gains and losses?
+<strong>Recoleta:</strong> What right do you or I have to decide what happens to them, to dictate their gains and losses?
 
-**Aleph:** But they couldn't possibly understand such a thing, could they?
+<strong>Aleph:</strong> But they couldn't possibly understand such a thing, could they?
 
-**Aleph:** To you, it's just a story. But to them, it is the manifestation of bittersweet destiny.
+<strong>Aleph:</strong> To you, it's just a story. But to them, it is the manifestation of bittersweet destiny.
 
-**Recoleta:** Do you think hiding behind the guise of fiction absolves you from the reality that you've turned the Panopticon into a living hell?
+<strong>Recoleta:</strong> Do you think hiding behind the guise of fiction absolves you from the reality that you've turned the Panopticon into a living hell?
 
-**Recoleta:** Yes, you're the only one who truly understands The Rise and Fall of Sanity. Goodness knows how many manuscripts I sent out that never received a reply.
+<strong>Recoleta:</strong> Yes, you're the only one who truly understands The Rise and Fall of Sanity. Goodness knows how many manuscripts I sent out that never received a reply.
 
-**Recoleta:** I was so grateful to you. For your replies, for understanding my novel. Those things were more precious to me than any sunrise over the Andes.
+<strong>Recoleta:</strong> I was so grateful to you. For your replies, for understanding my novel. Those things were more precious to me than any sunrise over the Andes.
 
-**Recoleta:** Had I known that your feedback was created in such a way, and at such a cost, I would've preferred not to receive it at all.
+<strong>Recoleta:</strong> Had I known that your feedback was created in such a way, and at such a cost, I would've preferred not to receive it at all.
 
-**Recoleta:** Don't you get it? Even if they don't understand my novel, the people I meet are still my friends, whether we took a long journey together or we simply chatted for a few hours.
+<strong>Recoleta:</strong> Don't you get it? Even if they don't understand my novel, the people I meet are still my friends, whether we took a long journey together or we simply chatted for a few hours.
 
-**Recoleta:** We formed an inseparable, miraculous bond. They're a part of me.
+<strong>Recoleta:</strong> We formed an inseparable, miraculous bond. They're a part of me.
 
-**Recoleta:** How could you treat them like fictional characters?
+<strong>Recoleta:</strong> How could you treat them like fictional characters?
 
-**Recoleta:** It's disrespectful to my work and to life itself.
+<strong>Recoleta:</strong> It's disrespectful to my work and to life itself.
 
-The writer's resistance is so sharp that it cuts through Aleph's carefully constructed labyrinth easily.
+<em>The writer's resistance is so sharp that it cuts through Aleph's carefully constructed labyrinth easily.</em>
 
-**Aleph:** But you raised the question yourself.
+<strong>Aleph:</strong> But you raised the question yourself.
 
-**Aleph:** Why do you resist receiving its answer?
+<strong>Aleph:</strong> Why do you resist receiving its answer?
 
-He lowers his head, and for the first time, cracks appear on that indestructible mask.
+<em>He lowers his head, and for the first time, cracks appear on that indestructible mask.</em>
 
-**The Physician:** Hah, they're always like this, aren't they? They throw a question at you only to abandon it along with the fading of the era.
+<strong>The Physician:</strong> Hah, they're always like this, aren't they? They throw a question at you only to abandon it along with the fading of the era.
 
-**The Physician:** This "Storm" will spare no one. You've known it all along, Aleph.
+<strong>The Physician:</strong> This "Storm" will spare no one. You've known it all along, Aleph.
 
-**The Physician:** Only the timeless Panopticon can maintain control. The all-seeing tower. The perfect governing system.
+<strong>The Physician:</strong> Only the timeless Panopticon can maintain control. The all-seeing tower. The perfect governing system.
 
-**The Idealist:** What a hopeless fool you are, Merlin. Haven't you heard what they say? "There is no need to build a labyrinth when the whole world already is one!"
+<strong>The Idealist:</strong> What a hopeless fool you are, Merlin. Haven't you heard what they say? "There is no need to build a labyrinth when the whole world already is one!"
 
-**The Idealist:** Your meaningless questions will be swept away by the tides of time, only to resurface on the shores of our minds once more. We've seen it happen over and over again! Surely you've realized by now that the only true meaning can be found in literature.
+<strong>The Idealist:</strong> Your meaningless questions will be swept away by the tides of time, only to resurface on the shores of our minds once more. We've seen it happen over and over again! Surely you've realized by now that the only true meaning can be found in literature.
 
-**The Idealist:** For over a century, literature has remained the singular, ultimate answer. This lonely cowboy is simply feeling lost at the moment.
+<strong>The Idealist:</strong> For over a century, literature has remained the singular, ultimate answer. This lonely cowboy is simply feeling lost at the moment.
 
-**The Physician:** Spare us your ramblings, Idealist! You're wasting our time.
+<strong>The Physician:</strong> Spare us your ramblings, Idealist! You're wasting our time.
 
-**Aleph:** Enough.
+<strong>Aleph:</strong> Enough.
 
-The die that reflects the heart can no longer bear its weight, as it glows from within burning fissures.
+<em>The die that reflects the heart can no longer bear its weight, as it glows from within burning fissures.</em>
 
-On the surrounding mirrors, countless reflections of Aleph appear, each wearing a different face. They crowd into the room as a flood of ghosts.
+<em>On the surrounding mirrors, countless reflections of Aleph appear, each wearing a different face. They crowd into the room as a flood of ghosts.</em>
 
-**Vertin:** Aleph seems to be in a terrible state. We have to be careful. Something isn't right about that die!
+<strong>Vertin:</strong> Aleph seems to be in a terrible state. We have to be careful. Something isn't right about that die!
 
 ***
 
@@ -5671,63 +4172,63 @@ COMBAT:
 
 ***
 
-Hahaha, go ahead! Keep the story going!
+<em>Hahaha, go ahead! Keep the story going!</em>
 
-Carry it through until we finally feel the sweet gratification of the ending.
+<em>Carry it through until we finally feel the sweet gratification of the ending.</em>
 
-Your endeavors are doomed to fail!
+<em>Your endeavors are doomed to fail!</em>
 
-There is only madness in literature and art, not transcendentality.
-
-***
-
-These explorations, these fractures ... they're all failures, aren't they?
-
-In this infinite expanse, I feel nothing but infinite sorrow.
+<em>There is only madness in literature and art, not transcendentality.</em>
 
 ***
 
-The chaotic battle comes to an abrupt halt.
+<em>These explorations, these fractures ... they're all failures, aren't they?</em>
 
-**Sonetto:** Wait, Mr. Aleph, are you human?
+<em>In this infinite expanse, I feel nothing but infinite sorrow.</em>
 
-Sonetto steps back, lowering her glasfeder.
+***
 
-She is shocked to realize that her opponent has no arcane skills at all. From beginning to end, all he had was the die.
+<em>The chaotic battle comes to an abrupt halt.</em>
 
-**Sonetto:** Please hand over the die peacefully!
+<strong>Sonetto:</strong> Wait, Mr. Aleph, are you human?
 
-**Vertin:** Mr. Aleph, please stop resisting. It's futile.
+<em>Sonetto steps back, lowering her glasfeder.</em>
 
-**Aleph:** Futile. Yes, it's all futile.
+<em>She is shocked to realize that her opponent has no arcane skills at all. From beginning to end, all he had was the die.</em>
 
-**Aleph:** The cage of rules, the ideals of literature ... Both are futile, mere illusions conjured along the path to transcendentality.
+<strong>Sonetto:</strong> Please hand over the die peacefully!
 
-**Aleph:** They all fear that they're nothing more than phantoms in someone else's dream—that reality will devour everything, including their very existence. That's why they drift further and further away from transcendentality.
+<strong>Vertin:</strong> Mr. Aleph, please stop resisting. It's futile.
 
-**Aleph:** They couldn't break free from that false dream. None of them could.
+<strong>Aleph:</strong> Futile. Yes, it's all futile.
 
-Aleph stumbles as he looks up at the storyteller.
+<strong>Aleph:</strong> The cage of rules, the ideals of literature ... Both are futile, mere illusions conjured along the path to transcendentality.
 
-**Aleph:** Both the Physician and the Idealist walked toward their own destruction. Just as I expected.
+<strong>Aleph:</strong> They all fear that they're nothing more than phantoms in someone else's dream—that reality will devour everything, including their very existence. That's why they drift further and further away from transcendentality.
 
-**Aleph:** But your novel still has hope, Recoleta. Its ending hasn't been written yet.
+<strong>Aleph:</strong> They couldn't break free from that false dream. None of them could.
 
-**Aleph:** We cannot deny that it may be the answer to achieving transcendentality.
+<em>Aleph stumbles as he looks up at the storyteller.</em>
 
-**Vertin:** You're not going to stop, are you?
+<strong>Aleph:</strong> Both the Physician and the Idealist walked toward their own destruction. Just as I expected.
 
-**Vertin:** Not until you get your "answer."
+<strong>Aleph:</strong> But your novel still has hope, Recoleta. Its ending hasn't been written yet.
 
-**Vertin:** Sonetto, we have no choice but to seize the die from him by force.
+<strong>Aleph:</strong> We cannot deny that it may be the answer to achieving transcendentality.
 
-Sonetto's arcane energy gathers at the tip of her glasfeder. At this moment, the silent storyteller takes a step forward.
+<strong>Vertin:</strong> You're not going to stop, are you?
 
-**Recoleta:** Enough.
+<strong>Vertin:</strong> Not until you get your "answer."
 
-**Recoleta:** I said, enough!
+<strong>Vertin:</strong> Sonetto, we have no choice but to seize the die from him by force.
 
-She shakes as she reveals the notebook that has never left her side.
+<em>Sonetto's arcane energy gathers at the tip of her glasfeder. At this moment, the silent storyteller takes a step forward.</em>
+
+<strong>Recoleta:</strong> Enough.
+
+<strong>Recoleta:</strong> I said, enough!
+
+<em>She shakes as she reveals the notebook that has never left her side.</em>
 <!-- reader-body:end -->
 
 ### Trail · An Unsent Letter
@@ -5740,9 +4241,19 @@ She shakes as she reveals the notebook that has never left her side.
 
 An Unsent Letter
 
-Dear Ms. Recoleta, I have completed reading the sixth edition of The Rise and Fall of Sanity, which you enclosed with your letter dated February 8, 1991. Below are some of my personal insights and suggestions for the story's direction: ... I believe we are nearing the conclusion, and I sincerely hope you never lose your passion for writing. Additionally, regarding the character of the Blind Weaver ... (The letter remains unfinished, as it appears the correspondent encountered an unforeseen interruption).
+Dear Ms. Recoleta,
 
+I have completed reading the sixth edition of The Rise and Fall of Sanity, which you enclosed with your letter dated February 8, 1991.
 
+Below are some of my personal insights and suggestions for the story's direction:
+
+...
+
+I believe we are nearing the conclusion, and I sincerely hope you never lose your passion for writing.
+
+Additionally, regarding the character of the Blind Weaver ...
+
+(The letter remains unfinished, as it appears the correspondent encountered an unforeseen interruption).
 
 ---
 
@@ -5754,195 +4265,191 @@ Dear Ms. Recoleta, I have completed reading the sixth edition of The Rise and Fa
 <!-- reader-body:start -->
 Expo Guadalajara
 
+<em>1990, Guadalajara, International Book Fair.</em>
 
+<em>People move between bookshelves and corridors, engaged in heated conversations. The air is filled with the mingling of multiple languages.</em>
 
-> **Title card：** The Boundary of Fiction
+<strong>Editor:</strong> I'm afraid we can't publish your novel in its current state, Recoleta. We look forward to seeing more refined work from you in the future!
 
-1990, Guadalajara, International Book Fair.
+<strong>Editor:</strong> Ah, Mr. Cruz! What a pleasure to see you here! I'm an editor from Naranja Dulce Publishing House. Could you spare a moment to discuss the copyright for The Bluebird? We're huge fans of your children's literature.
 
-People move between bookshelves and corridors, engaged in heated conversations. The air is filled with the mingling of multiple languages.
+<em>The editor leaves, hurrying after another writer, leaving Recoleta standing alone in place. The 17th publisher to reject her today.</em>
 
-**Editor:** I'm afraid we can't publish your novel in its current state, Recoleta. We look forward to seeing more refined work from you in the future!
+<strong>Recoleta:</strong> Hey, relax, Recoleta! Look at all the books around you. This place is heaven! You can't get down on yourself, not here!
 
-**Editor:** Ah, Mr. Cruz! What a pleasure to see you here! I'm an editor from Naranja Dulce Publishing House. Could you spare a moment to discuss the copyright for The Bluebird? We're huge fans of your children's literature.
+<strong>Recoleta:</strong> There are so many writers and publishers here. It's only natural you'd be turned down 17 times. This is just the beginning!
 
-The editor leaves, hurrying after another writer, leaving Recoleta standing alone in place. The 17th publisher to reject her today.
+<em>The young writer, attempting to forget her 17th rejection, flips through the event guide in her hands.</em>
 
-**Recoleta:** Hey, relax, Recoleta! Look at all the books around you. This place is heaven! You can't get down on yourself, not here!
+<strong>Recoleta:</strong> Now, which section should I visit next? Hmm, oh, this brochure might help.
 
-**Recoleta:** There are so many writers and publishers here. It's only natural you'd be turned down 17 times. This is just the beginning!
+<em>She turns to the last page of the thick handbook, where all the invited authors and their contact details are listed.</em>
 
-The young writer, attempting to forget her 17th rejection, flips through the event guide in her hands.
+<strong>Recoleta:</strong> Wonderful! An exchange of ideas between writers—nothing could be more incredible than that!
 
-**Recoleta:** Now, which section should I visit next? Hmm, oh, this brochure might help.
+<strong>Recoleta:</strong> I recall James Joyce was inspired by a letter he received from Henrik Ibsen. So, maybe what I need is to find someone to share my manuscript with, but who?
 
-She turns to the last page of the thick handbook, where all the invited authors and their contact details are listed.
-
-**Recoleta:** Wonderful! An exchange of ideas between writers—nothing could be more incredible than that!
-
-**Recoleta:** I recall James Joyce was inspired by a letter he received from Henrik Ibsen. So, maybe what I need is to find someone to share my manuscript with, but who?
-
-**Recoleta:** Tadeo, Emma Zunz, Aleph, Averroes ...
+<strong>Recoleta:</strong> Tadeo, Emma Zunz, Aleph, Averroes ...
 
 Lima Apartments, Buenos Aires
 
-A knock at the door interrupts her daydream.
+<em>A knock at the door interrupts her daydream.</em>
 
-**Recoleta:** Oh, it's you, sir!
+<strong>Recoleta:</strong> Oh, it's you, sir!
 
-**Recoleta:** Don't worry. I promise I'll catch up on the rent next month! Although I must say, this apartment's hardly worth the price. The cracks on the walls must date back to the last century!
+<strong>Recoleta:</strong> Don't worry. I promise I'll catch up on the rent next month! Although I must say, this apartment's hardly worth the price. The cracks on the walls must date back to the last century!
 
-**Landlord:** Hmph, make all the excuses you want, ingrate. If you don't pay the rent soon, you'll either end up in that crumbling colonial building on the corner or on the street selling oranges at the San Telmo market!
+<strong>Landlord:</strong> Hmph, make all the excuses you want, ingrate. If you don't pay the rent soon, you'll either end up in that crumbling colonial building on the corner or on the street selling oranges at the San Telmo market!
 
-**Landlord:** By the way, Julia told me you lost your job at that textile factory.
+<strong>Landlord:</strong> By the way, Julia told me you lost your job at that textile factory.
 
-**Landlord:** You under some kind like "can't work in one place for more than three months" curse or something, little girl?
+<strong>Landlord:</strong> You under some kind like "can't work in one place for more than three months" curse or something, little girl?
 
-**Recoleta:** Oh, you don't even want to know about the terrible things that happened in that factory. All I did was lend the oppressed workers a hand.
+<strong>Recoleta:</strong> Oh, you don't even want to know about the terrible things that happened in that factory. All I did was lend the oppressed workers a hand.
 
-**Landlord:** Bah, you're just like those college kids—full of hot air. Anyway, I'm not here about the rent.
+<strong>Landlord:</strong> Bah, you're just like those college kids—full of hot air. Anyway, I'm not here about the rent.
 
-**Landlord:** Didn't you tell me to watch out for your letters a while back, when you'd just returned from abroad?
+<strong>Landlord:</strong> Didn't you tell me to watch out for your letters a while back, when you'd just returned from abroad?
 
-**Landlord:** Well, here it is, a letter for you.
+<strong>Landlord:</strong> Well, here it is, a letter for you.
 
-The girl freezes for a moment, then snatches the letter and slams the door shut, almost buzzing with excitement as she unfolds it.
+<em>The girl freezes for a moment, then snatches the letter and slams the door shut, almost buzzing with excitement as she unfolds it.</em>
 
-**Recoleta:** My goodness! Someone actually wrote back to me! This is incredible! Oh, oh, thank you so much for bringing it to me, sir!
+<strong>Recoleta:</strong> My goodness! Someone actually wrote back to me! This is incredible! Oh, oh, thank you so much for bringing it to me, sir!
 
-She slits open the long-traveling letter.
+<em>She slits open the long-traveling letter.</em>
 
-**Recoleta:** "Dear Ms. Recoleta ..."
+<strong>Recoleta:</strong> "Dear Ms. Recoleta ..."
 
-**Recoleta:** It's from—let's see—Aleph!
+<strong>Recoleta:</strong> It's from—let's see—Aleph!
 
 Street, Buenos Aires
 
-**Young Woman:** Eh, I've been watching you. You're not a local, are you? What are you writing?
+<strong>Young Woman:</strong> Eh, I've been watching you. You're not a local, are you? What are you writing?
 
-**Recoleta:** Oh, hello! You're right. I just arrived in Buenos Aires three days ago. My trip's been a lot like a Copes tango performance—full of twists and turns, but nothing much worth telling, really.
+<strong>Recoleta:</strong> Oh, hello! You're right. I just arrived in Buenos Aires three days ago. My trip's been a lot like a Copes tango performance—full of twists and turns, but nothing much worth telling, really.
 
-**Recoleta:** I'm actually writing a reply to my pen pal! Long story short, I sent him a manuscript of my novel, and to my surprise, he actually wrote back.
+<strong>Recoleta:</strong> I'm actually writing a reply to my pen pal! Long story short, I sent him a manuscript of my novel, and to my surprise, he actually wrote back.
 
-**Recoleta:** Amazing, isn't it?
+<strong>Recoleta:</strong> Amazing, isn't it?
 
-**Recoleta:** In our recent letters, we've been discussing how my novel lacks a key character to drive the story toward a decisive ending.
+<strong>Recoleta:</strong> In our recent letters, we've been discussing how my novel lacks a key character to drive the story toward a decisive ending.
 
-**Recoleta:** So we've been debating whether to introduce a new ghost to act as a turning point for the story.
+<strong>Recoleta:</strong> So we've been debating whether to introduce a new ghost to act as a turning point for the story.
 
-**Young Woman:** Oh, so then you're a writer? Hey, Pancho, come over here! I've found an actual real-life writer!
+<strong>Young Woman:</strong> Oh, so then you're a writer? Hey, Pancho, come over here! I've found an actual real-life writer!
 
-**Young Man:** What's the big deal? I wrote plenty of poems in middle school.
+<strong>Young Man:</strong> What's the big deal? I wrote plenty of poems in middle school.
 
-**Recoleta:** Oh, so you're a poet!
+<strong>Recoleta:</strong> Oh, so you're a poet!
 
-**Recoleta:** I have a feeling we're about to embark on an incredible adventure together! Are you interested in joining the visceral realism movement?
+<strong>Recoleta:</strong> I have a feeling we're about to embark on an incredible adventure together! Are you interested in joining the visceral realism movement?
 
-**Young Woman:** Vis what? I've never heard of it. But it sounds like fun.
+<strong>Young Woman:</strong> Vis what? I've never heard of it. But it sounds like fun.
 
-**Recoleta:** Fabulous! We have no time to waste. Once I finish this letter, you two must join me on a journey to Ushuaia!
+<strong>Recoleta:</strong> Fabulous! We have no time to waste. Once I finish this letter, you two must join me on a journey to Ushuaia!
 
-**Young Man:** Ushuaia? The end of the world? Why the heck would we go to that icebox?
+<strong>Young Man:</strong> Ushuaia? The end of the world? Why the heck would we go to that icebox?
 
-**Young Woman:** Oh, don't be such a downer, Pancho. Just think of the fun we'll have, the breathtaking scenery we'll see, and the incredible stories we'll hear.
+<strong>Young Woman:</strong> Oh, don't be such a downer, Pancho. Just think of the fun we'll have, the breathtaking scenery we'll see, and the incredible stories we'll hear.
 
-**Young Man:** Fine, María. I'll deal with the cold if you really wanna go so badly.
+<strong>Young Man:</strong> Fine, María. I'll deal with the cold if you really wanna go so badly.
 
-**Young Woman:** By the way, could you tell us about your novel?
+<strong>Young Woman:</strong> By the way, could you tell us about your novel?
 
-**Recoleta:** Of course. I'll tell you all about it on the way. Hmm, now where to begin?
+<strong>Recoleta:</strong> Of course. I'll tell you all about it on the way. Hmm, now where to begin?
 
-**Recoleta:** Alright, let's start with the cottage with the blue roof in Amalfitano.
+<strong>Recoleta:</strong> Alright, let's start with the cottage with the blue roof in Amalfitano.
 
-**Recoleta:** It's been six months since we first exchanged letters.
+<strong>Recoleta:</strong> It's been six months since we first exchanged letters.
 
-**Recoleta:** Since then, I've been traveling. First from Chile to Mexico, then from Mexico to Argentina. And I've never stopped writing.
+<strong>Recoleta:</strong> Since then, I've been traveling. First from Chile to Mexico, then from Mexico to Argentina. And I've never stopped writing.
 
-**Recoleta:** I'm not really sure what the purpose of my novel is. I just keep writing and writing. I can't stop.
+<strong>Recoleta:</strong> I'm not really sure what the purpose of my novel is. I just keep writing and writing. I can't stop.
 
-**Recoleta:** What power does literature hold? What responsibilities? Perhaps only by continuing to write will I understand one day.
+<strong>Recoleta:</strong> What power does literature hold? What responsibilities? Perhaps only by continuing to write will I understand one day.
 
-Recoleta flips through her notebook, every turn of the page containing a different-colored letter.
+<em>Recoleta flips through her notebook, every turn of the page containing a different-colored letter.</em>
 
-After their long journey, these pages of letters form a faded riddle, their handwriting long since blurred.
+<em>After their long journey, these pages of letters form a faded riddle, their handwriting long since blurred.</em>
 
-**Recoleta:** Aleph, you're right. I do want an ending to my novel.
+<strong>Recoleta:</strong> Aleph, you're right. I do want an ending to my novel.
 
-**Recoleta:** But not like this.
+<strong>Recoleta:</strong> But not like this.
 
-**Aleph:** You really have no idea, do you, Recoleta?
+<strong>Aleph:</strong> You really have no idea, do you, Recoleta?
 
-Her only reader realizes she has still not grasped what is happening, forcing him to reveal a truth he has long concealed.
+<em>Her only reader realizes she has still not grasped what is happening, forcing him to reveal a truth he has long concealed.</em>
 
-**Aleph:** The Rise and Fall of Sanity is your story.
+<strong>Aleph:</strong> The Rise and Fall of Sanity is your story.
 
-**Recoleta:** What do you mean?
+<strong>Recoleta:</strong> What do you mean?
 
-**Aleph:** You are a ghost, wandering this forsaken land, still striving to create a miracle.
+<strong>Aleph:</strong> You are a ghost, wandering this forsaken land, still striving to create a miracle.
 
-**Aleph:** You are a wandering poet born in Amalfitano, the foolishly brave protagonist of the story, and the embodiment of the author herself.
+<strong>Aleph:</strong> You are a wandering poet born in Amalfitano, the foolishly brave protagonist of the story, and the embodiment of the author herself.
 
-**Aleph:** A reflection, yes. The author, no. You are simply a figment of her imagination, a manifestation of her dream to wander.
+<strong>Aleph:</strong> A reflection, yes. The author, no. You are simply a figment of her imagination, a manifestation of her dream to wander.
 
-**Aleph:** Have you not realized it? The literary pursuits and romantic adventures you described ... they are merely faded memories from 1975.
+<strong>Aleph:</strong> Have you not realized it? The literary pursuits and romantic adventures you described ... they are merely faded memories from 1975.
 
-**Aleph:** The poets who joined the visceral realism movement with "you" left Latin America long ago.
+<strong>Aleph:</strong> The poets who joined the visceral realism movement with "you" left Latin America long ago.
 
-**Recoleta:** Faded memories?
+<strong>Recoleta:</strong> Faded memories?
 
-**Aleph:** As for the novel, it's yours now—a story you're writing, a story about yourself.
+<strong>Aleph:</strong> As for the novel, it's yours now—a story you're writing, a story about yourself.
 
-**Aleph:** Your departure has turned Amalfitano into a ghost town. The characters have lost their connection to you. They're gradually fading away.
+<strong>Aleph:</strong> Your departure has turned Amalfitano into a ghost town. The characters have lost their connection to you. They're gradually fading away.
 
-**Aleph:** If the novel is destroyed, you too will cease to exist.
+<strong>Aleph:</strong> If the novel is destroyed, you too will cease to exist.
 
-**Vertin:** Wait, this is ... Ms. Recoleta, is what he said true?
+<strong>Vertin:</strong> Wait, this is ... Ms. Recoleta, is what he said true?
 
-**Recoleta:** ...
+<strong>Recoleta:</strong> ...
 
-**Recoleta:** I ... I know you never lie, pen pal.
+<strong>Recoleta:</strong> I ... I know you never lie, pen pal.
 
-**Recoleta:** In your first letter, you told me that a character's role and fate must be determined from the outset and consistently adhered to throughout the story.
+<strong>Recoleta:</strong> In your first letter, you told me that a character's role and fate must be determined from the outset and consistently adhered to throughout the story.
 
-**Recoleta:** Reading the perspective and insights of a walking encyclopedia—having such a person be willing to share their thoughts at all—was an exhilarating experience.
+<strong>Recoleta:</strong> Reading the perspective and insights of a walking encyclopedia—having such a person be willing to share their thoughts at all—was an exhilarating experience.
 
-**Recoleta:** I had never imagined my novel could develop in this way. Words could hardly describe how I felt in that moment.
+<strong>Recoleta:</strong> I had never imagined my novel could develop in this way. Words could hardly describe how I felt in that moment.
 
-**Recoleta:** No one but you has ever understood the story of that town, let alone offered any revisions.
+<strong>Recoleta:</strong> No one but you has ever understood the story of that town, let alone offered any revisions.
 
-**Recoleta:** Following your advice, I added the Bank Clerk, the Dune Piscator, the Blind Weaver, and the Murdered Donkey Driver.
+<strong>Recoleta:</strong> Following your advice, I added the Bank Clerk, the Dune Piscator, the Blind Weaver, and the Murdered Donkey Driver.
 
-**Recoleta:** Amalfitano was no longer an empty town with a single blue-roofed cottage. The new ghostly residents had begun to fill the skies over it.
+<strong>Recoleta:</strong> Amalfitano was no longer an empty town with a single blue-roofed cottage. The new ghostly residents had begun to fill the skies over it.
 
-**Recoleta:** The story was finally reaching completion. I could feel that the ending was within reach.
+<strong>Recoleta:</strong> The story was finally reaching completion. I could feel that the ending was within reach.
 
-**Recoleta:** I became increasingly eager to meet my pen pal. I couldn't get the thought out of my mind.
+<strong>Recoleta:</strong> I became increasingly eager to meet my pen pal. I couldn't get the thought out of my mind.
 
-**Recoleta:** I wasn't sure what I would say to this Aleph. A simple "thank you," perhaps? Or maybe a discussion about the future of Amalfitano with its sole reader?
+<strong>Recoleta:</strong> I wasn't sure what I would say to this Aleph. A simple "thank you," perhaps? Or maybe a discussion about the future of Amalfitano with its sole reader?
 
-**Recoleta:** Or maybe I'm no different from everyone else—led up the garden path by "fate."
+<strong>Recoleta:</strong> Or maybe I'm no different from everyone else—led up the garden path by "fate."
 
-**Aleph:** ...
+<strong>Aleph:</strong> ...
 
-**Recoleta:** But even if I am a ghost, as you say, an incarnation of someone else, a fictional being—
+<strong>Recoleta:</strong> But even if I am a ghost, as you say, an incarnation of someone else, a fictional being—
 
-**Recoleta:** So what?
+<strong>Recoleta:</strong> So what?
 
-**Recoleta:** My resolve will not waver, even if my existence is bound to fade away.
+<strong>Recoleta:</strong> My resolve will not waver, even if my existence is bound to fade away.
 
-**Recoleta:** Because this isn't what literature is supposed to be.
+<strong>Recoleta:</strong> Because this isn't what literature is supposed to be.
 
-**Recoleta:** You once told me there isn't an ounce of reality in fiction—only voids and glorified lies.
+<strong>Recoleta:</strong> You once told me there isn't an ounce of reality in fiction—only voids and glorified lies.
 
-**Recoleta:** Let me tell you this: whether real or fictional, corporeal or intangible, I have accepted my existence.
+<strong>Recoleta:</strong> Let me tell you this: whether real or fictional, corporeal or intangible, I have accepted my existence.
 
-**Recoleta:** Now, let's put a stop to this, Aleph.
+<strong>Recoleta:</strong> Now, let's put a stop to this, Aleph.
 
-**Recoleta:** The inmates aren't characters in my novel. They're people trapped in a prison, just as you are.
+<strong>Recoleta:</strong> The inmates aren't characters in my novel. They're people trapped in a prison, just as you are.
 
-**Recoleta:** By simulating my story here, you have made me into some kind of god, a guilty false creator, a dictator of fate.
+<strong>Recoleta:</strong> By simulating my story here, you have made me into some kind of god, a guilty false creator, a dictator of fate.
 
-**Recoleta:** I never wanted any of this!
+<strong>Recoleta:</strong> I never wanted any of this!
 
 ***
 
@@ -5950,34 +4457,32 @@ COMBAT:
 
 ***
 
-I see it—the perfect frequency, the admirable randomness of fate!
+<em>I see it—the perfect frequency, the admirable randomness of fate!</em>
 
-I think I've found it—the source of the Die of Babylon!
+<em>I think I've found it—the source of the Die of Babylon!</em>
 
-The debts of the dead—those bills—they've all been torn to shreds!
+<em>The debts of the dead—those bills—they've all been torn to shreds!</em>
 
-I'm not trapped anymore!
+<em>I'm not trapped anymore!</em>
 
-Ah ... \*sob\*
+<em>Ah ... \*sob\*</em>
 
-Since the day I lost my sight, I never imagined the spinning wheel would turn again ...
+<em>Since the day I lost my sight, I never imagined the spinning wheel would turn again ...</em>
 
 ***
 
-Shattered words and ghostly illusions roar forth, breaking free from the story's structure and the gaps between its lines, filled with regret and obsession.
+<em>Shattered words and ghostly illusions roar forth, breaking free from the story's structure and the gaps between its lines, filled with regret and obsession.</em>
 
-Torn letters and book pages flutter in the air, like snow in a crystal globe on a winter night.
+<em>Torn letters and book pages flutter in the air, like snow in a crystal globe on a winter night.</em>
 
-Everything is quiet.
+<em>Everything is quiet.</em>
 
-**Sonetto:** Ms. Recoleta has vanished.
+<strong>Sonetto:</strong> Ms. Recoleta has vanished.
 
-**Sonetto:** Did she really "cease to exist" like Aleph said?
+<strong>Sonetto:</strong> Did she really "cease to exist" like Aleph said?
 
-**Vertin:** Recoleta ...
+<strong>Vertin:</strong> Recoleta ...
 <!-- reader-body:end -->
-
-
 
 ### Trail · ... Book ... Fair Guide
 
@@ -5989,9 +4494,33 @@ Everything is quiet.
 
 ... Book ... Fair Guide
 
-B Section Works Guide: 1. The Bluebird, Watson Cruz, Children's Literature. Editor's Review: A children's book, but not just for children. Viewing the world from a different perspective reveals an entirely new reality. 2. Fox Beneath the Sky, Tadeo, Social Literature. Editor's Review: A classic intellectual autobiography offering profound reflections on the nature of time. 3. Blood Monster, Averroes, Horror Fiction. Editor's Review: Undoubtedly the finest novel about vampiric creatures this century. A three-hundred-year tale of immortality, jealousy, and humanity. ... Attending Authors' Contact Information: 1. Tadeo: 0054178858943 2. Emma Zunz: 0054257119382 3. Aleph: 00543512239841 4. Averroes: ... ...
+B Section Works Guide:
 
+1. The Bluebird, Watson Cruz, Children's Literature.
 
+Editor's Review: A children's book, but not just for children. Viewing the world from a different perspective reveals an entirely new reality.
+
+2. Fox Beneath the Sky, Tadeo, Social Literature.
+
+Editor's Review: A classic intellectual autobiography offering profound reflections on the nature of time.
+
+3. Blood Monster, Averroes, Horror Fiction.
+
+Editor's Review: Undoubtedly the finest novel about vampiric creatures this century. A three-hundred-year tale of immortality, jealousy, and humanity.
+
+...
+
+Attending Authors' Contact Information:
+
+1. Tadeo: 0054178858943
+
+2. Emma Zunz: 0054257119382
+
+3. Aleph: 00543512239841
+
+4. Averroes: ...
+
+...
 
 ---
 
@@ -6011,501 +4540,248 @@ una cárcel sin esquinas
 
 Y entonces, despertó.
 
-On an unknown night, the wind carries the cold desolation of the desert.
+<em>On an unknown night, the wind carries the cold desolation of the desert.</em>
 
-In the cottage with a blue roof, a girl dreams of a circular prison.
+<em>In the cottage with a blue roof, a girl dreams of a circular prison.</em>
 
-Then, she wakes.
+<em>Then, she wakes.</em>
 
-**Recoleta:** What a bizarre dream.
+<strong>Recoleta:</strong> What a bizarre dream.
 
-**Recoleta:** The taste of reality—so bitter and sad.
+<strong>Recoleta:</strong> The taste of reality—so bitter and sad.
 
-**Recoleta:** But full of dialectical thinking, haha. Maybe the people of the Panopticon were reflecting my inner thoughts?
+<strong>Recoleta:</strong> But full of dialectical thinking, haha. Maybe the people of the Panopticon were reflecting my inner thoughts?
 
-She looks around, surveying the cobwebbed corners where stacks of manuscripts have piled up to the ceiling and over empty ink bottles collecting dust.
+<em>She looks around, surveying the cobwebbed corners where stacks of manuscripts have piled up to the ceiling and over empty ink bottles collecting dust.</em>
 
-**Recoleta:** Ah, so I really am a character in the novel!
+<strong>Recoleta:</strong> Ah, so I really am a character in the novel!
 
-**Recoleta:** The mysterious cottage with the blue roof was my home all along. Then, the rumors the ghosts spread were indeed just that—rumors.
+<strong>Recoleta:</strong> The mysterious cottage with the blue roof was my home all along. Then, the rumors the ghosts spread were indeed just that—rumors.
 
-The young writer steps out of her home and into the streets of the familiar yet foreign desert town.
+<em>The young writer steps out of her home and into the streets of the familiar yet foreign desert town.</em>
 
-Countless nameless characters and ghosts arrive upon hearing the news, filling the roads and skies.
+<em>Countless nameless characters and ghosts arrive upon hearing the news, filling the roads and skies.</em>
 
-**The Bank Clerk:** Welcome back to Amalfitano, dear writer!
+<strong>The Bank Clerk:</strong> Welcome back to Amalfitano, dear writer!
 
-**Recoleta:** Thank you, dear icon of capitalism. But, didn't I tear this novel to pieces?
+<strong>Recoleta:</strong> Thank you, dear icon of capitalism. But, didn't I tear this novel to pieces?
 
-A woman wearing a peculiar hat steps forward.
+<em>A woman wearing a peculiar hat steps forward.</em>
 
-**The Paracausality Researcher:** You see, Amalfitano is a dimension beyond life and death.
+<strong>The Paracausality Researcher:</strong> You see, Amalfitano is a dimension beyond life and death.
 
-**The Paracausality Researcher:** This town is a reflection of your inner thoughts. It's incorporeal. You can't tear something incorporeal into pieces.
+<strong>The Paracausality Researcher:</strong> This town is a reflection of your inner thoughts. It's incorporeal. You can't tear something incorporeal into pieces.
 
-**The Paracausality Researcher:** Literature is endless and timeless, like a river flowing across life and death.
+<strong>The Paracausality Researcher:</strong> Literature is endless and timeless, like a river flowing across life and death.
 
-**Recoleta:** No wonder you're my favorite character. You never cease to enlighten me.
+<strong>Recoleta:</strong> No wonder you're my favorite character. You never cease to enlighten me.
 
-**The Door-Side Beggar:** Unfortunately, literature is a dangerous and futile calling. Nobody truly understands or even remembers your work!
+<strong>The Door-Side Beggar:</strong> Unfortunately, literature is a dangerous and futile calling. Nobody truly understands or even remembers your work!
 
-**The Door-Side Beggar:** Do you remember the saying? "The only truly dead are those who have been forgotten."
+<strong>The Door-Side Beggar:</strong> Do you remember the saying? "The only truly dead are those who have been forgotten."
 
-**The Door-Side Beggar:** Hahaha, Recoleta, you'll disappear for good if you leave Amalfitano again. It'll be like you never existed!
+<strong>The Door-Side Beggar:</strong> Hahaha, Recoleta, you'll disappear for good if you leave Amalfitano again. It'll be like you never existed!
 
-**Recoleta:** I've always admired your critical thinking, sir. It fits your role perfectly.
+<strong>Recoleta:</strong> I've always admired your critical thinking, sir. It fits your role perfectly.
 
-Rough hands grasp the writer's palm, feeling at the lines etched into her skin.
+<em>Rough hands grasp the writer's palm, feeling at the lines etched into her skin.</em>
 
-**The Blind Weaver:** Everything will be alright, Recoleta.
+<strong>The Blind Weaver:</strong> Everything will be alright, Recoleta.
 
-**The Blind Weaver:** Whatever happened, you've returned now. That's what matters.
+<strong>The Blind Weaver:</strong> Whatever happened, you've returned now. That's what matters.
 
-**The Blind Weaver:** The Die of Babylon will roll again, and each of us will get our endings.
+<strong>The Blind Weaver:</strong> The Die of Babylon will roll again, and each of us will get our endings.
 
-The crowd erupts in cheers.
+<em>The crowd erupts in cheers.</em>
 
-**The Murdered Donkey Driver:** That's right. Solve the murder at the bar and put my soul at rest!
+<strong>The Murdered Donkey Driver:</strong> That's right. Solve the murder at the bar and put my soul at rest!
 
-**The Dune Piscator:** Free the village from the madness inflicted by the ancient spirit!
+<strong>The Dune Piscator:</strong> Free the village from the madness inflicted by the ancient spirit!
 
-**The Paracausality Researcher:** Fix the randomness of the Die of Babylon and flatten the calamitous frequency!
+<strong>The Paracausality Researcher:</strong> Fix the randomness of the Die of Babylon and flatten the calamitous frequency!
 
-**Amalfitano Residents:** Roll the Die one last time, Recoleta!
+<strong>Amalfitano Residents:</strong> Roll the Die one last time, Recoleta!
 
-The young writer takes a step forward. Everyone, the living and the ghosts, watches expectantly.
+<em>The young writer takes a step forward. Everyone, the living and the ghosts, watches expectantly.</em>
 
-**Recoleta:** So the ending I've been searching for is the one the other "me" was unable to give me?
+<strong>Recoleta:</strong> So the ending I've been searching for is the one the other "me" was unable to give me?
 
-**Recoleta:** The "me" that plunged headfirst into the struggle against an undefeatable power. The "me" who ultimately left this land ...
+<strong>Recoleta:</strong> The "me" that plunged headfirst into the struggle against an undefeatable power. The "me" who ultimately left this land ...
 
-**Recoleta:** After all this time, I've finally found my ending.
+<strong>Recoleta:</strong> After all this time, I've finally found my ending.
 
-She grasps the gleaming Die of Babylon.
+<em>She grasps the gleaming Die of Babylon.</em>
 
-**Recoleta:** Just one more roll, and it will all be over.
+<strong>Recoleta:</strong> Just one more roll, and it will all be over.
 
-**Recoleta:** My story, my town ... Everything will finally come to an end.
+<strong>Recoleta:</strong> My story, my town ... Everything will finally come to an end.
 
-**Recoleta:** But the dream about the Panopticon ... It'll end as well, won't it?
+<strong>Recoleta:</strong> But the dream about the Panopticon ... It'll end as well, won't it?
 
-She stops.
+<em>She stops.</em>
 
-**The Bank Clerk:** Oh, sweetheart, it's just a dream.
+<strong>The Bank Clerk:</strong> Oh, sweetheart, it's just a dream.
 
-**The Door-Side Beggar:** Ha, don't tell me you're abandoning your lifelong pursuit for a measly dream!
+<strong>The Door-Side Beggar:</strong> Ha, don't tell me you're abandoning your lifelong pursuit for a measly dream!
 
-**The Murdered Donkey Driver:** That dream is cruel. No one understands this great novel there or this amazing town.
+<strong>The Murdered Donkey Driver:</strong> That dream is cruel. No one understands this great novel there or this amazing town.
 
-**The Blind Weaver:** But here, you are a true writer. This is your home, Recoleta.
+<strong>The Blind Weaver:</strong> But here, you are a true writer. This is your home, Recoleta.
 
-**Recoleta:** But I already miss my friends in that dream. It exists, just like this place does.
+<strong>Recoleta:</strong> But I already miss my friends in that dream. It exists, just like this place does.
 
-**The Dune Piscator:** But we're your friends too, Recoleta!
+<strong>The Dune Piscator:</strong> But we're your friends too, Recoleta!
 
-**The Paracausality Researcher:** You might disappear forever if you leave Amalfitano. Are you sure you want to leave?
+<strong>The Paracausality Researcher:</strong> You might disappear forever if you leave Amalfitano. Are you sure you want to leave?
 
-The young writer puts down the die in her hand.
+<em>The young writer puts down the die in her hand.</em>
 
-The die that signifies the end of everything vanishes into the sandy wind.
+<em>The die that signifies the end of everything vanishes into the sandy wind.</em>
 
-**Recoleta:** You know what I'm like, my dear friends. I've spent my life embarking on foolish, unrewarded adventures.
+<strong>Recoleta:</strong> You know what I'm like, my dear friends. I've spent my life embarking on foolish, unrewarded adventures.
 
-**Recoleta:** That's just who I am, isn't it?
+<strong>Recoleta:</strong> That's just who I am, isn't it?
 
-**Recoleta:** Amalfitano is indeed an ideal place—a place for wandering, for a short trip, and for losing oneself for a while.
+<strong>Recoleta:</strong> Amalfitano is indeed an ideal place—a place for wandering, for a short trip, and for losing oneself for a while.
 
-**Recoleta:** And it has you, my fictional friends, who I love so dearly.
+<strong>Recoleta:</strong> And it has you, my fictional friends, who I love so dearly.
 
-**Recoleta:** But I must return to my dream and see my friends there. They're just as important to me.
+<strong>Recoleta:</strong> But I must return to my dream and see my friends there. They're just as important to me.
 
-As they hear her words, the ghosts of the town smile with relief.
+<em>As they hear her words, the ghosts of the town smile with relief.</em>
 
-**The Paracausality Researcher:** Yes, you're right, Recoleta.
+<strong>The Paracausality Researcher:</strong> Yes, you're right, Recoleta.
 
-**The Paracausality Researcher:** There's no denying that you're a noble and passionate soul. Every one of us knows it.
+<strong>The Paracausality Researcher:</strong> There's no denying that you're a noble and passionate soul. Every one of us knows it.
 
-**The Door-Side Beggar:** Hmph, you're our dear friend, too. Why would we stop you from doing what you truly want?
+<strong>The Door-Side Beggar:</strong> Hmph, you're our dear friend, too. Why would we stop you from doing what you truly want?
 
-Everyone makes way for her as a path into a boundless void unfolds.
+<em>Everyone makes way for her as a path into a boundless void unfolds.</em>
 
-**The Blind Weaver:** We wish you the very best, Recoleta.
+<strong>The Blind Weaver:</strong> We wish you the very best, Recoleta.
 
-**The Blind Weaver:** Goodnight, my dear. May your dream be a sweet one this time.
+<strong>The Blind Weaver:</strong> Goodnight, my dear. May your dream be a sweet one this time.
 
-**Recoleta:** Thank you all, my friends. I'll never forget you.
+<strong>Recoleta:</strong> Thank you all, my friends. I'll never forget you.
 
-The girl wipes the tears from her eyes and steps into the looming darkness.
+<em>The girl wipes the tears from her eyes and steps into the looming darkness.</em>
 
-All is silent as she enters the barren land. There is only the faint sound of footsteps echoing against a vast and empty darkness.
+<em>All is silent as she enters the barren land. There is only the faint sound of footsteps echoing against a vast and empty darkness.</em>
 
-**Editor:** I've read your work, Ms. Recoleta. To be frank, it lacks both depth and breadth.
+<strong>Editor:</strong> I've read your work, Ms. Recoleta. To be frank, it lacks both depth and breadth.
 
-**Editor:** This town of yours is still far from reflecting the complexity of society, and the narrative lacks a discerning perspective. It still needs some work if you want it to truly resonate with our audience.
+<strong>Editor:</strong> This town of yours is still far from reflecting the complexity of society, and the narrative lacks a discerning perspective. It still needs some work if you want it to truly resonate with our audience.
 
-**Editor:** Just go for it, Miss. You're at a perfect age to explore, experience, and learn!
+<strong>Editor:</strong> Just go for it, Miss. You're at a perfect age to explore, experience, and learn!
 
-Time wheels, and at last the girl feels her existence again within the void. She reclaims her voice.
+<em>Time wheels, and at last the girl feels her existence again within the void. She reclaims her voice.</em>
 
-**Recoleta:** Wh-What's happening to me?
+<strong>Recoleta:</strong> Wh-What's happening to me?
 
-A thousand, or perhaps countless, faces emerge before her again.
+<em>A thousand, or perhaps countless, faces emerge before her again.</em>
 
-**Recoleta:** Ah, of course! The Rise and Fall of Sanity is my story.
+<strong>Recoleta:</strong> Ah, of course! The Rise and Fall of Sanity is my story.
 
-**Recoleta:** So, even though the novel's been destroyed, the story—and myself along with it—lives on in the minds of those who read it.
+<strong>Recoleta:</strong> So, even though the novel's been destroyed, the story—and myself along with it—lives on in the minds of those who read it.
 
-**Recoleta:** Thank you for your feedback, editor! Even here in this great expanse of darkness, I can still hear your words!
+<strong>Recoleta:</strong> Thank you for your feedback, editor! Even here in this great expanse of darkness, I can still hear your words!
 
-**Recoleta:** You have my gratitude. Thank you for reading my novel, even if you didn't understand it and likely never will.
+<strong>Recoleta:</strong> You have my gratitude. Thank you for reading my novel, even if you didn't understand it and likely never will.
 
-She navigates a labyrinth of words and an endless expanse of mirrored waters. The darkness surging toward her like a rush of waves on a dark night, making her presence feel heavier.
+<em>She navigates a labyrinth of words and an endless expanse of mirrored waters. The darkness surging toward her like a rush of waves on a dark night, making her presence feel heavier.</em>
 
-**Young Woman:** Honestly, I find your story totally fascinating! But I'm still struggling to understand the connections between all these nameless characters. Couldn't you make it clearer, like a movie?
+<strong>Young Woman:</strong> Honestly, I find your story totally fascinating! But I'm still struggling to understand the connections between all these nameless characters. Couldn't you make it clearer, like a movie?
 
-**Young Man:** Hmph, typical—trust a writer to try to be all obscure and mysterious.
+<strong>Young Man:</strong> Hmph, typical—trust a writer to try to be all obscure and mysterious.
 
-**Recoleta:** María, Pancho, you guys are the best traveling pals I've ever had!
+<strong>Recoleta:</strong> María, Pancho, you guys are the best traveling pals I've ever had!
 
-**Recoleta:** Our paths may diverge in the future, but the joyful memories of our journey across grasslands, snowfields, and deserts together will remain forever.
+<strong>Recoleta:</strong> Our paths may diverge in the future, but the joyful memories of our journey across grasslands, snowfields, and deserts together will remain forever.
 
-**Young Woman:** It's been great coming along with you. You're totally one of a kind. We'll be waiting for you at my aunt's vineyard. A little sun after a hard day's work will do you good.
+<strong>Young Woman:</strong> It's been great coming along with you. You're totally one of a kind. We'll be waiting for you at my aunt's vineyard. A little sun after a hard day's work will do you good.
 
-The passionate companions wave to her, never looking back as they continue forward. The girl's steps are no longer weightless. With every step she takes, they feel heavier and more real.
+<em>The passionate companions wave to her, never looking back as they continue forward. The girl's steps are no longer weightless. With every step she takes, they feel heavier and more real.</em>
 
-She lingers inside the infinite Mask in the Mirror, the boundless universe filling her with both confusion and illusion.
+<em>She lingers inside the infinite Mask in the Mirror, the boundless universe filling her with both confusion and illusion.</em>
 
-**The Idealist:** There is ambition in her writing. It's passionate and poetic, fractured and chaotic. But, when viewed as a whole, her work feels like little more than a superficial illusion. It lacks the depth to truly touch the soul.
+<strong>The Idealist:</strong> There is ambition in her writing. It's passionate and poetic, fractured and chaotic. But, when viewed as a whole, her work feels like little more than a superficial illusion. It lacks the depth to truly touch the soul.
 
-**The Idealist:** I will refrain from offering further comments until she stops romanticizing her childish adventures.
+<strong>The Idealist:</strong> I will refrain from offering further comments until she stops romanticizing her childish adventures.
 
-**The Physician:** To put it bluntly, her phraseology feels overly deliberate to the point of distortion. Her verbiage is like a collection of vague sentiment bubbles.
+<strong>The Physician:</strong> To put it bluntly, her phraseology feels overly deliberate to the point of distortion. Her verbiage is like a collection of vague sentiment bubbles.
 
-**Recoleta:** I see, Aleph. Then this is how you really feel about my novel?
+<strong>Recoleta:</strong> I see, Aleph. Then this is how you really feel about my novel?
 
-**Aleph:** A thousand readers will interpret a story a thousand different ways. Some believe the text itself is dead, and it is the reader who gives it life.
+<strong>Aleph:</strong> A thousand readers will interpret a story a thousand different ways. Some believe the text itself is dead, and it is the reader who gives it life.
 
-**Aleph:** The truth cannot be fully conveyed through words alone. That said, I think The Rise and Fall of Sanity is a good story.
+<strong>Aleph:</strong> The truth cannot be fully conveyed through words alone. That said, I think The Rise and Fall of Sanity is a good story.
 
-Her heart skips a beat.
+<em>Her heart skips a beat.</em>
 
-Within this "paradise" that harbors the boundless histories and mysteries of humanity, she finally finds the mirror that shows her reality as it truly is.
+<em>Within this "paradise" that harbors the boundless histories and mysteries of humanity, she finally finds the mirror that shows her reality as it truly is.</em>
 
-**Recoleta:** Oh, so the eternal paradise is a library of sorts, just like I always imagined! Or, is this just another reflection of my inner thoughts?
+<strong>Recoleta:</strong> Oh, so the eternal paradise is a library of sorts, just like I always imagined! Or, is this just another reflection of my inner thoughts?
 
-**Recoleta:** Hmm, I like it here. It's nice being surrounded by literature.
+<strong>Recoleta:</strong> Hmm, I like it here. It's nice being surrounded by literature.
 
-**Recoleta:** But it's time to go back. Back to reality.
+<strong>Recoleta:</strong> But it's time to go back. Back to reality.
 
-**Recoleta:** You're right about literature, Door-Side Beggar. It is a dangerous and futile calling, but I still believe in it.
+<strong>Recoleta:</strong> You're right about literature, Door-Side Beggar. It is a dangerous and futile calling, but I still believe in it.
 
-The investigators from the Foundation breathe a sigh of relief together.
+<em>The investigators from the Foundation breathe a sigh of relief together.</em>
 
-Recoleta's reappearance is as sudden as her disappearance. Sonetto hasn't even had time to wipe the tears from the corners of her eyes.
+<em>Recoleta's reappearance is as sudden as her disappearance. Sonetto hasn't even had time to wipe the tears from the corners of her eyes.</em>
 
-**Sonetto:** Recoleta? You're back!
+<strong>Sonetto:</strong> Recoleta? You're back!
 
-**Vertin:** I'm so glad to see you're safe.
+<strong>Vertin:</strong> I'm so glad to see you're safe.
 
-**Recoleta:** And I'm so glad to see you two worried sick about me, tee-hee! Thanks, my best friends Sonetto and Vertin!
+<strong>Recoleta:</strong> And I'm so glad to see you two worried sick about me, tee-hee! Thanks, my best friends Sonetto and Vertin!
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-The reborn writer turns to the prisoner sitting dejected nearby.
+<em>The reborn writer turns to the prisoner sitting dejected nearby.</em>
 
-**Recoleta:** See, Aleph? I still exist.
+<strong>Recoleta:</strong> See, Aleph? I still exist.
 
-**Aleph:** Amalfitano is gone. It's all over.
+<strong>Aleph:</strong> Amalfitano is gone. It's all over.
 
-**Aleph:** You're simply a wandering ghost now, never to return home again.
+<strong>Aleph:</strong> You're simply a wandering ghost now, never to return home again.
 
-**Aleph:** You may still exist, but Amalfitano will never get its ending. You've nullified its existence, rendering all of this meaningless.
+<strong>Aleph:</strong> You may still exist, but Amalfitano will never get its ending. You've nullified its existence, rendering all of this meaningless.
 
-**Aleph:** I'm sorry I couldn't answer your question. I've failed once again.
+<strong>Aleph:</strong> I'm sorry I couldn't answer your question. I've failed once again.
 
-His die falls to the ground. Once used to construct a beautiful dream, now whatever magic it held has dissipated.
+<em>His die falls to the ground. Once used to construct a beautiful dream, now whatever magic it held has dissipated.</em>
 
-**Aleph:** Amalfitano and the Panopticon were two parts of a whole.
+<strong>Aleph:</strong> Amalfitano and the Panopticon were two parts of a whole.
 
-**Aleph:** With Amalfitano gone, Comala no longer has any reason to exist.
+<strong>Aleph:</strong> With Amalfitano gone, Comala no longer has any reason to exist.
 
-**Recoleta:** I'm sorry, Aleph. You, who know all the mysteries of the world, who seek answers to every question,
+<strong>Recoleta:</strong> I'm sorry, Aleph. You, who know all the mysteries of the world, who seek answers to every question,
 
-**Recoleta:** have lost yourself in the process.
+<strong>Recoleta:</strong> have lost yourself in the process.
 
-**Recoleta:** You can answer everyone else's questions, but never your own.
+<strong>Recoleta:</strong> You can answer everyone else's questions, but never your own.
 
-**Recoleta:** Who's the person behind that mask? Is he real? Does he still exist?
+<strong>Recoleta:</strong> Who's the person behind that mask? Is he real? Does he still exist?
 
-**Aleph:** Who am I?
+<strong>Aleph:</strong> Who am I?
 
-The weighty ending to the story leaves the prisoner, still trapped in a blurred illusion, exhausted.
+<em>The weighty ending to the story leaves the prisoner, still trapped in a blurred illusion, exhausted.</em>
 
-Comala Prison groans, like an aging waterwheel struggling under its own weight, distorting, fading, and collapsing into the currents of his mind.
+<em>Comala Prison groans, like an aging waterwheel struggling under its own weight, distorting, fading, and collapsing into the currents of his mind.</em>
 
-**Vertin:** Stay vigilant, everyone. This is just like when the Idealist and the Physician had their meltdown.
+<strong>Vertin:</strong> Stay vigilant, everyone. This is just like when the Idealist and the Physician had their meltdown.
 
-**Vertin:** Only this time, it seems even worse.
+<strong>Vertin:</strong> Only this time, it seems even worse.
 
-**Recoleta:** I think ... Aleph is trying to tear down the Panopticon.
+<strong>Recoleta:</strong> I think ... Aleph is trying to tear down the Panopticon.
 
-Beyond the crumbling walls, a shivering figure is faintly visible. He grips a gun tightly. The black barrel, shaking in his hands, is aimed at the people in the room.
+<em>Beyond the crumbling walls, a shivering figure is faintly visible. He grips a gun tightly. The black barrel, shaking in his hands, is aimed at the people in the room.</em>
 
-**???:** F-Freeze! Stay where you are, all of you!
+<strong>???:</strong> F-Freeze! Stay where you are, all of you!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Beneath the earth, those who were never granted marble nor memorials call out her name.
-
-> **Title card：** Ghosts of the Past
-
-On an unknown night, the wind carries the cold desolation of the desert.
-
-In the cottage with a blue roof, a girl dreams of a circular prison.
-
-Then, she wakes.
-
-**Recoleta**：What a bizarre dream.
-
-**Recoleta**：The taste of reality—so bitter and sad.
-
-**Recoleta**：But full of dialectical thinking, haha. Maybe the people of the Panopticon were reflecting my inner thoughts?
-
-She looks around, surveying the cobwebbed corners where stacks of manuscripts have piled up to the ceiling and over empty ink bottles collecting dust.
-
-**Recoleta**：Ah, so I really am a character in the novel!
-
-**Recoleta**：The mysterious cottage with the blue roof was my home all along. Then, the rumors the ghosts spread were indeed just that—rumors.
-
-The young writer steps out of her home and into the streets of the familiar yet foreign desert town.
-
-Countless nameless characters and ghosts arrive upon hearing the news, filling the roads and skies.
-
-**The Bank Clerk**：Welcome back to Amalfitano, dear writer!
-
-**Recoleta**：Thank you, dear icon of capitalism. But, didn't I tear this novel to pieces?
-
-A woman wearing a peculiar hat steps forward.
-
-**The Paracausality Researcher**：You see, Amalfitano is a dimension beyond life and death.
-
-**The Paracausality Researcher**：This town is a reflection of your inner thoughts. It's incorporeal. You can't tear something incorporeal into pieces.
-
-**The Paracausality Researcher**：Literature is endless and timeless, like a river flowing across life and death.
-
-**Recoleta**：No wonder you're my favorite character. You never cease to enlighten me.
-
-**The Door-Side Beggar**：Unfortunately, literature is a dangerous and futile calling. Nobody truly understands or even remembers your work!
-
-**The Door-Side Beggar**：Do you remember the saying? "The only truly dead are those who have been forgotten."
-
-**The Door-Side Beggar**：Hahaha, Recoleta, you'll disappear for good if you leave Amalfitano again. It'll be like you never existed!
-
-**Recoleta**：I've always admired your critical thinking, sir. It fits your role perfectly.
-
-Rough hands grasp the writer's palm, feeling at the lines etched into her skin.
-
-**The Blind Weaver**：Everything will be alright, Recoleta.
-
-**The Blind Weaver**：Whatever happened, you've returned now. That's what matters.
-
-**The Blind Weaver**：The Die of Babylon will roll again, and each of us will get our endings.
-
-The crowd erupts in cheers.
-
-**The Murdered Donkey Driver**：That's right. Solve the murder at the bar and put my soul at rest!
-
-**The Dune Piscator**：Free the village from the madness inflicted by the ancient spirit!
-
-**The Paracausality Researcher**：Fix the randomness of the Die of Babylon and flatten the calamitous frequency!
-
-**Amalfitano Residents**：Roll the Die one last time, Recoleta!
-
-The young writer takes a step forward. Everyone, the living and the ghosts, watches expectantly.
-
-**Recoleta**：So the ending I've been searching for is the one the other "me" was unable to give me?
-
-**Recoleta**：The "me" that plunged headfirst into the struggle against an undefeatable power. The "me" who ultimately left this land ...
-
-**Recoleta**：After all this time, I've finally found my ending.
-
-She grasps the gleaming Die of Babylon.
-
-**Recoleta**：Just one more roll, and it will all be over.
-
-**Recoleta**：My story, my town ... Everything will finally come to an end.
-
-**Recoleta**：But the dream about the Panopticon ... It'll end as well, won't it?
-
-She stops.
-
-**The Bank Clerk**：Oh, sweetheart, it's just a dream.
-
-**The Door-Side Beggar**：Ha, don't tell me you're abandoning your lifelong pursuit for a measly dream!
-
-**The Murdered Donkey Driver**：That dream is cruel. No one understands this great novel there or this amazing town.
-
-**The Blind Weaver**：But here, you are a true writer. This is your home, Recoleta.
-
-**Recoleta**：But I already miss my friends in that dream. It exists, just like this place does.
-
-**The Dune Piscator**：But we're your friends too, Recoleta!
-
-**The Paracausality Researcher**：You might disappear forever if you leave Amalfitano. Are you sure you want to leave?
-
-The young writer puts down the die in her hand.
-
-The die that signifies the end of everything vanishes into the sandy wind.
-
-**Recoleta**：You know what I'm like, my dear friends. I've spent my life embarking on foolish, unrewarded adventures.
-
-**Recoleta**：That's just who I am, isn't it?
-
-**Recoleta**：Amalfitano is indeed an ideal place—a place for wandering, for a short trip, and for losing oneself for a while.
-
-**Recoleta**：And it has you, my fictional friends, who I love so dearly.
-
-**Recoleta**：But I must return to my dream and see my friends there. They're just as important to me.
-
-As they hear her words, the ghosts of the town smile with relief.
-
-**The Paracausality Researcher**：Yes, you're right, Recoleta.
-
-**The Paracausality Researcher**：There's no denying that you're a noble and passionate soul. Every one of us knows it.
-
-**The Door-Side Beggar**：Hmph, you're our dear friend, too. Why would we stop you from doing what you truly want?
-
-Everyone makes way for her as a path into a boundless void unfolds.
-
-**The Blind Weaver**：We wish you the very best, Recoleta.
-
-**The Blind Weaver**：Goodnight, my dear. May your dream be a sweet one this time.
-
-**Recoleta**：Thank you all, my friends. I'll never forget you.
-
-The girl wipes the tears from her eyes and steps into the looming darkness.
-
-All is silent as she enters the barren land. There is only the faint sound of footsteps echoing against a vast and empty darkness.
-
-**Editor**：I've read your work, Ms. Recoleta. To be frank, it lacks both depth and breadth.
-
-**Editor**：This town of yours is still far from reflecting the complexity of society, and the narrative lacks a discerning perspective. It still needs some work if you want it to truly resonate with our audience.
-
-**Editor**：Just go for it, Miss. You're at a perfect age to explore, experience, and learn!
-
-Time wheels, and at last the girl feels her existence again within the void. She reclaims her voice.
-
-**Recoleta**：Wh-What's happening to me?
-
-A thousand, or perhaps countless, faces emerge before her again.
-
-**Recoleta**：Ah, of course! The Rise and Fall of Sanity is my story.
-
-**Recoleta**：So, even though the novel's been destroyed, the story—and myself along with it—lives on in the minds of those who read it.
-
-**Recoleta**：Thank you for your feedback, editor! Even here in this great expanse of darkness, I can still hear your words!
-
-**Recoleta**：You have my gratitude. Thank you for reading my novel, even if you didn't understand it and likely never will.
-
-She navigates a labyrinth of words and an endless expanse of mirrored waters. The darkness surging toward her like a rush of waves on a dark night, making her presence feel heavier.
-
-**Young Woman**：Honestly, I find your story totally fascinating! But I'm still struggling to understand the connections between all these nameless characters. Couldn't you make it clearer, like a movie?
-
-**Young Man**：Hmph, typical—trust a writer to try to be all obscure and mysterious.
-
-**Recoleta**：María, Pancho, you guys are the best traveling pals I've ever had!
-
-**Recoleta**：Our paths may diverge in the future, but the joyful memories of our journey across grasslands, snowfields, and deserts together will remain forever.
-
-**Young Woman**：It's been great coming along with you. You're totally one of a kind. We'll be waiting for you at my aunt's vineyard. A little sun after a hard day's work will do you good.
-
-The passionate companions wave to her, never looking back as they continue forward. The girl's steps are no longer weightless. With every step she takes, they feel heavier and more real.
-
-She lingers inside the infinite Mask in the Mirror, the boundless universe filling her with both confusion and illusion.
-
-**The Idealist**：There is ambition in her writing. It's passionate and poetic, fractured and chaotic. But, when viewed as a whole, her work feels like little more than a superficial illusion. It lacks the depth to truly touch the soul.
-
-**The Idealist**：I will refrain from offering further comments until she stops romanticizing her childish adventures.
-
-**The Physician**：To put it bluntly, her phraseology feels overly deliberate to the point of distortion. Her verbiage is like a collection of vague sentiment bubbles.
-
-**Recoleta**：I see, Aleph. Then this is how you really feel about my novel?
-
-**Aleph**：A thousand readers will interpret a story a thousand different ways. Some believe the text itself is dead, and it is the reader who gives it life.
-
-**Aleph**：The truth cannot be fully conveyed through words alone. That said, I think The Rise and Fall of Sanity is a good story.
-
-Her heart skips a beat.
-
-<speed=2>Within this "paradise" that harbors the boundless histories and mysteries of humanity, she finally finds the mirror that shows her reality as it truly is.
-
-**Recoleta**：Oh, so the eternal paradise is a library of sorts, just like I always imagined! Or, is this just another reflection of my inner thoughts?
-
-**Recoleta**：Hmm, I like it here. It's nice being surrounded by literature.
-
-**Recoleta**：But it's time to go back. Back to reality.
-
-**Recoleta**：You're right about literature, Door-Side Beggar. It is a dangerous and futile calling, but I still believe in it.
-
-The investigators from the Foundation breathe a sigh of relief together.
-
-Recoleta's reappearance is as sudden as her disappearance. Sonetto hasn't even had time to wipe the tears from the corners of her eyes.
-
-**Sonetto**：Recoleta? You're back!
-
-**Vertin**：I'm so glad to see you're safe.
-
-**Recoleta**：And I'm so glad to see you two worried sick about me, tee-hee! Thanks, my best friends Sonetto and Vertin!
-
-**Sonetto**：...
-
-The reborn writer turns to the prisoner sitting dejected nearby.
-
-**Recoleta**：See, Aleph? I still exist.
-
-**Aleph**：Amalfitano is gone. It's all over.
-
-**Aleph**：You're simply a wandering ghost now, never to return home again.
-
-**Aleph**：You may still exist, but Amalfitano will never get its ending. You've nullified its existence, rendering all of this meaningless.
-
-**Aleph**：I'm sorry I couldn't answer your question. I've failed once again.
-
-His die falls to the ground. Once used to construct a beautiful dream, now whatever magic it held has dissipated.
-
-**Aleph**：Amalfitano and the Panopticon were two parts of a whole.
-
-**Aleph**：With Amalfitano gone, Comala no longer has any reason to exist.
-
-**Recoleta**：I'm sorry, Aleph. You, who know all the mysteries of the world, who seek answers to every question,
-
-**Recoleta**：have lost yourself in the process.
-
-**Recoleta**：You can answer everyone else's questions, but never your own.
-
-**Recoleta**：Who's the person behind that mask? Is he real? Does he still exist?
-
-**Aleph**：Who am I?
-
-The weighty ending to the story leaves the prisoner, still trapped in a blurred illusion, exhausted.
-
-Comala Prison groans, like an aging waterwheel struggling under its own weight, distorting, fading, and collapsing into the currents of his mind.
-
-**Vertin**：Stay vigilant, everyone. This is just like when the Idealist and the Physician had their meltdown.
-
-**Vertin**：Only this time, it seems even worse.
-
-**Recoleta**：I think ... Aleph is trying to tear down the Panopticon.
-
-Beyond the crumbling walls, a shivering figure is faintly visible. He grips a gun tightly. The black barrel, shaking in his hands, is aimed at the people in the room.
-
-**???**：F-Freeze! Stay where you are, all of you!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Armed with Literature
 
@@ -6561,7 +4837,6 @@ Armed with Literature
 
 ???: Books can bite back—and they'll leave scars.
 
-
 ---
 
 <a id="episode-10918"></a>
@@ -6570,35 +4845,33 @@ Armed with Literature
 > A tiny boat adrift upon a sea of ideals, convinced it has hoisted its sail.
 
 <!-- reader-body:start -->
-> **Title card：** In Praise of Folly
+<em>A prisoner steps out from behind the wall, a weapon held in his shaking hand.</em>
 
-A prisoner steps out from behind the wall, a weapon held in his shaking hand.
+<strong>García:</strong> I was just setting up my exhibit when everything started shaking. Then I realized it wasn't just my imagination.
 
-**García:** I was just setting up my exhibit when everything started shaking. Then I realized it wasn't just my imagination.
+<strong>García:</strong> So I followed the cracks in the wall and found my way here.
 
-**García:** So I followed the cracks in the wall and found my way here.
+<strong>García:</strong> I didn't mean to eavesdrop, but something's happening to the Panopticon, isn't it?
 
-**García:** I didn't mean to eavesdrop, but something's happening to the Panopticon, isn't it?
+<em>His panicked hands shift the gun toward Aleph, who has collapsed on his side.</em>
 
-His panicked hands shift the gun toward Aleph, who has collapsed on his side.
+<strong>García:</strong> Are you the Physician? Or is it Aleph?
 
-**García:** Are you the Physician? Or is it Aleph?
+<strong>García:</strong> Whoever you are, please, please restore the Panopticon to the way it was! I'm begging you!
 
-**García:** Whoever you are, please, please restore the Panopticon to the way it was! I'm begging you!
+<strong>García:</strong> You-You can do that, right?
 
-**García:** You-You can do that, right?
+<strong>Aleph:</strong> ...
 
-**Aleph:** ...
+<em>The mind that once created infinity now watches as it folds back into nothing before him.</em>
 
-The mind that once created infinity now watches as it folds back into nothing before him.
+<strong>García:</strong> Why? Why aren't you doing anything? Damn it! Why is this happening?
 
-**García:** Why? Why aren't you doing anything? Damn it! Why is this happening?
+<strong>García:</strong> Oh, oh, the die! If you won't help me, then I'll do it myself!
 
-**García:** Oh, oh, the die! If you won't help me, then I'll do it myself!
+<em>The prisoner, in desperation, lunges forward.</em>
 
-The prisoner, in desperation, lunges forward.
-
-**Recoleta:** Calm down, García!
+<strong>Recoleta:</strong> Calm down, García!
 
 ***
 
@@ -6606,76 +4879,74 @@ COMBAT:
 
 ***
 
-**Sonetto:** Timekeeper, he's ...
+<strong>Sonetto:</strong> Timekeeper, he's ...
 
-García, weakened by his long confinement, is easily knocked to the ground, unable to withstand even the lightest touch of arcane skill.
+<em>García, weakened by his long confinement, is easily knocked to the ground, unable to withstand even the lightest touch of arcane skill.</em>
 
-**García:** Why? Why is this happening to me?
+<strong>García:</strong> Why? Why is this happening to me?
 
-**García:** I was so close ... so close to completing the exhibition.
+<strong>García:</strong> I was so close ... so close to completing the exhibition.
 
-**Recoleta:** Can't you see, García? There is no one controlling this place now! You're free!
+<strong>Recoleta:</strong> Can't you see, García? There is no one controlling this place now! You're free!
 
-**Recoleta:** It isn't the die that's trapped you, nor is it the walls of this prison.
+<strong>Recoleta:</strong> It isn't the die that's trapped you, nor is it the walls of this prison.
 
-**Recoleta:** It's the rules and that overpowering gaze from the central tower, but now that's all gone.
+<strong>Recoleta:</strong> It's the rules and that overpowering gaze from the central tower, but now that's all gone.
 
-**Recoleta:** You can go outside. You can set up your exhibit anywhere you want. No need to stay stuck in this—
+<strong>Recoleta:</strong> You can go outside. You can set up your exhibit anywhere you want. No need to stay stuck in this—
 
-Looking back on all that he has lost, the artist cuts her off.
+<em>Looking back on all that he has lost, the artist cuts her off.</em>
 
-**García:** No, Ms. Recoleta. You've seen the world out there. You know as well as I ...
+<strong>García:</strong> No, Ms. Recoleta. You've seen the world out there. You know as well as I ...
 
-**García:** ... that there's nowhere else I can go but here.
+<strong>García:</strong> ... that there's nowhere else I can go but here.
 
-**García:** This is the only place in the world where I can hold my exhibit.
+<strong>García:</strong> This is the only place in the world where I can hold my exhibit.
 
-**García:** And you've ruined it. You've ruined everything.
+<strong>García:</strong> And you've ruined it. You've ruined everything.
 
-**Recoleta:** ...
+<strong>Recoleta:</strong> ...
 
-**Vertin:** This room's about to collapse. We've got to leave.
+<strong>Vertin:</strong> This room's about to collapse. We've got to leave.
 
-**Vertin:** Mr. García, do you need a hand?
+<strong>Vertin:</strong> Mr. García, do you need a hand?
 
-**García:** I can take care of myself, thank you.
+<strong>García:</strong> I can take care of myself, thank you.
 
-**García:** I ... I'll go a different way. I have to go back and finish setting up my exhibit.
+<strong>García:</strong> I ... I'll go a different way. I have to go back and finish setting up my exhibit.
 
-He drags himself forward with trudging steps, retracing his path to leave.
+<em>He drags himself forward with trudging steps, retracing his path to leave.</em>
 
-**Recoleta:** Vertin, what about Aleph? We can't just leave him here.
+<strong>Recoleta:</strong> Vertin, what about Aleph? We can't just leave him here.
 
-**Vertin:** Of course not. We still have questions he needs to answer.
+<strong>Vertin:</strong> Of course not. We still have questions he needs to answer.
 
-**Vertin:** Sonetto, help me get him up. Let's get out of here.
+<strong>Vertin:</strong> Sonetto, help me get him up. Let's get out of here.
 
-**Sonetto:** Yes, Timekeeper.
+<strong>Sonetto:</strong> Yes, Timekeeper.
 
-The dejected prisoner looks at Sonetto with confusion.
+<em>The dejected prisoner looks at Sonetto with confusion.</em>
 
-**Aleph:** Your words are always at odds with your thoughts. You carry an ocean of questions, yet never reveal even a single drop of them.
+<strong>Aleph:</strong> Your words are always at odds with your thoughts. You carry an ocean of questions, yet never reveal even a single drop of them.
 
-**Aleph:** Why have you never shared your doubts? Why do you stay silent in the face of everything and everyone around you?
+<strong>Aleph:</strong> Why have you never shared your doubts? Why do you stay silent in the face of everything and everyone around you?
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** I ... I believe in my duty.
+<strong>Sonetto:</strong> I ... I believe in my duty.
 
-The prisoner shifts his gaze to the other Foundation investigator.
+<em>The prisoner shifts his gaze to the other Foundation investigator.</em>
 
-**Aleph:** As for you, Paracausality Researcher. You're different from any other seeker of answers.
+<strong>Aleph:</strong> As for you, Paracausality Researcher. You're different from any other seeker of answers.
 
-**Aleph:** Even on a desperate, near hopeless journey, your heart holds little doubt.
+<strong>Aleph:</strong> Even on a desperate, near hopeless journey, your heart holds little doubt.
 
-**Vertin:** Perhaps not every question needs an answer, Mr. Aleph.
+<strong>Vertin:</strong> Perhaps not every question needs an answer, Mr. Aleph.
 
-**Aleph:** Is that so?
+<strong>Aleph:</strong> Is that so?
 
-The prisoner, so used to answering others' questions, seems to have run into one of his own. But unfortunately, no one is here to answer it.
+<em>The prisoner, so used to answering others' questions, seems to have run into one of his own. But unfortunately, no one is here to answer it.</em>
 <!-- reader-body:end -->
-
-
 
 ### Trail · Ship of Fools
 
@@ -6737,7 +5008,6 @@ Ship of Fools
 
 ???: Now, do a 360 and look again—he's been utterly defeated.
 
-
 ---
 
 <a id="episode-10919"></a>
@@ -6746,154 +5016,150 @@ Ship of Fools
 > Dreams are the first and last dance partner of madness.
 
 <!-- reader-body:start -->
-> **Title card：** Aspects of Madness
+<strong>Vertin:</strong> "Dear Urd,"
 
-**Vertin:** "Dear Urd,"
+<strong>Vertin:</strong> "Why are you so interested in the Panopticon of Comala?"
 
-**Vertin:** "Why are you so interested in the Panopticon of Comala?"
+<strong>Vertin:</strong> "Dear Mr. Aleph,"
 
-**Vertin:** "Dear Mr. Aleph,"
+<strong>Dores:</strong> Whether as a doctor or a writer, I simply cannot turn a blind eye to the friction around me, especially the discord and injustice I've witnessed here in Comala.
 
-**Dores:** Whether as a doctor or a writer, I simply cannot turn a blind eye to the friction around me, especially the discord and injustice I've witnessed here in Comala.
+<strong>Dores:</strong> So, I would ask of you a question: Is there any way to resolve the endless conflicts in this place?
 
-**Dores:** So, I would ask of you a question: Is there any way to resolve the endless conflicts in this place?
+<strong>Aleph:</strong> To put an end to this, a true ending is required.
 
-**Aleph:** To put an end to this, a true ending is required.
+<strong>Aleph:</strong> Your arrival has made it possible for this simulation to have an ending—or rather, a victory.
 
-**Aleph:** Your arrival has made it possible for this simulation to have an ending—or rather, a victory.
+<strong>Dores:</strong> What do you mean by "victory"? I'd appreciate it if you could clarify in simple terms. If this victory comes at the cost of any inmate's life, I'm afraid I cannot accept it.
 
-**Dores:** What do you mean by "victory"? I'd appreciate it if you could clarify in simple terms. If this victory comes at the cost of any inmate's life, I'm afraid I cannot accept it.
+<strong>Dores:</strong> I also have another question for you: If I leave, will the stories and conflicts here come to an end?
 
-**Dores:** I also have another question for you: If I leave, will the stories and conflicts here come to an end?
+<strong>Aleph:</strong> Ms. Grace of Manus Vindictae will grant you passage. But in any case, the cycle of history will continue to repeat itself in this prison, and in the entire world.
 
-**Aleph:** Ms. Grace of Manus Vindictae will grant you passage. But in any case, the cycle of history will continue to repeat itself in this prison, and in the entire world.
+<strong>Aleph:</strong> The sins of humankind will not cease until veins turn to wires, flesh and bone to geometric shapes, and the world around us twists in the colors of an oil painting.
 
-**Aleph:** The sins of humankind will not cease until veins turn to wires, flesh and bone to geometric shapes, and the world around us twists in the colors of an oil painting.
+<strong>Dores:</strong> I must say, your words have left me rather baffled. Fragments of the events you describe often appear in my dreams. Could it be that these things really happened?
 
-**Dores:** I must say, your words have left me rather baffled. Fragments of the events you describe often appear in my dreams. Could it be that these things really happened?
+<strong>Dores:</strong> If that's the case, why can't I recall the details? Why am I left with only disconnected pieces?
 
-**Dores:** If that's the case, why can't I recall the details? Why am I left with only disconnected pieces?
+<strong>Dores:</strong> The madness in Comala, these bizarre dreams ... I must put an end to them.
 
-**Dores:** The madness in Comala, these bizarre dreams ... I must put an end to them.
+<strong>Dores:</strong> What have I forgotten? Has someone or something altered my memory? I can't shake the feeling that something crucial to me has been lost in the river of time. Some kind of duty, perhaps.
 
-**Dores:** What have I forgotten? Has someone or something altered my memory? I can't shake the feeling that something crucial to me has been lost in the river of time. Some kind of duty, perhaps.
+<strong>Dores:</strong> What should I do? How can I recapture what I've lost?
 
-**Dores:** What should I do? How can I recapture what I've lost?
+<strong>Aleph:</strong> I won't answer a question that already has an answer, one given to you by the person who escorted you here and made you a promise.
 
-**Aleph:** I won't answer a question that already has an answer, one given to you by the person who escorted you here and made you a promise.
+<strong>Aleph:</strong> You're so close to the place where the truth lies. Think carefully. Why are you here?
 
-**Aleph:** You're so close to the place where the truth lies. Think carefully. Why are you here?
+<strong>Vertin:</strong> These letters we found have answered a great deal, but there's still something that isn't clear.
 
-**Vertin:** These letters we found have answered a great deal, but there's still something that isn't clear.
+<strong>Vertin:</strong> Mr. Aleph, what exactly did the Manus promise Dr. Dores?
 
-**Vertin:** Mr. Aleph, what exactly did the Manus promise Dr. Dores?
+<strong>Aleph:</strong> An era. A chance for her to remember her duty.
 
-**Aleph:** An era. A chance for her to remember her duty.
+<strong>Vertin:</strong> An era?
 
-**Vertin:** An era?
+<strong>Vertin:</strong> You helped her leave the Panopticon in the end. Where did she go?
 
-**Vertin:** You helped her leave the Panopticon in the end. Where did she go?
+<em>Momentarily roused from his dream, the prisoner looks blankly for a moment before his gaze drifts back toward the distant illusion.</em>
 
-Momentarily roused from his dream, the prisoner looks blankly for a moment before his gaze drifts back toward the distant illusion.
+<strong>Aleph:</strong> Southward.
 
-**Aleph:** Southward.
+<strong>Aleph:</strong> There, on the no-man's continent, Manus Vindictae is preparing to recreate the parable of the past and future.
 
-**Aleph:** There, on the no-man's continent, Manus Vindictae is preparing to recreate the parable of the past and future.
+<strong>Aleph:</strong> A glorious past and a glimmering future belonging to arcanists.
 
-**Aleph:** A glorious past and a glimmering future belonging to arcanists.
+<strong>Aleph:</strong> Dr. Dores is deeply connected to this particular parable.
 
-**Aleph:** Dr. Dores is deeply connected to this particular parable.
+<strong>Sonetto:</strong> Hmm. What exactly are the Manus planning to do in Antarctica?
 
-**Sonetto:** Hmm. What exactly are the Manus planning to do in Antarctica?
+<strong>Sonetto:</strong> And why would Dr. Dores go there voluntarily?
 
-**Sonetto:** And why would Dr. Dores go there voluntarily?
+<em>The information revealed stirs unease in the hearts of the investigators from the Foundation.</em>
 
-The information revealed stirs unease in the hearts of the investigators from the Foundation.
+<strong>Vertin:</strong> Mr. Aleph, when did Dr. Dores depart?
 
-**Vertin:** Mr. Aleph, when did Dr. Dores depart?
+<strong>Aleph:</strong> It was a day when both the clouds and sun were visible.
 
-**Aleph:** It was a day when both the clouds and sun were visible.
+<strong>Vertin:</strong> A day when both the clouds and sun were visible? Could you be more specific?
 
-**Vertin:** A day when both the clouds and sun were visible? Could you be more specific?
+<strong>Aleph:</strong> Specific? You mean the time of day?
 
-**Aleph:** Specific? You mean the time of day?
+<em>His mind long ago lost any sense of time, a necessary exchange to make room for an infinite cosmos of words.</em>
 
-His mind long ago lost any sense of time, a necessary exchange to make room for an infinite cosmos of words.
+<em>He once again finds himself without an answer.</em>
 
-He once again finds himself without an answer.
+<strong>Recoleta:</strong> When both clouds and the sun were visible? Hey, Vertin, I think I know!
 
-**Recoleta:** When both clouds and the sun were visible? Hey, Vertin, I think I know!
+<strong>Recoleta:</strong> It was three days ago! Then, Dr. Dores wasn't going to Comala on the day I met her.
 
-**Recoleta:** It was three days ago! Then, Dr. Dores wasn't going to Comala on the day I met her.
+<strong>Recoleta:</strong> She was leaving. She was headed to Antarctica!
 
-**Recoleta:** She was leaving. She was headed to Antarctica!
+<strong>Recoleta:</strong> It was cloudy that afternoon, with a brief spell of sunshine, just like Aleph described.
 
-**Recoleta:** It was cloudy that afternoon, with a brief spell of sunshine, just like Aleph described.
+<strong>Vertin:</strong> Then it hasn't been long since she left. Excellent news.
 
-**Vertin:** Then it hasn't been long since she left. Excellent news.
+<strong>Sonetto:</strong> Three days. If we set off immediately, we might still catch up to her.
 
-**Sonetto:** Three days. If we set off immediately, we might still catch up to her.
+<strong>Sonetto:</strong> But based on the intel we gathered in Ushuaia, Manus Vindictae bombed the entire port three days ago.
 
-**Sonetto:** But based on the intel we gathered in Ushuaia, Manus Vindictae bombed the entire port three days ago.
+<strong>Sonetto:</strong> Clearly, they wanted to prevent any interference from the Foundation. It's unlikely we'll find any functioning ships there.
 
-**Sonetto:** Clearly, they wanted to prevent any interference from the Foundation. It's unlikely we'll find any functioning ships there.
+<strong>Sonetto:</strong> I'll report the situation to the Buenos Aires branch. Timekeeper, I'm afraid we'll have to find another way to get there.
 
-**Sonetto:** I'll report the situation to the Buenos Aires branch. Timekeeper, I'm afraid we'll have to find another way to get there.
+<strong>Aleph:</strong> I have a boat.
 
-**Aleph:** I have a boat.
+<em>A small boat gifted by Manus Vindictae.</em>
 
-A small boat gifted by Manus Vindictae.
+<em>During the past several "Storms," he has taken this boat, traveling to Antarctica at Manus Vindictae's invitation to evade the reversion.</em>
 
-During the past several "Storms," he has taken this boat, traveling to Antarctica at Manus Vindictae's invitation to evade the reversion.
-
-**Vertin:** Could you lend it to us? The situation's urgent, Mr. Aleph.
+<strong>Vertin:</strong> Could you lend it to us? The situation's urgent, Mr. Aleph.
 
 Secret Dock, Ushuaia
 
-Beneath a decrypted lighthouse, a battered little boat bobs in sync with the waves.
+<em>Beneath a decrypted lighthouse, a battered little boat bobs in sync with the waves.</em>
 
-It is small and fragile, not the kind that seems capable of braving an icy sea.
+<em>It is small and fragile, not the kind that seems capable of braving an icy sea.</em>
 
-**Aleph:** This boat will automatically take you to McMurdo Port, the landing point Manus Vindictae established by the shores of the Ross Sea.
+<strong>Aleph:</strong> This boat will automatically take you to McMurdo Port, the landing point Manus Vindictae established by the shores of the Ross Sea.
 
-Sonetto eyes the boat with skepticism, rightfully distrusting this "advisor" of Manus Vindictae.
+<em>Sonetto eyes the boat with skepticism, rightfully distrusting this "advisor" of Manus Vindictae.</em>
 
-**Sonetto:** This looks like Manus technology. Its arcane energy source is highly unstable.
+<strong>Sonetto:</strong> This looks like Manus technology. Its arcane energy source is highly unstable.
 
-**Sonetto:** Timekeeper, I suggest we wait for support in Ushuaia.
+<strong>Sonetto:</strong> Timekeeper, I suggest we wait for support in Ushuaia.
 
-**Recoleta:** I don't usually agree with Sonetto, but I have to admit, I don't have much confidence that a boat this small can actually make it to Antarctica.
+<strong>Recoleta:</strong> I don't usually agree with Sonetto, but I have to admit, I don't have much confidence that a boat this small can actually make it to Antarctica.
 
-**Vertin:** Mr. Aleph, do you know anything about Manus Vindictae's ritual? How far has it progressed?
+<strong>Vertin:</strong> Mr. Aleph, do you know anything about Manus Vindictae's ritual? How far has it progressed?
 
-**Aleph:** The ritual could begin at any moment. I believe that's why they left Comala.
+<strong>Aleph:</strong> The ritual could begin at any moment. I believe that's why they left Comala.
 
-**Aleph:** Upon departure, one of their members, a woman named Grace, told me they would seal off the sea.
+<strong>Aleph:</strong> Upon departure, one of their members, a woman named Grace, told me they would seal off the sea.
 
-**Sonetto:** Are we too late?
+<strong>Sonetto:</strong> Are we too late?
 
-**Aleph:** If you wish to find Dores, you must follow the same path she took.
+<strong>Aleph:</strong> If you wish to find Dores, you must follow the same path she took.
 
-The distant drone of the raging waves fills their background like a repeating omen.
+<em>The distant drone of the raging waves fills their background like a repeating omen.</em>
 
-**Vertin:** I see. Mr. Aleph, members of the Foundation branch will arrive soon to evaluate your condition. I hope you'll answer their questions with the same patience you showed us. Thank you.
+<strong>Vertin:</strong> I see. Mr. Aleph, members of the Foundation branch will arrive soon to evaluate your condition. I hope you'll answer their questions with the same patience you showed us. Thank you.
 
-**Vertin:** Sonetto, let's go.
+<strong>Vertin:</strong> Sonetto, let's go.
 
-**Sonetto:** Yes, Timekeeper.
+<strong>Sonetto:</strong> Yes, Timekeeper.
 
-As always, Sonetto keeps any mission-irrelevant queries to herself.
+<em>As always, Sonetto keeps any mission-irrelevant queries to herself.</em>
 
-The girls preparing to set sail turn to the young writer beside them.
+<em>The girls preparing to set sail turn to the young writer beside them.</em>
 
-**Vertin:** Thank you for your assistance too, Recoleta. Perhaps you'll consider joining the—
+<strong>Vertin:</strong> Thank you for your assistance too, Recoleta. Perhaps you'll consider joining the—
 
-A thunderous crash echoes from behind them—the sound of a collapsing building.
+<em>A thunderous crash echoes from behind them—the sound of a collapsing building.</em>
 
-**Recoleta:** What was that? It came from the Panopticon!
+<strong>Recoleta:</strong> What was that? It came from the Panopticon!
 <!-- reader-body:end -->
-
-
 
 ### Trail · A Journey to and Fro
 
@@ -6905,9 +5171,11 @@ A thunderous crash echoes from behind them—the sound of a collapsing building.
 
 A Journey to and Fro
 
-I return once more to Comala Prison. To me, this massive cage is no longer an inescapable labyrinth. When I left, the lady from Manus Vindictae did not stop me, yet I could still feel her gaze—so sorrowful, so blurred, so cold—never once shifting away from me. On the streets of Ushuaia, a young girl pointed me back toward the prison. That severed thread tugged at my heart, and I knew with certainty that my mission lay here. If I were placed before "fate," my life and death would seemingly follow a predetermined path to its destined end. And as I walk this path, I must carry not even a shred of hesitation. It is time to speak with "Aleph," the one who answers all questions.
+I return once more to Comala Prison. To me, this massive cage is no longer an inescapable labyrinth. When I left, the lady from Manus Vindictae did not stop me, yet I could still feel her gaze—so sorrowful, so blurred, so cold—never once shifting away from me.
 
+On the streets of Ushuaia, a young girl pointed me back toward the prison. That severed thread tugged at my heart, and I knew with certainty that my mission lay here. If I were placed before "fate," my life and death would seemingly follow a predetermined path to its destined end. And as I walk this path, I must carry not even a shred of hesitation.
 
+It is time to speak with "Aleph," the one who answers all questions.
 
 ---
 
@@ -6917,214 +5185,206 @@ I return once more to Comala Prison. To me, this massive cage is no longer an in
 > As day breaks, the story ends where the ashes rest. In the end, the night is not eternal.
 
 <!-- reader-body:start -->
-> **Title card：** In the Place of My Ashes
+<em>Blazing flames reflect in their eyes, just like the name of this island might suggest.</em>
 
-Blazing flames reflect in their eyes, just like the name of this island might suggest.
+<em>A winter night stands sentinel over a great conflagration as every brick of Comala Prison crumbles and falls.</em>
 
-A winter night stands sentinel over a great conflagration as every brick of Comala Prison crumbles and falls.
+<strong>Recoleta:</strong> With Aleph's control gone, Comala is collapsing.
 
-**Recoleta:** With Aleph's control gone, Comala is collapsing.
+<strong>Recoleta:</strong> The inmates aren't even real criminals, are they? And they're still in there, with no clue that they're no longer being watched from the central tower!
 
-**Recoleta:** The inmates aren't even real criminals, are they? And they're still in there, with no clue that they're no longer being watched from the central tower!
+<strong>Recoleta:</strong> We have to go tell them! We have to get them to safety!
 
-**Recoleta:** We have to go tell them! We have to get them to safety!
+<strong>Vertin:</strong> Yes, we should help them get out, at least until support arrives.
 
-**Vertin:** Yes, we should help them get out, at least until support arrives.
+<strong>Vertin:</strong> But the Manus ritual ...
 
-**Vertin:** But the Manus ritual ...
+<em>The battered boat sways within their sight.</em>
 
-The battered boat sways within their sight.
+<strong>Recoleta:</strong> Don't worry. I'll go alone.
 
-**Recoleta:** Don't worry. I'll go alone.
+<strong>Vertin:</strong> Huh?
 
-**Vertin:** Huh?
+<strong>Recoleta:</strong> You should hurry. When this is all over, I'll write to you, my dear friend!
 
-**Recoleta:** You should hurry. When this is all over, I'll write to you, my dear friend!
+<strong>Recoleta:</strong> During this journey together, our teamwork has been impeccable. So, you can trust me to do this.
 
-**Recoleta:** During this journey together, our teamwork has been impeccable. So, you can trust me to do this.
+<strong>Recoleta:</strong> I'm not doing it just to help you or the organization you represent. I'm doing it because the inmates are my friends.
 
-**Recoleta:** I'm not doing it just to help you or the organization you represent. I'm doing it because the inmates are my friends.
+<strong>Vertin:</strong> Okay. I trust you.
 
-**Vertin:** Okay. I trust you.
+<strong>Vertin:</strong> Take care of yourself, Recoleta.
 
-**Vertin:** Take care of yourself, Recoleta.
+<strong>Sonetto:</strong> But if the "Storm" truly is imminent, as Dr. Merlin said, then, Ms. Recoleta, you'll ...
 
-**Sonetto:** But if the "Storm" truly is imminent, as Dr. Merlin said, then, Ms. Recoleta, you'll ...
+<em>Sonetto, more familiar than anyone with the Foundation's exhaustive regulations, has no ready answer. She knows that, in this era, before those arcanists who remain ignorant of the truth, she must watch her words.</em>
 
-Sonetto, more familiar than anyone with the Foundation's exhaustive regulations, has no ready answer. She knows that, in this era, before those arcanists who remain ignorant of the truth, she must watch her words.
+<strong>Recoleta:</strong> I don't quite understand what this "Storm" is all about, but don't worry. A brand-new adventure is the best thing that can happen to a writer.
 
-**Recoleta:** I don't quite understand what this "Storm" is all about, but don't worry. A brand-new adventure is the best thing that can happen to a writer.
+<strong>Recoleta:</strong> And I doubt it'll surpass the epic adventures we've shared over the past couple of days. I'm going to write everything, including the two of you, into my new novel.
 
-**Recoleta:** And I doubt it'll surpass the epic adventures we've shared over the past couple of days. I'm going to write everything, including the two of you, into my new novel.
+<strong>Vertin:</strong> Then I'd like to be the first to read this new novel, if that's alright?
 
-**Vertin:** Then I'd like to be the first to read this new novel, if that's alright?
+<strong>Recoleta:</strong> Of course. Listen, I believe literature is like an endless, timeless river.
 
-**Recoleta:** Of course. Listen, I believe literature is like an endless, timeless river.
+<strong>Recoleta:</strong> So we'll meet again someday, somewhere, probably in someone else's story. Who knows?
 
-**Recoleta:** So we'll meet again someday, somewhere, probably in someone else's story. Who knows?
+<em>She takes one last look at her new friends, feeling a longing as if they had known each other for decades.</em>
 
-She takes one last look at her new friends, feeling a longing as if they had known each other for decades.
+<em>Then, without a backward glance, the girl sprints back to the burning ruins of the prison.</em>
 
-Then, without a backward glance, the girl sprints back to the burning ruins of the prison.
+<strong>Recoleta:</strong> Farewell, my cherished friends!
 
-**Recoleta:** Farewell, my cherished friends!
+<em>I hear a sound in the distance</em>
 
-I hear a sound in the distance
+<em>Guiding me on to a land of existence</em>
 
-Guiding me on to a land of existence
+<em>So I journey on to a path that feels real</em>
 
-So I journey on to a path that feels real
+<em>There is a voice that's calling me</em>
 
-There is a voice that's calling me
+<em>To somewhere far—</em>
 
-To somewhere far—
+<em>Have mercy, please!</em>
 
-Have mercy, please!
+<em>For happiness, I sing to you</em>
 
-For happiness, I sing to you
+<em>And for freedom, I sing to you</em>
 
-And for freedom, I sing to you
+<em>Nothing can break me, nothing bring me down</em>
 
-Nothing can break me, nothing bring me down
+<em>Like a child I leap around</em>
 
-Like a child I leap around
+<em>For happiness, I sing to you ...</em>
 
-For happiness, I sing to you ...
+<em>All the visitors depart one after another.</em>
 
-All the visitors depart one after another.
+<em>Amid the distant echo of singing, the "creator" of this prison stares into the fire as it burns.</em>
 
-Amid the distant echo of singing, the "creator" of this prison stares into the fire as it burns.
+<em>The moment holds for a time, until a breathless jaguar appears at the dock's edge, staring at the human before her with uncertainty.</em>
 
-The moment holds for a time, until a breathless jaguar appears at the dock's edge, staring at the human before her with uncertainty.
+<strong>Jailer:</strong> Dr. Merlin. You're Dr. Merlin, right? I finally found you.
 
-**Jailer:** Dr. Merlin. You're Dr. Merlin, right? I finally found you.
+<strong>Jailer:</strong> What on earth happened in the central tower? Right after I left, the whole Panopticon started collapsing. The tower's in ruin.
 
-**Jailer:** What on earth happened in the central tower? Right after I left, the whole Panopticon started collapsing. The tower's in ruin.
+<strong>Jailer:</strong> I've been looking for you everywhere. Please, sir, come with me. It isn't saf—
 
-**Jailer:** I've been looking for you everywhere. Please, sir, come with me. It isn't saf—
+<strong>Aleph:</strong> That won't be necessary.
 
-**Aleph:** That won't be necessary.
+<strong>Aleph:</strong> The snow is still falling, yet everything in the labyrinth has already gone up in flames.
 
-**Aleph:** The snow is still falling, yet everything in the labyrinth has already gone up in flames.
+<strong>Aleph:</strong> Fortune, fate, karma—They're nothing but a ridiculous joke.
 
-**Aleph:** Fortune, fate, karma—They're nothing but a ridiculous joke.
+<strong>Aleph:</strong> It's over, jaguar. You have lost your memories, your identity, your name, and now, your title. You are no longer a jailer trapped in the Panopticon.
 
-**Aleph:** It's over, jaguar. You have lost your memories, your identity, your name, and now, your title. You are no longer a jailer trapped in the Panopticon.
+<strong>Jailer:</strong> I don't get it, Dr. Merlin. What are you talking about?
 
-**Jailer:** I don't get it, Dr. Merlin. What are you talking about?
+<em>The jailer takes a step back, her predator instincts sensing the danger in the words to come.</em>
 
-The jailer takes a step back, her predator instincts sensing the danger in the words to come.
+<em>The damage may not be physical, but it threatens to shatter what little faith she has left to hold onto, and the life she has always known.</em>
 
-The damage may not be physical, but it threatens to shatter what little faith she has left to hold onto, and the life she has always known.
+<strong>Jailer:</strong> I'm-I'm going back to Comala. Order must be maintained. The prisoners mustn't be allowed to escape.
 
-**Jailer:** I'm-I'm going back to Comala. Order must be maintained. The prisoners mustn't be allowed to escape.
+<strong>Jailer:</strong> Please take care, Dr. Merlin.
 
-**Jailer:** Please take care, Dr. Merlin.
+<em>Nerves torn between panic and hesitation, the jailer at last turns toward the searing flames.</em>
 
-Nerves torn between panic and hesitation, the jailer at last turns toward the searing flames.
+<strong>Jailer:</strong> Hey, you! Don't run off like that. It's dangerous!
 
-**Jailer:** Hey, you! Don't run off like that. It's dangerous!
+<em>No one heeds her cries.</em>
 
-No one heeds her cries.
+<em>One prisoner after another flees in terror, escaping the crumbling labyrinth.</em>
 
-One prisoner after another flees in terror, escaping the crumbling labyrinth.
+<strong>Inmate I:</strong> In deserts, in stars, in labyrinths!
 
-**Inmate I:** In deserts, in stars, in labyrinths!
+<strong>Inmate II:</strong> We dream on death's straw pillow!
 
-**Inmate II:** We dream on death's straw pillow!
+<em>The jailer drifts through the raging scene, unable to steer a sensible course. At last, she pins down a frail and powerless prisoner beneath her weight.</em>
 
-The jailer drifts through the raging scene, unable to steer a sensible course. At last, she pins down a frail and powerless prisoner beneath her weight.
+<strong>Jailer:</strong> Stop!
 
-**Jailer:** Stop!
+<strong>???:</strong> Get off me! Let me go!
 
-**???:** Get off me! Let me go!
+<strong>???:</strong> Are you blind? The Panopticon is falling apart!
 
-**???:** Are you blind? The Panopticon is falling apart!
+<strong>Jailer:</strong> It's you, Roberta.
 
-**Jailer:** It's you, Roberta.
+<em>The jailer recognizes the prisoner under her grip.</em>
 
-The jailer recognizes the prisoner under her grip.
+<em>Roberta, a kind and quiet prisoner, always well-behaved, now panicked and desperate to escape.</em>
 
-Roberta, a kind and quiet prisoner, always well-behaved, now panicked and desperate to escape.
+<strong>Roberta:</strong> They're all mad! I knew it. They've been insane from the start!
 
-**Roberta:** They're all mad! I knew it. They've been insane from the start!
+<strong>Roberta:</strong> The whole place is burning to the ground, and they still won't leave! They're still talking and talking about things that no one cares about.
 
-**Roberta:** The whole place is burning to the ground, and they still won't leave! They're still talking and talking about things that no one cares about.
+<strong>Roberta:</strong> Ah! I can't help them. I've never understood what they were talking about—the rhythms, the factions, the ideologies ...
 
-**Roberta:** Ah! I can't help them. I've never understood what they were talking about—the rhythms, the factions, the ideologies ...
+<strong>Roberta:</strong> Yes, the people were nice, the Idealist, too, but I've had enough of this prison. I've had enough of the Panopticon.
 
-**Roberta:** Yes, the people were nice, the Idealist, too, but I've had enough of this prison. I've had enough of the Panopticon.
+<em>She collapses onto the ground, sobbing.</em>
 
-She collapses onto the ground, sobbing.
+<strong>Roberta:</strong> I never should've joined these movements. It was all meaningless from the beginning.
 
-**Roberta:** I never should've joined these movements. It was all meaningless from the beginning.
+<strong>Roberta:</strong> I wanna leave this place—go to Spain or France, anywhere but here. I want to go back to Magdalena.
 
-**Roberta:** I wanna leave this place—go to Spain or France, anywhere but here. I want to go back to Magdalena.
+<strong>Jailer:</strong> Huh ...
 
-**Jailer:** Huh ...
+<em>The jaguar releases her grip. Without a backward glance, Roberta leaves.</em>
 
-The jaguar releases her grip. Without a backward glance, Roberta leaves.
+<em>The jailer steps back into the circular structure she knows as her only home.</em>
 
-The jailer steps back into the circular structure she knows as her only home.
+<em>For happiness, I sing to you</em>
 
-For happiness, I sing to you
+<em>And for freedom, I sing to you</em>
 
-And for freedom, I sing to you
+<em>Nothing can break me, nothing bring me down</em>
 
-Nothing can break me, nothing bring me down
+<em>Under the night sky, she sees Comala Prison glowing like a brilliant bonfire.</em>
 
-Under the night sky, she sees Comala Prison glowing like a brilliant bonfire.
-
-**Jailer:** ♫...
-
-
-
-> **Title card：** Street, Ushuaia
+<strong>Jailer:</strong> ♫...
 
 Three days ago
 
 Street, Ushuaia
 
-Three days ago
+<em>Three days ago</em>
 
-**Dores:** But how does literature make you feel?
+<strong>Dores:</strong> But how does literature make you feel?
 
-**Recoleta:** As though I'm a kid looking through a kaleidoscope for the first time.
+<strong>Recoleta:</strong> As though I'm a kid looking through a kaleidoscope for the first time.
 
-**Recoleta:** Well, maybe that's not the best way to put it. Perhaps something a little more subtle.
+<strong>Recoleta:</strong> Well, maybe that's not the best way to put it. Perhaps something a little more subtle.
 
-The young writer drowns in the vortex of words as the blind woman walks away.
+<em>The young writer drowns in the vortex of words as the blind woman walks away.</em>
 
-She walks silently toward Comala Prison, arriving at the dock hidden between cliffs and reefs.
+<em>She walks silently toward Comala Prison, arriving at the dock hidden between cliffs and reefs.</em>
 
-There, the prisoner who answers all questions awaits her arrival.
+<em>There, the prisoner who answers all questions awaits her arrival.</em>
 
-**Dores:** A ship sailing to an unfamiliar land.
+<strong>Dores:</strong> A ship sailing to an unfamiliar land.
 
-**Dores:** A parable of the past and future. An era that once existed and is yet to come.
+<strong>Dores:</strong> A parable of the past and future. An era that once existed and is yet to come.
 
-**Dores:** Is this the answer you've provided, Mr. Aleph?
+<strong>Dores:</strong> Is this the answer you've provided, Mr. Aleph?
 
-**Aleph:** No, Urd. You will have to find this answer yourself.
+<strong>Aleph:</strong> No, Urd. You will have to find this answer yourself.
 
-**Aleph:** No one can help you with this—no one.
+<strong>Aleph:</strong> No one can help you with this—no one.
 
-**Dores:** I see. Thank you, Mr. Aleph. I will remember what you've told me.
+<strong>Dores:</strong> I see. Thank you, Mr. Aleph. I will remember what you've told me.
 
-So the platonic year
+<em>So the platonic year</em>
 
-Whirls out new right and wrong,
+<em>Whirls out new right and wrong,</em>
 
-Whirls in the old instead;
+<em>Whirls in the old instead;</em>
 
-All men are dancers and their tread
+<em>All men are dancers and their tread</em>
 
-Goes to the barbarous clangour of a gong.
+<em>Goes to the barbarous clangour of a gong.</em>
 
-W.B. Yeats—Nineteen Hundred and Nineteen
+<em>W.B. Yeats—Nineteen Hundred and Nineteen</em>
 <!-- reader-body:end -->
-
-
 
 ### Trail · A Secret Meeting
 
@@ -7166,9 +5426,11 @@ W.B. Yeats—Nineteen Hundred and Nineteen
 
 END OF DIALOGUE
 
-
-
 ---
+
+<!-- related-trails:start -->
+Related Trails: [The Weaving of Shadows](../trails/900029-The%20Weaving%20of%20Shadows.md)
+<!-- related-trails:end -->
 
 <!-- reading-navigation:start -->
 [Previous chapter：Tristes Tropiques](108-Tristes%20Tropiques.md) · [Story index](../README.md) · [Next chapter：Paradise Regained](110-Paradise%20Regained.md)

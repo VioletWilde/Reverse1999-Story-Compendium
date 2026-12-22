@@ -43,140 +43,130 @@
 > You've had it before. The silent, old and familiar black.
 
 <!-- reader-body:start -->
-> **Title card：** El oro de los tigres
+<strong>Druvis Ⅲ:</strong> ...!
 
-> **Title card：** An Old Umbrella
+<strong>Druvis Ⅲ:</strong> Vertin ...
 
-**Druvis Ⅲ:** ...!
+<em>Through the window, she sees a beam of light penetrates the statue suspended in time.</em>
 
-**Druvis Ⅲ:** Vertin ...
+<strong>Druvis Ⅲ:</strong> I saw ... Vertin ... by the "Storm" ...!
 
-Through the window, she sees a beam of light penetrates the statue suspended in time.
+<strong>Druvis Ⅲ:</strong> ... No.
 
-**Druvis Ⅲ:** I saw ... Vertin ... by the "Storm" ...!
+<strong>Druvis Ⅲ:</strong> It's just a nightmare.
 
-**Druvis Ⅲ:** ... No.
+<strong>Druvis Ⅲ:</strong> ...
 
-**Druvis Ⅲ:** It's just a nightmare.
+<em>The slender figure gets up. The lobby is as spacious as it used to be, but she's the only being walking across it now.</em>
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> A nightmare overly real.
 
-The slender figure gets up. The lobby is as spacious as it used to be, but she's the only being walking across it now.
+<strong>Druvis Ⅲ:</strong> Is it because I haven't seen them for so long?
 
-**Druvis Ⅲ:** A nightmare overly real.
+<em>Rarely this place would be in such serenity.</em>
 
-**Druvis Ⅲ:** Is it because I haven't seen them for so long?
+<em>Since their return to the Foundation, each one of them has been invited to a one-on-one talk with the Foundation's personnel.</em>
 
-Rarely this place would be in such serenity.
+<strong>Druvis Ⅲ:</strong> Vertin ... was the first to leave.
 
-Since their return to the Foundation, each one of them has been invited to a one-on-one talk with the Foundation's personnel.
+<strong>Druvis Ⅲ:</strong> She said she was going to talk to Madam Z about which department we would belong to. I haven't heard from her since then.
 
-**Druvis Ⅲ:** Vertin ... was the first to leave.
+<strong>Vertin:</strong> Yes. Here are their background reports I wrote for your perusal.
 
-**Druvis Ⅲ:** She said she was going to talk to Madam Z about which department we would belong to. I haven't heard from her since then.
+<strong>Druvis Ⅲ:</strong> Then, Sotheby.
 
-**Vertin:** Yes. Here are their background reports I wrote for your perusal.
+<strong>Druvis Ⅲ:</strong> Her boredom was swept away by the invitation. She departed in such a haste that her beloved doll was left behind on the carpet.
 
-**Druvis Ⅲ:** Then, Sotheby.
+<strong>Vertin:</strong> This is Sotheby. A well-educated lady born in a traditional arcanist family.
 
-**Druvis Ⅲ:** Her boredom was swept away by the invitation. She departed in such a haste that her beloved doll was left behind on the carpet.
+<strong>Vertin:</strong> She comes from an extremely privileged background. Her family had a special influence around the world.
 
-**Vertin:** This is Sotheby. A well-educated lady born in a traditional arcanist family.
+<strong>Vertin:</strong> Besides, she has limited social skills and scientific knowledge. It will be difficult to assimilate her.
 
-**Vertin:** She comes from an extremely privileged background. Her family had a special influence around the world.
+<strong>Druvis Ⅲ:</strong> Compared to Sotheby, Mr. APPLe was apparently not very happy to be invited. When he left, he turned a little green.
 
-**Vertin:** Besides, she has limited social skills and scientific knowledge. It will be difficult to assimilate her.
+<strong>Vertin:</strong> Mr. APPLe, under his modest and gentle appearance, lies a sharp perception by nature.
 
-**Druvis Ⅲ:** Compared to Sotheby, Mr. APPLe was apparently not very happy to be invited. When he left, he turned a little green.
+<strong>Vertin:</strong> Being so erudite, he always has his own views of our historical intelligence.
 
-**Vertin:** Mr. APPLe, under his modest and gentle appearance, lies a sharp perception by nature.
+<strong>Vertin:</strong> As far as I know, he remains upset about Captain Regulus's involuntary affiliations with the Foundation.
 
-**Vertin:** Being so erudite, he always has his own views of our historical intelligence.
+<strong>Vertin:</strong> While Regulus has never been truly accepted by the Foundation.
 
-**Vertin:** As far as I know, he remains upset about Captain Regulus's involuntary affiliations with the Foundation.
+<strong>Vertin:</strong> She has missed out all the education and training a member of the Foundation should have received. The influence left by the outside world on her is like a banner among the ordinary staff in the Foundation. A banner way too salient.
 
-**Vertin:** While Regulus has never been truly accepted by the Foundation.
+<strong>Vertin:</strong> Once the banner was held up, new arguments were raised, and thus exacerbated the factional conflict inside the Foundation.
 
-**Vertin:** She has missed out all the education and training a member of the Foundation should have received. The influence left by the outside world on her is like a banner among the ordinary staff in the Foundation. A banner way too salient.
+<strong>Z:</strong> Factional conflict? There ought to be no factions in the Foundation. All of us share one common goal. You should know that well.
 
-**Vertin:** Once the banner was held up, new arguments were raised, and thus exacerbated the factional conflict inside the Foundation.
+<strong>Vertin:</strong> But the conflict has been there all the time.
 
-**Z:** Factional conflict? There ought to be no factions in the Foundation. All of us share one common goal. You should know that well.
+<strong>Vertin:</strong> And it only grows.
 
-**Vertin:** But the conflict has been there all the time.
+<strong>Z:</strong> ...
 
-**Vertin:** And it only grows.
+<strong>Vertin:</strong> The group that believes in "mankind supremacy" is splitting the Foundation's belief apart.
 
-**Z:** ...
+<strong>Z:</strong> ... So, time isn't the only thing you've been observing these years.
 
-**Vertin:** The group that believes in "mankind supremacy" is splitting the Foundation's belief apart.
+<strong>Vertin:</strong> The conflicts cannot be covered by regulations anymore, Madam Z.
 
-**Z:** ... So, time isn't the only thing you've been observing these years.
+<strong>Vertin:</strong> The "Storm" has been here for 8 years. None of the people who are left behind can shake off the influence it brought.
 
-**Vertin:** The conflicts cannot be covered by regulations anymore, Madam Z.
+<strong>Vertin:</strong> Human technologies are being reversed, while arcanum is blooming.
 
-**Vertin:** The "Storm" has been here for 8 years. None of the people who are left behind can shake off the influence it brought.
+<strong>Vertin:</strong> The unexpected first "Storm" brought more than half of the Foundation's elite members away from us. The number of staff of the House of Integratus and the Committee cannot compare with that of their heyday even now.
 
-**Vertin:** Human technologies are being reversed, while arcanum is blooming.
+<strong>Vertin:</strong> In order to contend against Manus Vindictae, we have kept absorbing arcanists from the outside world ... However, the dissenting voices have only grown louder ...
 
-**Vertin:** The unexpected first "Storm" brought more than half of the Foundation's elite members away from us. The number of staff of the House of Integratus and the Committee cannot compare with that of their heyday even now.
+<strong>Vertin:</strong> Loud enough to be heard, and have become a faction that couldn't be shaken—the Mankind Caucus.
 
-**Vertin:** In order to contend against Manus Vindictae, we have kept absorbing arcanists from the outside world ... However, the dissenting voices have only grown louder ...
+<strong>Vertin:</strong> Beyond their control, these new arcanists only brought fear. They demand an unchallengeable power to make decisions and a harsher control of arcanists.
 
-**Vertin:** Loud enough to be heard, and have become a faction that couldn't be shaken—the Mankind Caucus.
+<strong>Vertin:</strong> Madam Z, I don't want my friends or me to be the sacrifice of this conflict ... As we were four years ago.
 
-**Vertin:** Beyond their control, these new arcanists only brought fear. They demand an unchallengeable power to make decisions and a harsher control of arcanists.
+<strong>Z:</strong> ...
 
-**Vertin:** Madam Z, I don't want my friends or me to be the sacrifice of this conflict ... As we were four years ago.
+<strong>Z:</strong> That's why you handed in the background reports of those arcanists as the evidence for your proposition in the negotiation.
 
-**Z:** ...
+<strong>Z:</strong> Vertin, what do you want?
 
-**Z:** That's why you handed in the background reports of those arcanists as the evidence for your proposition in the negotiation.
+<strong>Vertin:</strong> A neutral, safe, and legitimate place for us.
 
-**Z:** Vertin, what do you want?
+<strong>Z:</strong> What if I'm also on the side of Mankind Caucus?
 
-**Vertin:** A neutral, safe, and legitimate place for us.
+<strong>Vertin:</strong> I don't know whose side you are on. But I believe the future you pursue doesn't end up with the Foundation being split apart by factional conflict.
 
-**Z:** What if I'm also on the side of Mankind Caucus?
+<strong>Z:</strong> ...
 
-**Vertin:** I don't know whose side you are on. But I believe the future you pursue doesn't end up with the Foundation being split apart by factional conflict.
+<strong>Vertin:</strong> That's what I learnt from that stormy night.
 
-**Z:** ...
+<strong>Vertin:</strong> Your eyes told me ...
 
-**Vertin:** That's what I learnt from that stormy night.
+<strong>Vertin:</strong> ... you didn't belong to that chess game.
 
-**Vertin:** Your eyes told me ...
+<strong>Z:</strong> ... You may leave the reports. I need some time.
 
-**Vertin:** ... you didn't belong to that chess game.
+<strong>Vertin:</strong> No matter what your decision is ... thank you.
 
-**Z:** ... You may leave the reports. I need some time.
+<em>In the middle of the office stands solely the lady in white.</em>
 
-**Vertin:** No matter what your decision is ... thank you.
+<em>She flips through the files, sighs, and then picks up the phone.</em>
 
-In the middle of the office stands solely the lady in white.
+<strong>Z:</strong> Please put me through Delegate Mark.
 
-She flips through the files, sighs, and then picks up the phone.
+<em>The long hallway is located between the Committee and the House of Integratus, forming a bridge between the two loci of power.</em>
 
-**Z:** Please put me through Delegate Mark.
+<em>Familiar and unfamiliar ones bustle around in the hallway, holding proposals that only have a one-in-ten chance of passing.</em>
 
-The long hallway is located between the Committee and the House of Integratus, forming a bridge between the two loci of power.
+<strong>Medical Staff I:</strong> Hey, Vertin!
 
-Familiar and unfamiliar ones bustle around in the hallway, holding proposals that only have a one-in-ten chance of passing.
+<strong>Vertin:</strong> Hello.
 
-**Medical Staff I:** Hey, Vertin!
+<strong>Medical Staff I:</strong> Your friend is waiting for you in the rehab center. Mesmer Jr., remember?
 
-**Vertin:** Hello.
-
-**Medical Staff I:** Your friend is waiting for you in the rehab center. Mesmer Jr., remember?
-
-**Medical Staff II:** Let us take you there, so you guys can catch up.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Medical Staff II:</strong> Let us take you there, so you guys can catch up.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ① Wet Letter
 
@@ -188,9 +178,31 @@ Familiar and unfamiliar ones bustle around in the hallway, holding proposals tha
 
 Wet Letter
 
-Dear Z, the last person from who I'd expect a letter, I am glad to hear from you. About what you wrote to ask, I didn't find anything. No one in the France branch knows about the "Storm," including the leader and some of the senior officers. I think you have to give up on this one. But we need to know more about the "Storm," so do those big shots. That's why the Foundation is desperate for a source of information and values the "Timekeeper" so much. That being the case, we are back to the beginning ... How ridiculous. I don't think there is anything else I can do for you or her. The good news is, my business trip to the France branch has been smooth, and I'm estimated to be back in the headquarters tomorrow afternoon (I'm writing this before my way back so I can use the beautiful special stamp I got here). Maybe we can have another game by then. The people here are not good at ping-pong, so things became boring after I had beaten everyone I saw. By the way, congratulations on your promotion. I'm glad to know you have already adapted to the style of communication and the work in the Foundation. Clever as you are, we all know you were still thinking and acting the "scientist" way. Anyway, the time no longer goes forward, but it didn't stop. It has brought us to this mess and we have to do something. One more thing— keep the black umbrella you mentioned. You don't always get to find a rain gear used by someone that witnesses and braves the "Storm." Yours, Katz From the France branch
+Dear Z, the last person from who I'd expect a letter,
 
+I am glad to hear from you.
 
+About what you wrote to ask, I didn't find anything. No one in the France branch knows about the "Storm," including the leader and some of the senior officers. I think you have to give up on this one.
+
+But we need to know more about the "Storm," so do those big shots. That's why the Foundation is desperate for a source of information and values the "Timekeeper" so much. That being the case, we are back to the beginning ... How ridiculous. I don't think there is anything else I can do for you or her.
+
+The good news is, my business trip to the France branch has been smooth, and I'm estimated to be back in the headquarters tomorrow afternoon (I'm writing this before my way back so I can use the beautiful special stamp I got here).
+
+Maybe we can have another game by then. The people here are not good at ping-pong, so things became boring after I had beaten everyone I saw.
+
+By the way, congratulations on your promotion.
+
+I'm glad to know you have already adapted to the style of communication and the work in the Foundation. Clever as you are, we all know you were still thinking and acting the "scientist" way. Anyway, the time no longer goes forward, but it didn't stop. It has brought us to this mess and we have to do something.
+
+One more thing—
+
+keep the black umbrella you mentioned. You don't always get to find a rain gear used by someone that witnesses and braves the "Storm."
+
+Yours,
+
+Katz
+
+From the France branch
 
 ---
 
@@ -200,119 +212,110 @@ Dear Z, the last person from who I'd expect a letter, I am glad to hear from you
 > Under the bricks and stones, few plants can vegetate here.
 
 <!-- reader-body:start -->
-> **Title card：** The Outsider
+<strong>Foundation Staff:</strong> Ms. Druvis, we are waiting for your response.
 
-**Foundation Staff:** Ms. Druvis, we are waiting for your response.
+<strong>Druvis Ⅲ:</strong> Now ... I am the last to be invited.
 
-**Druvis Ⅲ:** Now ... I am the last to be invited.
+<strong>Foundation Staff:</strong> Is there anything else that concerns you, Ms. Druvis?
 
-**Foundation Staff:** Is there anything else that concerns you, Ms. Druvis?
+<strong>Druvis Ⅲ:</strong> When will my friends come back?
 
-**Druvis Ⅲ:** When will my friends come back?
+<strong>Foundation Staff:</strong> They are waiting for you outside the suitcase, just as we are. All we want is an opportunity to talk to you face to face.
 
-**Foundation Staff:** They are waiting for you outside the suitcase, just as we are. All we want is an opportunity to talk to you face to face.
+<strong>Druvis Ⅲ:</strong> ...
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> Please wait a moment.
 
-**Druvis Ⅲ:** Please wait a moment.
+<em>There is no time to feel attached to the past.</em>
 
-There is no time to feel attached to the past.
+<em>She looks at the brown granules in her palm. These are seeds of trees.</em>
 
-She looks at the brown granules in her palm. These are seeds of trees.
-
-As she wags the fingers, the seeds are sprinkled on the ground by the stairs. They quickly roll and disappear in the gaps and crevices.
+<em>As she wags the fingers, the seeds are sprinkled on the ground by the stairs. They quickly roll and disappear in the gaps and crevices.</em>
 
 SPDM Library
 
-Her friends are not here, of course.
+<em>Her friends are not here, of course.</em>
 
-**Druvis Ⅲ:** May I ask ... where we are?
+<strong>Druvis Ⅲ:</strong> May I ask ... where we are?
 
-**Constantine:** The library, a place where people let down their guards.
+<strong>Constantine:</strong> The library, a place where people let down their guards.
 
-**Constantine:** Trust always facilitates cooperation, don't you think?
+<strong>Constantine:</strong> Trust always facilitates cooperation, don't you think?
 
-**Druvis Ⅲ:** ... But I don't even know your name.
+<strong>Druvis Ⅲ:</strong> ... But I don't even know your name.
 
-**Constantine:** The name is Constantine. I'm the vice president of the Joint Committee of the Foundation.
+<strong>Constantine:</strong> The name is Constantine. I'm the vice president of the Joint Committee of the Foundation.
 
-**Constantine:** Please allow me to extend a welcome on behalf of the Foundation.
+<strong>Constantine:</strong> Please allow me to extend a welcome on behalf of the Foundation.
 
-She taps her pen on the table and calls out a thin pile of documents. The signatures are left blank on the paper.
+<em>She taps her pen on the table and calls out a thin pile of documents. The signatures are left blank on the paper.</em>
 
-**Constantine:** We have sent this document into that suitcase days ago. I should assume that you have read it.
+<strong>Constantine:</strong> We have sent this document into that suitcase days ago. I should assume that you have read it.
 
-**Constantine:** What's your conclusion then, Ms. Weyerhaeuser?
+<strong>Constantine:</strong> What's your conclusion then, Ms. Weyerhaeuser?
 
-**Druvis Ⅲ:** Are you referring to ... inviting Sotheby, Mr. APPLe and me to join the Foundation?
+<strong>Druvis Ⅲ:</strong> Are you referring to ... inviting Sotheby, Mr. APPLe and me to join the Foundation?
 
-**Druvis Ⅲ:** We need to discuss this with Vertin before we give you a proper response.
+<strong>Druvis Ⅲ:</strong> We need to discuss this with Vertin before we give you a proper response.
 
-**Druvis Ⅲ:** We don't know much about the Foundation. As far as I'm concerned ... I do not yet intend to join any organization.
+<strong>Druvis Ⅲ:</strong> We don't know much about the Foundation. As far as I'm concerned ... I do not yet intend to join any organization.
 
-**Constantine:** That is to say, you are inclined to turn down my proposal.
+<strong>Constantine:</strong> That is to say, you are inclined to turn down my proposal.
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-**Druvis Ⅲ:** My apologies ... Vertin has not only been of great help to us, but also saved us from the "Storm."
+<strong>Druvis Ⅲ:</strong> My apologies ... Vertin has not only been of great help to us, but also saved us from the "Storm."
 
-**Druvis Ⅲ:** I cannot accept the invitation without her opinion, neither can I make decisions for others.
+<strong>Druvis Ⅲ:</strong> I cannot accept the invitation without her opinion, neither can I make decisions for others.
 
-**Constantine:** Fair enough.
+<strong>Constantine:</strong> Fair enough.
 
-Constantine gets up on her feet and walks to the other side of the table.
+<em>Constantine gets up on her feet and walks to the other side of the table.</em>
 
-There stands an unfinished card tower.
+<em>There stands an unfinished card tower.</em>
 
-**Constantine:** You, who accidentally and rather luckily escaped from the "Storm" in 1929 and now seek refuge from the Foundation—Weyerhaeuser, Sotheby, and APPLe. You are the spire of the tower.
+<strong>Constantine:</strong> You, who accidentally and rather luckily escaped from the "Storm" in 1929 and now seek refuge from the Foundation—Weyerhaeuser, Sotheby, and APPLe. You are the spire of the tower.
 
-**Constantine:** Between you and the Foundation, the storeys in the middle, are our investigators who go out to rescue the wandering arcanists and humans.
+<strong>Constantine:</strong> Between you and the Foundation, the storeys in the middle, are our investigators who go out to rescue the wandering arcanists and humans.
 
-**Constantine:** Vertin, is one of them.
+<strong>Constantine:</strong> Vertin, is one of them.
 
-**Constantine:** Merely a drop in the ocean.
+<strong>Constantine:</strong> Merely a drop in the ocean.
 
-**Druvis Ⅲ:** ...!
+<strong>Druvis Ⅲ:</strong> ...!
 
-**Constantine:** Vertin indeed is the key to connect you and the Foundation.
+<strong>Constantine:</strong> Vertin indeed is the key to connect you and the Foundation.
 
-**Constantine:** But let's not forget, only an entity as massive and powerful as the Foundation can provide you with long-lasting protection.
+<strong>Constantine:</strong> But let's not forget, only an entity as massive and powerful as the Foundation can provide you with long-lasting protection.
 
-**Constantine:** Without the Foundation's supplies, manpower, and technology, even Vertin can barely sail against the great tides of history, let alone the ordinary people, whose fate is doomed to struggle in the endless hazards of time.
+<strong>Constantine:</strong> Without the Foundation's supplies, manpower, and technology, even Vertin can barely sail against the great tides of history, let alone the ordinary people, whose fate is doomed to struggle in the endless hazards of time.
 
-**Constantine:** Open your eyes and take a look ...
+<strong>Constantine:</strong> Open your eyes and take a look ...
 
-**Constantine:** We, are the unshakable fortress you should rely on.
+<strong>Constantine:</strong> We, are the unshakable fortress you should rely on.
 
-**Constantine:** Do you still wish to talk to Vertin first?
+<strong>Constantine:</strong> Do you still wish to talk to Vertin first?
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-**Constantine:** She is receiving a treatment from us.
+<strong>Constantine:</strong> She is receiving a treatment from us.
 
-**Constantine:** Which means she won't make it back by your side before any decision is made.
+<strong>Constantine:</strong> Which means she won't make it back by your side before any decision is made.
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-**Constantine:** Her suitcase will also be retrieved for research purposes after the meeting. As compensation for your displacement, we will arrange you a **more decent** room.
+<strong>Constantine:</strong> Her suitcase will also be retrieved for research purposes after the meeting. As compensation for your displacement, we will arrange you a <strong>more decent</strong> room.
 
-**Constantine:** Ms. Z will show you around the headquarters tomorrow.
+<strong>Constantine:</strong> <u>Ms. Z</u> will show you around the headquarters tomorrow.
 
-**Constantine:** Go walk around and meet some people ... Perhaps it will help you see what the most beneficial choice to all of us will be.
+<strong>Constantine:</strong> Go walk around and meet some people ... Perhaps it will help you see what the most beneficial choice to all of us will be.
 
-**Constantine:** I will wait for your answer.
+<strong>Constantine:</strong> I will wait for your answer.
 
-**Constantine:** But ...
+<strong>Constantine:</strong> But ...
 
-**Constantine:** Don't keep me waiting for too long.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Constantine:</strong> Don't keep me waiting for too long.
 <!-- reader-body:end -->
-
-
-
 
 ---
 
@@ -324,189 +327,189 @@ There stands an unfinished card tower.
 <!-- reader-body:start -->
 Lobby, St. Foundation
 
-**Z:** ... Yes. I've received the report on the Chicago office.
+<strong>Z:</strong> ... Yes. I've received the report on the Chicago office.
 
-**Z:** Well done.
+<strong>Z:</strong> Well done.
 
-The envelope leaves her and flies out of the window. Madam Z quickly walks through the crowds and stops at a door in a hallway.
+<em>The envelope leaves her and flies out of the window. Madam Z quickly walks through the crowds and stops at a door in a hallway.</em>
 
-Aside from the vibrant secretary area, the entire hallway is bathed in a serene vibe.
+<em>Aside from the vibrant secretary area, the entire hallway is bathed in a serene vibe.</em>
 
-This is the door to her own office.
+<em>This is the door to her own office.</em>
 
 Joint Committee of SF
 
-**Constantine:** Good timing.
+<strong>Constantine:</strong> Good timing.
 
-**Z:** ...!
+<strong>Z:</strong> ...!
 
-**Constantine:** Did I startle you? Considering what we have been through together, I didn't expect you to be as surprised as Ms. Weyerhaeuser was.
+<strong>Constantine:</strong> Did I startle you? Considering what we have been through together, I didn't expect you to be as surprised as Ms. Weyerhaeuser was.
 
-**Z:** ... Sharon didn't tell me you're here.
+<strong>Z:</strong> ... Sharon didn't tell me you're here.
 
-**Constantine:** There's no need to tense up. I told her not to say anything.
+<strong>Constantine:</strong> There's no need to tense up. I told her not to say anything.
 
-**Constantine:** I have talked to Ms. Weyerhaeuser. Everything is going well.
+<strong>Constantine:</strong> I have talked to Ms. Weyerhaeuser. Everything is going well.
 
-**Constantine:** She has gotten quite a shock. That little pale face ... like a stressed cat. She is in dire need of comfort from a friend.
+<strong>Constantine:</strong> She has gotten quite a shock. That little pale face ... like a stressed cat. She is in dire need of comfort from a friend.
 
-**Z:** What do you want me to do?
+<strong>Z:</strong> What do you want me to do?
 
-**Constantine:** To do what a good tamer would do. Reach her with a sincere, friendly gesture, ease their pains, answer their questions, and lead them onto the right path.
+<strong>Constantine:</strong> To do what a good tamer would do. Reach her with a sincere, friendly gesture, ease their pains, answer their questions, and lead them onto the right path.
 
-**Constantine:** Of course, most importantly, make them be of use to us—to serve the course of the peace of mankind.
+<strong>Constantine:</strong> Of course, most importantly, make them be of use to us—to serve the course of the peace of mankind.
 
-**Z:** I see.
+<strong>Z:</strong> I see.
 
-Constantine feels pleased with the response. She gets up and walks towards the door.
+<em>Constantine feels pleased with the response. She gets up and walks towards the door.</em>
 
-**Constantine:** None of them has signed the agreement.
+<strong>Constantine:</strong> None of them has signed the agreement.
 
-**Constantine:** But this recruitment is essential for us. For the short term and for the long run.
+<strong>Constantine:</strong> But this recruitment is essential for us. For the short term and for the long run.
 
-**Constantine:** Can you see what I am doing?
+<strong>Constantine:</strong> Can you see what I am doing?
 
-Madam Z listens with her head bowed.
+<em>Madam Z listens with her head bowed.</em>
 
-Constantine smiles.
+<em>Constantine smiles.</em>
 
-**Constantine:** Oh, and there's one more thing.
+<strong>Constantine:</strong> Oh, and there's one more thing.
 
-**Constantine:** Don't address her as "Ms. Weyerhaeuser." She doesn't like it.
+<strong>Constantine:</strong> Don't address her as "Ms. Weyerhaeuser." She doesn't like it.
 
-**Z:** I'll take note on that.
+<strong>Z:</strong> I'll take note on that.
 
-She stares at her, until that slim, tall figure goes through the door and disappears in a distant light.
+<em>She stares at her, until that slim, tall figure goes through the door and disappears in a distant light.</em>
 
 Guest Room, St. Foundation
 
-**Sotheby:** Five and two-thirds portions of silver wine, twenty drops of toad oil, and some crumbles of pure gold from Ucayali ...
+<strong>Sotheby:</strong> Five and two-thirds portions of silver wine, twenty drops of toad oil, and some crumbles of pure gold from Ucayali ...
 
-Sotheby rests her head on the table, stirring the semi-solid liquid in the tube.
+<em>Sotheby rests her head on the table, stirring the semi-solid liquid in the tube.</em>
 
-She contemplates for a bit and takes out two more tubes with bright-colored materials inside from under her dress.
+<em>She contemplates for a bit and takes out two more tubes with bright-colored materials inside from under her dress.</em>
 
-**Sotheby:** Da da la la la ♪
+<strong>Sotheby:</strong> Da da la la la ♪
 
-**Sotheby:** Last ingredient, the burning acid salts ...
+<strong>Sotheby:</strong> Last ingredient, the burning acid salts ...
 
-**Sotheby:** Sotheby's incredible shapeshifting potion will be done at any minute!
+<strong>Sotheby:</strong> Sotheby's incredible shapeshifting potion will be done at any minute!
 
-The burning acid salts fall into the bowl, and out of that bowl raises a strange smell.
+<em>The burning acid salts fall into the bowl, and out of that bowl raises a strange smell.</em>
 
-**Sotheby:** Hmm? Wh-what is going on?! The edge of the potion has turned pink ...
+<strong>Sotheby:</strong> Hmm? Wh-what is going on?! The edge of the potion has turned pink ...
 
-**Sotheby:** Blimey ... It's the iron bowl ... It reacted with the potion!
+<strong>Sotheby:</strong> Blimey ... It's the iron bowl ... It reacted with the potion!
 
-**Sotheby:** Oh no ... This is not good. What effect will it cause now? I should have brought my crucible with me. Nothing can work as a decent vessel here!
+<strong>Sotheby:</strong> Oh no ... This is not good. What effect will it cause now? I should have brought my crucible with me. Nothing can work as a decent vessel here!
 
-She jumps up with annoyance and starts taking circles in the room.
+<em>She jumps up with annoyance and starts taking circles in the room.</em>
 
-**Sotheby:** Time is against me. Dinner will be served at any minute. I have to make up my mind now!
+<strong>Sotheby:</strong> Time is against me. Dinner will be served at any minute. I have to make up my mind now!
 
-She is quickly counting the ingredients hidden under her dress, 23, 24 ... 106 ...
+<em>She is quickly counting the ingredients hidden under her dress, 23, 24 ... 106 ...</em>
 
-Not far away from the room, footsteps come closer and closer to her closed door.
+<em>Not far away from the room, footsteps come closer and closer to her closed door.</em>
 
-**Guard I:** Ms. Sotheby, dinner is ready.
+<strong>Guard I:</strong> Ms. Sotheby, dinner is ready.
 
-**Sotheby:** ...!
+<strong>Sotheby:</strong> ...!
 
-**Sotheby:** W-wait! Don't come in!
+<strong>Sotheby:</strong> W-wait! Don't come in!
 
-**Sotheby:** Ugh, I don't have enough ingredients for another potion! What can I do?
+<strong>Sotheby:</strong> Ugh, I don't have enough ingredients for another potion! What can I do?
 
-**Sotheby:** This could be the last chance to make it out ...!
+<strong>Sotheby:</strong> This could be the last chance to make it out ...!
 
-**Guard I:** Ms. Sotheby? Do you need help?
+<strong>Guard I:</strong> Ms. Sotheby? Do you need help?
 
-**Sotheby:** I-I am putting on stockings! This is lady's dressing time, so don't you come in! Just a minute!
+<strong>Sotheby:</strong> I-I am putting on stockings! This is lady's dressing time, so don't you come in! Just a minute!
 
-The tube is radiating heat in her palm.
+<em>The tube is radiating heat in her palm.</em>
 
-**Sotheby:** It's alright, I'll be fine. I may look a bit different from expected, but it doesn't matter.
+<strong>Sotheby:</strong> It's alright, I'll be fine. I may look a bit different from expected, but it doesn't matter.
 
-**Sotheby:** Three, two, one!
+<strong>Sotheby:</strong> Three, two, one!
 
-She inhales deeply, and finishes the potion in one gulp.
+<em>She inhales deeply, and finishes the potion in one gulp.</em>
 
-The unperfect potion flows through her throat, reeking of the smell of timber in her esophagus.
+<em>The unperfect potion flows through her throat, reeking of the smell of timber in her esophagus.</em>
 
-She feels something is tickling her in the hair, and her head seems to lose its weight; her nails become fluffy like cotton, stretching out in all directions.
+<em>She feels something is tickling her in the hair, and her head seems to lose its weight; her nails become fluffy like cotton, stretching out in all directions.</em>
 
-There seems to be a sun hatching in her larynx, hanging over the rest of her body. This is a feeling too distinct to be overlooked.
+<em>There seems to be a sun hatching in her larynx, hanging over the rest of her body. This is a feeling too distinct to be overlooked.</em>
 
-**Sotheby:** Ugh ... \*coughing\* My throat is burning ...
+<strong>Sotheby:</strong> Ugh ... \*coughing\* My throat is burning ...
 
-**Sotheby:** But I made it, didn't I? \*coughing\* Let me see ... What am I now ...
+<strong>Sotheby:</strong> But I made it, didn't I? \*coughing\* Let me see ... What am I now ...
 
-**Sotheby:** ... A coat rack?!
+<strong>Sotheby:</strong> ... A coat rack?!
 
-**Sotheby:** Impossible! I was expecting a movable tennis ball!
+<strong>Sotheby:</strong> Impossible! I was expecting a movable tennis ball!
 
-**Guard I:** Ms. Sotheby.
+<strong>Guard I:</strong> Ms. Sotheby.
 
-**Guard I:** Please excuse me, but I have to open the door.
+<strong>Guard I:</strong> Please excuse me, but I have to open the door.
 
-**Sotheby:** ...!
+<strong>Sotheby:</strong> ...!
 
-Creak ... \*door opens\*
+<em>Creak ... \*door opens\*</em>
 
-**Guard I:** Ms. Sotheby?
+<strong>Guard I:</strong> Ms. Sotheby?
 
-The guard freezes with a dinner plate, looking up and down in bewilderment.
+<em>The guard freezes with a dinner plate, looking up and down in bewilderment.</em>
 
-There is truly no one in the room. Nor any places for anyone to hide.
+<em>There is truly no one in the room. Nor any places for anyone to hide.</em>
 
-**Guard I:** ...?
+<strong>Guard I:</strong> ...?
 
-**Sotheby:** ...
+<strong>Sotheby:</strong> ...
 
-**Guard I:** This coat rack ... Was it here before?
+<strong>Guard I:</strong> This coat rack ... Was it here before?
 
-He doesn't like the way it stands there. He turns his face around to the desk.
+<em>He doesn't like the way it stands there. He turns his face around to the desk.</em>
 
-He certainly can't miss that muddy semi-finished potion in the bowl.
+<em>He certainly can't miss that muddy semi-finished potion in the bowl.</em>
 
-He cautiously dips his gloved fingers in that suspicious mud and takes a whiff.
+<em>He cautiously dips his gloved fingers in that suspicious mud and takes a whiff.</em>
 
-**Guard I:** She must still be in the room.
+<strong>Guard I:</strong> She must still be in the room.
 
-Yes, indeed. Suffering she is, in this very room.
+<em>Yes, indeed. Suffering she is, in this very room.</em>
 
-**Sotheby:** ...
+<strong>Sotheby:</strong> ...
 
-Itchy. Incredibly itchy.
+<em>Itchy. Incredibly itchy.</em>
 
-Her throat feels as if it'd become a lump of soil, where water weeds grow vigorously, and they are dancing, and burning.
+<em>Her throat feels as if it'd become a lump of soil, where water weeds grow vigorously, and they are dancing, and burning.</em>
 
-**Sotheby:** ...
+<strong>Sotheby:</strong> ...
 
-**Sotheby:** \*Coughing\* ...
+<strong>Sotheby:</strong> \*Coughing\* ...
 
-**Sotheby:** \*Coughing\* ...! Oops ... \*Coughing harder\* ...
+<strong>Sotheby:</strong> \*Coughing\* ...! Oops ... \*Coughing harder\* ...
 
-**Guard I:** ...?! Ms. Sotheby!
+<strong>Guard I:</strong> ...?! Ms. Sotheby!
 
-**Sotheby:** Whoa ...!
+<strong>Sotheby:</strong> Whoa ...!
 
-**Sotheby:** Jump, jump! Oomph! Oomph! Oomph!
+<strong>Sotheby:</strong> Jump, jump! Oomph! Oomph! Oomph!
 
-She grips her hat, jumping like a standing twig towards the open door.
+<em>She grips her hat, jumping like a standing twig towards the open door.</em>
 
-What a strenuous move, what a painful pace ... she can't help missing the days when she could walk with two legs.
+<em>What a strenuous move, what a painful pace ... she can't help missing the days when she could walk with two legs.</em>
 
-... But the guard seizes her by the pole.
+<em>... But the guard seizes her by the pole.</em>
 
-**Guard I:** Ms. Sotheby, you are not allowed to leave the room without permission.
+<strong>Guard I:</strong> Ms. Sotheby, you are not allowed to leave the room without permission.
 
-**Guard I:** Please forgive me for being violent.
+<strong>Guard I:</strong> Please forgive me for being violent.
 
-**Sotheby:** Ugh ... It's the iron bowl's fault ...
+<strong>Sotheby:</strong> Ugh ... It's the iron bowl's fault ...
 
-**Sotheby:** This is false imprisonment! I must get out of here today!!
+<strong>Sotheby:</strong> This is false imprisonment! I must get out of here today!!
 
-**Sotheby:** Bodyguards! Bodyguards!!
+<strong>Sotheby:</strong> Bodyguards! Bodyguards!!
 
 ***
 
@@ -514,245 +517,24 @@ COMBAT:
 
 ***
 
-**Guard I:** A-achoo ...!
+<strong>Guard I:</strong> A-achoo ...!
 
-The potion Sotheby smashes on the floor has taken effect; the guard is deeply troubled by the sneezes one after another.
+<em>The potion Sotheby smashes on the floor has taken effect; the guard is deeply troubled by the sneezes one after another.</em>
 
-**Sotheby:** Hmph! You can never seize Ms. Sotheby the great potion alchemist that easily!
+<strong>Sotheby:</strong> Hmph! You can never seize Ms. Sotheby the great potion alchemist that easily!
 
-More of the people in white are attracted by the noises in this room.
+<em>More of the people in white are attracted by the noises in this room.</em>
 
-**Guard I:** What? What's going on?
+<strong>Guard I:</strong> What? What's going on?
 
-**Guard I:** What's wrong, Ms. Sotheby? Your dress is a mess! Ugh, this room smells terrible ...
+<strong>Guard I:</strong> What's wrong, Ms. Sotheby? Your dress is a mess! Ugh, this room smells terrible ...
 
-**Sotheby:** Oh! My body is back. The potion's effect ... wears off ...
+<strong>Sotheby:</strong> Oh! My body is back. The potion's effect ... wears off ...
 
-The guard covered in odd slime tries to get up off the floor with great effort.
+<em>The guard covered in odd slime tries to get up off the floor with great effort.</em>
 
-**Guard I:** Achoo! Ugh ... It's good to see you here. W-we must apply for more guards for this room!
+<strong>Guard I:</strong> Achoo! Ugh ... It's good to see you here. W-we must apply for more guards for this room!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Hopping and bouncing, it marches forward with the pride of an alchemist and the manner of a lady.
-
-### Segment 1 · `script 100403`
-
-> **Title card：** A Coat Rack
-
-> **Title card：** Lobby, St. Foundation
-
-**Z**：... Yes. I've received the report on the Chicago office.
-
-**Z**：Well done.
-
-The envelope leaves her and flies out of the window. Madam Z quickly walks through the crowds and stops at a door in a hallway.
-
-Aside from the vibrant secretary area, the entire hallway is bathed in a serene vibe.
-
-This is the door to her own office.
-
-> **Title card：** Joint Committee of SF
-
-**Constantine**：Good timing.
-
-**Z**：...!
-
-**Constantine**：Did I startle you? Considering what we have been through together, I didn't expect you to be as surprised as Ms. Weyerhaeuser was.
-
-**Z**：... Sharon didn't tell me you're here.
-
-**Constantine**：There's no need to tense up. I told her not to say anything.
-
-**Constantine**：I have talked to Ms. Weyerhaeuser. Everything is going well.
-
-**Constantine**：She has gotten quite a shock. That little pale face ... like a stressed cat. She is in dire need of comfort from a friend.
-
-**Z**：What do you want me to do?
-
-**Constantine**：To do what a good tamer would do. Reach her with a sincere, friendly gesture, ease their pains, answer their questions, and lead them onto the right path.
-
-**Constantine**：Of course, most importantly, make them be of use to us—to serve the course of the peace of mankind.
-
-**Z**：I see.
-
-Constantine feels pleased with the response. She gets up and walks towards the door.
-
-**Constantine**：None of them has signed the agreement.
-
-**Constantine**：But this recruitment is essential for us. For the short term and for the long run.
-
-**Constantine**：Can you see what I am doing?
-
-Madam Z listens with her head bowed.
-
-Constantine smiles.
-
-**Constantine**：Oh, and there's one more thing.
-
-**Constantine**：Don't address her as "Ms. Weyerhaeuser." She doesn't like it.
-
-**Z**：I'll take note on that.
-
-She stares at her, until that slim, tall figure goes through the door and disappears in a distant light.
-
-> **Title card：** Guest Room, St. Foundation
-
-**Sotheby**：Five and two-thirds portions of silver wine, twenty drops of toad oil, and some crumbles of pure gold from Ucayali ...
-
-Sotheby rests her head on the table, stirring the semi-solid liquid in the tube.
-
-She contemplates for a bit and takes out two more tubes with bright-colored materials inside from under her dress.
-
-**Sotheby**：Da da la la la ♪
-
-**Sotheby**：Last ingredient, the burning acid salts ...
-
-**Sotheby**：Sotheby's incredible shapeshifting potion will be done at any minute!
-
-The burning acid salts fall into the bowl, and out of that bowl raises a strange smell.
-
-**Sotheby**：Hmm? Wh-what is going on?! The edge of the potion has turned pink ...
-
-**Sotheby**：Blimey ... It's the iron bowl ... It reacted with the potion!
-
-**Sotheby**：Oh no ... This is not good. What effect will it cause now? I should have brought my crucible with me. Nothing can work as a decent vessel here!
-
-She jumps up with annoyance and starts taking circles in the room.
-
-**Sotheby**：Time is against me. Dinner will be served at any minute. I have to make up my mind now!
-
-She is quickly counting the ingredients hidden under her dress, 23, 24 ... 106 ...
-
-Not far away from the room, footsteps come closer and closer to her closed door.
-
-**Guard I**：Ms. Sotheby, dinner is ready.
-
-**Sotheby**：...!
-
-**Sotheby**：W-wait! Don't come in!
-
-**Sotheby**：Ugh, I don't have enough ingredients for another potion! What can I do?
-
-**Sotheby**：This could be the last chance to make it out ...!
-
-**Guard I**：Ms. Sotheby? Do you need help?
-
-**Sotheby**：I-I am putting on stockings! This is lady's dressing time, so don't you come in! Just a minute!
-
-The tube is radiating heat in her palm.
-
-**Sotheby**：It's alright, I'll be fine. I may look a bit different from expected, but it doesn't matter.
-
-**Sotheby**：Three, two, one!
-
-She inhales deeply, and finishes the potion in one gulp.
-
-The unperfect potion flows through her throat, reeking of the smell of timber in her esophagus.
-
-She feels something is tickling her in the hair, and her head seems to lose its weight; her nails become fluffy like cotton, stretching out in all directions.
-
-There seems to be a sun hatching in her larynx, hanging over the rest of her body. This is a feeling too distinct to be overlooked.
-
-**Sotheby**：Ugh ... *coughing* My throat is burning ...
-
-**Sotheby**：But I made it, didn't I? *coughing* Let me see ... What am I now ...
-
-**Sotheby**：... A coat rack?!
-
-**Sotheby**：Impossible! I was expecting a movable tennis ball!
-
-**Guard I**：Ms. Sotheby.
-
-**Guard I**：Please excuse me, but I have to open the door.
-
-**Sotheby**：...!
-
-Creak ... *door opens*
-
-**Guard I**：Ms. Sotheby?
-
-The guard freezes with a dinner plate, looking up and down in bewilderment.
-
-There is truly no one in the room. Nor any places for anyone to hide.
-
-**Guard I**：...?
-
-**Sotheby**：...
-
-**Guard I**：This coat rack ... Was it here before?
-
-He doesn't like the way it stands there. He turns his face around to the desk.
-
-He certainly can't miss that muddy semi-finished potion in the bowl.
-
-He cautiously dips his gloved fingers in that suspicious mud and takes a whiff.
-
-**Guard I**：She must still be in the room.
-
-Yes, indeed. Suffering she is, in this very room.
-
-**Sotheby**：...
-
-Itchy. Incredibly itchy.
-
-Her throat feels as if it'd become a lump of soil, where water weeds grow vigorously, and they are dancing, and burning.
-
-**Sotheby**：...
-
-**Sotheby**：*Coughing* ...
-
-**Sotheby**：*Coughing* ...! Oops ... *Coughing harder* ...
-
-**Guard I**：...?! Ms. Sotheby!
-
-**Sotheby**：Whoa ...!
-
-**Sotheby**：Jump, jump! Oomph! Oomph! Oomph!
-
-She grips her hat, jumping like a standing twig towards the open door.
-
-What a strenuous move, what a painful pace ... she can't help missing the days when she could walk with two legs.
-
-... But the guard seizes her by the pole.
-
-**Guard I**：Ms. Sotheby, you are not allowed to leave the room without permission.
-
-**Guard I**：Please forgive me for being violent.
-
-**Sotheby**：Ugh ... It's the iron bowl's fault ...
-
-**Sotheby**：This is false imprisonment! I must get out of here today!!
-
-**Sotheby**：Bodyguards! Bodyguards!!
-
-### Segment 2 · `script 100404`
-
-**Guard I**：A-achoo ...!
-
-The potion Sotheby smashes on the floor has taken effect; the guard is deeply troubled by the sneezes one after another.
-
-**Sotheby**：Hmph! You can never seize Ms. Sotheby the great potion alchemist that easily!
-
-More of the people in white are attracted by the noises in this room.
-
-**Guard I**：What? What's going on?
-
-**Guard I**：What's wrong, Ms. Sotheby? Your dress is a mess! Ugh, this room smells terrible ...
-
-**Sotheby**：Oh! My body is back. The potion's effect ... wears off ...
-
-The guard covered in odd slime tries to get up off the floor with great effort.
-
-**Guard I**：Achoo! Ugh ... It's good to see you here. W-we must apply for more guards for this room!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · The Sun Also Rises
 
@@ -790,7 +572,6 @@ The Sun Also Rises
 
 ???: Take the microscope with you and dig into the rotten history of those poor little things!
 
-
 ---
 
 <a id="episode-10404"></a>
@@ -801,39 +582,39 @@ The Sun Also Rises
 <!-- reader-body:start -->
 Laplace Rehabilitation Center
 
-Brisk, lively running footsteps echo between the walls of the empty hallway.
+<em>Brisk, lively running footsteps echo between the walls of the empty hallway.</em>
 
-**Leilani:** Ms. Lilya! You are here! Here you are! Heh heh ...
+<strong>Leilani:</strong> Ms. Lilya! You are here! Here you are! Heh heh ...
 
-**Leilani:** Our teacher asked me to give you this and asked you to help us to ... um, what was it?
+<strong>Leilani:</strong> Our teacher asked me to give you this and asked you to help us to ... um, what was it?
 
-Leilani suddenly stops herself. She scratches her head bewilderedly.
+<em>Leilani suddenly stops herself. She scratches her head bewilderedly.</em>
 
-**Lilya:** To evaluate the mock exam of Zeno's enrollment procedure.
+<strong>Lilya:</strong> To evaluate the mock exam of Zeno's enrollment procedure.
 
-**Leilani:** Oh right! That's it! I couldn't find you anywhere. They said you are in the rehab center so I came here ... \*pants\* as quickly as possible ...
+<strong>Leilani:</strong> Oh right! That's it! I couldn't find you anywhere. They said you are in the rehab center so I came here ... \*pants\* as quickly as possible ...
 
-**Leilani:** Well, turns out the moment I saw you, the thing just slipped my mind ... Heh heh, I'm overexcited.
+<strong>Leilani:</strong> Well, turns out the moment I saw you, the thing just slipped my mind ... Heh heh, I'm overexcited.
 
-**Lilya:** Alright, I got it.
+<strong>Lilya:</strong> Alright, I got it.
 
-**Leilani:** I'll head back then! It's a great pleasure to see you today!
+<strong>Leilani:</strong> I'll head back then! It's a great pleasure to see you today!
 
-**Leilani:** Ms. Lilya! Whoo-hoo! Go for it! Allez! Ganbatte!
+<strong>Leilani:</strong> Ms. Lilya! Whoo-hoo! Go for it! Allez! Ganbatte!
 
-Leilani waves at her, running away delightfully.
+<em>Leilani waves at her, running away delightfully.</em>
 
-**Lilya:** Why "go for it" me ... Do I look like a new recruit to her?
+<strong>Lilya:</strong> Why "go for it" me ... Do I look like a new recruit to her?
 
-**Lilya:** Anyway, let me check ...
+<strong>Lilya:</strong> Anyway, let me check ...
 
-**Lilya:** Elevation: 2500 feet, mountainous terrain, dense forest area, good atmospheric visibility. Enemies: ... groups of ground-based wood critters and airborne Olitiau species 04.
+<strong>Lilya:</strong> Elevation: 2500 feet, mountainous terrain, dense forest area, good atmospheric visibility. Enemies: ... groups of ground-based wood critters and airborne Olitiau species 04.
 
-**Lilya:** If we were to engage the enemy in this dense forest and fight in close range, our mobility will be largely reduced, and we can't "barrel roll" to dodge attacks from the ground. But if we pull up and deal with the air force first ...
+<strong>Lilya:</strong> If we were to engage the enemy in this dense forest and fight in close range, our mobility will be largely reduced, and we can't "barrel roll" to dodge attacks from the ground. But if we pull up and deal with the air force first ...
 
-**Lilya:** Hmm ... close enough. Ready to fight.
+<strong>Lilya:</strong> Hmm ... close enough. Ready to fight.
 
-Lilya signs her name on the paper.
+<em>Lilya signs her name on the paper.</em>
 
 ***
 
@@ -841,359 +622,156 @@ COMBAT:
 
 ***
 
-**Lilya:** That's it? Boring.
+<strong>Lilya:</strong> That's it? Boring.
 
-**Lilya:** What kind of new recruits they will let in by giving out such a simple exam ...
+<strong>Lilya:</strong> What kind of new recruits they will let in by giving out such a simple exam ...
 
-She takes a few mouthfuls from the military canteen hanging on her belt.
+<em>She takes a few mouthfuls from the military canteen hanging on her belt.</em>
 
-**Z:** Are you evaluating the battlefield mock exam for this year? I heard Zeno has updated their question bank.
+<strong>Z:</strong> Are you evaluating the battlefield mock exam for this year? I heard Zeno has updated their question bank.
 
-Madam Z walks up to her from the other end of the hallway. Not far away from her, a dressy stranger follows.
+<em>Madam Z walks up to her from the other end of the hallway. Not far away from her, a dressy stranger follows.</em>
 
-**Lilya:** Nah, just killing time.
+<strong>Lilya:</strong> Nah, just killing time.
 
-She throws the exam paper aside, looking up and down at the wand-holding newcomer. Their eyes meet.
+<em>She throws the exam paper aside, looking up and down at the wand-holding newcomer. Their eyes meet.</em>
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-**Druvis Ⅲ:** I smelled bison grass.
+<strong>Druvis Ⅲ:</strong> I smelled bison grass.
 
-**Lilya:** ...?
+<strong>Lilya:</strong> ...?
 
-**Druvis Ⅲ:** In your canteen.
+<strong>Druvis Ⅲ:</strong> In your canteen.
 
-**Lilya:** Ha ... right. Authentic Żubrówka, one of the few pastimes I have here.
+<strong>Lilya:</strong> Ha ... right. Authentic Żubrówka, one of the few pastimes I have here.
 
-**Lilya:** Wanna have a sip?
+<strong>Lilya:</strong> Wanna have a sip?
 
-**Druvis Ⅲ:** No, thank you.
+<strong>Druvis Ⅲ:</strong> No, thank you.
 
-**Druvis Ⅲ:** It smells fresh. Tender. Like thyme and lavender in spring. I believe it is precious.
+<strong>Druvis Ⅲ:</strong> It smells fresh. Tender. Like thyme and lavender in spring. I believe it is precious.
 
-**Lilya:** You can smell things.
+<strong>Lilya:</strong> You can smell things.
 
-**Lilya:** Fresh indeed, made in 1929. I'll say it's already about ... Forget it, I don't do maths.
+<strong>Lilya:</strong> Fresh indeed, made in 1929. I'll say it's already about ... Forget it, I don't do maths.
 
-A sensitive time. Without saying any more words, they all cast their eyes on the closest window.
+<em>A sensitive time. Without saying any more words, they all cast their eyes on the closest window.</em>
 
-Behind that window, on the bed, lies a patient, securely packed by magnetic coils, rubber tubes, and a transparent helmet.
+<em>Behind that window, on the bed, lies a patient, securely packed by magnetic coils, rubber tubes, and a transparent helmet.</em>
 
-**Lilya:** So ... you are here for Vertin too?
+<strong>Lilya:</strong> So ... you are here for Vertin too?
 
-**Z:** I'm showing her around the Foundation, and decided to drop by the rehab center.
+<strong>Z:</strong> I'm showing her around the Foundation, and decided to drop by the rehab center.
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-Mesmer Jr. sits by the bed. She has noticed the visitors at the window, but she doesn't turn around to them.
+<em>Mesmer Jr. sits by the bed. She has noticed the visitors at the window, but she doesn't turn around to them.</em>
 
-Her back stiffens even more. A sign of vigilance.
+<em>Her back stiffens even more. A sign of vigilance.</em>
 
-The ward is also guarded by several staff members of the rehabilitation center. Their state-of-the-art equipment spirals up their uniforms.
+<em>The ward is also guarded by several staff members of the rehabilitation center. Their state-of-the-art equipment spirals up their uniforms.</em>
 
-**Druvis Ⅲ:** Does she dream?
+<strong>Druvis Ⅲ:</strong> Does she dream?
 
-**Z:** Sometimes.
+<strong>Z:</strong> Sometimes.
 
-Madam Z stares at the reflection of Druvis's face on the glass.
+<em>Madam Z stares at the reflection of Druvis's face on the glass.</em>
 
-**Z:** ... Let me show you somewhere else.
+<strong>Z:</strong> ... Let me show you somewhere else.
 
-Druvis does not say another word. Silently, she follows Madam Z and moves towards the other side of the hallway.
+<em>Druvis does not say another word. Silently, she follows Madam Z and moves towards the other side of the hallway.</em>
 
-Neither of them looks back. At one point or another, their figures overlap each other, as if they were the same person.
+<em>Neither of them looks back. At one point or another, their figures overlap each other, as if they were the same person.</em>
 
-Lilya turns her eyes back on the inert person in bed.
+<em>Lilya turns her eyes back on the inert person in bed.</em>
 
-She jiggles the canteen in her hand. It's still half full.
+<em>She jiggles the canteen in her hand. It's still half full.</em>
 
-**Lilya:** You have a good taste, "bellwether."
+<strong>Lilya:</strong> You have a good taste, "bellwether."
 
-**Lilya:** Never tried the vodka from 1929 before. Good for you to get this in the U.S. when both alcohol and coumarin were banned.
+<strong>Lilya:</strong> Never tried the vodka from 1929 before. Good for you to get this in the U.S. when both alcohol and coumarin were banned.
 
-**Lilya:** The thing you said about "Take care of them for me when necessary" ... I'll consider it.
+<strong>Lilya:</strong> The thing you said about "Take care of them for me when necessary" ... I'll consider it.
 
-**Lilya:** Raise a glass, friend.
+<strong>Lilya:</strong> Raise a glass, friend.
 
-**Lilya:** To your health, your soon "recovery."
+<strong>Lilya:</strong> To your health, your soon "recovery."
 
-**Lilya:** To our better lives.
+<strong>Lilya:</strong> To our better lives.
 
-**Lilya:** To this unknown date, to this messed-up time.
+<strong>Lilya:</strong> To this unknown date, to this messed-up time.
 
-**Lilya:** Cheers!
+<strong>Lilya:</strong> Cheers!
 
 Joint Committee of SF
 
-**Z:** You have a basic idea of this place now. I'll walk you to your room.
+<strong>Z:</strong> You have a basic idea of this place now. I'll walk you to your room.
 
-**Z:** Is there anything else you want to know?
+<strong>Z:</strong> Is there anything else you want to know?
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-**Druvis Ⅲ:** What do I have to do so you will release Vertin?
+<strong>Druvis Ⅲ:</strong> What do I have to do so you will release Vertin?
 
-Someone has hit the nail on the head.
+<em>Someone has hit the nail on the head.</em>
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Z:** It depends on what you hope to achieve.
+<strong>Z:</strong> It depends on what you hope to achieve.
 
-**Druvis Ⅲ:** Depends on us ... Is that what you said?
+<strong>Druvis Ⅲ:</strong> Depends on us ... Is that what you said?
 
-**Druvis Ⅲ:** Vertin, the person we rely on, is being hypnotized in the rehab center.
+<strong>Druvis Ⅲ:</strong> Vertin, the person we rely on, is being hypnotized in the rehab center.
 
-**Druvis Ⅲ:** That suitcase, the world we inhabit, has been taken away for research purposes.
+<strong>Druvis Ⅲ:</strong> That suitcase, the world we inhabit, has been taken away for research purposes.
 
-**Druvis Ⅲ:** It's as if the whole thing was manipulated to leave us high and dry and isolated, so that you would have something on us.
+<strong>Druvis Ⅲ:</strong> It's as if the whole thing was manipulated to leave us high and dry and isolated, so that you would have something on us.
 
-**Druvis Ⅲ:** We do not have a choice, Madam Z.
+<strong>Druvis Ⅲ:</strong> We do not have a choice, Madam Z.
 
-**Z:** However, if we change the condition, that "something" they have can turn the negotiation around and in your favor.
+<strong>Z:</strong> However, if we change the condition, that "something" they have can turn the negotiation around and in your favor.
 
-**Druvis Ⅲ:** I ... I do not understand what you mean.
+<strong>Druvis Ⅲ:</strong> I ... I do not understand what you mean.
 
-**Z:** Before she went to the rehab center, Vertin asked me about which department you would be in.
+<strong>Z:</strong> Before she went to the rehab center, Vertin asked me about which department you would be in.
 
-**Z:** And we have worked out a feasible proposal.
+<strong>Z:</strong> And we have worked out a feasible proposal.
 
-**Druvis Ⅲ:** ...!
+<strong>Druvis Ⅲ:</strong> ...!
 
-**Z:** But a catalyst is what we need at present.
+<strong>Z:</strong> But a catalyst is what we need at present.
 
-**Z:** The quiet, mild, and tranquil status quo makes the change seem unnecessary.
+<strong>Z:</strong> The quiet, mild, and tranquil status quo makes the change seem unnecessary.
 
-**Z:** A proper gust of wind will vitalize the wave of change, and push it to the cusp of revolution.
+<strong>Z:</strong> A proper gust of wind will vitalize the wave of change, and push it to the cusp of revolution.
 
-**Druvis Ⅲ:** You mean ...
+<strong>Druvis Ⅲ:</strong> You mean ...
 
-**Druvis Ⅲ:** But ... it is risky.
+<strong>Druvis Ⅲ:</strong> But ... it is risky.
 
-**Z:** That's true.
+<strong>Z:</strong> That's true.
 
-**Z:** I cannot give you any promises.
+<strong>Z:</strong> I cannot give you any promises.
 
-**Z:** But a fixed pattern of management will only impede the development of everyone. I hold the same idea as Vertin's in this case.
+<strong>Z:</strong> But a fixed pattern of management will only impede the development of everyone. I hold the same idea as Vertin's in this case.
 
-**Z:** Or, there is another path in front of you. Sign your name and become an official member of the Foundation.
+<strong>Z:</strong> Or, there is another path in front of you. Sign your name and become an official member of the Foundation.
 
-**Z:** A path that many arcanists who cannot support themselves yearn for.
+<strong>Z:</strong> A path that many arcanists who cannot support themselves yearn for.
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-**Druvis Ⅲ:** So ... you are not inducing me to join the Foundation?
+<strong>Druvis Ⅲ:</strong> So ... you are not inducing me to join the Foundation?
 
-**Z:** I'm here to show you around.
+<strong>Z:</strong> I'm here to show you around.
 
-**Z:** My senior asked me to make sure that you had a comforting tour.
+<strong>Z:</strong> My senior asked me to make sure that you had a comforting tour.
 
-**Z:** I hope this tour is helpful for you.
+<strong>Z:</strong> I hope this tour is helpful for you.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** See, we are all experts in Vodka.
-
-### Segment 1 · `script 100405`
-
-> **Title card：** Raise A Glass!
-
-> **Title card：** Laplace Rehabilitation Center
-
-Brisk, lively running footsteps echo between the walls of the empty hallway.
-
-**Leilani**：Ms. Lilya! You are here! Here you are! Heh heh ...
-
-**Leilani**：Our teacher asked me to give you this and asked you to help us to ... um, what was it?
-
-Leilani suddenly stops herself. She scratches her head bewilderedly.
-
-**Lilya**：To evaluate the mock exam of Zeno's enrollment procedure.
-
-**Leilani**：Oh right! That's it! I couldn't find you anywhere. They said you are in the rehab center so I came here ... *pants* as quickly as possible ...
-
-**Leilani**：Well, turns out the moment I saw you, the thing just slipped my mind ... Heh heh, I'm overexcited.
-
-**Lilya**：Alright, I got it.
-
-**Leilani**：I'll head back then! It's a great pleasure to see you today!
-
-**Leilani**：Ms. Lilya! Whoo-hoo! Go for it! Allez! Ganbatte!
-
-Leilani waves at her, running away delightfully.
-
-**Lilya**：Why "go for it" me ... Do I look like a new recruit to her?
-
-**Lilya**：Anyway, let me check ...
-
-**Lilya**：Elevation: 2500 feet, mountainous terrain, dense forest area, good atmospheric visibility. Enemies: ... groups of ground-based wood critters and airborne Olitiau species 04.
-
-**Lilya**：If we were to engage the enemy in this dense forest and fight in close range, our mobility will be largely reduced, and we can't "barrel roll" to dodge attacks from the ground. But if we pull up and deal with the air force first ...
-
-**Lilya**：Hmm ... close enough. Ready to fight.
-
-Lilya signs her name on the paper.
-
-### Segment 2 · `script 100406`
-
-**Lilya**：That's it? Boring.
-
-**Lilya**：What kind of new recruits they will let in by giving out such a simple exam ...
-
-She takes a few mouthfuls from the military canteen hanging on her belt.
-
-**Z**：Are you evaluating the battlefield mock exam for this year? I heard Zeno has updated their question bank.
-
-Madam Z walks up to her from the other end of the hallway. Not far away from her, a dressy stranger follows.
-
-**Lilya**：Nah, just killing time.
-
-She throws the exam paper aside, looking up and down at the wand-holding newcomer. Their eyes meet.
-
-**Lilya**：...
-
-**Druvis Ⅲ**：...
-
-**Druvis Ⅲ**：I smelled bison grass.
-
-**Lilya**：...?
-
-**Druvis Ⅲ**：In your canteen.
-
-**Lilya**：Ha ... right. Authentic Żubrówka, one of the few pastimes I have here.
-
-**Lilya**：Wanna have a sip?
-
-**Druvis Ⅲ**：No, thank you.
-
-**Druvis Ⅲ**：It smells fresh. Tender. Like thyme and lavender in spring. I believe it is precious.
-
-**Lilya**：You can smell things.
-
-**Lilya**：Fresh indeed, made in 1929. I'll say it's already about ... Forget it, I don't do maths.
-
-A sensitive time. Without saying any more words, they all cast their eyes on the closest window.
-
-Behind that window, on the bed, lies a patient, securely packed by magnetic coils, rubber tubes, and a transparent helmet.
-
-**Lilya**：So ... you are here for Vertin too?
-
-**Z**：I'm showing her around the Foundation, and decided to drop by the rehab center.
-
-**Druvis Ⅲ**：...
-
-Mesmer Jr. sits by the bed. She has noticed the visitors at the window, but she doesn't turn around to them.
-
-Her back stiffens even more. A sign of vigilance.
-
-The ward is also guarded by several staff members of the rehabilitation center. Their state-of-the-art equipment spirals up their uniforms.
-
-**Druvis Ⅲ**：Does she dream?
-
-**Z**：Sometimes.
-
-Madam Z stares at the reflection of Druvis's face on the glass.
-
-**Z**：... Let me show you somewhere else.
-
-Druvis does not say another word. Silently, she follows Madam Z and moves towards the other side of the hallway.
-
-Neither of them looks back. At one point or another, their figures overlap each other, as if they were the same person.
-
-Lilya turns her eyes back on the inert person in bed.
-
-She jiggles the canteen in her hand. It's still half full.
-
-**Lilya**：You have a good taste, "bellwether."
-
-**Lilya**：Never tried the vodka from 1929 before. Good for you to get this in the U.S. when both alcohol and coumarin were banned.
-
-**Lilya**：The thing you said about "Take care of them for me when necessary" ... I'll consider it.
-
-**Lilya**：Raise a glass, friend.
-
-**Lilya**：To your health, your soon "recovery."
-
-**Lilya**：To our better lives.
-
-**Lilya**：To this unknown date, to this messed-up time.
-
-**Lilya**：Cheers!
-
-> **Title card：** Joint Committee of SF
-
-**Z**：You have a basic idea of this place now. I'll walk you to your room.
-
-**Z**：Is there anything else you want to know?
-
-**Druvis Ⅲ**：...
-
-**Druvis Ⅲ**：What do I have to do so you will release Vertin?
-
-Someone has hit the nail on the head.
-
-**Z**：...
-
-**Z**：It depends on what you hope to achieve.
-
-**Druvis Ⅲ**：Depends on us ... Is that what you said?
-
-**Druvis Ⅲ**：Vertin, the person we rely on, is being hypnotized in the rehab center.
-
-**Druvis Ⅲ**：That suitcase, the world we inhabit, has been taken away for research purposes.
-
-**Druvis Ⅲ**：It's as if the whole thing was manipulated to leave us high and dry and isolated, so that you would have something on us.
-
-**Druvis Ⅲ**：We do not have a choice, Madam Z.
-
-**Z**：However, if we change the condition, that "something" they have can turn the negotiation around and in your favor.
-
-**Druvis Ⅲ**：I ... I do not understand what you mean.
-
-**Z**：Before she went to the rehab center, Vertin asked me about which department you would be in.
-
-**Z**：And we have worked out a feasible proposal.
-
-**Druvis Ⅲ**：...!
-
-**Z**：But a catalyst is what we need at present.
-
-**Z**：The quiet, mild, and tranquil status quo makes the change seem unnecessary.
-
-**Z**：A proper gust of wind will vitalize the wave of change, and push it to the cusp of revolution.
-
-**Druvis Ⅲ**：You mean ...
-
-**Druvis Ⅲ**：But ... it is risky.
-
-**Z**：That's true.
-
-**Z**：I cannot give you any promises.
-
-**Z**：But a fixed pattern of management will only impede the development of everyone. I hold the same idea as Vertin's in this case.
-
-**Z**：Or, there is another path in front of you. Sign your name and become an official member of the Foundation.
-
-**Z**：A path that many arcanists who cannot support themselves yearn for.
-
-**Druvis Ⅲ**：...
-
-**Druvis Ⅲ**：So ... you are not inducing me to join the Foundation?
-
-**Z**：I'm here to show you around.
-
-**Z**：My senior asked me to make sure that you had a comforting tour.
-
-**Z**：I hope this tour is helpful for you.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① A Notebook Left Aside
 
@@ -1205,9 +783,23 @@ Someone has hit the nail on the head.
 
 206th LSCC Seminar - Note
 
-At the meeting this morning, MP Callaghan and his great-grandson Dr. Callaghan Jr. submitted the research report On Zebra Crossing, Lemon, Snow Leopard Pattern, and Transportation and Teleportation Arcanum Rituals in joint names. In the report, they mentioned an innovational point of view on the relations between zebra crossing and the crisis in human subconsciousness, and that between horse herds and the feeling of levitation. Supported by a considerable amount of experiment data, they were granted series D funding of level 1-11 by the LSCC Funding Channel. In the same meeting, Tchangues 1-07 Stable Release was displayed, which were given rounds of applause in the room for 17.8 seconds. There is no doubt that the display has won was a great success. It was a pair of artificial lower limbs. Its skin and blood vessels crafted through cell reproduction and monkey brain transplantation, and the bones and muscles made with branches, white crystal powder, woolen threads and golden privets from the southeast of France. It is capable of all kinds of movements including walking, running, jumping, and gymnastics moves. It could even spider-walk on the wall for 120.7 seconds. Just as its inventor Ms. Perotti said, "Centered on the rationality and efficiency, we learn from human civilization when we harness the unstable, everchanging arcanum technology, so we can provide real, stable help for more people." There is no doubt Tchangues is a good example of LSCC's core philosophy. Yes, this is the Laplace Scientific Computing Center. I think I am going to enjoy working here. 11:21, 09/19, Mesmer Jr. Laplace Minute Book M - Volume 01 - Page 01
+At the meeting this morning, MP Callaghan and his great-grandson Dr. Callaghan Jr. submitted the research report On Zebra Crossing, Lemon, Snow Leopard Pattern, and Transportation and Teleportation Arcanum Rituals in joint names.
 
+In the report, they mentioned an innovational point of view on the relations between zebra crossing and the crisis in human subconsciousness, and that between horse herds and the feeling of levitation. Supported by a considerable amount of experiment data, they were granted series D funding of level 1-11 by the LSCC Funding Channel.
 
+In the same meeting, Tchangues 1-07 Stable Release was displayed,
+
+which were given rounds of applause in the room for 17.8 seconds. There is no doubt that the display has won was a great success.
+
+It was a pair of artificial lower limbs. Its skin and blood vessels crafted through cell reproduction and monkey brain transplantation, and the bones and muscles made with branches, white crystal powder, woolen threads and golden privets from the southeast of France. It is capable of all kinds of movements including walking, running, jumping, and gymnastics moves. It could even spider-walk on the wall for 120.7 seconds.
+
+Just as its inventor Ms. Perotti said, "Centered on the rationality and efficiency, we learn from human civilization when we harness the unstable, everchanging arcanum technology, so we can provide real, stable help for more people." There is no doubt Tchangues is a good example of LSCC's core philosophy. Yes, this is the Laplace Scientific Computing Center.
+
+I think I am going to enjoy working here.
+
+<em>11:21, 09/19, Mesmer Jr.</em>
+
+<em>Laplace Minute Book M - Volume 01 - Page 01</em>
 
 ---
 
@@ -1219,131 +811,131 @@ At the meeting this morning, MP Callaghan and his great-grandson Dr. Callaghan J
 <!-- reader-body:start -->
 Guest Room, St. Foundation
 
-**Guard I:** Where on earth do these seeds come from?
+<strong>Guard I:</strong> Where on earth do these seeds come from?
 
-**Guard I:** They are stuck in the crevices. Can't even get them out with the gravity vacuum cleaner. It's like they are rooted, tsk.
+<strong>Guard I:</strong> They are stuck in the crevices. Can't even get them out with the gravity vacuum cleaner. It's like they are rooted, tsk.
 
-**Guard II:** They weren't here until a few days ago. I heard some of these seeds were also found in the rehab center, but the staff there got rid of them in no time.
+<strong>Guard II:</strong> They weren't here until a few days ago. I heard some of these seeds were also found in the rehab center, but the staff there got rid of them in no time.
 
-**Guard I:** Bloody hell, looks like we have to dig them out one by one with our fingers. Gotta get it done before the inspector's here.
+<strong>Guard I:</strong> Bloody hell, looks like we have to dig them out one by one with our fingers. Gotta get it done before the inspector's here.
 
-**Sotheby:** Seed ... What seed?
+<strong>Sotheby:</strong> Seed ... What seed?
 
-**Sotheby:** Hmm, let me take a look ...
+<strong>Sotheby:</strong> Hmm, let me take a look ...
 
-She stands on tiptoe, trying her best to figure out what's happening outside the room through the ground glass.
+<em>She stands on tiptoe, trying her best to figure out what's happening outside the room through the ground glass.</em>
 
-**Sotheby:** \*sighs\* I can't see anything! I'm so bored.
+<strong>Sotheby:</strong> \*sighs\* I can't see anything! I'm so bored.
 
-**Sotheby:** Do I really have to sign the agreement to get out? But I haven't discussed it with anyone yet.
+<strong>Sotheby:</strong> Do I really have to sign the agreement to get out? But I haven't discussed it with anyone yet.
 
-**Sotheby:** "A fair lady always thinks it through and reaches an agreement with the adults before she signs any document ..."
+<strong>Sotheby:</strong> "A fair lady always thinks it through and reaches an agreement with the adults before she signs any document ..."
 
-**Sotheby:** Mr. Karson has said that hundreds of times. It must be vital!
+<strong>Sotheby:</strong> Mr. Karson has said that hundreds of times. It must be vital!
 
-**Sotheby:** ... Mmm.
+<strong>Sotheby:</strong> ... Mmm.
 
-There comes a disturbance from the other side of the door.
+<em>There comes a disturbance from the other side of the door.</em>
 
-**Material Room Staff:** Backup, we need backup! Emergency!
+<strong>Material Room Staff:</strong> Backup, we need backup! Emergency!
 
-**Material Room Staff:** A whole forest appears in room 101, the material area! It's ... It's growing out of Timekeeper's suitcase!
+<strong>Material Room Staff:</strong> A whole forest appears in room 101, the material area! It's ... It's growing out of Timekeeper's suitcase!
 
-**Guard II:** What are you talking about?
+<strong>Guard II:</strong> What are you talking about?
 
-**Material Room Staff:** As I said, it's an emergency. The staff in room 102 and 103 are here to help.
+<strong>Material Room Staff:</strong> As I said, it's an emergency. The staff in room 102 and 103 are here to help.
 
-**Material Room Staff:** A large number of branches came out of the suitcase. They can detect our positions and even attack us on their own!
+<strong>Material Room Staff:</strong> A large number of branches came out of the suitcase. They can detect our positions and even attack us on their own!
 
-**Guard I:** Did you use Drako Drought?
+<strong>Guard I:</strong> Did you use Drako Drought?
 
-**Material Room Staff:** Of course not! The room is full of inflammables. The whole floor would be burning now if we did.
+<strong>Material Room Staff:</strong> Of course not! The room is full of inflammables. The whole floor would be burning now if we did.
 
-**Material Room Staff:** We used military chainsaws, but it's a drop in the bucket ...
+<strong>Material Room Staff:</strong> We used military chainsaws, but it's a drop in the bucket ...
 
-**Guard I:** Fine. I'll go apply for a few more. Just wait for me there.
+<strong>Guard I:</strong> Fine. I'll go apply for a few more. Just wait for me there.
 
-**Guard I:** Agata, go help them out!
+<strong>Guard I:</strong> Agata, go help them out!
 
-**Guard II:** Roger that!
+<strong>Guard II:</strong> Roger that!
 
-**Sotheby:** A forest is growing out of Ms. Vertin's suitcase ...
+<strong>Sotheby:</strong> A forest is growing out of Ms. Vertin's suitcase ...
 
-**Sotheby:** Could it be ... Ms. Druvis's great arcane skill?☆
+<strong>Sotheby:</strong> Could it be ... Ms. Druvis's great arcane skill?☆
 
-**Sotheby:** The guards are gone ... Ugh, I wish I could see that bizarre scene myself.
+<strong>Sotheby:</strong> The guards are gone ... Ugh, I wish I could see that bizarre scene myself.
 
-Click ...
+<em>Click ...</em>
 
-**Sotheby:** Hmm? What's that strange sound?
+<strong>Sotheby:</strong> Hmm? What's that strange sound?
 
-She lays her eyes on the shut door.
+<em>She lays her eyes on the shut door.</em>
 
-The keyhole is rattling.
+<em>The keyhole is rattling.</em>
 
-**Sotheby:** Hmm ... Is the door shaking?
+<strong>Sotheby:</strong> Hmm ... Is the door shaking?
 
-The rattle visibly becomes stronger.
+<em>The rattle visibly becomes stronger.</em>
 
-**Sotheby:** No, something ... something is coming in!
+<strong>Sotheby:</strong> No, something ... something is coming in!
 
-The lock shakes so violently, as if it were wrestling something invisible.
+<em>The lock shakes so violently, as if it were wrestling something invisible.</em>
 
-**Sotheby:** ...!
+<strong>Sotheby:</strong> ...!
 
-The newborn vine ruthlessly pierces through the lock, leaving the latter hanging in the air like lifeless grapes.
+<em>The newborn vine ruthlessly pierces through the lock, leaving the latter hanging in the air like lifeless grapes.</em>
 
-The air smells like fresh plant juice.
+<em>The air smells like fresh plant juice.</em>
 
-**Sotheby:** Wow ...
+<strong>Sotheby:</strong> Wow ...
 
-**Sotheby:** The lock, it's actually broken ...
+<strong>Sotheby:</strong> The lock, it's actually broken ...
 
-**Sotheby:** Which means I'm free to go? Hooray!!
+<strong>Sotheby:</strong> Which means I'm free to go? Hooray!!
 
-The door quietly opens, giving a way to the outside world.
+<em>The door quietly opens, giving a way to the outside world.</em>
 
-The place outside has turned into a vigorous new world.
+<em>The place outside has turned into a vigorous new world.</em>
 
-**Sotheby:** Wow ...! The seeds on the ground have all sprouted ...
+<strong>Sotheby:</strong> Wow ...! The seeds on the ground have all sprouted ...
 
-**Sotheby:** What on earth is going on?
+<strong>Sotheby:</strong> What on earth is going on?
 
-She is baffled, as she fiddles with the sprouts on the ground.
+<em>She is baffled, as she fiddles with the sprouts on the ground.</em>
 
-**Sotheby:** Hmm, the seeds have the same color as the crevice's. I would have missed them if I didn't look carefully ...
+<strong>Sotheby:</strong> Hmm, the seeds have the same color as the crevice's. I would have missed them if I didn't look carefully ...
 
-**Sotheby:** Such a slender branch actually broke the lock. How marvelous! You are Ms. Sotheby's hero!
+<strong>Sotheby:</strong> Such a slender branch actually broke the lock. How marvelous! You are Ms. Sotheby's hero!
 
-**Foundation Staff:** Hey! How did you get out?!
+<strong>Foundation Staff:</strong> Hey! How did you get out?!
 
-**Sotheby:** ...!
+<strong>Sotheby:</strong> ...!
 
-She is violently pushed to the ground.
+<em>She is violently pushed to the ground.</em>
 
-**Sotheby:** Ugh ... That hurts!
+<strong>Sotheby:</strong> Ugh ... That hurts!
 
-**Sotheby:** How rude you are! My potions are broken!
+<strong>Sotheby:</strong> How rude you are! My potions are broken!
 
-**Foundation Staff:** Did you conjure these plants? Stop them now!
+<strong>Foundation Staff:</strong> Did you conjure these plants? Stop them now!
 
-**Sotheby:** Huh? What are you talking about?
+<strong>Sotheby:</strong> Huh? What are you talking about?
 
-She turns around to surprisedly find that the sprouts, soaked in the potion, are visibly getting thicker and stronger.
+<em>She turns around to surprisedly find that the sprouts, soaked in the potion, are visibly getting thicker and stronger.</em>
 
-**Sotheby:** Oh my ...
+<strong>Sotheby:</strong> Oh my ...
 
-**Sotheby:** It's my ... Quick Quick Growth Potion for plants!
+<strong>Sotheby:</strong> It's my ... Quick Quick Growth Potion for plants!
 
-Twigs thicken into branches, and more new branches come out from them. And new leaves, new sprouts. They crawl forward, forming a tree fortress around Sotheby.
+<em>Twigs thicken into branches, and more new branches come out from them. And new leaves, new sprouts. They crawl forward, forming a tree fortress around Sotheby.</em>
 
-**Foundation Staff:** What do you think you're doing?! Stop them!
+<strong>Foundation Staff:</strong> What do you think you're doing?! Stop them!
 
-**Sotheby:** I ...
+<strong>Sotheby:</strong> I ...
 
-**Sotheby:** Hmph, no way!
+<strong>Sotheby:</strong> Hmph, no way!
 
-**Sotheby:** Come on! Try and catch me again if you can!
+<strong>Sotheby:</strong> Come on! Try and catch me again if you can!
 
 ***
 
@@ -1351,152 +943,10 @@ COMBAT:
 
 ***
 
-The woods always welcome their friends to come under their shelter while keep out the ill-intentioned. This has been their way in the past, and it will stay the same in the future.
+<em>The woods always welcome their friends to come under their shelter while keep out the ill-intentioned. This has been their way in the past, and it will stay the same in the future.</em>
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Harder than the sands, warmer than the stones. Another shelter that you can count on.
-
-> **Title card：** In the Castle
-
-> **Title card：** Guest Room, St. Foundation
-
-**Guard I**：Where on earth do these seeds come from?
-
-**Guard I**：They are stuck in the crevices. Can't even get them out with the gravity vacuum cleaner. It's like they are rooted, tsk.
-
-**Guard II**：They weren't here until a few days ago. I heard some of these seeds were also found in the rehab center, but the staff there got rid of them in no time.
-
-**Guard I**：Bloody hell, looks like we have to dig them out one by one with our fingers. Gotta get it done before the inspector's here.
-
-**Sotheby**：Seed ... What seed?
-
-**Sotheby**：Hmm, let me take a look ...
-
-She stands on tiptoe, trying her best to figure out what's happening outside the room through the ground glass.
-
-**Sotheby**：*sighs* I can't see anything! I'm so bored.
-
-**Sotheby**：Do I really have to sign the agreement to get out? But I haven't discussed it with anyone yet.
-
-**Sotheby**："A fair lady always thinks it through and reaches an agreement with the adults before she signs any document ..."
-
-**Sotheby**：Mr. Karson has said that hundreds of times. It must be vital!
-
-**Sotheby**：... Mmm.
-
-There comes a disturbance from the other side of the door.
-
-**Material Room Staff**：Backup, we need backup! Emergency!
-
-**Material Room Staff**：A whole forest appears in room 101, the material area! It's ... It's growing out of Timekeeper's suitcase!
-
-**Guard II**：What are you talking about?
-
-**Material Room Staff**：As I said, it's an emergency. The staff in room 102 and 103 are here to help.
-
-**Material Room Staff**：A large number of branches came out of the suitcase. They can detect our positions and even attack us on their own!
-
-**Guard I**：Did you use Drako Drought?
-
-**Material Room Staff**：Of course not! The room is full of inflammables. The whole floor would be burning now if we did.
-
-**Material Room Staff**：We used military chainsaws, but it's a drop in the bucket ...
-
-**Guard I**：Fine. I'll go apply for a few more. Just wait for me there.
-
-**Guard I**：Agata, go help them out!
-
-**Guard II**：Roger that!
-
-**Sotheby**：A forest is growing out of Ms. Vertin's suitcase ...
-
-**Sotheby**：Could it be ... Ms. Druvis's great arcane skill?☆
-
-**Sotheby**：The guards are gone ... Ugh, I wish I could see that bizarre scene myself.
-
-Click ...
-
-**Sotheby**：Hmm? What's that strange sound?
-
-She lays her eyes on the shut door.
-
-The keyhole is rattling.
-
-**Sotheby**：Hmm ... Is the door shaking?
-
-The rattle visibly becomes stronger.
-
-**Sotheby**：No, something ... something is coming in!
-
-The lock shakes so violently, as if it were wrestling something invisible.
-
-**Sotheby**：...!
-
-The newborn vine ruthlessly pierces through the lock, leaving the latter hanging in the air like lifeless grapes.
-
-The air smells like fresh plant juice.
-
-**Sotheby**：Wow ...
-
-**Sotheby**：The lock, it's actually broken ...
-
-**Sotheby**：Which means I'm free to go? Hooray!!
-
-The door quietly opens, giving a way to the outside world.
-
-The place outside has turned into a vigorous new world.
-
-**Sotheby**：Wow ...! The seeds on the ground have all sprouted ...
-
-**Sotheby**：What on earth is going on?
-
-She is baffled, as she fiddles with the sprouts on the ground.
-
-**Sotheby**：Hmm, the seeds have the same color as the crevice's. I would have missed them if I didn't look carefully ...
-
-**Sotheby**：Such a slender branch actually broke the lock. How marvelous! You are Ms. Sotheby's hero!
-
-**Foundation Staff**：Hey! How did you get out?!
-
-**Sotheby**：...!
-
-She is violently pushed to the ground.
-
-**Sotheby**：Ugh ... That hurts!
-
-**Sotheby**：How rude you are! My potions are broken!
-
-**Foundation Staff**：Did you conjure these plants? Stop them now!
-
-**Sotheby**：Huh? What are you talking about?
-
-She turns around to surprisedly find that the sprouts, soaked in the potion, are visibly getting thicker and stronger.
-
-**Sotheby**：Oh my ...
-
-**Sotheby**：It's my ... Quick Quick Growth Potion for plants!
-
-Twigs thicken into branches, and more new branches come out from them. And new leaves, new sprouts. They crawl forward, forming a tree fortress around Sotheby.
-
-**Foundation Staff**：What do you think you're doing?! Stop them!
-
-**Sotheby**：I ...
-
-**Sotheby**：Hmph, no way!
-
-**Sotheby**：Come on! Try and catch me again if you can!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -1508,191 +958,191 @@ Twigs thicken into branches, and more new branches come out from them. And new l
 <!-- reader-body:start -->
 Guest Room, St. Foundation
 
-**X:** Alright, here are ... 30 cans of Dr. Papper, 20 bags of Happy Wedges, 11 bags of Big Foot Gummy, and a bottle of insect repellent for plants.
+<strong>X:</strong> Alright, here are ... 30 cans of Dr. Papper, 20 bags of Happy Wedges, 11 bags of Big Foot Gummy, and a bottle of insect repellent for plants.
 
-Just as he finishes the sentence, a heavy box falls through the chimney, weightily landing in the fireplace.
+<em>Just as he finishes the sentence, a heavy box falls through the chimney, weightily landing in the fireplace.</em>
 
-**X:** Oh, good timing.
+<strong>X:</strong> Oh, good timing.
 
-**X:** There may be a bit of ash on them, but the flavor and texture should still be fine.
+<strong>X:</strong> There may be a bit of ash on them, but the flavor and texture should still be fine.
 
-**Regulus:** Ugh ... \*coughs\*
+<strong>Regulus:</strong> Ugh ... \*coughs\*
 
-**Regulus:** The ash is killing me. That's way more than a bit ...
+<strong>Regulus:</strong> The ash is killing me. That's way more than a bit ...
 
-**X:** I can't just carry them with me in broad daylight. Do you know how many procedures I have gone through just to pay you a visit?
+<strong>X:</strong> I can't just carry them with me in broad daylight. Do you know how many procedures I have gone through just to pay you a visit?
 
-**X:** But how come you are locked in the same room? Since when has the Foundation become so benevolent?
+<strong>X:</strong> But how come you are locked in the same room? Since when has the Foundation become so benevolent?
 
-**APPLe:** They would like Captain to guide me to the right path ... to join the Foundation. After all, Captain was already a member of them.
+<strong>APPLe:</strong> They would like Captain to guide me to the right path ... to join the Foundation. After all, Captain was already a member of them.
 
-**Regulus:** Yep. But I don't feel any difference in the benefits I get! At best, I could contact someone from the outside ... and you're here.
+<strong>Regulus:</strong> Yep. But I don't feel any difference in the benefits I get! At best, I could contact someone from the outside ... and you're here.
 
-**Regulus:** So? Texas Hold'em?
+<strong>Regulus:</strong> So? Texas Hold'em?
 
-**X:** ...
+<strong>X:</strong> ...
 
-**X:** That's not what I'm here for.
+<strong>X:</strong> That's not what I'm here for.
 
-**X:** I've shown you the "Storm" records these years. So did you find anything?
+<strong>X:</strong> I've shown you the "Storm" records these years. So did you find anything?
 
-**Regulus:** Hmm ...
+<strong>Regulus:</strong> Hmm ...
 
-**Regulus:** You call it a record, but it's so brief that it only has start time and duration ...
+<strong>Regulus:</strong> You call it a record, but it's so brief that it only has start time and duration ...
 
-**Regulus:** I can't tell any pattern from that!
+<strong>Regulus:</strong> I can't tell any pattern from that!
 
-**APPLe:** This APPLe believes that the "Storm," which happens randomly, does not conform to the self-adjusting nature of the universe.
+<strong>APPLe:</strong> This APPLe believes that the "Storm," which happens randomly, does not conform to the self-adjusting nature of the universe.
 
-**Regulus:** Self-adjusting ... Hmm …
+<strong>Regulus:</strong> Self-adjusting ... Hmm …
 
-**Regulus:** Oh!
+<strong>Regulus:</strong> Oh!
 
-**Regulus:** Is that the theory you mentioned before? Something like "there should be someone who intervenes or improves the system in order to reduce the growth of the instability of the universe" ...
+<strong>Regulus:</strong> Is that the theory you mentioned before? Something like "there should be someone who intervenes or improves the system in order to reduce the growth of the instability of the universe" ...
 
-**Regulus:** For example, if the universe is a mooring rope ... no, a bunch of ropes ... there has to be a sailor who pulls the ropes to keep them in order or something.
+<strong>Regulus:</strong> For example, if the universe is a mooring rope ... no, a bunch of ropes ... there has to be a sailor who pulls the ropes to keep them in order or something.
 
-**X:** Sounds like the cosmology from centuries ago ...
+<strong>X:</strong> Sounds like the cosmology from centuries ago ...
 
-He doesn't seem keen on the theory, nor does he repel it; he just quickly spins on his heels without saying a word.
+<em>He doesn't seem keen on the theory, nor does he repel it; he just quickly spins on his heels without saying a word.</em>
 
-**X:** But your metaphor reminds me of Madam Z's research on string theory.
+<strong>X:</strong> But your metaphor reminds me of Madam Z's research on string theory.
 
-**X:** She advocates that the energy string is the most basic unit of the universe.
+<strong>X:</strong> She advocates that the energy string is the most basic unit of the universe.
 
-**Regulus:** Are you talking about Vertin's boss?
+<strong>Regulus:</strong> Are you talking about Vertin's boss?
 
-**X:** Boss?
+<strong>X:</strong> Boss?
 
-**X:** Well, if that's your definition of immediate supervisor, then yes.
+<strong>X:</strong> Well, if that's your definition of immediate supervisor, then yes.
 
-**X:** Madam Z was a scientist who studied in Britain before she joined the Foundation.
+<strong>X:</strong> Madam Z was a scientist who studied in Britain before she joined the Foundation.
 
-**Regulus:** Ooh. Bread and honey are the staff of life. That makes sense.
+<strong>Regulus:</strong> Ooh. Bread and honey are the staff of life. That makes sense.
 
-**X:** Well, it's not a good choice for most scientists.
+<strong>X:</strong> Well, it's not a good choice for most scientists.
 
-**X:** Recently she has been promoted from the chief of the vice president's staff to a formal member of the Committee. I guess she will spend even less time in the lab ...
+<strong>X:</strong> Recently she has been promoted from the chief of the vice president's staff to a formal member of the Committee. I guess she will spend even less time in the lab ...
 
-A sudden, violent bump comes from outside the door.
+<em>A sudden, violent bump comes from outside the door.</em>
 
-**APPLe:** Uhhh ...!
+<strong>APPLe:</strong> Uhhh ...!
 
-**APPLe:** The whole building shakes. Did something hit it?
+<strong>APPLe:</strong> The whole building shakes. Did something hit it?
 
-**X:** Let me see.
+<strong>X:</strong> Let me see.
 
-Looking out of the window, they see a giant oak, cut down from its bottom, leaning on the hallway of the second floor.
+<em>Looking out of the window, they see a giant oak, cut down from its bottom, leaning on the hallway of the second floor.</em>
 
-Among its ever-growing branches stands a familiar figure in a black dress. A young teenager with a hat, waggling and swaying on a branch, follows her.
+<em>Among its ever-growing branches stands a familiar figure in a black dress. A young teenager with a hat, waggling and swaying on a branch, follows her.</em>
 
-Summoned by a peculiar chanting, more and more trees grow up from the ground, stretch, and spread in mid-air.
+<em>Summoned by a peculiar chanting, more and more trees grow up from the ground, stretch, and spread in mid-air.</em>
 
-**X:** Is that Druvis? And ... Sotheby?
+<strong>X:</strong> Is that Druvis? And ... Sotheby?
 
-**X:** ...
+<strong>X:</strong> ...
 
-He turns around, looking serious.
+<em>He turns around, looking serious.</em>
 
-**X:** What's this? Guys ...
+<strong>X:</strong> What's this? Guys ...
 
-**X:** I am not gonna be dragged into a riot at this point.
+<strong>X:</strong> I am not gonna be dragged into a riot at this point.
 
-**Regulus:** Ah ... Is that Druvis? What happened to her?
+<strong>Regulus:</strong> Ah ... Is that Druvis? What happened to her?
 
-**Regulus:** ... Her new hairstyle is sort of cool.
+<strong>Regulus:</strong> ... Her new hairstyle is sort of cool.
 
-**APPLe:** Captain, that's not the point.
+<strong>APPLe:</strong> Captain, that's not the point.
 
-**X:** Agreed, not the point at all. I gotta go. If you want me to take part in such an event, my name should never be in the visitor log.
+<strong>X:</strong> Agreed, not the point at all. I gotta go. If you want me to take part in such an event, my name should never be in the visitor log.
 
-**X:** Looks like the whole building will be your battlefield ...
+<strong>X:</strong> Looks like the whole building will be your battlefield ...
 
-**X:** Alright, good luck.
+<strong>X:</strong> Alright, good luck.
 
-**Regulus:** Wait a minute!
+<strong>Regulus:</strong> Wait a minute!
 
-**Regulus:** If we join Druvis ... what would happen?
+<strong>Regulus:</strong> If we join Druvis ... what would happen?
 
-**X:** ...
+<strong>X:</strong> ...
 
-**X:** What would happen? I'm not a prophet.
+<strong>X:</strong> What would happen? I'm not a prophet.
 
-**X:** But this is gonna be the best spot for protest.
+<strong>X:</strong> But this is gonna be the best spot for protest.
 
-**X:** This building is the furthest one from the center of the Foundation. On the first and second floors are material rooms and research offices. Few staff stay here.
+<strong>X:</strong> This building is the furthest one from the center of the Foundation. On the first and second floors are material rooms and research offices. Few staff stay here.
 
-**X:** The room next to yours is the projection lab.
+<strong>X:</strong> The room next to yours is the projection lab.
 
-**X:** It was used to control the slides projected in the lobby. That screen is gone now, but the transfer devices and circuits are still there.
+<strong>X:</strong> It was used to control the slides projected in the lobby. That screen is gone now, but the transfer devices and circuits are still there.
 
-**X:** You know what? If you're going to protest ... make it loud.
+<strong>X:</strong> You know what? If you're going to protest ... make it loud.
 
-**X:** It's been a long time since the Foundation had something this much fun.
+<strong>X:</strong> It's been a long time since the Foundation had something this much fun.
 
-He pulls out the one sleeve in Regulus's grip and quickly exits the room.
+<em>He pulls out the one sleeve in Regulus's grip and quickly exits the room.</em>
 
-**Sotheby:** Ms. Druvis, is Vertin having a fight with the Foundation?
+<strong>Sotheby:</strong> Ms. Druvis, is Vertin having a fight with the Foundation?
 
-**Druvis Ⅲ:** ... Yes.
+<strong>Druvis Ⅲ:</strong> ... Yes.
 
-**Druvis Ⅲ:** We have a disagreement with the Foundation, Ms. Sotheby.
+<strong>Druvis Ⅲ:</strong> We have a disagreement with the Foundation, Ms. Sotheby.
 
-**Druvis Ⅲ:** Vertin is seeking a limited freedom for us. Her aspiration is to restore the peaceful life before the "Storm."
+<strong>Druvis Ⅲ:</strong> Vertin is seeking a limited freedom for us. Her aspiration is to restore the peaceful life before the "Storm."
 
-**Druvis Ⅲ:** For the authorities, however, her aspiration and ambition are labeled as deviation and rebellion.
+<strong>Druvis Ⅲ:</strong> For the authorities, however, her aspiration and ambition are labeled as deviation and rebellion.
 
-**Druvis Ⅲ:** We are thus tempted, alienated, and arrested unjustly.
+<strong>Druvis Ⅲ:</strong> We are thus tempted, alienated, and arrested unjustly.
 
-**Sotheby:** That's why we've been grounded all these days ...
+<strong>Sotheby:</strong> That's why we've been grounded all these days ...
 
-**Sotheby:** So we're helping Vertin now, is that right, Ms. Druvis?
+<strong>Sotheby:</strong> So we're helping Vertin now, is that right, Ms. Druvis?
 
-**Sotheby:** I really feel like doing something for her ...! Just like what I'm doing right now, standing brave on the tree!
+<strong>Sotheby:</strong> I really feel like doing something for her ...! Just like what I'm doing right now, standing brave on the tree!
 
-**Druvis Ⅲ:** Right. On the tree.
+<strong>Druvis Ⅲ:</strong> Right. On the tree.
 
-**Druvis Ⅲ:** We need to move forward, to move one step further.
+<strong>Druvis Ⅲ:</strong> We need to move forward, to move one step further.
 
-**Druvis Ⅲ:** When we meet up with Regulus and APPLe, our voices will be stronger, and more and more people will offer their help.
+<strong>Druvis Ⅲ:</strong> When we meet up with Regulus and APPLe, our voices will be stronger, and more and more people will offer their help.
 
-**Druvis Ⅲ:** I believe that when the day comes, we will be able to shake up the balance in the Foundation and tilt it to our side.
+<strong>Druvis Ⅲ:</strong> I believe that when the day comes, we will be able to shake up the balance in the Foundation and tilt it to our side.
 
-**Sotheby:** Shake up the balance ... Wow ...
+<strong>Sotheby:</strong> Shake up the balance ... Wow ...
 
-**Sotheby:** Maybe Vertin will come back herself by then!
+<strong>Sotheby:</strong> Maybe Vertin will come back herself by then!
 
-**Sotheby:** I got it! Now my goal is to make more potions, so the trees can grow larger and larger, make them super large!
+<strong>Sotheby:</strong> I got it! Now my goal is to make more potions, so the trees can grow larger and larger, make them super large!
 
-**Druvis Ⅲ:** This is going to be a protracted war of resistance.
+<strong>Druvis Ⅲ:</strong> This is going to be a protracted war of resistance.
 
-**Druvis Ⅲ:** After we rescue Regulus, please maintain our territory of the woods with the rest of your potions, Ms. Sotheby.
+<strong>Druvis Ⅲ:</strong> After we rescue Regulus, please maintain our territory of the woods with the rest of your potions, Ms. Sotheby.
 
-**Sotheby:** Sure! I will economize on them!
+<strong>Sotheby:</strong> Sure! I will economize on them!
 
-**Sotheby:** Look, X is coming out of the room!
+<strong>Sotheby:</strong> Look, X is coming out of the room!
 
-**Druvis Ⅲ:** He left. It seems he has made his choice.
+<strong>Druvis Ⅲ:</strong> He left. It seems he has made his choice.
 
-**Sotheby:** Not helping us or them ... Well, at least no one is getting hurt from the boiling pot this time.
+<strong>Sotheby:</strong> Not helping us or them ... Well, at least no one is getting hurt from the boiling pot this time.
 
-**Sotheby:** Let me see. Hmm, there are more guards at the door now! It seems everyone's there!
+<strong>Sotheby:</strong> Let me see. Hmm, there are more guards at the door now! It seems everyone's there!
 
-**Druvis Ⅲ:** Perhaps they have guessed our next move ... Regulus.
+<strong>Druvis Ⅲ:</strong> Perhaps they have guessed our next move ... Regulus.
 
-**Druvis Ⅲ:** Let's go. It's time to meet up with our companions.
+<strong>Druvis Ⅲ:</strong> Let's go. It's time to meet up with our companions.
 
-**Sotheby:** Go, go! Regulus must be bored to death just as I was!
+<strong>Sotheby:</strong> Go, go! Regulus must be bored to death just as I was!
 
-Druvis raises her wand.
+<em>Druvis raises her wand.</em>
 
-As the chant goes on, her hair has become increasingly glistening gold.
+<em>As the chant goes on, her hair has become increasingly glistening gold.</em>
 
-The oaks march on like waves. Their bud scales keep growing, extending, chasing, and overlapping each other, and their crowns shoot forward like missiles.
+<em>The oaks march on like waves. Their bud scales keep growing, extending, chasing, and overlapping each other, and their crowns shoot forward like missiles.</em>
 
-**Guard II:** Watch out! Incoming!
+<strong>Guard II:</strong> Watch out! Incoming!
 
-**Guard I:** Everyone, get ready to engage!
+<strong>Guard I:</strong> Everyone, get ready to engage!
 
 ***
 
@@ -1700,207 +1150,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** To welcome the unexpected good luck, clean your chimney so it won't get stuck.
-
-> **Title card：** The Forest Express
-
-> **Title card：** Guest Room, St. Foundation
-
-**X**：Alright, here are ... 30 cans of Dr. Papper, 20 bags of Happy Wedges, 11 bags of Big Foot Gummy, and a bottle of insect repellent for plants.
-
-Just as he finishes the sentence, a heavy box falls through the chimney, weightily landing in the fireplace.
-
-**X**：Oh, good timing.
-
-**X**：There may be a bit of ash on them, but the flavor and texture should still be fine.
-
-**Regulus**：Ugh ... *coughs*
-
-**Regulus**：The ash is killing me. That's way more than a bit ...
-
-**X**：I can't just carry them with me in broad daylight. Do you know how many procedures I have gone through just to pay you a visit?
-
-**X**：But how come you are locked in the same room? Since when has the Foundation become so benevolent?
-
-**APPLe**：They would like Captain to guide me to the right path ... to join the Foundation. After all, Captain was already a member of them.
-
-**Regulus**：Yep. But I don't feel any difference in the benefits I get! At best, I could contact someone from the outside ... and you're here.
-
-**Regulus**：So? Texas Hold'em?
-
-**X**：...
-
-**X**：That's not what I'm here for.
-
-**X**：I've shown you the "Storm" records these years. So did you find anything?
-
-**Regulus**：Hmm ...
-
-**Regulus**：You call it a record, but it's so brief that it only has start time and duration ...
-
-**Regulus**：I can't tell any pattern from that!
-
-**APPLe**：This APPLe believes that the "Storm," which happens randomly, does not conform to the self-adjusting nature of the universe.
-
-**Regulus**：Self-adjusting ... Hmm …
-
-**Regulus**：Oh!
-
-**Regulus**：Is that the theory you mentioned before? Something like "there should be someone who intervenes or improves the system in order to reduce the growth of the instability of the universe" ...
-
-**Regulus**：For example, if the universe is a mooring rope ... no, a bunch of ropes ... there has to be a sailor who pulls the ropes to keep them in order or something.
-
-**X**：Sounds like the cosmology from centuries ago ...
-
-He doesn't seem keen on the theory, nor does he repel it; he just quickly spins on his heels without saying a word.
-
-**X**：But your metaphor reminds me of Madam Z's research on string theory.
-
-**X**：She advocates that the energy string is the most basic unit of the universe.
-
-**Regulus**：Are you talking about Vertin's boss?
-
-**X**：Boss?
-
-**X**：Well, if that's your definition of immediate supervisor, then yes.
-
-**X**：Madam Z was a scientist who studied in Britain before she joined the Foundation.
-
-**Regulus**：Ooh. Bread and honey are the staff of life. That makes sense.
-
-**X**：Well, it's not a good choice for most scientists.
-
-**X**：Recently she has been promoted from the chief of the vice president's staff to a formal member of the Committee. I guess she will spend even less time in the lab ...
-
-A sudden, violent bump comes from outside the door.
-
-**APPLe**：Uhhh ...!
-
-**APPLe**：The whole building shakes. Did something hit it?
-
-**X**：Let me see.
-
-Looking out of the window, they see a giant oak, cut down from its bottom, leaning on the hallway of the second floor.
-
-Among its ever-growing branches stands a familiar figure in a black dress. A young teenager with a hat, waggling and swaying on a branch, follows her.
-
-Summoned by a peculiar chanting, more and more trees grow up from the ground, stretch, and spread in mid-air.
-
-**X**：Is that Druvis? And ... Sotheby?
-
-**X**：...
-
-He turns around, looking serious.
-
-**X**：What's this? Guys ...
-
-**X**：I am not gonna be dragged into a riot at this point.
-
-**Regulus**：Ah ... Is that Druvis? What happened to her?
-
-**Regulus**：... Her new hairstyle is sort of cool.
-
-**APPLe**：Captain, that's not the point.
-
-**X**：Agreed, not the point at all. I gotta go. If you want me to take part in such an event, my name should never be in the visitor log.
-
-**X**：Looks like the whole building will be your battlefield ...
-
-**X**：Alright, good luck.
-
-**Regulus**：Wait a minute!
-
-**Regulus**：If we join Druvis ... what would happen?
-
-**X**：...
-
-**X**：What would happen? I'm not a prophet.
-
-**X**：But this is gonna be the best spot for protest.
-
-**X**：This building is the furthest one from the center of the Foundation. On the first and second floors are material rooms and research offices. Few staff stay here.
-
-**X**：The room next to yours is the projection lab.
-
-**X**：It was used to control the slides projected in the lobby. That screen is gone now, but the transfer devices and circuits are still there.
-
-**X**：You know what? If you're going to protest ... make it loud.
-
-**X**：It's been a long time since the Foundation had something this much fun.
-
-He pulls out the one sleeve in Regulus's grip and quickly exits the room.
-
-**Sotheby**：Ms. Druvis, is Vertin having a fight with the Foundation?
-
-**Druvis Ⅲ**：... Yes.
-
-**Druvis Ⅲ**：We have a disagreement with the Foundation, Ms. Sotheby.
-
-**Druvis Ⅲ**：Vertin is seeking a limited freedom for us. Her aspiration is to restore the peaceful life before the "Storm."
-
-**Druvis Ⅲ**：For the authorities, however, her aspiration and ambition are labeled as deviation and rebellion.
-
-**Druvis Ⅲ**：We are thus tempted, alienated, and arrested unjustly.
-
-**Sotheby**：That's why we've been grounded all these days ...
-
-**Sotheby**：So we're helping Vertin now, is that right, Ms. Druvis?
-
-**Sotheby**：I really feel like doing something for her ...! Just like what I'm doing right now, standing brave on the tree!
-
-**Druvis Ⅲ**：Right. On the tree.
-
-**Druvis Ⅲ**：We need to move forward, to move one step further.
-
-**Druvis Ⅲ**：When we meet up with Regulus and APPLe, our voices will be stronger, and more and more people will offer their help.
-
-**Druvis Ⅲ**：I believe that when the day comes, we will be able to shake up the balance in the Foundation and tilt it to our side.
-
-**Sotheby**：Shake up the balance ... Wow ...
-
-**Sotheby**：Maybe Vertin will come back herself by then!
-
-**Sotheby**：I got it! Now my goal is to make more potions, so the trees can grow larger and larger, make them super large!
-
-**Druvis Ⅲ**：This is going to be a protracted war of resistance.
-
-**Druvis Ⅲ**：After we rescue Regulus, please maintain our territory of the woods with the rest of your potions, Ms. Sotheby.
-
-**Sotheby**：Sure! I will economize on them!
-
-**Sotheby**：Look, X is coming out of the room!
-
-**Druvis Ⅲ**：He left. It seems he has made his choice.
-
-**Sotheby**：Not helping us or them ... Well, at least no one is getting hurt from the boiling pot this time.
-
-**Sotheby**：Let me see. Hmm, there are more guards at the door now! It seems everyone's there!
-
-**Druvis Ⅲ**：Perhaps they have guessed our next move ... Regulus.
-
-**Druvis Ⅲ**：Let's go. It's time to meet up with our companions.
-
-**Sotheby**：Go, go! Regulus must be bored to death just as I was!
-
-Druvis raises her wand.
-
-As the chant goes on, her hair has become increasingly glistening gold.
-
-The oaks march on like waves. Their bud scales keep growing, extending, chasing, and overlapping each other, and their crowns shoot forward like missiles.
-
-**Guard II**：Watch out! Incoming!
-
-**Guard I**：Everyone, get ready to engage!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Projector Relay Controller
 
@@ -1912,8 +1161,6 @@ The oaks march on like waves. Their bud scales keep growing, extending, chasing,
 
 Following the hissing noise of machine, the screen lights up.
 
-
-
 ---
 
 <a id="episode-10407"></a>
@@ -1924,297 +1171,144 @@ Following the hissing noise of machine, the screen lights up.
 <!-- reader-body:start -->
 Lobby, St. Foundation
 
-The receptionist is confirming the name list just submitted by the House of Integratus.
+<em>The receptionist is confirming the name list just submitted by the House of Integratus.</em>
 
-The vice president is coming her way. It's rare to see her picking up the files herself.
+<em>The vice president is coming her way. It's rare to see her picking up the files herself.</em>
 
-But as the daily agenda tracker shows, the chance of the vice president asking for this name list is 85%.
+<em>But as the daily agenda tracker shows, the chance of the vice president asking for this name list is 85%.</em>
 
-**Constantine:** Do we have the candidates' name list? Show it to me.
+<strong>Constantine:</strong> Do we have the candidates' name list? Show it to me.
 
-**Clerk:** Yes, please wait a minute. It'll be prepared right away.
+<strong>Clerk:</strong> Yes, please wait a minute. It'll be prepared right away.
 
-That's right. Thanks to the invention designed by Laplace Scientific Computing Center, everything here is highly controllable, efficient, and has logic within.
+<em>That's right. Thanks to the invention designed by Laplace Scientific Computing Center, everything here is highly controllable, efficient, and has logic within.</em>
 
-The fingers of the receptionist lightly percuss the keyboard. She will be able to locate the files faster than ever.
+<em>The fingers of the receptionist lightly percuss the keyboard. She will be able to locate the files faster than ever.</em>
 
-Suddenly, she freezes.
+<em>Suddenly, she freezes.</em>
 
-**Clerk:** Um, why is the light on?
+<strong>Clerk:</strong> Um, why is the light on?
 
-With a horrible prediction in her mind, she hesitantly turns to the wall with an open mouth and round eyes.
+<em>With a horrible prediction in her mind, she hesitantly turns to the wall with an open mouth and round eyes.</em>
 
-"Buzzz ..."
+<em>"Buzzz ..."</em>
 
-A gigantic projection appears on the wall.
+<em>A gigantic projection appears on the wall.</em>
 
-An apple shows up in the blurry projection. Under such a poor resolution, it looks like a massive red alert.
+<em>An apple shows up in the blurry projection. Under such a poor resolution, it looks like a massive red alert.</em>
 
-A sentence in a crooked font emerges beneath that giant pixel apple .
+<em>A sentence in a crooked font emerges beneath that giant pixel apple .</em>
 
-The words are glaring, "THIS IS WAR!"
+<em>The words are glaring, "THIS IS WAR!"</em>
 
-**Regulus:** Warning, warning! Everybody, listen up. We have taken over the Foundation!
+<strong>Regulus:</strong> Warning, warning! Everybody, listen up. We have taken over the Foundation!
 
-**Regulus:** Our demands are: release us, set Vertin free!
+<strong>Regulus:</strong> Our demands are: release us, set Vertin free!
 
-**Regulus:** You have three days. After that, we are ...
+<strong>Regulus:</strong> You have three days. After that, we are ...
 
-The receptionist cuts off the power, terrified.
+<em>The receptionist cuts off the power, terrified.</em>
 
-The lobby, which sees people striding in and stalking off all the time, now freezes in dead silence.
+<em>The lobby, which sees people striding in and stalking off all the time, now freezes in dead silence.</em>
 
-**Clerk:** Madam ... I ...
+<strong>Clerk:</strong> Madam ... I ...
 
-**Clerk:** I didn't ... I ...
+<strong>Clerk:</strong> I didn't ... I ...
 
-**Clerk:** ...
+<strong>Clerk:</strong> ...
 
-**Constantine:** What's the matter? Something wrong with the printer?
+<strong>Constantine:</strong> What's the matter? Something wrong with the printer?
 
-**Clerk:** No, no ... Oh right, the candidate name list ... Here you are.
+<strong>Clerk:</strong> No, no ... Oh right, the candidate name list ... Here you are.
 
-She passed on the name list with a pale face.
+<em>She passed on the name list with a pale face.</em>
 
-**Constantine:** Thank you, this is exactly what I need.
+<strong>Constantine:</strong> Thank you, this is exactly what I need.
 
-Constantine casts a quick look at the wall.
+<em>Constantine casts a quick look at the wall.</em>
 
-The source of the disturbance has gone.
+<em>The source of the disturbance has gone.</em>
 
-**Constantine:** Sorry for the scene.
+<strong>Constantine:</strong> Sorry for the scene.
 
-**Constantine:** Like others here, they also have the right to make their voices heard. It is the essential step for us to come to an agreement.
+<strong>Constantine:</strong> Like others here, they also have the right to make their voices heard. It is the essential step for us to come to an agreement.
 
-**Constantine:** We will take care of this, don't worry.
+<strong>Constantine:</strong> We will take care of this, don't worry.
 
-She smiles. As she does so, the people around her are visibly relieved and stored to life.
+<em>She smiles. As she does so, the people around her are visibly relieved and stored to life.</em>
 
-**Constantine:** However ... perhaps we should stop using the old projector. It may lead to accidents, don't you think?
+<strong>Constantine:</strong> However ... perhaps we should stop using the old projector. It may lead to accidents, don't you think?
 
-**Clerk:** Understood! I'll remove the transfer devices now ...
+<strong>Clerk:</strong> Understood! I'll remove the transfer devices now ...
 
-She jumps up on her feet and salutes her.
+<em>She jumps up on her feet and salutes her.</em>
 
-Constantine turns around and leaves.
+<em>Constantine turns around and leaves.</em>
 
-**Regulus:** Oh bloody hell! How dare they cut off the power ...
+<strong>Regulus:</strong> Oh bloody hell! How dare they cut off the power ...
 
-**Regulus:** This Pirate has so much left to declare!
+<strong>Regulus:</strong> This Pirate has so much left to declare!
 
-**Regulus:** Wimps! Cowards! Hypocrites!
+<strong>Regulus:</strong> Wimps! Cowards! Hypocrites!
 
-**Sotheby:** Hear, hear! I can't agree more. It is very rude to hang up before others finish their words!
+<strong>Sotheby:</strong> Hear, hear! I can't agree more. It is very rude to hang up before others finish their words!
 
-**APPLe:** This is not telephone, Ms. Sotheby.
+<strong>APPLe:</strong> This is not telephone, Ms. Sotheby.
 
-**APPLe:** But of course, that's not the point.
+<strong>APPLe:</strong> But of course, that's not the point.
 
-**APPLe:** No matter what, we've communicated to them the most crucial requirement for negotiation.
+<strong>APPLe:</strong> No matter what, we've communicated to them the most crucial requirement for negotiation.
 
-**APPLe:** I'm sure they will respond to us properly.
+<strong>APPLe:</strong> I'm sure they will respond to us properly.
 
-**Regulus:** Humph ... I just wanna take the chance to show our attitude ...
+<strong>Regulus:</strong> Humph ... I just wanna take the chance to show our attitude ...
 
-**Regulus:** Taking over the radio station at the headquarters of the Foundation ... It's a gas in the late hundreds of years ...
+<strong>Regulus:</strong> Taking over the radio station at the headquarters of the Foundation ... It's a gas in the late hundreds of years ...
 
-**Regulus:** \*sighs\* It would've been perfect if we could have another You Can't Win to close it out.
+<strong>Regulus:</strong> \*sighs\* It would've been perfect if we could have another You Can't Win to close it out.
 
-**APPLe:** We could look around here to see if there's other broadcasting equipment.
+<strong>APPLe:</strong> We could look around here to see if there's other broadcasting equipment.
 
-**APPLe:** However, this APPLe does not recommend frequent provocation.
+<strong>APPLe:</strong> However, this APPLe does not recommend frequent provocation.
 
-**APPLe:** Right now it's more important to patrol the surroundings in case we are ambushed by the guards.
+<strong>APPLe:</strong> Right now it's more important to patrol the surroundings in case we are ambushed by the guards.
 
-**APPLe:** Ms. Druvis is forming abatis alone downstairs. Perhaps she needs our help.
+<strong>APPLe:</strong> Ms. Druvis is forming abatis alone downstairs. Perhaps she needs our help.
 
-**Regulus:** Mmm ... Fine, you have a point.
+<strong>Regulus:</strong> Mmm ... Fine, you have a point.
 
-**Regulus:** This Pirate ... has decided to put off the plan to liberate the Foundation!
+<strong>Regulus:</strong> This Pirate ... has decided to put off the plan to liberate the Foundation!
 
-Almost reluctantly, she forces herself to stop looking at the radio.
+<em>Almost reluctantly, she forces herself to stop looking at the radio.</em>
 
-**Regulus:** Besides forming abatis, what else do we need to do?
+<strong>Regulus:</strong> Besides forming abatis, what else do we need to do?
 
-**APPLe:** There's much to be done, Captain.
+<strong>APPLe:</strong> There's much to be done, Captain.
 
-**APPLe:** Find water sources. Transfer essential equipment. Reserve enough food. Set up multiple defenses in the woods.
+<strong>APPLe:</strong> Find water sources. Transfer essential equipment. Reserve enough food. Set up multiple defenses in the woods.
 
-**APPLe:** And arrange a duty schedule. Make sure someone is garrisoned outside the suitcase, while others are resting inside.
+<strong>APPLe:</strong> And arrange a duty schedule. Make sure someone is garrisoned outside the suitcase, while others are resting inside.
 
-**Sotheby:** Well, I have the tomato and potato seeds from Ms. Druvis. We must plant them in the suitcase to guarantee food supply!
+<strong>Sotheby:</strong> Well, I have the tomato and potato seeds from Ms. Druvis. We must plant them in the suitcase to guarantee food supply!
 
-**Regulus:** Um ... Tomato and potato ...
+<strong>Regulus:</strong> Um ... Tomato and potato ...
 
-**Regulus:** All vegetables, no meat … they're meant for the piggies that grow my bacon.
+<strong>Regulus:</strong> All vegetables, no meat … they're meant for the piggies that grow my bacon.
 
-**Regulus:** When I was wandering the seas, at least I could have a grilled sea bass every day ...
+<strong>Regulus:</strong> When I was wandering the seas, at least I could have a grilled sea bass every day ...
 
-**Regulus:** \*sighs\* I wonder what Vertin eats in rehab ... Will she be hungry ...
+<strong>Regulus:</strong> \*sighs\* I wonder what Vertin eats in rehab ... Will she be hungry ...
 
-"Grrrr ..."
+<em>"Grrrr ..."</em>
 
-**Regulus:** Oooh! Almost forgot about the goodies X sent!
+<strong>Regulus:</strong> Oooh! Almost forgot about the goodies X sent!
 
-**Regulus:** We'll definitely hang in there for a few more days with them!
+<strong>Regulus:</strong> We'll definitely hang in there for a few more days with them!
 
-**Regulus:** Sotheby, Mr. APPLe, you go downstairs first. I'll meet up with you once I bring the box down there!
+<strong>Regulus:</strong> Sotheby, Mr. APPLe, you go downstairs first. I'll meet up with you once I bring the box down there!
 
-**Sotheby:** Alright! We will meet you at the entrance. Stay safe!
+<strong>Sotheby:</strong> Alright! We will meet you at the entrance. Stay safe!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Don't cut off power so quick, silly! You missed that song.
-
-> **Title card：** The Pirate's Declaration
-
-> **Title card：** Lobby, St. Foundation
-
-The receptionist is confirming the name list just submitted by the House of Integratus.
-
-The vice president is coming her way. It's rare to see her picking up the files herself.
-
-But as the daily agenda tracker shows, the chance of the vice president asking for this name list is 85%.
-
-**Constantine**：Do we have the candidates' name list? Show it to me.
-
-**Clerk**：Yes, please wait a minute. It'll be prepared right away.
-
-That's right. Thanks to the invention designed by Laplace Scientific Computing Center, everything here is highly controllable, efficient, and has logic within.
-
-The fingers of the receptionist lightly percuss the keyboard. She will be able to locate the files faster than ever.
-
-Suddenly, she freezes.
-
-**Clerk**：Um, why is the light on?
-
-With a horrible prediction in her mind, she hesitantly turns to the wall with an open mouth and round eyes.
-
-"Buzzz ..."
-
-A gigantic projection appears on the wall.
-
-An apple shows up in the blurry projection. Under such a poor resolution, it looks like a massive red alert.
-
-A sentence in a crooked font emerges beneath that giant pixel apple .
-
-The words are glaring, "THIS IS WAR!"
-
-**Regulus**：Warning, warning! Everybody, listen up. We have taken over the Foundation!
-
-**Regulus**：Our demands are: release us, set Vertin free!
-
-**Regulus**：You have three days. After that, we are ...
-
-The receptionist cuts off the power, terrified.
-
-The lobby, which sees people striding in and stalking off all the time, now freezes in dead silence.
-
-**Clerk**：Madam ... I ...
-
-**Clerk**：I didn't ... I ...
-
-**Clerk**：...
-
-**Constantine**：What's the matter? Something wrong with the printer?
-
-**Clerk**：No, no ... Oh right, the candidate name list ... Here you are.
-
-She passed on the name list with a pale face.
-
-**Constantine**：Thank you, this is exactly what I need.
-
-Constantine casts a quick look at the wall.
-
-The source of the disturbance has gone.
-
-**Constantine**：Sorry for the scene.
-
-**Constantine**：Like others here, they also have the right to make their voices heard. It is the essential step for us to come to an agreement.
-
-**Constantine**：We will take care of this, don't worry.
-
-She smiles. As she does so, the people around her are visibly relieved and stored to life.
-
-**Constantine**：However ... perhaps we should stop using the old projector. It may lead to accidents, don't you think?
-
-**Clerk**：Understood! I'll remove the transfer devices now ...
-
-She jumps up on her feet and salutes her.
-
-Constantine turns around and leaves.
-
-**Regulus**：Oh bloody hell! How dare they cut off the power ...
-
-**Regulus**：This Pirate has so much left to declare!
-
-**Regulus**：Wimps! Cowards! Hypocrites!
-
-**Sotheby**：Hear, hear! I can't agree more. It is very rude to hang up before others finish their words!
-
-**APPLe**：This is not telephone, Ms. Sotheby.
-
-**APPLe**：But of course, that's not the point.
-
-**APPLe**：No matter what, we've communicated to them the most crucial requirement for negotiation.
-
-**APPLe**：I'm sure they will respond to us properly.
-
-**Regulus**：Humph ... I just wanna take the chance to show our attitude ...
-
-**Regulus**：Taking over the radio station at the headquarters of the Foundation ... It's a gas in the late hundreds of years ...
-
-**Regulus**：*sighs* It would've been perfect if we could have another You Can't Win to close it out.
-
-**APPLe**：We could look around here to see if there's other broadcasting equipment.
-
-**APPLe**：However, this APPLe does not recommend frequent provocation.
-
-**APPLe**：Right now it's more important to patrol the surroundings in case we are ambushed by the guards.
-
-**APPLe**：Ms. Druvis is forming abatis alone downstairs. Perhaps she needs our help.
-
-**Regulus**：Mmm ... Fine, you have a point.
-
-**Regulus**：This Pirate ... has decided to put off the plan to liberate the Foundation!
-
-Almost reluctantly, she forces herself to stop looking at the radio.
-
-**Regulus**：Besides forming abatis, what else do we need to do?
-
-**APPLe**：There's much to be done, Captain.
-
-**APPLe**：Find water sources. Transfer essential equipment. Reserve enough food. Set up multiple defenses in the woods.
-
-**APPLe**：And arrange a duty schedule. Make sure someone is garrisoned outside the suitcase, while others are resting inside.
-
-**Sotheby**：Well, I have the tomato and potato seeds from Ms. Druvis. We must plant them in the suitcase to guarantee food supply!
-
-**Regulus**：Um ... Tomato and potato ...
-
-**Regulus**：All vegetables, no meat … they're meant for the piggies that grow my bacon.
-
-**Regulus**：When I was wandering the seas, at least I could have a grilled sea bass every day ...
-
-**Regulus**：*sighs* I wonder what Vertin eats in rehab ... Will she be hungry ...
-
-"Grrrr ..."
-
-**Regulus**：Oooh! Almost forgot about the goodies X sent!
-
-**Regulus**：We'll definitely hang in there for a few more days with them!
-
-**Regulus**：Sotheby, Mr. APPLe, you go downstairs first. I'll meet up with you once I bring the box down there!
-
-**Sotheby**：Alright! We will meet you at the entrance. Stay safe!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① A Rating  Sheet Left Behind
 
@@ -2228,9 +1322,43 @@ You have made your voice heard. You have made your point known.
 
 Snacks of the New Era and the Rockin' Pirate
 
-◎ Rigabit: Yogurt Bullets Pink yogurt from Michigan which pops out like a bullet. **"Not so good as I thought it would be, but does feel novel ...** **Hmm, well, mmm ... 5.6 out of 10."** ◎ K&K: Oatmeal Breakfast Bars Actually a candy bar with little oatmeal. **"Not bad, I'll give it an 8."** ◎ Kjeldson!!! Logger Cookies!!! Known for the rich butter within, it has a rough flavor of the logger style which is exactly the opposite of the royal style. **"What does logger style mean, dry as sawdust?!** **I will put in on the Prohibited List of my ship and it's never getting removed! 1 out of 10!"** ◎Pota-ta-tato: Face Chips There are all kinds of facial expressions. I may look the same when deep fried. **"Too many crumbs. Can't taste the flavor of potato. BARBECUE WITH MUSTARD FLAVORED ...** **Well, acceptable. 4.5 out of 10."** ◎ Cheetahs Cheetahs! Amazing Seeds! Puffed snack. CHEESE SURINAME TOAD JAM FLAVORED. **"When your product is buried in soil but can't grow into anything after 3 days of watering, 24 times in total by the way, you'd better not put the word 'Seed' in its name! 0!** **CHECK, OUT, THIS, BIG, ZERO!"**
+◎ Rigabit: Yogurt Bullets
 
+Pink yogurt from Michigan which pops out like a bullet.
 
+<strong>"Not so good as I thought it would be, but does feel novel ...</strong>
+
+<strong>Hmm, well, mmm ... 5.6 out of 10."</strong>
+
+◎ K&K: Oatmeal Breakfast Bars
+
+Actually a candy bar with little oatmeal.
+
+<strong>"Not bad, I'll give it an 8."</strong>
+
+◎ Kjeldson!!! Logger Cookies!!!
+
+Known for the rich butter within, it has a rough flavor of the logger style which is exactly the opposite of the royal style.
+
+<strong>"What does logger style mean, dry as sawdust?!</strong>
+
+<strong>I will put in on the Prohibited List of my ship and it's never getting removed! 1 out of 10!"</strong>
+
+◎Pota-ta-tato: Face Chips
+
+There are all kinds of facial expressions. I may look the same when deep fried.
+
+<strong>"Too many crumbs. Can't taste the flavor of potato. BARBECUE WITH MUSTARD FLAVORED ...</strong>
+
+<strong>Well, acceptable. 4.5 out of 10."</strong>
+
+◎ Cheetahs Cheetahs! Amazing Seeds!
+
+Puffed snack. CHEESE SURINAME TOAD JAM FLAVORED.
+
+<strong>"When your product is buried in soil but can't grow into anything after 3 days of watering, 24 times in total by the way, you'd better not put the word 'Seed' in its name! 0!</strong>
+
+<strong>CHECK, OUT, THIS, BIG, ZERO!"</strong>
 
 ---
 
@@ -2242,114 +1370,104 @@ Snacks of the New Era and the Rockin' Pirate
 <!-- reader-body:start -->
 The meeting room
 
+<strong>Committee Member Ⅰ:</strong> There is no need to hold an emergency meeting for this.
 
+<strong>Committee Member Ⅰ:</strong> Such "declaration of war" without tactic or plan B is typical example of arcanist behavior.
 
-> **Title card：** Both Sides of the Table
+<strong>Committee Member Ⅰ:</strong> The area they controlled has no value at all, no matter in terms of the size or the influence.
 
-**Committee Member Ⅰ:** There is no need to hold an emergency meeting for this.
+<strong>Committee Member Ⅱ:</strong> Well, the administration department has not taken official actions yet.
 
-**Committee Member Ⅰ:** Such "declaration of war" without tactic or plan B is typical example of arcanist behavior.
+<strong>Committee Member Ⅱ:</strong> I heard the plan was to dispatch a team to escort them to the School of Discipline.
 
-**Committee Member Ⅰ:** The area they controlled has no value at all, no matter in terms of the size or the influence.
+<strong>Committee Member Ⅰ:</strong> Problem solved then.
 
-**Committee Member Ⅱ:** Well, the administration department has not taken official actions yet.
+<em>The books of case files are closed. As the chairs squeakily scratch the floor, the attendants of the meeting stand up.</em>
 
-**Committee Member Ⅱ:** I heard the plan was to dispatch a team to escort them to the School of Discipline.
+<strong>Z:</strong> Next time, if Vertin brings back more unregistered arcanists ...
 
-**Committee Member Ⅰ:** Problem solved then.
+<strong>Z:</strong> Will the same thing happen again?
 
-The books of case files are closed. As the chairs squeakily scratch the floor, the attendants of the meeting stand up.
+<em>Madam Z stands still where she was.</em>
 
-**Z:** Next time, if Vertin brings back more unregistered arcanists ...
+<em>The committee member stops by the door, and slowly turns back to her.</em>
 
-**Z:** Will the same thing happen again?
+<strong>Committee Member Ⅰ:</strong> I don't understand.
 
-Madam Z stands still where she was.
+<strong>Committee Member Ⅰ:</strong> It's not a shame to join the Foundation, is it?
 
-The committee member stops by the door, and slowly turns back to her.
+<strong>Committee Member Ⅰ:</strong> By signing the agreement, arcanists will enjoy the right to use arcane skills in human society and be bestowed great honor.
 
-**Committee Member Ⅰ:** I don't understand.
+<strong>Committee Member Ⅰ:</strong> The human resource department could have used a whole floor to hold the applications a dozen years ago!
 
-**Committee Member Ⅰ:** It's not a shame to join the Foundation, is it?
+<strong>Committee Member Ⅰ:</strong> Not even the New Age Movement could challenge the Foundation's authority in the international community!
 
-**Committee Member Ⅰ:** By signing the agreement, arcanists will enjoy the right to use arcane skills in human society and be bestowed great honor.
+<strong>Committee Member Ⅰ:</strong> And these shortsighted exceptions ... They aren't even worth being made a topic for the meeting.
 
-**Committee Member Ⅰ:** The human resource department could have used a whole floor to hold the applications a dozen years ago!
+<strong>Z:</strong> Yet ...
 
-**Committee Member Ⅰ:** Not even the New Age Movement could challenge the Foundation's authority in the international community!
+<strong>Z:</strong> They're not here for the St. Pavlov Foundation.
 
-**Committee Member Ⅰ:** And these shortsighted exceptions ... They aren't even worth being made a topic for the meeting.
+<strong>Z:</strong> They're here for Vertin. They choose to follow her out of their own will, because of their admiration for her.
 
-**Z:** Yet ...
+<strong>Z:</strong> That is the essential difference between them and our former recruits.
 
-**Z:** They're not here for the St. Pavlov Foundation.
+<strong>Committee Member Ⅱ:</strong> You mean ... it's not important at all for them to join the Foundation.
 
-**Z:** They're here for Vertin. They choose to follow her out of their own will, because of their admiration for her.
+<strong>Z:</strong> I'm afraid so.
 
-**Z:** That is the essential difference between them and our former recruits.
+<strong>Z:</strong> But we can't expel them.
 
-**Committee Member Ⅱ:** You mean ... it's not important at all for them to join the Foundation.
+<strong>Z:</strong> We both know that the Foundation now requires new members to form a stronger force.
 
-**Z:** I'm afraid so.
+<strong>Committee Member Ⅰ:</strong> What are you trying to say, Ms. Z? Skip to the point.
 
-**Z:** But we can't expel them.
+<em>She returns to her seat, sits down, and opens the folder again.</em>
 
-**Z:** We both know that the Foundation now requires new members to form a stronger force.
+<strong>Z:</strong> Today, the House of Integratus has resubmitted the revised draft of <em>Storm Reformation: Manpower and Discipline</em>.
 
-**Committee Member Ⅰ:** What are you trying to say, Ms. Z? Skip to the point.
+<strong>Z:</strong> I think it's time to decide if this draft can be adopted and then start the debate.
 
-She returns to her seat, sits down, and opens the folder again.
+<strong>Committee Member Ⅱ:</strong> You're asking for troubles, madam ...
 
-**Z:** Today, the House of Integratus has resubmitted the revised draft of Storm Reformation: Manpower and Discipline.
+<strong>Z:</strong> Please turn to page 21, section 3.
 
-**Z:** I think it's time to decide if this draft can be adopted and then start the debate.
+<strong>Z:</strong> "External personnel recruited by the Timekeeper should be placed within the Timekeeper's department."
 
-**Committee Member Ⅱ:** You're asking for troubles, madam ...
+<strong>Z:</strong> "The Timekeeper has the duties of education and discipline to them and should be responsible for their follow-up behaviors."
 
-**Z:** Please turn to page 21, section 3.
+<strong>Z:</strong> "Personnel within the Timekeeper's department, subject to the Foundation's Staff Code, will take orders from the Timekeeper and are not required to take direct orders from the Foundation."
 
-**Z:** "External personnel recruited by the Timekeeper should be placed within the Timekeeper's department."
+<strong>Z:</strong> This section allows those unregistered arcanists to have more autonomy and develop a stronger sense of identity as a part of the Foundation.
 
-**Z:** "The Timekeeper has the duties of education and discipline to them and should be responsible for their follow-up behaviors."
+<strong>Z:</strong> Meanwhile, by giving orders to the Timekeeper, the Foundation still has the military right to deploy them.
 
-**Z:** "Personnel within the Timekeeper's department, subject to the Foundation's Staff Code, will take orders from the Timekeeper and are not required to take direct orders from the Foundation."
+<strong>Z:</strong> It can solve the current problem.
 
-**Z:** This section allows those unregistered arcanists to have more autonomy and develop a stronger sense of identity as a part of the Foundation.
+<strong>Committee Member Ⅰ:</strong> Which means we'll be working with some uncontrollable mercenaries.
 
-**Z:** Meanwhile, by giving orders to the Timekeeper, the Foundation still has the military right to deploy them.
+<strong>Z:</strong> I'll say it's the reserve service for wartime.
 
-**Z:** It can solve the current problem.
+<strong>Committee Member Ⅰ:</strong> It's not going to work. What happened when the arcanists were not under control?
 
-**Committee Member Ⅰ:** Which means we'll be working with some uncontrollable mercenaries.
+<strong>Committee Member Ⅰ:</strong> Massacres, tyranny, endless revenge ... History is nothing but a sewer to them, where they vent their excessive energy and deceive those in power with a speech of ignorance.
 
-**Z:** I'll say it's the reserve service for wartime.
+<strong>Committee Member Ⅰ:</strong> The reality has proven that.
 
-**Committee Member Ⅰ:** It's not going to work. What happened when the arcanists were not under control?
+<strong>Committee Member Ⅱ:</strong> Exactly. What's more, there has never been a reform as such in the history of the Foundation.
 
-**Committee Member Ⅰ:** Massacres, tyranny, endless revenge ... History is nothing but a sewer to them, where they vent their excessive energy and deceive those in power with a speech of ignorance.
+<strong>Committee Member Ⅱ:</strong> During the unexpected "Storm," reforming in a rush will only increase the ri- ...
 
-**Committee Member Ⅰ:** The reality has proven that.
+<strong>Constantine:</strong> Sorry for being late.
 
-**Committee Member Ⅱ:** Exactly. What's more, there has never been a reform as such in the history of the Foundation.
+<em>Constantine strides into the meeting room, throwing her folder on the table.</em>
 
-**Committee Member Ⅱ:** During the unexpected "Storm," reforming in a rush will only increase the ri- ...
+<strong>Constantine:</strong> Quite a heated discussion.
 
-**Constantine:** Sorry for being late.
+<strong>Constantine:</strong> I can see you all have a great interest in this draft proposal.
 
-Constantine strides into the meeting room, throwing her folder on the table.
-
-**Constantine:** Quite a heated discussion.
-
-**Constantine:** I can see you all have a great interest in this draft proposal.
-
-**Constantine:** Hope I didn't miss too much.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Constantine:</strong> Hope I didn't miss too much.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ① A Determined Visitor
 
@@ -2360,7 +1478,6 @@ Constantine strides into the meeting room, throwing her folder on the table.
 > **Action：** Reject them
 
 At the moment, you are not too keen on accepting any invitations. You feel comfortable and free in the woods.
-
 
 ### Trail · A Ride on the Toboggan
 
@@ -2432,7 +1549,6 @@ A Ride on the Toboggan
 
 ???: Life is like a ride on the toboggan.
 
-
 ---
 
 <a id="episode-10409"></a>
@@ -2441,192 +1557,184 @@ A Ride on the Toboggan
 > Ears low, tail down, she sidles back to the shadow of the house.
 
 <!-- reader-body:start -->
-> **Title card：** A Wandering Dog
+<strong>Committee Member Ⅰ:</strong> We are on page 21, section 3.
 
-**Committee Member Ⅰ:** We are on page 21, section 3.
+<strong>Committee Member Ⅰ:</strong> Ms. Z insists on adopting this draft.
 
-**Committee Member Ⅰ:** Ms. Z insists on adopting this draft.
+<strong>Committee Member Ⅰ:</strong> Ms. Z, please walk Madam Constantine through this section.
 
-**Committee Member Ⅰ:** Ms. Z, please walk Madam Constantine through this section.
+<strong>Constantine:</strong> No need for that. I have read the stenographer's report.
 
-**Constantine:** No need for that. I have read the stenographer's report.
+<strong>Constantine:</strong> In fact, this is the second time I'm addressing this proposal. Considering the Integratus has been very determined to its submission, I believe many delegates must have a burning interest in the case.
 
-**Constantine:** In fact, this is the second time I'm addressing this proposal. Considering the Integratus has been very determined to its submission, I believe many delegates must have a burning interest in the case.
+<strong>Constantine:</strong> At least it's worth some discussions.
 
-**Constantine:** At least it's worth some discussions.
+<strong>Constantine:</strong> Pedra, why do you oppose it?
 
-**Constantine:** Pedra, why do you oppose it?
+<strong>Committee Member Ⅰ:</strong> The rise of Manus Vindictae has caused the arcanum world to gradually break free from the Foundation.
 
-**Committee Member Ⅰ:** The rise of Manus Vindictae has caused the arcanum world to gradually break free from the Foundation.
+<strong>Committee Member Ⅰ:</strong> Therefore we need to monitor what our arcanists think and control what they do in a stricter manner, in case they go too far.
 
-**Committee Member Ⅰ:** Therefore we need to monitor what our arcanists think and control what they do in a stricter manner, in case they go too far.
+<strong>Committee Member Ⅰ:</strong> Manus Vindictae has a subversive slogan. Their influence has been getting bigger since the first "Storm," so has the scale of their infiltration.
 
-**Committee Member Ⅰ:** Manus Vindictae has a subversive slogan. Their influence has been getting bigger since the first "Storm," so has the scale of their infiltration.
+<strong>Committee Member Ⅰ:</strong> In The Walden incident in 1929, we were given away in advance. It probably had something to do with the infiltration.
 
-**Committee Member Ⅰ:** In The Walden incident in 1929, we were given away in advance. It probably had something to do with the infiltration.
+<strong>Constantine:</strong> Very well, a point worth discussion.
 
-**Constantine:** Very well, a point worth discussion.
+<strong>Constantine:</strong> But it is not relevant to our subject here and now.
 
-**Constantine:** But it is not relevant to our subject here and now.
+<strong>Constantine:</strong> Stenographer, please take down the point Mr. Rosa just made. That will be the subject of our meeting in the third week.
 
-**Constantine:** Stenographer, please take down the point Mr. Rosa just made. That will be the subject of our meeting in the third week.
+<strong>Constantine:</strong> Katz, what do you think?
 
-**Constantine:** Katz, what do you think?
+<strong>Committee Member Ⅱ:</strong> The expectations of our constituencies are on our shoulders.
 
-**Committee Member Ⅱ:** The expectations of our constituencies are on our shoulders.
+<strong>Committee Member Ⅱ:</strong> Fear of the arcanists has grown due to the attacks by Manus Vindictae in many regions.
 
-**Committee Member Ⅱ:** Fear of the arcanists has grown due to the attacks by Manus Vindictae in many regions.
+<strong>Committee Member Ⅱ:</strong> It's not ideal for us to implement the "Peace Policy" and promote the arcane technology.
 
-**Committee Member Ⅱ:** It's not ideal for us to implement the "Peace Policy" and promote the arcane technology.
+<strong>Committee Member Ⅱ:</strong> To maintain the Foundation's reputation, we have to start with the registered arcanists. Strengthen the regulations, and show the public that arcanists are reasonable and trustworthy.
 
-**Committee Member Ⅱ:** To maintain the Foundation's reputation, we have to start with the registered arcanists. Strengthen the regulations, and show the public that arcanists are reasonable and trustworthy.
+<strong>Committee Member Ⅱ:</strong> That is why I am opposed to the draft.
 
-**Committee Member Ⅱ:** That is why I am opposed to the draft.
+<strong>Constantine:</strong> ... Inspiring.
 
-**Constantine:** ... Inspiring.
+<em>She stands up, pacing around in the meeting room.</em>
 
-She stands up, pacing around in the meeting room.
+<strong>Constantine:</strong> However, what a shame, none of you have realized the key factor in this subject.
 
-**Constantine:** However, what a shame, none of you have realized the key factor in this subject.
+<strong>Constantine:</strong> What is the key element that decides whether this proposal will be approved or not?
 
-**Constantine:** What is the key element that decides whether this proposal will be approved or not?
+<strong>Constantine:</strong> Manus Vindictae?
 
-**Constantine:** Manus Vindictae?
+<strong>Constantine:</strong> The constituents?
 
-**Constantine:** The constituents?
+<strong>Constantine:</strong> No. It's far simpler than those.
 
-**Constantine:** No. It's far simpler than those.
+<strong>Constantine:</strong> It's Vertin.
 
-**Constantine:** It's Vertin.
+<strong>Z:</strong> ...
 
-**Z:** ...
+<strong>Constantine:</strong> According to the proposal, Vertin will become the only tie between these unregistered arcanists and the Foundation.
 
-**Constantine:** According to the proposal, Vertin will become the only tie between these unregistered arcanists and the Foundation.
+<strong>Constantine:</strong> As the number of Vertin's field missions increases, she will inevitably get in touch with more and more unregistered arcanists.
 
-**Constantine:** As the number of Vertin's field missions increases, she will inevitably get in touch with more and more unregistered arcanists.
+<strong>Constantine:</strong> That is to say, outside the Foundation's jurisdiction, a group of people is getting stronger each day—an armed force.
 
-**Constantine:** That is to say, outside the Foundation's jurisdiction, a group of people is getting stronger each day—an armed force.
+<strong>Constantine:</strong> Her attitude towards the Foundation will be the key to all the issues.
 
-**Constantine:** Her attitude towards the Foundation will be the key to all the issues.
+<strong>Z:</strong> Vertin received her education in SPDM from an early age. She has a clear tendency.
 
-**Z:** Vertin received her education in SPDM from an early age. She has a clear tendency.
+<strong>Constantine:</strong> Yes, that's what I think.
 
-**Constantine:** Yes, that's what I think.
+<strong>Constantine:</strong> That's also why I have asked someone who can provide a valid argument on the issue to join us.
 
-**Constantine:** That's also why I have asked someone who can provide a valid argument on the issue to join us.
+<strong>Constantine:</strong> You may come in, Sonetto.
 
-**Constantine:** You may come in, Sonetto.
+<strong>Z:</strong> ...!
 
-**Z:** ...!
+<em>The door is pushed ajar.</em>
 
-The door is pushed ajar.
+<em>Sonetto enters the room, humbly and prudently. Her uniform seems to have changed a little.</em>
 
-Sonetto enters the room, humbly and prudently. Her uniform seems to have changed a little.
+<strong>Sonetto:</strong> ... Good day, Madam Vice President. Greetings to all committee members. May the peace be with us.
 
-**Sonetto:** ... Good day, Madam Vice President. Greetings to all committee members. May the peace be with us.
+<strong>Constantine:</strong> The Timekeeper is still in treatment. Before she is restored to health, I appoint you to take care of all the relevant matters on her behalf.
 
-**Constantine:** The Timekeeper is still in treatment. Before she is restored to health, I appoint you to take care of all the relevant matters on her behalf.
+<strong>Sonetto:</strong> Copy that.
 
-**Sonetto:** Copy that.
+<strong>Constantine:</strong> Now, I will ask you some questions. Please answer them truthfully.
 
-**Constantine:** Now, I will ask you some questions. Please answer them truthfully.
+<strong>Sonetto:</strong> Clear.
 
-**Sonetto:** Clear.
+<strong>Constantine:</strong> Based on your observation, do you or do you not think the Timekeeper has been loyal to the Foundation?
 
-**Constantine:** Based on your observation, do you or do you not think the Timekeeper has been loyal to the Foundation?
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> Of, of course!
 
-**Sonetto:** Of, of course!
+<strong>Sonetto:</strong> All the students of the School of Primary Defense of Mankind are devoted to the peace of mankind. We have pledged lifelong allegiance to the Foundation that leads the cause.
 
-**Sonetto:** All the students of the School of Primary Defense of Mankind are devoted to the peace of mankind. We have pledged lifelong allegiance to the Foundation that leads the cause.
+<strong>Constantine:</strong> Heh heh, that's not what I'm asking.
 
-**Constantine:** Heh heh, that's not what I'm asking.
+<strong>Constantine:</strong> Let's put it differently. Why do you think Vertin would provoke other students to rebel when she was in school?
 
-**Constantine:** Let's put it differently. Why do you think Vertin would provoke other students to rebel when she was in school?
+<strong>Sonetto:</strong> I ... I do not know ...
 
-**Sonetto:** I ... I do not know ...
+<strong>Sonetto:</strong> I am sorry.
 
-**Sonetto:** I am sorry.
+<strong>Constantine:</strong> After the incident of the "Storm," why would Vertin show reluctance to invite the unregistered arcanists to join the Foundation?
 
-**Constantine:** After the incident of the "Storm," why would Vertin show reluctance to invite the unregistered arcanists to join the Foundation?
+<strong>Sonetto:</strong> Because ... Emm ...
 
-**Sonetto:** Because ... Emm ...
+<strong>Constantine:</strong> At one point in her negotiation with the Manus Vindictae, Vertin has agreed to join them. What do you think her true intention was?
 
-**Constantine:** At one point in her negotiation with the Manus Vindictae, Vertin has agreed to join them. What do you think her true intention was?
+<strong>Sonetto:</strong> I ...
 
-**Sonetto:** I ...
+<strong>Constantine:</strong> That'll be enough. I believe we all have our answers by now.
 
-**Constantine:** That'll be enough. I believe we all have our answers by now.
+<strong>Sonetto:</strong> Madam Vice President! A-According to our investigation of the event in 1929 and Timekeeper's report, it is highly possible that Arcana of Manus Vindictae has the arcane power to influence the sanity and consciousness of others from a certain distance.
 
-**Sonetto:** Madam Vice President! A-According to our investigation of the event in 1929 and Timekeeper's report, it is highly possible that Arcana of Manus Vindictae has the arcane power to influence the sanity and consciousness of others from a certain distance.
+<strong>Sonetto:</strong> She is able to exert an irresistible psychic influence on others through short conversations. Timekeeper ... Timekeeper was under huge threats at that time.
 
-**Sonetto:** She is able to exert an irresistible psychic influence on others through short conversations. Timekeeper ... Timekeeper was under huge threats at that time.
+<strong>Sonetto:</strong> I think all of her responses were out of her survival instinct.
 
-**Sonetto:** I think all of her responses were out of her survival instinct.
+<strong>Sonetto:</strong> This is also one of the survival strategies that have been taught in Chapter 1, Book 3 of <em>Introduction to Strategy</em> edited by the School of Primary Defense of Mankind.
 
-**Sonetto:** This is also one of the survival strategies that have been taught in Chapter 1, Book 3 of Introduction to Strategy edited by the School of Primary Defense of Mankind.
+<strong>Constantine:</strong> I see. You may leave the room now.
 
-**Constantine:** I see. You may leave the room now.
+<em>Sonetto's eyes turn red.</em>
 
-Sonetto's eyes turn red.
+<strong>Sonetto:</strong> I ...
 
-**Sonetto:** I ...
+<strong>Constantine:</strong> We appreciate the information you just added. You have always been an excellent student. We are very proud of you.
 
-**Constantine:** We appreciate the information you just added. You have always been an excellent student. We are very proud of you.
+<strong>Constantine:</strong> Now it's time to leave and rest.
 
-**Constantine:** Now it's time to leave and rest.
+<strong>Sonetto:</strong> ... Copy that.
 
-**Sonetto:** ... Copy that.
+<em>She leaves the room as instructed.</em>
 
-She leaves the room as instructed.
+<strong>Committee Member Ⅰ:</strong> ...
 
-**Committee Member Ⅰ:** ...
+<strong>Committee Member Ⅱ:</strong> ...
 
-**Committee Member Ⅱ:** ...
+<strong>Z:</strong> ...
 
-**Z:** ...
+<em>Silence fills the room.</em>
 
-Silence fills the room.
+<strong>Constantine:</strong> What a controversial issue.
 
-**Constantine:** What a controversial issue.
+<strong>Constantine:</strong> What's your view on this, Ms. Z?
 
-**Constantine:** What's your view on this, Ms. Z?
+<em>Madam Z stands up. She takes her time before speaking.</em>
 
-Madam Z stands up. She takes her time before speaking.
+<strong>Z:</strong> In my point of view ... Vertin does have doubts about current system.
 
-**Z:** In my point of view ... Vertin does have doubts about current system.
+<strong>Z:</strong> But doubts don't mean disloyalty.
 
-**Z:** But doubts don't mean disloyalty.
+<strong>Z:</strong> In fact, if we want to further expand the staff to contend against the Manus Vindictae...
 
-**Z:** In fact, if we want to further expand the staff to contend against the Manus Vindictae...
+<strong>Z:</strong> We need flexible management.
 
-**Z:** We need flexible management.
+<strong>Z:</strong> Apply customized standards to arcanists with different backgrounds and different training objectives.
 
-**Z:** Apply customized standards to arcanists with different backgrounds and different training objectives.
+<strong>Z:</strong> Through this, not only can we remove the doubts of Vertin, but also ease the tension between the Foundation and other unregistered arcanists.
 
-**Z:** Through this, not only can we remove the doubts of Vertin, but also ease the tension between the Foundation and other unregistered arcanists.
+<em>Constantine squints at her.</em>
 
-Constantine squints at her.
+<strong>Constantine:</strong> You have been very thoughtful.
 
-**Constantine:** You have been very thoughtful.
+<strong>Constantine:</strong> Carry it out then.
 
-**Constantine:** Carry it out then.
+<em>The stenographer pauses out of surprise.</em>
 
-The stenographer pauses out of surprise.
+<em>She looks up at Constantine, seeking confirmation from the look on her face.</em>
 
-She looks up at Constantine, seeking confirmation from the look on her face.
+<em>The stenographer quickly regains her composure and starts typing.</em>
 
-The stenographer quickly regains her composure and starts typing.
-
-"Pass"
-
-> **Title card：** TO BE CONTINUED…
-
-
+<em>"Pass"</em>
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ① A Troublesome Neighbor
 
@@ -2638,8 +1746,6 @@ The stenographer quickly regains her composure and starts typing.
 
 The woods cannot shelter everyone. Some have to seek themselves a new home.
 
-
-
 ---
 
 <a id="episode-10410"></a>
@@ -2650,55 +1756,51 @@ The woods cannot shelter everyone. Some have to seek themselves a new home.
 <!-- reader-body:start -->
 Guest Room, St. Foundation
 
+<strong>Matilda:</strong> Silver divination stand, white silk, pearls soaked in night dew ...
 
+<strong>Matilda:</strong> Hmm, what else lunar materials do I need ...
 
-> **Title card：** Sailing at Night
+<strong>Matilda:</strong> Alright! Let me see how much frankincense and myrrh are left ...
 
-**Matilda:** Silver divination stand, white silk, pearls soaked in night dew ...
+<strong>Matilda:</strong> Cool, just the quantity I need.
 
-**Matilda:** Hmm, what else lunar materials do I need ...
+<em>Matilda immerses herself in the work on the desk. She checked the installment of the curtains repeatedly, making sure the moonlight will precisely shed on the orb.</em>
 
-**Matilda:** Alright! Let me see how much frankincense and myrrh are left ...
+<em>A low noise is growing in a vessel not far away from her.</em>
 
-**Matilda:** Cool, just the quantity I need.
+<em>But she has no clue at all.</em>
 
-Matilda immerses herself in the work on the desk. She checked the installment of the curtains repeatedly, making sure the moonlight will precisely shed on the orb.
+<strong>Matilda:</strong> Okay, all set. Incense basin, my incense basin ...
 
-A low noise is growing in a vessel not far away from her.
+<em>She turns around.</em>
 
-But she has no clue at all.
+<strong>Matilda:</strong> Ahhh!
 
-**Matilda:** Okay, all set. Incense basin, my incense basin ...
+<em>The incense basin falls, making a hollow sound on the Soumak.</em>
 
-She turns around.
+<strong>???:</strong> ~♪
 
-**Matilda:** Ahhh!
+<em>A pair of pointy ears emerge from behind the basin.</em>
 
-The incense basin falls, making a hollow sound on the Soumak.
+<strong>Matilda:</strong> You again! Annoying divination sprites!
 
-**???:** ~♪
+<strong>Matilda:</strong> You are not stealing anything from me this time!
 
-A pair of pointy ears emerge from behind the basin.
+<strong>???:</strong> ~♪~♪
 
-**Matilda:** You again! Annoying divination sprites!
+<em>Her attitude doesn't bother these transparent creatures at the moment.</em>
 
-**Matilda:** You are not stealing anything from me this time!
+<em>Unlike any ordinary critters who always act in a group, only one or two of them are more than enough to get people in trouble.</em>
 
-**???:** ~♪~♪
+<em>Their thin, slim hands grab hold of the edge of the silver incense basin. They are flying towards the window.</em>
 
-Her attitude doesn't bother these transparent creatures at the moment.
+<strong>Matilda:</strong> Hey! Where are you taking my basin?! Stop it!
 
-Unlike any ordinary critters who always act in a group, only one or two of them are more than enough to get people in trouble.
+<em>She jumps up the windowsill and grips the other edge of the basin.</em>
 
-Their thin, slim hands grab hold of the edge of the silver incense basin. They are flying towards the window.
+<strong>Matilda:</strong> Ugh ... Looks like you need a good lesson to understand why you shouldn't do this!
 
-**Matilda:** Hey! Where are you taking my basin?! Stop it!
-
-She jumps up the windowsill and grips the other edge of the basin.
-
-**Matilda:** Ugh ... Looks like you need a good lesson to understand why you shouldn't do this!
-
-**Matilda:** Wait and see. I'll let you know the consequence of messing with Ms. Matilda Bouanich!
+<strong>Matilda:</strong> Wait and see. I'll let you know the consequence of messing with Ms. Matilda Bouanich!
 
 ***
 
@@ -2706,264 +1808,258 @@ COMBAT:
 
 ***
 
-The silver basin falls to the floor, knocking a shallow crater on it.
+<em>The silver basin falls to the floor, knocking a shallow crater on it.</em>
 
-**Divination Sprite:** × ... ×!
+<strong>Divination Sprite:</strong> × ... ×!
 
-The sprites are crawling under the window, looking flabby and weak. Apparently, they have taken quite a shock.
+<em>The sprites are crawling under the window, looking flabby and weak. Apparently, they have taken quite a shock.</em>
 
-Matilda picks up the basin and wipes out the dust.
+<em>Matilda picks up the basin and wipes out the dust.</em>
 
-**Matilda:** Ha, he who laughs last, laughs best! It's me, ME!
+<strong>Matilda:</strong> Ha, he who laughs last, laughs best! It's me, ME!
 
-**Divination Sprite:** ♮♭♮♯♭♯♮♯♭!
+<strong>Divination Sprite:</strong> ♮♭♮♯♭♯♮♯♭!
 
-They burst out an incomprehensible curse, sneaking away from the window with drooping wings on their backs.
+<em>They burst out an incomprehensible curse, sneaking away from the window with drooping wings on their backs.</em>
 
-**Matilda:** Ugh ... these troublemakers. I'm exhausted.
+<strong>Matilda:</strong> Ugh ... these troublemakers. I'm exhausted.
 
-**Matilda:** It's kinda late ... Oh! Thank goodness, I didn't miss the high tide!
+<strong>Matilda:</strong> It's kinda late ... Oh! Thank goodness, I didn't miss the high tide!
 
-Hurriedly, she starts to restore the order on the desk.
+<em>Hurriedly, she starts to restore the order on the desk.</em>
 
-**Matilda:** Set the props ...
+<strong>Matilda:</strong> Set the props ...
 
-**Matilda:** I can't be distracted again. Divination takes my full attention and energy ...
+<strong>Matilda:</strong> I can't be distracted again. Divination takes my full attention and energy ...
 
-However, there's a knock on the door.
+<em>However, there's a knock on the door.</em>
 
-**Matilda:** ...
+<strong>Matilda:</strong> ...
 
-**Matilda:** Ahem! The high tide caused by the moon is coming. Let me see, estimated to start at 20:45.
+<strong>Matilda:</strong> Ahem! The high tide caused by the moon is coming. Let me see, estimated to start at 20:45.
 
-**Matilda:** Three minutes to go.
+<strong>Matilda:</strong> Three minutes to go.
 
-**Matilda:** Gotta purify the orb when the high tide starts to make sure the divination is correct ...
+<strong>Matilda:</strong> Gotta purify the orb when the high tide starts to make sure the divination is correct ...
 
-The knock comes again.
+<em>The knock comes again.</em>
 
-Matilda frowns.
+<em>Matilda frowns.</em>
 
-**Matilda:** Calm down, calm down. This is the key moment ... Whoever it is, I must not be distracted!
+<strong>Matilda:</strong> Calm down, calm down. This is the key moment ... Whoever it is, I must not be distracted!
 
-**Matilda:** Alright ... Focus, focus.
+<strong>Matilda:</strong> Alright ... Focus, focus.
 
-**Matilda:** Eyes closed ... Focus ... Imagine my body rising and falling alongside the tide under the blessing of the moon ...
+<strong>Matilda:</strong> Eyes closed ... Focus ... Imagine my body rising and falling alongside the tide under the blessing of the moon ...
 
-**Matilda:** And she is on the other side of the sea ... waiting for me to find her ...
+<strong>Matilda:</strong> And she is on the other side of the sea ... waiting for me to find her ...
 
-**Matilda:** Time to burn the incense ...
+<strong>Matilda:</strong> Time to burn the incense ...
 
-**Matilda:** Show yourself in the orb, Sonett- ...
+<strong>Matilda:</strong> Show yourself in the orb, Sonett- ...
 
-**Sonetto:** Matilda, are you there?
+<strong>Sonetto:</strong> Matilda, are you there?
 
-**Matilda:** ...?!
+<strong>Matilda:</strong> ...?!
 
-**Matilda:** Wh-what is ... going on?
+<strong>Matilda:</strong> Wh-what is ... going on?
 
-**Sonetto:** I am sorry, but I think I heard your voice.
+<strong>Sonetto:</strong> I am sorry, but I think I heard your voice.
 
-**Sonetto:** I need to ask you ... a favor.
+<strong>Sonetto:</strong> I need to ask you ... a favor.
 
-Her voice sounds different. Exhausted, almost rusty, as if it were coming out from an old cassette.
+<em>Her voice sounds different. Exhausted, almost rusty, as if it were coming out from an old cassette.</em>
 
-**Matilda:** C-coming! Um, w-wait a minute!
+<strong>Matilda:</strong> C-coming! Um, w-wait a minute!
 
-**Matilda:** I'm, uh, busy! W-Wait there and be patient!
+<strong>Matilda:</strong> I'm, uh, busy! W-Wait there and be patient!
 
-In a great panic, she pulls up the silk, covers the orb, and sticks the both of them into a corner of the couch.
+<em>In a great panic, she pulls up the silk, covers the orb, and sticks the both of them into a corner of the couch.</em>
 
-The door opens.
+<em>The door opens.</em>
 
-They both stand inside the door frame, toe to toe, blocking each other's way. As they awkwardly try to move, they go up and retreat in the same direction, as if this were a tango tutorial.
+<em>They both stand inside the door frame, toe to toe, blocking each other's way. As they awkwardly try to move, they go up and retreat in the same direction, as if this were a tango tutorial.</em>
 
-Matilda eventually steps back and lets Sonetto in.
+<em>Matilda eventually steps back and lets Sonetto in.</em>
 
-**Matilda:** Now tell me your request! Wh-what brings you to the bright and intelligent Ms. Bouanich at this time?!
+<strong>Matilda:</strong> Now tell me your request! Wh-what brings you to the bright and intelligent Ms. Bouanich at this time?!
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-Sonetto forces a smile on her face.
+<em>Sonetto forces a smile on her face.</em>
 
-**Sonetto:** Could you please read the future for me?
+<strong>Sonetto:</strong> Could you please read the future for me?
 
-Matilda sees something she has never seen before on Sonetto's face.
+<em>Matilda sees something she has never seen before on Sonetto's face.</em>
 
-They sit down by the orb.
+<em>They sit down by the orb.</em>
 
-Myrrh is quietly burning next to them.
+<em>Myrrh is quietly burning next to them.</em>
 
-**Matilda:** Alright. Now is a good time to ask the moon for help ...
+<strong>Matilda:</strong> Alright. Now is a good time to ask the moon for help ...
 
-**Matilda:** Clean your hands in the silver pot, and put them on mine.
+<strong>Matilda:</strong> Clean your hands in the silver pot, and put them on mine.
 
-**Matilda:** Okay. Now sit opposite me, and gaze into the orb.
+<strong>Matilda:</strong> Okay. Now sit opposite me, and gaze into the orb.
 
-**Sonetto:** Okay.
+<strong>Sonetto:</strong> Okay.
 
-She does what she is told. She sees nothing but a clear whiteness in the orb.
+<em>She does what she is told. She sees nothing but a clear whiteness in the orb.</em>
 
-**Matilda:** Are you here to confess, to interpret a dream, or to seek the prophecy of the crystal?
+<strong>Matilda:</strong> Are you here to confess, to interpret a dream, or to seek the prophecy of the crystal?
 
-**Sonetto:** I am here to confess ... and to seek the prophecy.
+<strong>Sonetto:</strong> I am here to confess ... and to seek the prophecy.
 
-**Matilda:** Tell me about the vision in your heart.
+<strong>Matilda:</strong> Tell me about the vision in your heart.
 
-**Sonetto:** The vision ...?
+<strong>Sonetto:</strong> The vision ...?
 
-**Sonetto:** Hmm ...
+<strong>Sonetto:</strong> Hmm ...
 
-She looks at the orb. The shape of the sphere becomes blurry and gradually fades out in her sight.
+<em>She looks at the orb. The shape of the sphere becomes blurry and gradually fades out in her sight.</em>
 
-**Sonetto:** I ...
+<strong>Sonetto:</strong> I ...
 
-**Sonetto:** See myself falling ...
+<strong>Sonetto:</strong> See myself falling ...
 
-**Sonetto:** There are two broken decks ... They were originally one piece.
+<strong>Sonetto:</strong> There are two broken decks ... They were originally one piece.
 
-**Sonetto:** Every time I get closer to one deck, the other one sinks.
+<strong>Sonetto:</strong> Every time I get closer to one deck, the other one sinks.
 
-**Sonetto:** People on it will fall with it.
+<strong>Sonetto:</strong> People on it will fall with it.
 
-**Sonetto:** I can feel the coldness of the deep water, and the pains when they struggle.
+<strong>Sonetto:</strong> I can feel the coldness of the deep water, and the pains when they struggle.
 
-**Matilda:** Are you sad about it?
+<strong>Matilda:</strong> Are you sad about it?
 
-**Sonetto:** ... I ...
+<strong>Sonetto:</strong> ... I ...
 
-**Sonetto:** I feel fear.
+<strong>Sonetto:</strong> I feel fear.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Matilda:** I see ... Which deck would you like to approach intuitively? Can you recognize the people on them?
+<strong>Matilda:</strong> I see ... Which deck would you like to approach intuitively? Can you recognize the people on them?
 
-**Sonetto:** I ...
+<strong>Sonetto:</strong> I ...
 
-**Sonetto:** There is something bright on that deck, just like ... Timekeeper and Druvis ... It is warm there.
+<strong>Sonetto:</strong> There is something bright on that deck, just like ... Timekeeper and Druvis ... It is warm there.
 
-**Matilda:** ... You are attracted to it subconsciously. It guides the way of your heart.
+<strong>Matilda:</strong> ... You are attracted to it subconsciously. It guides the way of your heart.
 
-**Matilda:** What about the other?
+<strong>Matilda:</strong> What about the other?
 
-**Sonetto:** The other deck ... makes me feel comfortable, as if I have spent a long time there.
+<strong>Sonetto:</strong> The other deck ... makes me feel comfortable, as if I have spent a long time there.
 
-**Sonetto:** I can trace back every step I take.
+<strong>Sonetto:</strong> I can trace back every step I take.
 
-**Matilda:** Perhaps that symbolizes your senses.
+<strong>Matilda:</strong> Perhaps that symbolizes your senses.
 
-**Matilda:** Sonetto, are you having trouble making a choice?
+<strong>Matilda:</strong> Sonetto, are you having trouble making a choice?
 
-**Matilda:** I can see the conflict ... between your instinct and senses.
+<strong>Matilda:</strong> I can see the conflict ... between your instinct and senses.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Matilda:** I heard you attended the committee's meeting today.
+<strong>Matilda:</strong> I heard you attended the committee's meeting today.
 
-**Matilda:** Anything happened?
+<strong>Matilda:</strong> Anything happened?
 
-**Sonetto:** I said something wrong.
+<strong>Sonetto:</strong> I said something wrong.
 
-**Sonetto:** I was not properly prepared ...
+<strong>Sonetto:</strong> I was not properly prepared ...
 
-**Sonetto:** I was unable to help Timekeeper and Druvis; instead, I created a deeper misunderstanding.
+<strong>Sonetto:</strong> I was unable to help Timekeeper and Druvis; instead, I created a deeper misunderstanding.
 
-**Sonetto:** What choice should I make ... to resolve their conflict? Stalemate like that ... really scares me.
+<strong>Sonetto:</strong> What choice should I make ... to resolve their conflict? Stalemate like that ... really scares me.
 
-**Matilda:** ...
+<strong>Matilda:</strong> ...
 
-Matilda can't find a word.
+<em>Matilda can't find a word.</em>
 
-She sits there frozen, covering Sonetto's wrist with her palms.
+<em>She sits there frozen, covering Sonetto's wrist with her palms.</em>
 
-**Matilda:** The bright deck ... seems closer and larger.
+<strong>Matilda:</strong> The bright deck ... seems closer and larger.
 
-**Matilda:** Have you ever thought about following your heart?
+<strong>Matilda:</strong> Have you ever thought about following your heart?
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Matilda:** Sonetto, maybe you can try following your instinct for once.
+<strong>Matilda:</strong> Sonetto, maybe you can try following your instinct for once.
 
-**Matilda:** Maybe something unexpected will happen.
+<strong>Matilda:</strong> Maybe something unexpected will happen.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** I tried.
+<strong>Sonetto:</strong> I tried.
 
-**Sonetto:** ... Four years ago.
+<strong>Sonetto:</strong> ... Four years ago.
 
-**Sonetto:** I let them go ... That was the worst decision I have ever made.
+<strong>Sonetto:</strong> I let them go ... That was the worst decision I have ever made.
 
-**Matilda:** ...!
+<strong>Matilda:</strong> ...!
 
-Sonetto's hands are on the orb again.
+<em>Sonetto's hands are on the orb again.</em>
 
-**Sonetto:** I am ready. Please tell me the right choice.
+<strong>Sonetto:</strong> I am ready. Please tell me the right choice.
 
-**Matilda:** ... Okay.
+<strong>Matilda:</strong> ... Okay.
 
-As the chaotic snowflakes disappear, the shape of the orb is becoming blurry again.
+<em>As the chaotic snowflakes disappear, the shape of the orb is becoming blurry again.</em>
 
-Crystals emerge in thin air ...
+<em>Crystals emerge in thin air ...</em>
 
-... One after another, they build up a symmetrical and balanced ship.
+<em>... One after another, they build up a symmetrical and balanced ship.</em>
 
-Everything has its trace to follow, its logic to function.
+<em>Everything has its trace to follow, its logic to function.</em>
 
-**Matilda:** "The reality has shown itself."
+<strong>Matilda:</strong> "The reality has shown itself."
 
-**Matilda:** "Take the path you have already taken, walk the way you have already walked."
+<strong>Matilda:</strong> "Take the path you have already taken, walk the way you have already walked."
 
-**Matilda:** "You shall benefit from listening to the voice in your mind, as it is not yet time to dock."
+<strong>Matilda:</strong> "You shall benefit from listening to the voice in your mind, as it is not yet time to dock."
 
-**Sonetto:** Listen to the voice in my mind ...
+<strong>Sonetto:</strong> Listen to the voice in my mind ...
 
-**Sonetto:** I see.
+<strong>Sonetto:</strong> I see.
 
-**Sonetto:** I should not have hesitated.
+<strong>Sonetto:</strong> I should not have hesitated.
 
-**Sonetto:** Thank you, Matilda. Your divination is very helpful ... My mind is very clear now.
+<strong>Sonetto:</strong> Thank you, Matilda. Your divination is very helpful ... My mind is very clear now.
 
-**Matilda:** You're ... Ha, of course you should thank me!
+<strong>Matilda:</strong> You're ... Ha, of course you should thank me!
 
-**Matilda:** You should have known the resourcefulness of Ms. Matilda Bouanich much earlier.
+<strong>Matilda:</strong> You should have known the resourcefulness of Ms. Matilda Bouanich much earlier.
 
-**Matilda:** For your information, those seeking my help must make an appointment at least 15 days before the divination, otherwise, they won't even get to see me!
+<strong>Matilda:</strong> For your information, those seeking my help must make an appointment at least 15 days before the divination, otherwise, they won't even get to see me!
 
-**Sonetto:** Haha.
+<strong>Sonetto:</strong> Haha.
 
-**Matilda:** ...!
+<strong>Matilda:</strong> ...!
 
-**Matilda:** ...
+<strong>Matilda:</strong> ...
 
-**Sonetto:** You were very serious during the divination ... Even your tone was different from usual.
+<strong>Sonetto:</strong> You were very serious during the divination ... Even your tone was different from usual.
 
-**Sonetto:** However, I am more familiar with the way you talk now ... It reminds me of our time at school.
+<strong>Sonetto:</strong> However, I am more familiar with the way you talk now ... It reminds me of our time at school.
 
-Matilda stands there, transfixed.
+<em>Matilda stands there, transfixed.</em>
 
-Sonetto waves at her and walks out of the room.
+<em>Sonetto waves at her and walks out of the room.</em>
 
-**Sonetto:** Thank you for making time for me, Matilda.
+<strong>Sonetto:</strong> Thank you for making time for me, Matilda.
 
-**Sonetto:** If you need my help next time, please let me know.
+<strong>Sonetto:</strong> If you need my help next time, please let me know.
 
-**Sonetto:** Good night.
+<strong>Sonetto:</strong> Good night.
 
-The door is carefully closed behind her.
+<em>The door is carefully closed behind her.</em>
 
-**Matilda:** ...
+<strong>Matilda:</strong> ...
 
-**Matilda:** ...
+<strong>Matilda:</strong> ...
 
-**Matilda:** !%$#...&\*...
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Matilda:</strong> !%$#...&\*...
 <!-- reader-body:end -->
-
-
 
 ### Trail · Divination Beginner
 
@@ -2975,8 +2071,6 @@ The door is carefully closed behind her.
 
 Maybe it is a glimpse of what will happen in the future. Or it is just another shadow in the orb.
 
-
-
 ---
 
 <a id="episode-10411"></a>
@@ -2985,171 +2079,171 @@ Maybe it is a glimpse of what will happen in the future. Or it is just another s
 > Sweet and juicy. Everyone wants to take a bite.
 
 <!-- reader-body:start -->
-**Z:** Richard, tends to oppose.
+<strong>Z:</strong> Richard, tends to oppose.
 
-**Z:** Gloria, tends to support.
+<strong>Z:</strong> Gloria, tends to support.
 
-**Z:** Black Agate, tends to oppose.
+<strong>Z:</strong> Black Agate, tends to oppose.
 
-**Z:** Ouzo, neutral.
+<strong>Z:</strong> Ouzo, neutral.
 
-**Delegate:** The situation doesn't look good.
+<strong>Delegate:</strong> The situation doesn't look good.
 
-**Z:** Do you have any news, Mark?
+<strong>Z:</strong> Do you have any news, Mark?
 
-**Delegate:** Someone is spreading the minutes of your last meeting.
+<strong>Delegate:</strong> Someone is spreading the minutes of your last meeting.
 
-**Delegate:** I didn't get any direct evidence, but apparently every voter has read the anonymous minutes.
+<strong>Delegate:</strong> I didn't get any direct evidence, but apparently every voter has read the anonymous minutes.
 
-**Delegate:** The topic about Vertin ... It has become a great disadvantage to us.
+<strong>Delegate:</strong> The topic about Vertin ... It has become a great disadvantage to us.
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Z:** Double envelopment ...
+<strong>Z:</strong> Double envelopment ...
 
-**Z:** A "4-4 point double low approach" ...
+<strong>Z:</strong> A "4-4 point double low approach" ...
 
-**Z:** No wonder they let the draft go through so easily.
+<strong>Z:</strong> No wonder they let the draft go through so easily.
 
-**Z:** To reject the draft during the committee meeting does not actually address the real problem. The House of Integratus can still re-submit the draft during the next legislative session.
+<strong>Z:</strong> To reject the draft during the committee meeting does not actually address the real problem. The House of Integratus can still re-submit the draft during the next legislative session.
 
-**Z:** So she is planning for the long term ...
+<strong>Z:</strong> So she is planning for the long term ...
 
-**Z:** To bring it down in the voting stage and make it a plan that is totally abandoned.
+<strong>Z:</strong> To bring it down in the voting stage and make it a plan that is totally abandoned.
 
-**Delegate:** I'm afraid so.
+<strong>Delegate:</strong> I'm afraid so.
 
-**Delegate:** A draft that has failed to win votes can hardly win the trust of the House's reviewers again, and of course it won't be submitted to the committee.
+<strong>Delegate:</strong> A draft that has failed to win votes can hardly win the trust of the House's reviewers again, and of course it won't be submitted to the committee.
 
-She counts the names on the whiteboard again.
+<em>She counts the names on the whiteboard again.</em>
 
-**Z:** Did anyone make any actual move yet?
+<strong>Z:</strong> Did anyone make any actual move yet?
 
-**Delegate:** Not yet. The minutes only changed their preferences, but the number of those who have taken a stand still remains the same.
+<strong>Delegate:</strong> Not yet. The minutes only changed their preferences, but the number of those who have taken a stand still remains the same.
 
-**Z:** Hmm, just as I expected.
+<strong>Z:</strong> Hmm, just as I expected.
 
-**Z:** This draft is not about Vertin, but a promise to the future—about how to balance the benefits between different interest groups.
+<strong>Z:</strong> This draft is not about Vertin, but a promise to the future—about how to balance the benefits between different interest groups.
 
-**Z:** To reach that, we need to meet the expectations of those groups who have a need for flexible management, and also appease the conservatives and not shake their confidence in controlling the overall situation.
+<strong>Z:</strong> To reach that, we need to meet the expectations of those groups who have a need for flexible management, and also appease the conservatives and not shake their confidence in controlling the overall situation.
 
-**Delegate:** Actually ...
+<strong>Delegate:</strong> Actually ...
 
-The delegate adjusts his tie and interrupts Madam Z in a clear voice.
+<em>The delegate adjusts his tie and interrupts Madam Z in a clear voice.</em>
 
-**Delegate:** We do have an opportunity to change the game now.
+<strong>Delegate:</strong> We do have an opportunity to change the game now.
 
-**Z:** Opportunity?
+<strong>Z:</strong> Opportunity?
 
-He puts in "0411" on the keyboard attached to his wrist, and turns on the big screen.
+<em>He puts in "0411" on the keyboard attached to his wrist, and turns on the big screen.</em>
 
-Committee member Pedra appears on the screen.
+<em>Committee member Pedra appears on the screen.</em>
 
-**Committee Member Ⅰ:** I hereby challenge Delegate Mark Hal to a public debate on the revised draft of Storm Reformation: Manpower and Discipline.
+<strong>Committee Member Ⅰ:</strong> I hereby challenge Delegate Mark Hal to a public debate on the revised draft of <em>Storm Reformation: Manpower and Discipline</em>.
 
-**Committee Member Ⅰ:** This draft of his will bring unpredictable risks to the Foundation, yet Mark himself seems completely unaware of it.
+<strong>Committee Member Ⅰ:</strong> This draft of his will bring unpredictable risks to the Foundation, yet Mark himself seems completely unaware of it.
 
-**Committee Member Ⅰ:** I believe it is necessary to make such risks public in a legal way.
+<strong>Committee Member Ⅰ:</strong> I believe it is necessary to make such risks public in a legal way.
 
-The delegate switches off the projection. As he turns to Madam Z, his cheeks have become rosy in heightened spirits.
+<em>The delegate switches off the projection. As he turns to Madam Z, his cheeks have become rosy in heightened spirits.</em>
 
-**Delegate:** See, I knew they were going to escalate Vertin's issue.
+<strong>Delegate:</strong> See, I knew they were going to escalate Vertin's issue.
 
-**Z:** You want to accept this challenge?
+<strong>Z:</strong> You want to accept this challenge?
 
-**Delegate:** ... All the internal media are reporting the news.
+<strong>Delegate:</strong> ... All the internal media are reporting the news.
 
-**Delegate:** If I step back, they will definitely humiliate me and take advantage of the public opinion to undermine the draft.
+<strong>Delegate:</strong> If I step back, they will definitely humiliate me and take advantage of the public opinion to undermine the draft.
 
-**Z:** Mark ... That's a menacing move.
+<strong>Z:</strong> Mark ... That's a menacing move.
 
-Madam Z picks up Pedra's name card and sticks it to the board.
+<em>Madam Z picks up Pedra's name card and sticks it to the board.</em>
 
-**Z:** It is coming for us.
+<strong>Z:</strong> It is coming for us.
 
-**Z:** No matter fight or flight, they have comprehensive preparation for this.
+<strong>Z:</strong> No matter fight or flight, they have comprehensive preparation for this.
 
-**Z:** I would suggest taking the long view and not jumping to conclusions.
+<strong>Z:</strong> I would suggest taking the long view and not jumping to conclusions.
 
-**Delegate:** But defense without attack will never bring us victory, Madam Z.
+<strong>Delegate:</strong> But defense without attack will never bring us victory, Madam Z.
 
-**Delegate:** I've always wanted an opportunity to defend the draft in public.
+<strong>Delegate:</strong> I've always wanted an opportunity to defend the draft in public.
 
-**Delegate:** Concerning the questions they implied about Vertin, I've collected more than enough cases to refute them.
+<strong>Delegate:</strong> Concerning the questions they implied about Vertin, I've collected more than enough cases to refute them.
 
-**Delegate:** Misleading questions twist people's opinions. It's time to tell them the truth.
+<strong>Delegate:</strong> Misleading questions twist people's opinions. It's time to tell them the truth.
 
-The gaze behind Madam Z's glasses has become subtly piercing.
+<em>The gaze behind Madam Z's glasses has become subtly piercing.</em>
 
-**Z:** You have accepted it.
+<strong>Z:</strong> You have accepted it.
 
-**Delegate:** ...
+<strong>Delegate:</strong> ...
 
-**Z:** Was it in front of the media?
+<strong>Z:</strong> Was it in front of the media?
 
-**Delegate:** I was there when Pedra challenged me ... so were the media.
+<strong>Delegate:</strong> I was there when Pedra challenged me ... so were the media.
 
-**Delegate:** ... Well I don't think it is going to be a complete mistake.
+<strong>Delegate:</strong> ... Well I don't think it is going to be a complete mistake.
 
-The lady in white seems to loosen up for a brief second.
+<em>The lady in white seems to loosen up for a brief second.</em>
 
-She doesn't say a word ...
+<em>She doesn't say a word ...</em>
 
-... but walks up to him and gives him a pat on the shoulder.
+<em>... but walks up to him and gives him a pat on the shoulder.</em>
 
-**Z:** It is a crucial debate.
+<strong>Z:</strong> It is a crucial debate.
 
-**Z:** Do your best.
+<strong>Z:</strong> Do your best.
 
-**Druvis Ⅲ:** You don't have to come along with me.
+<strong>Druvis Ⅲ:</strong> You don't have to come along with me.
 
-**Druvis Ⅲ:** I'm here to repel the pests in the woods. It's part of my daily routine.
+<strong>Druvis Ⅲ:</strong> I'm here to repel the pests in the woods. It's part of my daily routine.
 
-**Sotheby:** Thank you for your kindness, Ms. Druvis!
+<strong>Sotheby:</strong> Thank you for your kindness, Ms. Druvis!
 
-**Sotheby:** It is fun to stay in Ms. Vertin's suitcase ... but I really feel like seeing the world out there.
+<strong>Sotheby:</strong> It is fun to stay in Ms. Vertin's suitcase ... but I really feel like seeing the world out there.
 
-**Sotheby:** By the way, the pests you mentioned ... What are they?
+<strong>Sotheby:</strong> By the way, the pests you mentioned ... What are they?
 
-**Sotheby:** I've heard of a kind of giant worm called the Tatzelwurm. They live in caves, about two to five feet long, and their heads are like cats'.
+<strong>Sotheby:</strong> I've heard of a kind of giant worm called the Tatzelwurm. They live in caves, about two to five feet long, and their heads are like cats'.
 
-**Sotheby:** Be very careful if you see one. Both its skin and breath are toxic!
+<strong>Sotheby:</strong> Be very careful if you see one. Both its skin and breath are toxic!
 
-Druvis bends over, lifting a hanging branch to make a way for Sotheby to walk through.
+<em>Druvis bends over, lifting a hanging branch to make a way for Sotheby to walk through.</em>
 
-**Druvis Ⅲ:** Heh heh. I have never heard of such a terrible worm.
+<strong>Druvis Ⅲ:</strong> Heh heh. I have never heard of such a terrible worm.
 
-**Druvis Ⅲ:** Hopefully we will not encounter any.
+<strong>Druvis Ⅲ:</strong> Hopefully we will not encounter any.
 
-Sotheby jumps briskly over some roots crawling by her feet.
+<em>Sotheby jumps briskly over some roots crawling by her feet.</em>
 
-**Sotheby:** Hah, uh!
+<strong>Sotheby:</strong> Hah, uh!
 
-**Sotheby:** So what are we disinfesting this time?
+<strong>Sotheby:</strong> So what are we disinfesting this time?
 
-**Druvis Ⅲ:** Oak processionary moths. Perhaps a few gray squirrel cubs.
+<strong>Druvis Ⅲ:</strong> Oak processionary moths. Perhaps a few gray squirrel cubs.
 
-**Druvis Ⅲ:** It's not enough to only rely on potions and arcanum to keep the woods in peace ... Oak trees reside here, and everything will change with it.
+<strong>Druvis Ⅲ:</strong> It's not enough to only rely on potions and arcanum to keep the woods in peace ... Oak trees reside here, and everything will change with it.
 
-**Druvis Ⅲ:** Animals that live in symbiosis, fungi that depend on each other, all of them will embrace diversity by the day.
+<strong>Druvis Ⅲ:</strong> Animals that live in symbiosis, fungi that depend on each other, all of them will embrace diversity by the day.
 
-Sotheby suddenly looks up and points to the direction to the edge of the woods.
+<em>Sotheby suddenly looks up and points to the direction to the edge of the woods.</em>
 
-**Sotheby:** Do you mean that?
+<strong>Sotheby:</strong> Do you mean that?
 
-**Sotheby:** A group of grey fluff is flying over there!
+<strong>Sotheby:</strong> A group of grey fluff is flying over there!
 
-Druvis looks in the direction her finger points to.
+<em>Druvis looks in the direction her finger points to.</em>
 
-Clusters of fluff, in gray and brown, coming together and forming a flossy tornado in front of them, fly and dance in the air.
+<em>Clusters of fluff, in gray and brown, coming together and forming a flossy tornado in front of them, fly and dance in the air.</em>
 
-**Druvis Ⅲ:** ... A swarm of oak processionary moths!
+<strong>Druvis Ⅲ:</strong> ... A swarm of oak processionary moths!
 
-**Druvis Ⅲ:** They are preying on something.
+<strong>Druvis Ⅲ:</strong> They are preying on something.
 
-A fuzzy figure in red at the center seems familiar.
+<em>A fuzzy figure in red at the center seems familiar.</em>
 
-**Sotheby:** Ms. Druvis, let's help out right away!
+<strong>Sotheby:</strong> Ms. Druvis, let's help out right away!
 
 ***
 
@@ -3157,361 +2251,92 @@ COMBAT:
 
 ***
 
-**APPLe:** \*sighs\* ... This APPLe is deeply grateful for what you've done.
+<strong>APPLe:</strong> \*sighs\* ... This APPLe is deeply grateful for what you've done.
 
-**APPLe:** I almost thought I was caught in a nightmare. This APPLe has never seen so many moths.
+<strong>APPLe:</strong> I almost thought I was caught in a nightmare. This APPLe has never seen so many moths.
 
-He is trembling from his stalk to the bottom.
+<em>He is trembling from his stalk to the bottom.</em>
 
-**APPLe:** Ugh. This APPLe is going to have PTSD from insects.
+<strong>APPLe:</strong> Ugh. This APPLe is going to have PTSD from insects.
 
-**Druvis Ⅲ:** They are very sensitive to the scent of sap.
+<strong>Druvis Ⅲ:</strong> They are very sensitive to the scent of sap.
 
-**Druvis Ⅲ:** With all due respect, even among all the plants, Mr. APPLe is quite attractive to insects.
+<strong>Druvis Ⅲ:</strong> With all due respect, even among all the plants, Mr. APPLe is quite attractive to insects.
 
-**Sotheby:** So it was the scent that attracted them. No wonder Mr. APPLe's invisibility didn't work.
+<strong>Sotheby:</strong> So it was the scent that attracted them. No wonder Mr. APPLe's invisibility didn't work.
 
-**Sotheby:** Thank goodness we are here!
+<strong>Sotheby:</strong> Thank goodness we are here!
 
-Druvis carefully cleans off the fluff on APPLe with her handkerchief.
+<em>Druvis carefully cleans off the fluff on APPLe with her handkerchief.</em>
 
-Until he restores his handsomeness.
+<em>Until he restores his handsomeness.</em>
 
-**Druvis Ⅲ:** Mr. APPLe, did you find out anything?
+<strong>Druvis Ⅲ:</strong> Mr. APPLe, did you find out anything?
 
-**APPLe:** Yes, Ms. Druvis. I brought something insignificant.
+<strong>APPLe:</strong> Yes, Ms. Druvis. I brought something insignificant.
 
-**APPLe:** As we planned earlier, I disguised myself and reached the office building next to us.
+<strong>APPLe:</strong> As we planned earlier, I disguised myself and reached the office building next to us.
 
-**APPLe:** There is a device to detect arcane power at the entrance, however, this APPLe pried out what we needed from the guards.
+<strong>APPLe:</strong> There is a device to detect arcane power at the entrance, however, this APPLe pried out what we needed from the guards.
 
-**Sotheby:** What, what is it?
+<strong>Sotheby:</strong> What, what is it?
 
-**Sotheby:** Did Ms. Vertin win on that voting list?
+<strong>Sotheby:</strong> Did Ms. Vertin win on that voting list?
 
-**APPLe:** Sadly, not yet.
+<strong>APPLe:</strong> Sadly, not yet.
 
-**APPLe:** It's not time for a formal vote. Everyone is cautious and remains neutral.
+<strong>APPLe:</strong> It's not time for a formal vote. Everyone is cautious and remains neutral.
 
-**APPLe:** Apart from that, there are some rumors in the Foundation ... They are not very favorable to Vertin.
+<strong>APPLe:</strong> Apart from that, there are some rumors in the Foundation ... They are not very favorable to Vertin.
 
-**Druvis Ⅲ:** Rumors ...
+<strong>Druvis Ⅲ:</strong> Rumors ...
 
-**Druvis Ⅲ:** It sounds as though the situation that Madam Z handles is more complicated and volatile than I thought.
+<strong>Druvis Ⅲ:</strong> It sounds as though the situation that Madam Z handles is more complicated and volatile than I thought.
 
-**Druvis Ⅲ:** However, the votes have not been lopsided under such bad circumstances ...
+<strong>Druvis Ⅲ:</strong> However, the votes have not been lopsided under such bad circumstances ...
 
-**Druvis Ⅲ:** Perhaps that means the arcanists who share our aspirations are not in the minority.
+<strong>Druvis Ⅲ:</strong> Perhaps that means the arcanists who share our aspirations are not in the minority.
 
-**APPLe:** That said, I'm afraid we are starting a protracted war, Ms. Druvis.
+<strong>APPLe:</strong> That said, I'm afraid we are starting a protracted war, Ms. Druvis.
 
-**Druvis Ⅲ:** Yes. I know. I've taken an inventory of the supplies. We can still hang in there for four weeks and a half.
+<strong>Druvis Ⅲ:</strong> Yes. I know. I've taken an inventory of the supplies. We can still hang in there for four weeks and a half.
 
-**Druvis Ⅲ:** Although they have cut off the water and electricity supplies in the building, we can still live on the resources in the suitcase for a while.
+<strong>Druvis Ⅲ:</strong> Although they have cut off the water and electricity supplies in the building, we can still live on the resources in the suitcase for a while.
 
-**Druvis Ⅲ:** There are fewer guards destroying the woods, probably because the abatis works.
+<strong>Druvis Ⅲ:</strong> There are fewer guards destroying the woods, probably because the abatis works.
 
-**APPLe:** What worries this APPLe is that if the procedure to finalise the draft takes more than four weeks and a half, we would ...
+<strong>APPLe:</strong> What worries this APPLe is that if the procedure to finalise the draft takes more than four weeks and a half, we would ...
 
-**Druvis Ⅲ:** We would then survive by gradually shrinking our territory ... until Madam Z's draft is officially approved.
+<strong>Druvis Ⅲ:</strong> We would then survive by gradually shrinking our territory ... until Madam Z's draft is officially approved.
 
-**Druvis Ⅲ:** We have chosen the thorny trail, and so we are destined to burn our boats and never look back.
+<strong>Druvis Ⅲ:</strong> We have chosen the thorny trail, and so we are destined to burn our boats and never look back.
 
-**Druvis Ⅲ:** Vertin ... She is worth fighting for.
+<strong>Druvis Ⅲ:</strong> Vertin ... She is worth fighting for.
 
-**APPLe:** For this point, Captain and this APPLe have absolutely no disagreement.
+<strong>APPLe:</strong> For this point, Captain and this APPLe have absolutely no disagreement.
 
-**APPLe:** Then this APPLe will keep scouting around for updates so that we could respond in time.
+<strong>APPLe:</strong> Then this APPLe will keep scouting around for updates so that we could respond in time.
 
-**Sotheby:** ...
+<strong>Sotheby:</strong> ...
 
-Sotheby's eyes are fixed in another direction.
+<em>Sotheby's eyes are fixed in another direction.</em>
 
-**Druvis Ⅲ:** What are you looking at, Ms. Sotheby?
+<strong>Druvis Ⅲ:</strong> What are you looking at, Ms. Sotheby?
 
-**Sotheby:** Over there ... It feels like someone is staring at us.
+<strong>Sotheby:</strong> Over there ... It feels like someone is staring at us.
 
-**Druvis Ⅲ:** ...
+<strong>Druvis Ⅲ:</strong> ...
 
-They both look over to that corner.
+<em>They both look over to that corner.</em>
 
-There is nothing but shadows. The darkness looks like a pond of unimaginable depth.
+<em>There is nothing but shadows. The darkness looks like a pond of unimaginable depth.</em>
 
-Druvis stands up.
+<em>Druvis stands up.</em>
 
-**Druvis Ⅲ:** Let's go back.
+<strong>Druvis Ⅲ:</strong> Let's go back.
 
-**Druvis Ⅲ:** To the deep woods.
+<strong>Druvis Ⅲ:</strong> To the deep woods.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Sweet and juicy. Everyone wants to take a bite.
-
-### Segment 1 · `script 100414`
-
-> **Title card：** A Sweet APPLe
-
-**Z**：Richard, tends to oppose.
-
-**Z**：Gloria, tends to support.
-
-**Z**：Black Agate, tends to oppose.
-
-**Z**：Ouzo, neutral.
-
-**Delegate**：The situation doesn't look good.
-
-**Z**：Do you have any news, Mark?
-
-**Delegate**：Someone is spreading the minutes of your last meeting.
-
-**Delegate**：I didn't get any direct evidence, but apparently every voter has read the anonymous minutes.
-
-**Delegate**：The topic about Vertin ... It has become a great disadvantage to us.
-
-**Z**：...
-
-**Z**：Double envelopment ...
-
-**Z**：A "4-4 point double low approach" ...
-
-**Z**：No wonder they let the draft go through so easily.
-
-**Z**：To reject the draft during the committee meeting does not actually address the real problem. The House of Integratus can still re-submit the draft during the next legislative session.
-
-**Z**：So she is planning for the long term ...
-
-**Z**：To bring it down in the voting stage and make it a plan that is totally abandoned.
-
-**Delegate**：I'm afraid so.
-
-**Delegate**：A draft that has failed to win votes can hardly win the trust of the House's reviewers again, and of course it won't be submitted to the committee.
-
-She counts the names on the whiteboard again.
-
-**Z**：Did anyone make any actual move yet?
-
-**Delegate**：Not yet. The minutes only changed their preferences, but the number of those who have taken a stand still remains the same.
-
-**Z**：Hmm, just as I expected.
-
-**Z**：This draft is not about Vertin, but a promise to the future—about how to balance the benefits between different interest groups.
-
-**Z**：To reach that, we need to meet the expectations of those groups who have a need for flexible management, and also appease the conservatives and not shake their confidence in controlling the overall situation.
-
-**Delegate**：Actually ...
-
-The delegate adjusts his tie and interrupts Madam Z in a clear voice.
-
-**Delegate**：We do have an opportunity to change the game now.
-
-**Z**：Opportunity?
-
-He puts in "0411" on the keyboard attached to his wrist, and turns on the big screen.
-
-Committee member Pedra appears on the screen.
-
-**Committee Member Ⅰ**：I hereby challenge Delegate Mark Hal to a public debate on the revised draft of Storm Reformation: Manpower and Discipline.
-
-**Committee Member Ⅰ**：This draft of his will bring unpredictable risks to the Foundation, yet Mark himself seems completely unaware of it.
-
-**Committee Member Ⅰ**：I believe it is necessary to make such risks public in a legal way.
-
-The delegate switches off the projection. As he turns to Madam Z, his cheeks have become rosy in heightened spirits.
-
-**Delegate**：See, I knew they were going to escalate Vertin's issue.
-
-**Z**：You want to accept this challenge?
-
-**Delegate**：... All the internal media are reporting the news.
-
-**Delegate**：If I step back, they will definitely humiliate me and take advantage of the public opinion to undermine the draft.
-
-**Z**：Mark ... That's a menacing move.
-
-Madam Z picks up Pedra's name card and sticks it to the board.
-
-**Z**：It is coming for us.
-
-**Z**：No matter fight or flight, they have comprehensive preparation for this.
-
-**Z**：I would suggest taking the long view and not jumping to conclusions.
-
-**Delegate**：But defense without attack will never bring us victory, Madam Z.
-
-**Delegate**：I've always wanted an opportunity to defend the draft in public.
-
-**Delegate**：Concerning the questions they implied about Vertin, I've collected more than enough cases to refute them.
-
-**Delegate**：Misleading questions twist people's opinions. It's time to tell them the truth.
-
-The gaze behind Madam Z's glasses has become subtly piercing.
-
-**Z**：You have accepted it.
-
-**Delegate**：...
-
-**Z**：Was it in front of the media?
-
-**Delegate**：I was there when Pedra challenged me ... so were the media.
-
-**Delegate**：... Well I don't think it is going to be a complete mistake.
-
-The lady in white seems to loosen up for a brief second.
-
-She doesn't say a word ...
-
-... but walks up to him and gives him a pat on the shoulder.
-
-**Z**：It is a crucial debate.
-
-**Z**：Do your best.
-
-**Druvis Ⅲ**：You don't have to come along with me.
-
-**Druvis Ⅲ**：I'm here to repel the pests in the woods. It's part of my daily routine.
-
-**Sotheby**：Thank you for your kindness, Ms. Druvis!
-
-**Sotheby**：It is fun to stay in Ms. Vertin's suitcase ... but I really feel like seeing the world out there.
-
-**Sotheby**：By the way, the pests you mentioned ... What are they?
-
-**Sotheby**：I've heard of a kind of giant worm called the Tatzelwurm. They live in caves, about two to five feet long, and their heads are like cats'.
-
-**Sotheby**：Be very careful if you see one. Both its skin and breath are toxic!
-
-Druvis bends over, lifting a hanging branch to make a way for Sotheby to walk through.
-
-**Druvis Ⅲ**：Heh heh. I have never heard of such a terrible worm.
-
-**Druvis Ⅲ**：Hopefully we will not encounter any.
-
-Sotheby jumps briskly over some roots crawling by her feet.
-
-**Sotheby**：Hah, uh!
-
-**Sotheby**：So what are we disinfesting this time?
-
-**Druvis Ⅲ**：Oak processionary moths. Perhaps a few gray squirrel cubs.
-
-**Druvis Ⅲ**：It's not enough to only rely on potions and arcanum to keep the woods in peace ... Oak trees reside here, and everything will change with it.
-
-**Druvis Ⅲ**：Animals that live in symbiosis, fungi that depend on each other, all of them will embrace diversity by the day.
-
-Sotheby suddenly looks up and points to the direction to the edge of the woods.
-
-**Sotheby**：Do you mean that?
-
-**Sotheby**：A group of grey fluff is flying over there!
-
-Druvis looks in the direction her finger points to.
-
-Clusters of fluff, in gray and brown, coming together and forming a flossy tornado in front of them, fly and dance in the air.
-
-**Druvis Ⅲ**：... A swarm of oak processionary moths!
-
-**Druvis Ⅲ**：They are preying on something.
-
-A fuzzy figure in red at the center seems familiar.
-
-**Sotheby**：Ms. Druvis, let's help out right away!
-
-### Segment 2 · `script 100415`
-
-**APPLe**：*sighs* ... This APPLe is deeply grateful for what you've done.
-
-**APPLe**：I almost thought I was caught in a nightmare. This APPLe has never seen so many moths.
-
-He is trembling from his stalk to the bottom.
-
-**APPLe**：Ugh. This APPLe is going to have PTSD from insects.
-
-**Druvis Ⅲ**：They are very sensitive to the scent of sap.
-
-**Druvis Ⅲ**：With all due respect, even among all the plants, Mr. APPLe is quite attractive to insects.
-
-**Sotheby**：So it was the scent that attracted them. No wonder Mr. APPLe's invisibility didn't work.
-
-**Sotheby**：Thank goodness we are here!
-
-Druvis carefully cleans off the fluff on APPLe with her handkerchief.
-
-Until he restores his handsomeness.
-
-**Druvis Ⅲ**：Mr. APPLe, did you find out anything?
-
-**APPLe**：Yes, Ms. Druvis. I brought something insignificant.
-
-**APPLe**：As we planned earlier, I disguised myself and reached the office building next to us.
-
-**APPLe**：There is a device to detect arcane power at the entrance, however, this APPLe pried out what we needed from the guards.
-
-**Sotheby**：What, what is it?
-
-**Sotheby**：Did Ms. Vertin win on that voting list?
-
-**APPLe**：Sadly, not yet.
-
-**APPLe**：It's not time for a formal vote. Everyone is cautious and remains neutral.
-
-**APPLe**：Apart from that, there are some rumors in the Foundation ... They are not very favorable to Vertin.
-
-**Druvis Ⅲ**：Rumors ...
-
-**Druvis Ⅲ**：It sounds as though the situation that Madam Z handles is more complicated and volatile than I thought.
-
-**Druvis Ⅲ**：However, the votes have not been lopsided under such bad circumstances ...
-
-**Druvis Ⅲ**：Perhaps that means the arcanists who share our aspirations are not in the minority.
-
-**APPLe**：That said, I'm afraid we are starting a protracted war, Ms. Druvis.
-
-**Druvis Ⅲ**：Yes. I know. I've taken an inventory of the supplies. We can still hang in there for four weeks and a half.
-
-**Druvis Ⅲ**：Although they have cut off the water and electricity supplies in the building, we can still live on the resources in the suitcase for a while.
-
-**Druvis Ⅲ**：There are fewer guards destroying the woods, probably because the abatis works.
-
-**APPLe**：What worries this APPLe is that if the procedure to finalise the draft takes more than four weeks and a half, we would ...
-
-**Druvis Ⅲ**：We would then survive by gradually shrinking our territory ... until Madam Z's draft is officially approved.
-
-**Druvis Ⅲ**：We have chosen the thorny trail, and so we are destined to burn our boats and never look back.
-
-**Druvis Ⅲ**：Vertin ... She is worth fighting for.
-
-**APPLe**：For this point, Captain and this APPLe have absolutely no disagreement.
-
-**APPLe**：Then this APPLe will keep scouting around for updates so that we could respond in time.
-
-**Sotheby**：...
-
-Sotheby's eyes are fixed in another direction.
-
-**Druvis Ⅲ**：What are you looking at, Ms. Sotheby?
-
-**Sotheby**：Over there ... It feels like someone is staring at us.
-
-**Druvis Ⅲ**：...
-
-They both look over to that corner.
-
-There is nothing but shadows. The darkness looks like a pond of unimaginable depth.
-
-Druvis stands up.
-
-**Druvis Ⅲ**：Let's go back.
-
-**Druvis Ⅲ**：To the deep woods.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Record of A Nameless Angler
 
@@ -3523,9 +2348,45 @@ Druvis stands up.
 
 Sightings of the "Nameless Angler"
 
-**Sunday 07:21** Angelina of the Field Operation Squad passed by the east side of the Foundation Square and saw someone in white by the fountain. This is the earliest sighting of the target. **Same Sunday 15:10** Mary of the Medical Department took stock of the Picrasma Extract III in the warehouse, behind which she found a rubber fishing bucket with 3 suckermouth catfishes inside which were 3-4 inches long. **Same Sunday 15:22** Mary left the warehouse and the fishing bucket was gone. There were water spots and a little granite rubble left on the ground. **Monday 06:30-08:30** A cleaner found some abandoned fishhooks near the fountains as well as by multiple water sources (streams, estuaries). Most of the fishhooks were hung below treetops. **Same Monday 22:33** A patrol squad found a set of fishing gears near reception area 13. The gear set includes a carbon fishing rod with woolen core, a foldable rubber fishing bucket, a comfortable folding chair, and three buckled boxes of baits made with Carbuncle's tooth pulp. It is now taken to the Lost and Found. \* \* \* All right, it seems to be a "Nameless Angler" in the Foundation. We have collected some basic information after the first inquiry, but a lot still remain unknown. What does he want? Where does he come from? Is he a ghost? A spy sent by other political organizations? Or an arcane puppet made by someone that plans to wipe out all the suckermouth catfishes because they have a problem with the appearance of the race? Everything, everything remains unknown ... Hah! Let's move on to the next inquiry!
+<strong>Sunday 07:21</strong>
 
+Angelina of the Field Operation Squad passed by the east side of the Foundation Square and saw someone in white by the fountain.
 
+This is the earliest sighting of the target.
+
+<strong>Same Sunday 15:10</strong>
+
+Mary of the Medical Department took stock of the Picrasma Extract III in the warehouse, behind which she found a rubber fishing bucket with 3 suckermouth catfishes inside which were 3-4 inches long.
+
+<strong>Same Sunday 15:22</strong>
+
+Mary left the warehouse and the fishing bucket was gone.
+
+There were water spots and a little granite rubble left on the ground.
+
+<strong>Monday 06:30-08:30</strong>
+
+A cleaner found some abandoned fishhooks near the fountains as well as by multiple water sources (streams, estuaries). Most of the fishhooks were hung below treetops.
+
+<strong>Same Monday 22:33</strong>
+
+A patrol squad found a set of fishing gears near reception area 13.
+
+The gear set includes a carbon fishing rod with woolen core, a foldable rubber fishing bucket, a comfortable folding chair, and three buckled boxes of baits made with Carbuncle's tooth pulp. It is now taken to the Lost and Found.
+
+\* \* \*
+
+<em>All right, it seems to be a "Nameless Angler" in the Foundation.</em>
+
+<em>We have collected some basic information after the first inquiry, but a lot still remain unknown.</em>
+
+<em>What does he want? Where does he come from?</em>
+
+<em>Is he a ghost? A spy sent by other political organizations? Or an arcane puppet made by someone that plans to wipe out all the suckermouth catfishes because they have a problem with the appearance of the race?</em>
+
+<em>Everything, everything remains unknown ...</em>
+
+<em>Hah! Let's move on to the next inquiry!</em>
 
 ---
 
@@ -3535,148 +2396,140 @@ Sightings of the "Nameless Angler"
 > Its creases and folds are smoothened carefully. The writer's seriousness and sincerity could be read between the lines.
 
 <!-- reader-body:start -->
-> **Title card：** A Letter
+<em>Committee member Pedra walks out of the changing room.</em>
 
-Committee member Pedra walks out of the changing room.
+<em>He sees Delegate Mark sitting in front of a mirror and shaping his sideburns into sharp summits with pomade.</em>
 
-He sees Delegate Mark sitting in front of a mirror and shaping his sideburns into sharp summits with pomade.
+<em>A tie, ablaze with bright colors, is around his neck.</em>
 
-A tie, ablaze with bright colors, is around his neck.
+<strong>Committee Member Ⅰ:</strong> Isn't that scarf a bit too high-profile?
 
-**Committee Member Ⅰ:** Isn't that scarf a bit too high-profile?
+<em>Mark stops his beauty procedures and looks at Pedra in the mirror.</em>
 
-Mark stops his beauty procedures and looks at Pedra in the mirror.
+<strong>Delegate:</strong> I think it fits me just well.
 
-**Delegate:** I think it fits me just well.
+<strong>Delegate:</strong> You chose a grey shirt. Wise decision.
 
-**Delegate:** You chose a grey shirt. Wise decision.
+<strong>Committee Member Ⅰ:</strong> ...
 
-**Committee Member Ⅰ:** ...
+<strong>Committee Member Ⅰ:</strong> Looks like you're fully prepared.
 
-**Committee Member Ⅰ:** Looks like you're fully prepared.
+<em>Mark doesn't answer that question. Instead, he pulls out a volume of files and starts to draw and write on them.</em>
 
-Mark doesn't answer that question. Instead, he pulls out a volume of files and starts to draw and write on them.
+<strong>Debate Moderator:</strong> Ladies and gentlemen, allow me to introduce the first debater of the day, Pedra Paul Gonzalez Rosa.
 
-**Debate Moderator:** Ladies and gentlemen, allow me to introduce the first debater of the day, Pedra Paul Gonzalez Rosa.
+<strong>Debate Moderator:</strong> Graduated from the Law School of the University of São Paulo, he is a member of the committee and more importantly, the challenger of the debate.
 
-**Debate Moderator:** Graduated from the Law School of the University of São Paulo, he is a member of the committee and more importantly, the challenger of the debate.
+<em>Pedra lifts the curtain and steps onto the stage.</em>
 
-Pedra lifts the curtain and steps onto the stage.
+<strong>Debate Moderator:</strong> The other debater of the day is the delegate of the House of Integratus, Mark Hal. Over the past ten years, he has served the Foundation by drafting countless acts and conventions.
 
-**Debate Moderator:** The other debater of the day is the delegate of the House of Integratus, Mark Hal. Over the past ten years, he has served the Foundation by drafting countless acts and conventions.
-
-**Debate Moderator:** The topic of the debate today, Storm Reformation: Manpower and Discipline, is exactly a work of his.
+<strong>Debate Moderator:</strong> The topic of the debate today, <em>Storm Reformation: Manpower and Discipline</em>, is exactly a work of his.
 
 Foundation Chamber
 
-Not one seat has been left empty around the debate stage.
+<em>Not one seat has been left empty around the debate stage.</em>
 
-Madam Z's eyes follow Mark as he walks into the lights on the stage with a big smile.
+<em>Madam Z's eyes follow Mark as he walks into the lights on the stage with a big smile.</em>
 
-The people on the stage are greeting each other. Madam Z takes off her glasses and wipes them again.
+<em>The people on the stage are greeting each other. Madam Z takes off her glasses and wipes them again.</em>
 
-The chamber is filled with noises. The confrontation between the two sides in her blurred vision is a scene she has seen many times.
+<em>The chamber is filled with noises. The confrontation between the two sides in her blurred vision is a scene she has seen many times.</em>
 
-**Debate Moderator:** Alright, both sides are seated.
+<strong>Debate Moderator:</strong> Alright, both sides are seated.
 
-**Debate Moderator:** Before we start the debate officially, I suggest we give Mark the draft writer an opportunity to introduce the draft.
+<strong>Debate Moderator:</strong> Before we start the debate officially, I suggest we give Mark the draft writer an opportunity to introduce the draft.
 
-**Debate Moderator:** Would you please, Mark?
+<strong>Debate Moderator:</strong> Would you please, Mark?
 
-**Delegate:** With pleasure.
+<strong>Delegate:</strong> With pleasure.
 
-**Delegate:** Storm Reformation and its advocators believe in such a goal:
+<strong>Delegate:</strong> <em>Storm Reformation</em> and its advocators believe in such a goal:
 
-**Delegate:** In this ever changing environment smitten by the "Storm," this draft will help the Foundation win the trust of a considerable number of arcanists who have different backgrounds and abilities, in a more efficient and stable way.
+<strong>Delegate:</strong> In this ever changing environment smitten by the "Storm," this draft will help the Foundation win the trust of a considerable number of arcanists who have different backgrounds and abilities, in a more efficient and stable way.
 
-**Committee Member Ⅰ:** That is exactly where I must raise an objection.
+<strong>Committee Member Ⅰ:</strong> That is exactly where I must raise an objection.
 
-**Committee Member Ⅰ:** The draft has a huge risk which Mark Hal has not realized at all.
+<strong>Committee Member Ⅰ:</strong> The draft has a huge risk which Mark Hal has not realized at all.
 
-**Delegate:** No, sir. I totally understand what you're trying to say.
+<strong>Delegate:</strong> No, sir. I totally understand what you're trying to say.
 
-**Delegate:** You have put forward several questionable arguments to prove Vertin's suspicion of disloyalty.
+<strong>Delegate:</strong> You have put forward several questionable arguments to prove Vertin's suspicion of disloyalty.
 
-**Delegate:** In response to that, please allow me to invoke the following cases to prove Vertin's competence for leading the unregistered arcanists.
+<strong>Delegate:</strong> In response to that, please allow me to invoke the following cases to prove Vertin's competence for leading the unregistered arcanists.
 
-**Delegate:** Please turn to page 373 of Vertin's personnel file. As you can see, since Vertin became the Timekeeper, the number of unregistered arcanists she has rescued so far is, 63.
+<strong>Delegate:</strong> Please turn to page 373 of Vertin's personnel file. As you can see, since Vertin became the Timekeeper, the number of unregistered arcanists she has rescued so far is, 63.
 
-**Delegate:** That is a number unmatched by that of anyone present. If that's not enough to prove her loyalty, let's continue ...
+<strong>Delegate:</strong> That is a number unmatched by that of anyone present. If that's not enough to prove her loyalty, let's continue ...
 
-**Committee Member Ⅰ:** I have to say, Mark, you have completely misunderstood my point of view.
+<strong>Committee Member Ⅰ:</strong> I have to say, Mark, you have completely misunderstood my point of view.
 
-**Committee Member Ⅰ:** I don't care what Vertin has done.
+<strong>Committee Member Ⅰ:</strong> I don't care what Vertin has done.
 
-**Committee Member Ⅰ:** But the feasibility of the draft.
+<strong>Committee Member Ⅰ:</strong> But the feasibility of the draft.
 
-**Committee Member Ⅰ:** According to the existing regulations, the duties of educating and disciplining unregistered arcanists are taken by the School of Discipline.
+<strong>Committee Member Ⅰ:</strong> According to the existing regulations, the duties of educating and disciplining unregistered arcanists are taken by the School of Discipline.
 
-**Committee Member Ⅰ:** While you suggested in the draft that Timekeeper's personal teaching would replace the current collective training ...
+<strong>Committee Member Ⅰ:</strong> While you suggested in the draft that Timekeeper's personal teaching would replace the current collective training ...
 
-**Committee Member Ⅰ:** Have you ever thought about the budget that we could possibly spend on it?
+<strong>Committee Member Ⅰ:</strong> Have you ever thought about the budget that we could possibly spend on it?
 
-**Committee Member Ⅰ:** The Foundation spends an alarming sum of money on education every year, and there is no way we pay extra for personal training.
+<strong>Committee Member Ⅰ:</strong> The Foundation spends an alarming sum of money on education every year, and there is no way we pay extra for personal training.
 
-**Delegate:** What, budget?
+<strong>Delegate:</strong> What, budget?
 
-**Delegate:** Um, I don't see why we're talking about budget all of a sudden.
+<strong>Delegate:</strong> Um, I don't see why we're talking about budget all of a sudden.
 
-**Delegate:** Did you really read the draft? I didn't mention a word about budget ...
+<strong>Delegate:</strong> Did you really read the draft? I didn't mention a word about budget ...
 
-**Committee Member Ⅰ:** Of course you didn't, which exactly proves you have never realized the risk I just mentioned.
+<strong>Committee Member Ⅰ:</strong> Of course you didn't, which exactly proves you have never realized the risk I just mentioned.
 
-**Debate Moderator:** Oh, it seems the real topic of the debate has just surfaced.
+<strong>Debate Moderator:</strong> Oh, it seems the real topic of the debate has just surfaced.
 
-**Debate Moderator:** I believe everyone in the hall is looking forward to where it goes. So Mark, in terms of this point, we would like to know your real thoughts ...
+<strong>Debate Moderator:</strong> I believe everyone in the hall is looking forward to where it goes. So Mark, in terms of this point, we would like to know your real thoughts ...
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-She gets up, walking towards the entrance.
+<em>She gets up, walking towards the entrance.</em>
 
-This is already a composition which the White would like to see.
+<em>This is already a composition which the White would like to see.</em>
 
-**Z:** The Black stone is left there alone. That last move is also a defense in panic.
+<strong>Z:</strong> The Black stone is left there alone. That last move is also a defense in panic.
 
-**Z:** If I were the player...
+<strong>Z:</strong> If I were the player...
 
-She gazes into the air, lost in her thoughts. She doesn't feel the gaze cast upon her from another direction.
+<em>She gazes into the air, lost in her thoughts. She doesn't feel the gaze cast upon her from another direction.</em>
 
-Constantine is watching Madam Z from her corner.
+<em>Constantine is watching Madam Z from her corner.</em>
 
-As Madam Z walks to the entrance, somebody stops her.
+<em>As Madam Z walks to the entrance, somebody stops her.</em>
 
-A white item is handed to her.
+<em>A white item is handed to her.</em>
 
-And then ...
+<em>And then ...</em>
 
-She disappears as soon as she steps out of the hall.
+<em>She disappears as soon as she steps out of the hall.</em>
 
-Constantine averts her eyes and looks back at the two debaters on the stage.
+<em>Constantine averts her eyes and looks back at the two debaters on the stage.</em>
 
-As soon as she has left the hall, Madam Z takes out that white note.
+<em>As soon as she has left the hall, Madam Z takes out that white note.</em>
 
-**Z:** What is it?
+<strong>Z:</strong> What is it?
 
-**Secretary Sharon:** Sonetto asked me to give it to you personally.
+<strong>Secretary Sharon:</strong> Sonetto asked me to give it to you personally.
 
-It looks like a simple, usual letter.
+<em>It looks like a simple, usual letter.</em>
 
-"Dear Madam Z, With this letter I send you my best regards."
+<em>"Dear Madam Z, With this letter I send you my best regards."</em>
 
-"I have been instructed to manage affairs on behalf of Timekeeper during her treatment."
+<em>"I have been instructed to manage affairs on behalf of Timekeeper during her treatment."</em>
 
-"Please let me know if there are any missions to alleviate the situation. I will do my best to meet your expectations."
+<em>"Please let me know if there are any missions to alleviate the situation. I will do my best to meet your expectations."</em>
 
-"Sincerely, Sonetto"
+<em>"Sincerely, Sonetto"</em>
 
-**Z:** Good news.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Z:</strong> Good news.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ① Artificial Somnambulism Guidance
 
@@ -3690,9 +2543,63 @@ Their plan won't work. The trees don't dream.
 
 Artificial Somnambulism Guidance (V2.0.16)
 
-— **Welcome Panel - 00101PL** — Welcome to the dream, arcanist. ... To enter the examination dream **\[Investigator's Stamina & Athletic Performance\]** ... Touch the tip of your nose with your left forefinger, and press the spot above your heart with your right ring finger and middle finger. Hold the position for 3 seconds. When you feel heat in your throat or the middle part of your spine, press the start button. **\[0/0\]** ... To enter the examination dream **\[Investigator's Practice of Arcanum Knowledge & Incantations\]** ... Press the tip of your tongue against the roof of your mouth and imagine something that makes your anxious or worried as specifically as possible. When there are goose bumps on your skin, press the start button. **\[0/0\]** … To enter the training dream **\[Custom Mental Stability\]** ... Clench your fists 3-5 times, push the green button upwards by 1 notch, and press the start button. **\[0/0\]** … To enter the status simulation dream **\[Conventional Insight Tour\]** … Hold the afflatus medium or the relevant books you need, swallow the vanilla mint provided by the device, and press the start button. **\[0/0\]** — **New Feature Panel - 00102PL** — How to use the joint training dream \[Tactical Cooperation\]: 1. Make sure the distance between the two joint training devices is less than 25m and they are not separated by any aluminium wares; 2. Make sure the two devices have the same mode, enemy number, weather and terrain; 3. ... 4. ... ... 6. **Choose a reasonable mode according to your conditions.**
+— <strong>Welcome Panel - 00101PL</strong> —
 
+Welcome to the dream, arcanist.
 
+... To enter the examination dream <strong>\[Investigator's Stamina & Athletic Performance\]</strong> ...
+
+Touch the tip of your nose with your left forefinger,
+
+and press the spot above your heart with your right ring finger and middle finger.
+
+Hold the position for 3 seconds. When you feel heat in your throat or the middle part of your spine,
+
+press the start button. <strong>\[0/0\]</strong>
+
+... To enter the examination dream <strong>\[Investigator's Practice of Arcanum Knowledge & Incantations\]</strong> ...
+
+Press the tip of your tongue against the roof of your mouth and
+
+imagine something that makes your anxious or worried as specifically as possible.
+
+When there are goose bumps on your skin,
+
+press the start button. <strong>\[0/0\]</strong>
+
+… To enter the training dream <strong>\[Custom Mental Stability\]</strong> ...
+
+Clench your fists 3-5 times,
+
+push the green button upwards by 1 notch,
+
+and press the start button. <strong>\[0/0\]</strong>
+
+… To enter the status simulation dream <strong>\[Conventional Insight Tour\]</strong> …
+
+Hold the afflatus medium or the relevant books you need,
+
+swallow the vanilla mint provided by the device,
+
+and press the start button. <strong>\[0/0\]</strong>
+
+— <strong>New Feature Panel - 00102PL</strong> —
+
+How to use the joint training dream \[Tactical Cooperation\]:
+
+1. Make sure the distance between the two joint training devices is less than 25m and they are not separated by any
+
+aluminium wares;
+
+2. Make sure the two devices have the same mode, enemy number, weather and terrain;
+
+3. ...
+
+4. ...
+
+...
+
+6. <strong>Choose a reasonable mode according to your conditions.</strong>
 
 ---
 
@@ -3702,93 +2609,93 @@ Artificial Somnambulism Guidance (V2.0.16)
 > Sharp and glaring. I can tell it's the color of warning.
 
 <!-- reader-body:start -->
-**Lilya:** Oh. You're also here?
+<strong>Lilya:</strong> Oh. You're also here?
 
-Sonetto hears her. She stops the practice.
+<em>Sonetto hears her. She stops the practice.</em>
 
-**Sonetto:** Yes ... I am taking combat drills with the Artificial Somnambulism training system.
+<strong>Sonetto:</strong> Yes ... I am taking combat drills with the Artificial Somnambulism training system.
 
-Lilya casts a sideways look at the screen in front of Sonetto. There shows her overall time length of practice.
+<em>Lilya casts a sideways look at the screen in front of Sonetto. There shows her overall time length of practice.</em>
 
-**Lilya:** Six hours ...
+<strong>Lilya:</strong> Six hours ...
 
-**Lilya:** I'm not the only one goofing around.
+<strong>Lilya:</strong> I'm not the only one goofing around.
 
-**Sonetto:** No, I'm not. I am not goofing around.
+<strong>Sonetto:</strong> No, I'm not. I am not goofing around.
 
-**Sonetto:** I am waiting for orders.
+<strong>Sonetto:</strong> I am waiting for orders.
 
-Her face flushes scarlet.
+<em>Her face flushes scarlet.</em>
 
-Lilya initiates the machine in front of her, unaware of her awkwardness.
+<em>Lilya initiates the machine in front of her, unaware of her awkwardness.</em>
 
-**Lilya:** Well, much luckier than me.
+<strong>Lilya:</strong> Well, much luckier than me.
 
-**Lilya:** I have so many things to bitch about ... "One who plays hooky." Have you heard it? Literally me.
+<strong>Lilya:</strong> I have so many things to bitch about ... "One who plays hooky." Have you heard it? Literally me.
 
-**Lilya:** I should have turned down the offer when they promoted me to the Foundation headquarters. They don't have any field missions for a flying witch …
+<strong>Lilya:</strong> I should have turned down the offer when they promoted me to the Foundation headquarters. They don't have any field missions for a flying witch …
 
-**Sonetto:** Is it because of the provisions of Talent Protection?
+<strong>Sonetto:</strong> Is it because of the provisions of <em>Talent Protection</em>?
 
-**Lilya:** Only God knows.
+<strong>Lilya:</strong> Only God knows.
 
-**Lilya:** House Arrest may be a better name.
+<strong>Lilya:</strong> <em>House Arrest</em> may be a better name.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-She throws a casual glance at the screen.
+<em>She throws a casual glance at the screen.</em>
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-**Lilya:** Look, since we're both bored to death, do you want to have a try at some difficult things?
+<strong>Lilya:</strong> Look, since we're both bored to death, do you want to have a try at some difficult things?
 
-**Sonetto:** What is it?
+<strong>Sonetto:</strong> What is it?
 
-**Lilya:** Hm, this.
+<strong>Lilya:</strong> Hm, this.
 
-She pouts her lips, hinting at something which she thinks should be obvious to both of them.
+<em>She pouts her lips, hinting at something which she thinks should be obvious to both of them.</em>
 
-**Lilya:** Have you tried the Artificial Somnambulism joint training?
+<strong>Lilya:</strong> Have you tried the Artificial Somnambulism joint training?
 
-**Lilya:** Put on the helmet together, and switch to multiplayer mode …
+<strong>Lilya:</strong> Put on the helmet together, and switch to multiplayer mode …
 
-**Lilya:** Two operators can take on a harder training mode ... more insane enemies ... Haha.
+<strong>Lilya:</strong> Two operators can take on a harder training mode ... more insane enemies ... Haha.
 
-**Lilya:** Like playing in the arcade.
+<strong>Lilya:</strong> Like playing in the arcade.
 
-Sonetto stares blankly at Lilya as she operates the machines.
+<em>Sonetto stares blankly at Lilya as she operates the machines.</em>
 
-**Sonetto:** O-Okay. Shall I turn this red knob?
+<strong>Sonetto:</strong> O-Okay. Shall I turn this red knob?
 
-She is a bit worried, not sure what to do; she has to imitate what Lilya just did.
+<em>She is a bit worried, not sure what to do; she has to imitate what Lilya just did.</em>
 
-And she murmurs ...
+<em>And she murmurs ...</em>
 
-**Sonetto:** ... What is an arcade?
+<strong>Sonetto:</strong> ... What is an arcade?
 
-The floor starts to vibrate as the machine goes into function.
+<em>The floor starts to vibrate as the machine goes into function.</em>
 
-The multiplayer mode has been initiated.
+<em>The multiplayer mode has been initiated.</em>
 
-**Lilya:** What did you say? I can't hear you with my helmet on.
+<strong>Lilya:</strong> What did you say? I can't hear you with my helmet on.
 
-**Lilya:** Whoo, nice controller. Good! I'm entering the zone now.
+<strong>Lilya:</strong> Whoo, nice controller. Good! I'm entering the zone now.
 
-**Lilya:** It's been a long time. Why not have some fun?
+<strong>Lilya:</strong> It's been a long time. Why not have some fun?
 
-She quickly taps on some buttons, and the warning indicator on Sonetto's equipment suddenly flashes a red light.
+<em>She quickly taps on some buttons, and the warning indicator on Sonetto's equipment suddenly flashes a red light.</em>
 
-**Sonetto:** The light is flashing ... What did you press?
+<strong>Sonetto:</strong> The light is flashing ... What did you press?
 
-**Lilya:** I switched it to the hardest mode! Haha! You better get it together!
+<strong>Lilya:</strong> I switched it to the hardest mode! Haha! You better get it together!
 
-**Sonetto:** W-Wait ...
+<strong>Sonetto:</strong> W-Wait ...
 
-But there's no time to "wait." Two words in big red font appear on the screen in front of them: DRILL STARTS.
+<em>But there's no time to "wait." Two words in big red font appear on the screen in front of them: DRILL STARTS.</em>
 
-**Lilya:** Don't fail me, top student.
+<strong>Lilya:</strong> Don't fail me, top student.
 
-The helmet has cut off their vital fluids and diverted them to a pre-programmed battlefield. The operators' vision is about to change ...
+<em>The helmet has cut off their vital fluids and diverted them to a pre-programmed battlefield. The operators' vision is about to change ...</em>
 
 ***
 
@@ -3796,348 +2703,124 @@ COMBAT:      …
 
 ***
 
-**Sonetto:** \*breathing out\* ... I am ... exhausted.
+<strong>Sonetto:</strong> \*breathing out\* ... I am ... exhausted.
 
-**Lilya:** Ha ... Almost choking.
+<strong>Lilya:</strong> Ha ... Almost choking.
 
-They take off their helmets, slumping onto the floor together.
+<em>They take off their helmets, slumping onto the floor together.</em>
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-Their gloves are soaked in sweat.
+<em>Their gloves are soaked in sweat.</em>
 
-They subside into momentary silence, looking at each other.
+<em>They subside into momentary silence, looking at each other.</em>
 
-They burst into laughter in high spirits.
+<em>They burst into laughter in high spirits.</em>
 
-**Lilya:** Hahahahaha ... hahaha ... I haven't had so much fun for centuries!
+<strong>Lilya:</strong> Hahahahaha ... hahaha ... I haven't had so much fun for centuries!
 
-**Sonetto:** Heh heh ... Hahaha ...
+<strong>Sonetto:</strong> Heh heh ... Hahaha ...
 
-**Lilya:** How many times did we die?
+<strong>Lilya:</strong> How many times did we die?
 
-**Sonetto:** Sorry, haha ... I cannot do math now.
+<strong>Sonetto:</strong> Sorry, haha ... I cannot do math now.
 
-**Sonetto:** My mind ... goes blank ...
+<strong>Sonetto:</strong> My mind ... goes blank ...
 
-**Lilya:** Hahahaha ... who would expect THE Sonetto would have a brain fade ...
+<strong>Lilya:</strong> Hahahaha ... who would expect THE Sonetto would have a brain fade ...
 
-Lilya falls backwards, lying on her back, staring at the white ceiling with peaceful joy.
+<em>Lilya falls backwards, lying on her back, staring at the white ceiling with peaceful joy.</em>
 
-Sonetto leans on the wall, exhausted.
+<em>Sonetto leans on the wall, exhausted.</em>
 
-It was a fight of verve and vitality. All the noises that have been nagging them for days now seem to have disappeared.
+<em>It was a fight of verve and vitality. All the noises that have been nagging them for days now seem to have disappeared.</em>
 
-There are only breaths, the wind, and the smell of the concrete floor.
+<em>There are only breaths, the wind, and the smell of the concrete floor.</em>
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-**Lilya:** Have you heard the result of the debate?
+<strong>Lilya:</strong> Have you heard the result of the debate?
 
-**Sonetto:** I heard that ... the number of people opposing the draft significantly increased after the debate.
+<strong>Sonetto:</strong> I heard that ... the number of people opposing the draft significantly increased after the debate.
 
-**Lilya:** Hm ...
+<strong>Lilya:</strong> Hm ...
 
-**Lilya:** It's not going well.
+<strong>Lilya:</strong> It's not going well.
 
-**Lilya:** Soon will be the voting session. The opposition is taking the lead.
+<strong>Lilya:</strong> Soon will be the voting session. The opposition is taking the lead.
 
-**Sonetto:** ... I hope Ms. Druvis can hold out.
+<strong>Sonetto:</strong> ... I hope Ms. Druvis can hold out.
 
-**Lilya:** You visited them?
+<strong>Lilya:</strong> You visited them?
 
-**Sonetto:** I submitted a request to enter that building ...
+<strong>Sonetto:</strong> I submitted a request to enter that building ...
 
-**Sonetto:** The system arranged guards to accompany me to ensure my safety.
+<strong>Sonetto:</strong> The system arranged guards to accompany me to ensure my safety.
 
-**Sonetto:** The moment they entered the building, they started sawing the trees ... saying that they need to carve out the path.
+<strong>Sonetto:</strong> The moment they entered the building, they started sawing the trees ... saying that they need to carve out the path.
 
-**Sonetto:** Since then ... I have not been there.
+<strong>Sonetto:</strong> Since then ... I have not been there.
 
-**Lilya:** Four and a half weeks. After that, they can't hold on for any longer.
+<strong>Lilya:</strong> Four and a half weeks. After that, they can't hold on for any longer.
 
-**Sonetto:** Really? In that case ... the vote result has to come out before that.
+<strong>Sonetto:</strong> Really? In that case ... the vote result has to come out before that.
 
-Sonetto is deep in contemplation.
+<em>Sonetto is deep in contemplation.</em>
 
-**Secretary Sharon:** Hi, may the peace be with us.
+<strong>Secretary Sharon:</strong> Hi, may the peace be with us.
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** Hello! May the peace be with us.
+<strong>Sonetto:</strong> Hello! May the peace be with us.
 
-**Secretary Sharon:** Do you mind giving us some privacy?
+<strong>Secretary Sharon:</strong> Do you mind giving us some privacy?
 
-**Lilya:** Do whatever you like.
+<strong>Lilya:</strong> Do whatever you like.
 
-They walk to the break room in the hallway.
+<em>They walk to the break room in the hallway.</em>
 
-**Secretary Sharon:** Here is Madam Z's message. Please visit her in the office on Friday.
+<strong>Secretary Sharon:</strong> Here is Madam Z's message. Please visit her in the office on Friday.
 
-**Sonetto:** Ah ... Okay. Copy that! Thank you for the message.
+<strong>Sonetto:</strong> Ah ... Okay. Copy that! Thank you for the message.
 
-**Secretary Sharon:** With pleasure.
+<strong>Secretary Sharon:</strong> With pleasure.
 
-She nods and places her hand on her chest.
+<em>She nods and places her hand on her chest.</em>
 
-**Secretary Sharon:** Wish you a good day.
+<strong>Secretary Sharon:</strong> Wish you a good day.
 
-Secretary Sharon leaves the room at a quick trot.
+<em>Secretary Sharon leaves the room at a quick trot.</em>
 
-When Sonetto returns to her exercise equipment, she finds Lilya is about to leave the room.
+<em>When Sonetto returns to her exercise equipment, she finds Lilya is about to leave the room.</em>
 
-**Sonetto:** Are you leaving?
+<strong>Sonetto:</strong> Are you leaving?
 
-**Lilya:** Yes.
+<strong>Lilya:</strong> Yes.
 
-She picks up her gloves and the canteen but hesitates. She pauses for a brief moment, then quickly turns back to Sonetto.
+<em>She picks up her gloves and the canteen but hesitates. She pauses for a brief moment, then quickly turns back to Sonetto.</em>
 
-**Lilya:** Do you know how the penalties for destruction of public property of the Foundation and brawl are determined?
+<strong>Lilya:</strong> Do you know how the penalties for destruction of public property of the Foundation and brawl are determined?
 
-**Sonetto:** ...?
+<strong>Sonetto:</strong> ...?
 
-**Sonetto:** Well, according to Measures of the Foundation for Administrative Penalties, based on the severity of the circumstances, fines will be imposed and the offender's salaries shall be deducted accordingly in minor cases, while detention or expulsion shall be imposed in major cases.
+<strong>Sonetto:</strong> Well, according to <em>Measures of the Foundation for Administrative Penalties</em>, based on the severity of the circumstances, fines will be imposed and the offender's salaries shall be deducted accordingly in minor cases, while detention or expulsion shall be imposed in major cases.
 
-**Sonetto:** The penalty also depends on what is damaged. For example, production tools, household goods, buildings, equipment, facilities, etc. These are the properties that involve less cost and limited influence if damaged.
+<strong>Sonetto:</strong> The penalty also depends on what is damaged. For example, production tools, household goods, buildings, equipment, facilities, etc. These are the properties that involve less cost and limited influence if damaged.
 
-**Sonetto:** If the number of people involved in a brawl is equal to or less than eight, and there are no major casualties, the penalty will be minor.
+<strong>Sonetto:</strong> If the number of people involved in a brawl is equal to or less than eight, and there are no major casualties, the penalty will be minor.
 
-**Sonetto:** May I ask what happened? Why are you asking this all of a sudden?
+<strong>Sonetto:</strong> May I ask what happened? Why are you asking this all of a sudden?
 
-**Lilya:** Nothing. As I said, bored to death.
+<strong>Lilya:</strong> Nothing. As I said, bored to death.
 
-**Lilya:** So bored that I have been paying attention to the Foundation's regulations. Even the Flying Manuals failed to win this much of my attention.
+<strong>Lilya:</strong> So bored that I have been paying attention to the Foundation's regulations. Even the <em>Flying Manuals</em> failed to win this much of my attention.
 
-She waves at her and leaves without looking back.
+<em>She waves at her and leaves without looking back.</em>
 
-**Lilya:** So long, Sonetto. Hopefully there is good news for us next time I see you.
+<strong>Lilya:</strong> So long, Sonetto. Hopefully there is good news for us next time I see you.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Sharp and glaring. I can tell it's the color of warning.
-
-### Segment 1 · `script 100417`
-
-> **Title card：** Flashing Red
-
-**Lilya**：Oh. You're also here?
-
-Sonetto hears her. She stops the practice.
-
-**Sonetto**：Yes ... I am taking combat drills with the Artificial Somnambulism training system.
-
-Lilya casts a sideways look at the screen in front of Sonetto. There shows her overall time length of practice.
-
-**Lilya**：Six hours ...
-
-**Lilya**：I'm not the only one goofing around.
-
-**Sonetto**：No, I'm not. I am not goofing around.
-
-**Sonetto**：I am waiting for orders.
-
-Her face flushes scarlet.
-
-Lilya initiates the machine in front of her, unaware of her awkwardness.
-
-**Lilya**：Well, much luckier than me.
-
-**Lilya**：I have so many things to bitch about ... "One who plays hooky." Have you heard it? Literally me.
-
-**Lilya**：I should have turned down the offer when they promoted me to the Foundation headquarters. They don't have any field missions for a flying witch …
-
-**Sonetto**：Is it because of the provisions of Talent Protection?
-
-**Lilya**：Only God knows.
-
-**Lilya**：House Arrest may be a better name.
-
-**Sonetto**：...
-
-She throws a casual glance at the screen.
-
-**Lilya**：...
-
-**Lilya**：Look, since we're both bored to death, do you want to have a try at some difficult things?
-
-**Sonetto**：What is it?
-
-**Lilya**：Hm, this.
-
-She pouts her lips, hinting at something which she thinks should be obvious to both of them.
-
-**Lilya**：Have you tried the Artificial Somnambulism joint training?
-
-**Lilya**：Put on the helmet together, and switch to multiplayer mode …
-
-**Lilya**：Two operators can take on a harder training mode ... more insane enemies ... Haha.
-
-**Lilya**：Like playing in the arcade.
-
-Sonetto stares blankly at Lilya as she operates the machines.
-
-**Sonetto**：O-Okay. Shall I turn this red knob?
-
-She is a bit worried, not sure what to do; she has to imitate what Lilya just did.
-
-And she murmurs ...
-
-**Sonetto**：... What is an arcade?
-
-The floor starts to vibrate as the machine goes into function.
-
-The multiplayer mode has been initiated.
-
-**Lilya**：What did you say? I can't hear you with my helmet on.
-
-**Lilya**：Whoo, nice controller. Good! I'm entering the zone now.
-
-**Lilya**：It's been a long time. Why not have some fun?
-
-She quickly taps on some buttons, and the warning indicator on Sonetto's equipment suddenly flashes a red light.
-
-**Sonetto**：The light is flashing ... What did you press?
-
-**Lilya**：I switched it to the hardest mode! Haha! You better get it together!
-
-**Sonetto**：W-Wait ...
-
-But there's no time to "wait." Two words in big red font appear on the screen in front of them: DRILL STARTS.
-
-**Lilya**：Don't fail me, top student.
-
-The helmet has cut off their vital fluids and diverted them to a pre-programmed battlefield. The operators' vision is about to change ...
-
-### Segment 2 · `script 100418`
-
-**Sonetto**：*breathing out* ... I am ... exhausted.
-
-**Lilya**：Ha ... Almost choking.
-
-They take off their helmets, slumping onto the floor together.
-
-**Sonetto**：...
-
-**Lilya**：...
-
-Their gloves are soaked in sweat.
-
-They subside into momentary silence, looking at each other.
-
-They burst into laughter in high spirits.
-
-**Lilya**：Hahahahaha ... hahaha ... I haven't had so much fun for centuries!
-
-**Sonetto**：Heh heh ... Hahaha ...
-
-**Lilya**：How many times did we die?
-
-**Sonetto**：Sorry, haha ... I cannot do math now.
-
-**Sonetto**：My mind ... goes blank ...
-
-**Lilya**：Hahahaha ... who would expect THE Sonetto would have a brain fade ...
-
-Lilya falls backwards, lying on her back, staring at the white ceiling with peaceful joy.
-
-Sonetto leans on the wall, exhausted.
-
-It was a fight of verve and vitality. All the noises that have been nagging them for days now seem to have disappeared.
-
-There are only breaths, the wind, and the smell of the concrete floor.
-
-**Lilya**：...
-
-**Lilya**：Have you heard the result of the debate?
-
-**Sonetto**：I heard that ... the number of people opposing the draft significantly increased after the debate.
-
-**Lilya**：Hm ...
-
-**Lilya**：It's not going well.
-
-**Lilya**：Soon will be the voting session. The opposition is taking the lead.
-
-**Sonetto**：... I hope Ms. Druvis can hold out.
-
-**Lilya**：You visited them?
-
-**Sonetto**：I submitted a request to enter that building ...
-
-**Sonetto**：The system arranged guards to accompany me to ensure my safety.
-
-**Sonetto**：The moment they entered the building, they started sawing the trees ... saying that they need to carve out the path.
-
-**Sonetto**：Since then ... I have not been there.
-
-**Lilya**：Four and a half weeks. After that, they can't hold on for any longer.
-
-**Sonetto**：Really? In that case ... the vote result has to come out before that.
-
-Sonetto is deep in contemplation.
-
-**Secretary Sharon**：Hi, may the peace be with us.
-
-**Sonetto**：...!
-
-**Sonetto**：Hello! May the peace be with us.
-
-**Secretary Sharon**：Do you mind giving us some privacy?
-
-**Lilya**：Do whatever you like.
-
-They walk to the break room in the hallway.
-
-**Secretary Sharon**：Here is Madam Z's message. Please visit her in the office on Friday.
-
-**Sonetto**：Ah ... Okay. Copy that! Thank you for the message.
-
-**Secretary Sharon**：With pleasure.
-
-She nods and places her hand on her chest.
-
-**Secretary Sharon**：Wish you a good day.
-
-Secretary Sharon leaves the room at a quick trot.
-
-When Sonetto returns to her exercise equipment, she finds Lilya is about to leave the room.
-
-**Sonetto**：Are you leaving?
-
-**Lilya**：Yes.
-
-She picks up her gloves and the canteen but hesitates. She pauses for a brief moment, then quickly turns back to Sonetto.
-
-**Lilya**：Do you know how the penalties for destruction of public property of the Foundation and brawl are determined?
-
-**Sonetto**：...?
-
-**Sonetto**：Well, according to Measures of the Foundation for Administrative Penalties, based on the severity of the circumstances, fines will be imposed and the offender's salaries shall be deducted accordingly in minor cases, while detention or expulsion shall be imposed in major cases.
-
-**Sonetto**：The penalty also depends on what is damaged. For example, production tools, household goods, buildings, equipment, facilities, etc. These are the properties that involve less cost and limited influence if damaged.
-
-**Sonetto**：If the number of people involved in a brawl is equal to or less than eight, and there are no major casualties, the penalty will be minor.
-
-**Sonetto**：May I ask what happened? Why are you asking this all of a sudden?
-
-**Lilya**：Nothing. As I said, bored to death.
-
-**Lilya**：So bored that I have been paying attention to the Foundation's regulations. Even the Flying Manuals failed to win this much of my attention.
-
-She waves at her and leaves without looking back.
-
-**Lilya**：So long, Sonetto. Hopefully there is good news for us next time I see you.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -4147,120 +2830,112 @@ She waves at her and leaves without looking back.
 > The good news is, 10 more moves to go.
 
 <!-- reader-body:start -->
-> **Title card：** All-or-Nothing
+<strong>Delegate:</strong> We are falling behind even further. A vote or two won't help us turn this around ...
 
-**Delegate:** We are falling behind even further. A vote or two won't help us turn this around ...
+<strong>Z:</strong> I know.
 
-**Z:** I know.
+<strong>Z:</strong> The move to D9 was indeed useless.
 
-**Z:** The move to D9 was indeed useless.
+<strong>Delegate:</strong> The arcanists that were on our side have defected.
 
-**Delegate:** The arcanists that were on our side have defected.
+<strong>Delegate:</strong> I misjudged the situation in the debate ...
 
-**Delegate:** I misjudged the situation in the debate ...
+<strong>Delegate:</strong> I was going to seize the opportunity ... and the initiative ...
 
-**Delegate:** I was going to seize the opportunity ... and the initiative ...
+<em>She doesn't respond to him, only pacing back and forth in the room.</em>
 
-She doesn't respond to him, only pacing back and forth in the room.
+<strong>Z:</strong> To seize the initiative ...
 
-**Z:** To seize the initiative ...
+<strong>Z:</strong> ... may bring us the chance.
 
-**Z:** ... may bring us the chance.
+<em>Thirty-eight lines go across the board in horizontal and vertical directions, crossing one another in 361 intersections as orderly as the stars.</em>
 
-Thirty-eight lines go across the board in horizontal and vertical directions, crossing one another in 361 intersections as orderly as the stars.
+<strong>Z:</strong> That is to say, don't pull back, don't jump ... even when they're attacking ...
 
-**Z:** That is to say, don't pull back, don't jump ... even when they're attacking ...
+<strong>Z:</strong> But to focus on the bigger picture, to win strong positions ...
 
-**Z:** But to focus on the bigger picture, to win strong positions ...
+<em>She seems to have a sudden flash of insights, and reaches out one of her hands without being aware of doing so.</em>
 
-She seems to have a sudden flash of insights, and reaches out one of her hands without being aware of doing so.
+<strong>Z:</strong> The Black ... tsuke.
 
-**Z:** The Black ... tsuke.
+<strong>Z:</strong> Then ... the White hane. And the Black counter hane here. The White stand, the Black ...
 
-**Z:** Then ... the White hane. And the Black counter hane here. The White stand, the Black ...
+<strong>Z:</strong> Osae.
 
-**Z:** Osae.
+<strong>Z:</strong> ...!
 
-**Z:** ...!
+<strong>Z:</strong> Through these moves ... I see.
 
-**Z:** Through these moves ... I see.
+<strong>Z:</strong> The move to D11 can save us more than ten moku of stones.
 
-**Z:** The move to D11 can save us more than ten moku of stones.
+<strong>Z:</strong> We can still win within ten moves.
 
-**Z:** We can still win within ten moves.
+<strong>Z:</strong> Mark.
 
-**Z:** Mark.
+<strong>Delegate:</strong> Yes? Are there any other things we can do?
 
-**Delegate:** Yes? Are there any other things we can do?
+<strong>Z:</strong> We need an influencer. A leader who can win us more than ten votes.
 
-**Z:** We need an influencer. A leader who can win us more than ten votes.
+<strong>Z:</strong> Get me the files of the uncommitted leaders, including those who weren't neutral about this issue in the beginning.
 
-**Z:** Get me the files of the uncommitted leaders, including those who weren't neutral about this issue in the beginning.
+<strong>Delegate:</strong> ... Okay.
 
-**Delegate:** ... Okay.
+<em>He seems perplexed, but still quickly retrieves the files and starts browsing them on the chair.</em>
 
-He seems perplexed, but still quickly retrieves the files and starts browsing them on the chair.
+<em>The room is in complete silence except for the slight noise of flipping pages.</em>
 
-The room is in complete silence except for the slight noise of flipping pages.
+<strong>Delegate:</strong> Barzel.
 
-**Delegate:** Barzel.
+<strong>Z:</strong> No. Too young to be convincing.
 
-**Z:** No. Too young to be convincing.
+<strong>Delegate:</strong> Nonie, head of the Natural Resource Committee.
 
-**Delegate:** Nonie, head of the Natural Resource Committee.
+<strong>Z:</strong> There are only three of them in the group.
 
-**Z:** There are only three of them in the group.
+<strong>Delegate:</strong> "Center" Bernard, leader of the Mankind Caucus ... Ugh, forget it.
 
-**Delegate:** "Center" Bernard, leader of the Mankind Caucus ... Ugh, forget it.
+<strong>Z:</strong> Bernard?
 
-**Z:** Bernard?
+<strong>Z:</strong> Yes, he can be our man. He is eloquent and leads a group of 11. All of the 11 are his loyal followers.
 
-**Z:** Yes, he can be our man. He is eloquent and leads a group of 11. All of the 11 are his loyal followers.
+<strong>Z:</strong> Why is he uncommitted? I thought he would be the first to vote.
 
-**Z:** Why is he uncommitted? I thought he would be the first to vote.
+<strong>Delegate:</strong> Perhaps they believe it's a sure bet ...
 
-**Delegate:** Perhaps they believe it's a sure bet ...
+<strong>Z:</strong> Find out what he's been up to.
 
-**Z:** Find out what he's been up to.
+<strong>Delegate:</strong> But Madam Z, are you sure you want to cooperate with him? This doesn't make any sense. We don't even serve the same group.
 
-**Delegate:** But Madam Z, are you sure you want to cooperate with him? This doesn't make any sense. We don't even serve the same group.
+<strong>Z:</strong> Mark, we are all serving for the Foundation's future.
 
-**Z:** Mark, we are all serving for the Foundation's future.
+<strong>Z:</strong> I just want to know what he needs now.
 
-**Z:** I just want to know what he needs now.
+<strong>Delegate:</strong> ...
 
-**Delegate:** ...
+<strong>Delegate:</strong> The office in Chicago, U.S.
 
-**Delegate:** The office in Chicago, U.S.
+<strong>Delegate:</strong> He is trying to cover that region with his influence.
 
-**Delegate:** He is trying to cover that region with his influence.
+<strong>Delegate:</strong> Bernard believes the employees there are guilty of serious dereliction of duty: they discriminate against humans of different classes and are suspected of committing electoral fraud in collusion with the local capitals.
 
-**Delegate:** Bernard believes the employees there are guilty of serious dereliction of duty: they discriminate against humans of different classes and are suspected of committing electoral fraud in collusion with the local capitals.
+<strong>Delegate:</strong> The Supreme Court's investigators have already intervened.
 
-**Delegate:** The Supreme Court's investigators have already intervened.
+<strong>Delegate:</strong> But they cannot go out due to the "Storm" right now ... so the case is pending investigation.
 
-**Delegate:** But they cannot go out due to the "Storm" right now ... so the case is pending investigation.
+<strong>Z:</strong> Chicago office ... I've read the reports on there ...
 
-**Z:** Chicago office ... I've read the reports on there ...
+<strong>Z:</strong> I see.
 
-**Z:** I see.
+<strong>Z:</strong> Great. Exactly what we can help with.
 
-**Z:** Great. Exactly what we can help with.
+<strong>Delegate:</strong> Through what?
 
-**Delegate:** Through what?
+<strong>Z:</strong> Through Sonetto.
 
-**Z:** Through Sonetto.
+<strong>Z:</strong> I have a meeting with her on Friday ...
 
-**Z:** I have a meeting with her on Friday ...
-
-**Z:** This may lead us to a win-win situation.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Z:</strong> This may lead us to a win-win situation.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ① The Hardest Mode
 
@@ -4271,7 +2946,6 @@ The room is in complete silence except for the slight noise of flipping pages.
 > **Action：** Press the button
 
 This is the victory you deserve.
-
 
 ### Trail · Legwork
 
@@ -4305,7 +2979,6 @@ Legwork
 
 ???: You see? You need to divide them into groups, and divide and divide ... until you break a huge entity into small groups, as small as possible. That’s when they are able to clean the vomit on the living room floor effectively and emotionlessly!
 
-
 ---
 
 <a id="episode-10415"></a>
@@ -4314,131 +2987,122 @@ Legwork
 > Be burnt, be torn, be hidden in the corner, then be pecked up by a bird.
 
 <!-- reader-body:start -->
-> **Title card：** From the Ashes
+<strong>Follower I:</strong> Best wishes for the upcoming victory!
 
-**Follower I:** Best wishes for the upcoming victory!
+<strong>Follower II:</strong> It will be the final vote soon. It's a stunning victory for us ... Cheers!
 
-**Follower II:** It will be the final vote soon. It's a stunning victory for us ... Cheers!
+<strong>Bernard:</strong> Cheers! May the peace be with us!
 
-**Bernard:** Cheers! May the peace be with us!
+<em>The group is fully immersed in the joy brought by the collective glory.</em>
 
-The group is fully immersed in the joy brought by the collective glory.
+<strong>Z:</strong> You're in a good mood.
 
-**Z:** You're in a good mood.
+<strong>Follower I:</strong> ...!
 
-**Follower I:** ...!
+<strong>Bernard:</strong> Z?
 
-**Bernard:** Z?
+<strong>Follower II:</strong> You must be in the wrong room.
 
-**Follower II:** You must be in the wrong room.
+<strong>Follower II:</strong> You can't find those friends who tell balderdash here.
 
-**Follower II:** You can't find those friends who tell balderdash here.
+<em>Bernard stops them with a wag of a hand. He pushes his way through the crowd and comes up to her.</em>
 
-Bernard stops them with a wag of a hand. He pushes his way through the crowd and comes up to her.
+<strong>Bernard:</strong> What brings you here, our honorable committee member?
 
-**Bernard:** What brings you here, our honorable committee member?
+<strong>Z:</strong> May I have a word with you, Bernard?
 
-**Z:** May I have a word with you, Bernard?
+<strong>Bernard:</strong> Let me check my watch again. Hmm, it's three in the afternoon. I don't think I've drunk that much.
 
-**Bernard:** Let me check my watch again. Hmm, it's three in the afternoon. I don't think I've drunk that much.
+<strong>Bernard:</strong> Could you repeat that again?
 
-**Bernard:** Could you repeat that again?
+<strong>Bernard:</strong> You want me, to canvass, for you?
 
-**Bernard:** You want me, to canvass, for you?
+<strong>Z:</strong> To be more precise, to form a partnership.
 
-**Z:** To be more precise, to form a partnership.
+<strong>Bernard:</strong> My my, what a creative idea.
 
-**Bernard:** My my, what a creative idea.
+<strong>Bernard:</strong> What can you offer?
 
-**Bernard:** What can you offer?
+<strong>Bernard:</strong> Not supporting such a stupid draft next time?
 
-**Bernard:** Not supporting such a stupid draft next time?
+<strong>Bernard:</strong> Or recruiting new arcanists for our caucus?
 
-**Bernard:** Or recruiting new arcanists for our caucus?
+<strong>Z:</strong> What about a witness for the case of Chicago office?
 
-**Z:** What about a witness for the case of Chicago office?
+<strong>Bernard:</strong> ...
 
-**Bernard:** ...
+<em>He instantly frowns.</em>
 
-He instantly frowns.
+<strong>Bernard:</strong> Who is it? Give me the name.
 
-**Bernard:** Who is it? Give me the name.
+<strong>Z:</strong> I will if you collaborate with me.
 
-**Z:** I will if you collaborate with me.
+<strong>Z:</strong> Or talk to me with a better attitude.
 
-**Z:** Or talk to me with a better attitude.
+<strong>Bernard:</strong> ... I'm sorry.
 
-**Bernard:** ... I'm sorry.
+<strong>Bernard:</strong> Our philosophies have always been different, and that led to prejudice.
 
-**Bernard:** Our philosophies have always been different, and that led to prejudice.
+<strong>Bernard:</strong> But being mysterious won't show us sincerity for each other, right?
 
-**Bernard:** But being mysterious won't show us sincerity for each other, right?
+<strong>Z:</strong> A staff of mine is willing to testify as a witness. Her report can prove your point.
 
-**Z:** A staff of mine is willing to testify as a witness. Her report can prove your point.
+<strong>Bernard:</strong> Strong enough to prove their negligence?
 
-**Bernard:** Strong enough to prove their negligence?
+<strong>Z:</strong> It depends on the special prosecutor.
 
-**Z:** It depends on the special prosecutor.
+<strong>Z:</strong> But the evidence is strong enough to prove that you're innocent from setting up others out of your personal interest.
 
-**Z:** But the evidence is strong enough to prove that you're innocent from setting up others out of your personal interest.
+<strong>Bernard:</strong> ...
 
-**Bernard:** ...
+<em>He can't help breaking into laughter.</em>
 
-He can't help breaking into laughter.
+<strong>Bernard:</strong> Looks like you've got your own little bird.
 
-**Bernard:** Looks like you've got your own little bird.
+<strong>Bernard:</strong> The management there sucks. They don't serve humans or arcanists. They are just puppets manipulated by money.
 
-**Bernard:** The management there sucks. They don't serve humans or arcanists. They are just puppets manipulated by money.
+<strong>Bernard:</strong> I wanna bring order back to that place.
 
-**Bernard:** I wanna bring order back to that place.
+<strong>Bernard:</strong> And I've collected quite a lot of evidence against them.
 
-**Bernard:** And I've collected quite a lot of evidence against them.
+<strong>Bernard:</strong> Yet the most ridiculous thing happened: in the second week after I submitted the investigation application to the Supreme Court ...
 
-**Bernard:** Yet the most ridiculous thing happened: in the second week after I submitted the investigation application to the Supreme Court ...
+<strong>Bernard:</strong> The evidence was gone.
 
-**Bernard:** The evidence was gone.
+<strong>Bernard:</strong> My men found their charred pieces in the garbage room ... Someone threw them into the shredding incinerator.
 
-**Bernard:** My men found their charred pieces in the garbage room ... Someone threw them into the shredding incinerator.
+<strong>Bernard:</strong> It was like I could do nothing but surrender.
 
-**Bernard:** It was like I could do nothing but surrender.
+<strong>Z:</strong> You have a wolf by your ears ... I understand.
 
-**Z:** You have a wolf by your ears ... I understand.
+<em>Bernard takes a deep breath before he starts to talk again.</em>
 
-Bernard takes a deep breath before he starts to talk again.
+<strong>Bernard:</strong> But you're asking for too much.
 
-**Bernard:** But you're asking for too much.
+<strong>Bernard:</strong> Eleven votes? We're on the opposite side. I can never persuade all of them to vote for you.
 
-**Bernard:** Eleven votes? We're on the opposite side. I can never persuade all of them to vote for you.
+<strong>Bernard:</strong> Besides, the court session of the Chicago case starts later than the final vote ...
 
-**Bernard:** Besides, the court session of the Chicago case starts later than the final vote ...
+<strong>Bernard:</strong> Don't tell me you want the service before you pay for it.
 
-**Bernard:** Don't tell me you want the service before you pay for it.
+<strong>Z:</strong> Don't worry. You can vote after testifying.
 
-**Z:** Don't worry. You can vote after testifying.
+<strong>Bernard:</strong> How are you gonna do that?
 
-**Bernard:** How are you gonna do that?
+<strong>Z:</strong> I will do what I can, in my power.
 
-**Z:** I will do what I can, in my power.
+<strong>Z:</strong> The vote won't start so soon.
 
-**Z:** The vote won't start so soon.
+<em>He raises one eyebrow.</em>
 
-He raises one eyebrow.
+<strong>Bernard:</strong> I can try for nine votes ... or ten.
 
-**Bernard:** I can try for nine votes ... or ten.
+<strong>Bernard:</strong> For the appreciation of your political resourcefulness.
 
-**Bernard:** For the appreciation of your political resourcefulness.
+<em>Madam Z holds the hand waiting in front of her.</em>
 
-Madam Z holds the hand waiting in front of her.
-
-**Z:** Good luck making a better Chicago office, Bernard.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Z:</strong> Good luck making a better Chicago office, Bernard.
 <!-- reader-body:end -->
-
-
-
 
 ---
 
@@ -4448,71 +3112,69 @@ Madam Z holds the hand waiting in front of her.
 > Friendship first, my friend.
 
 <!-- reader-body:start -->
-> **Title card：** Contact Point
+<em>Unlike the other days, Constantine isn't by her desk today.</em>
 
-Unlike the other days, Constantine isn't by her desk today.
+<em>The light in the room stays off.</em>
 
-The light in the room stays off.
+<em>She has her back to the door, facing the window. Daylight slowly permeates into the dark room through the rigid marble windows.</em>
 
-She has her back to the door, facing the window. Daylight slowly permeates into the dark room through the rigid marble windows.
+<strong>Committee Member Ⅰ:</strong> It's Pedra.
 
-**Committee Member Ⅰ:** It's Pedra.
+<strong>Constantine:</strong> Come in.
 
-**Constantine:** Come in.
+<strong>Committee Member Ⅰ:</strong> I'm here to report the situation so far.
 
-**Committee Member Ⅰ:** I'm here to report the situation so far.
+<strong>Committee Member Ⅰ:</strong> Some neutral parties have tilted in favor of the draft.
 
-**Committee Member Ⅰ:** Some neutral parties have tilted in favor of the draft.
+<strong>Constantine:</strong> How many?
 
-**Constantine:** How many?
+<strong>Committee Member Ⅰ:</strong> Not a lot of them, but enough to make the votes even.
 
-**Committee Member Ⅰ:** Not a lot of them, but enough to make the votes even.
+<strong>Committee Member Ⅰ:</strong> They have always pursued revolution in the Foundation. Looks like Mark has finally persuaded them.
 
-**Committee Member Ⅰ:** They have always pursued revolution in the Foundation. Looks like Mark has finally persuaded them.
+<strong>Committee Member Ⅰ:</strong> I heard Ms. Z has been working hard on canvassing, too.
 
-**Committee Member Ⅰ:** I heard Ms. Z has been working hard on canvassing, too.
+<strong>Constantine:</strong> ...
 
-**Constantine:** ...
+<strong>Committee Member Ⅰ:</strong> But the number of the conservatives remains the same. We don't have to worry about that.
 
-**Committee Member Ⅰ:** But the number of the conservatives remains the same. We don't have to worry about that.
+<strong>Committee Member Ⅰ:</strong> I believe we will still prevail in the final vote days later.
 
-**Committee Member Ⅰ:** I believe we will still prevail in the final vote days later.
+<strong>Constantine:</strong> What about the other groups?
 
-**Constantine:** What about the other groups?
+<strong>Committee Member Ⅰ:</strong> Still functioning as usual, nothing special.
 
-**Committee Member Ⅰ:** Still functioning as usual, nothing special.
+<strong>Committee Member Ⅰ:</strong> By the way, Bernard and his men paid a visit to SPDM. I didn't get to talk to them.
 
-**Committee Member Ⅰ:** By the way, Bernard and his men paid a visit to SPDM. I didn't get to talk to them.
+<em>She turns back to face the window.</em>
 
-She turns back to face the window.
+<strong>Constantine:</strong> Thank you for the report.
 
-**Constantine:** Thank you for the report.
+<strong>Committee Member Ⅰ:</strong> ...
 
-**Committee Member Ⅰ:** ...
+<strong>Constantine:</strong> She has never been so persistent.
 
-**Constantine:** She has never been so persistent.
-
-**Constantine:** Do you know why she's been so different this time, Pedra?
+<strong>Constantine:</strong> Do you know why she's been so different this time, Pedra?
 
 Sports Field of the SPDM
 
-**Committee Member Ⅱ:** I didn't realize you had time to invite me to play table tennis.
+<strong>Committee Member Ⅱ:</strong> I didn't realize you had time to invite me to play table tennis.
 
-**Committee Member Ⅱ:** Or ... are you actually here to lobby, Madam Z?
+<strong>Committee Member Ⅱ:</strong> Or ... are you actually here to lobby, Madam Z?
 
-**Z:** Heh heh ... I'll say both, Katz.
+<strong>Z:</strong> Heh heh ... I'll say both, Katz.
 
-**Z:** Back then when I was a student, I'd often invite my classmates to play ping-pong after we left the laboratory.
+<strong>Z:</strong> Back then when I was a student, I'd often invite my classmates to play ping-pong after we left the laboratory.
 
-**Z:** A cold shower after getting soaked in sweat is a piece of memory I can't forget.
+<strong>Z:</strong> A cold shower after getting soaked in sweat is a piece of memory I can't forget.
 
-**Committee Member Ⅱ:** Heh heh ... you remind me of the old days in the table tennis varsity.
+<strong>Committee Member Ⅱ:</strong> Heh heh ... you remind me of the old days in the table tennis varsity.
 
-**Committee Member Ⅱ:** You're the only one I can practice with here.
+<strong>Committee Member Ⅱ:</strong> You're the only one I can practice with here.
 
-**Committee Member Ⅱ:** Serve it, Madam Z.
+<strong>Committee Member Ⅱ:</strong> Serve it, Madam Z.
 
-**Committee Member Ⅱ:** Let's compete.
+<strong>Committee Member Ⅱ:</strong> Let's compete.
 
 ***
 
@@ -4520,72 +3182,66 @@ COMBAT:
 
 ***
 
-**Committee Member Ⅱ:** Hahaha ...! Backhand chop? Great, great.
+<strong>Committee Member Ⅱ:</strong> Hahaha ...! Backhand chop? Great, great.
 
-She nimbly picks up the white ball and bows.
+<em>She nimbly picks up the white ball and bows.</em>
 
-**Committee Member Ⅱ:** Again. Ready to go!
+<strong>Committee Member Ⅱ:</strong> Again. Ready to go!
 
-**Z:** Hey!
+<strong>Z:</strong> Hey!
 
-**Committee Member Ⅱ:** Nice shot!
+<strong>Committee Member Ⅱ:</strong> Nice shot!
 
-Madam Z strikes. The little ball flies over the net in an extremely low parabola, and goes into the unguarded corner of the table.
+<em>Madam Z strikes. The little ball flies over the net in an extremely low parabola, and goes into the unguarded corner of the table.</em>
 
-Katz turns her body to one side, striking the ball back confidently.
+<em>Katz turns her body to one side, striking the ball back confidently.</em>
 
-**Z:** We're planning to revise some articles in the draft.
+<strong>Z:</strong> We're planning to revise some articles in the draft.
 
-**Committee Member Ⅱ:** Which articles?
+<strong>Committee Member Ⅱ:</strong> Which articles?
 
-**Z:** The articles about strengthening the control of registered arcanists.
+<strong>Z:</strong> The articles about strengthening the control of registered arcanists.
 
-**Z:** You're right. We do need to improve the credibility of the Foundation in the outside world.
+<strong>Z:</strong> You're right. We do need to improve the credibility of the Foundation in the outside world.
 
-**Committee Member Ⅱ:** Tell me more.
+<strong>Committee Member Ⅱ:</strong> Tell me more.
 
-**Z:** The Timekeeper's power to discipline should be transferred back to the School of Discipline and the Foundation.
+<strong>Z:</strong> The Timekeeper's power to discipline should be transferred back to the School of Discipline and the Foundation.
 
-**Z:** The Foundation will conduct a unified risk assessment on arcanists.
+<strong>Z:</strong> The Foundation will conduct a unified risk assessment on arcanists.
 
-**Z:** To ensure this team is always under control.
+<strong>Z:</strong> To ensure this team is always under control.
 
-**Committee Member Ⅱ:** But in fact it still belongs to the Timekeeper, right?
+<strong>Committee Member Ⅱ:</strong> But in fact it still belongs to the Timekeeper, right?
 
-**Z:** That is our minimum requirement and it will not change.
+<strong>Z:</strong> That is our minimum requirement and it will not change.
 
-**Committee Member Ⅱ:** Heh heh ...
+<strong>Committee Member Ⅱ:</strong> Heh heh ...
 
-**Committee Member Ⅱ:** I didn't expect you to compromise.
+<strong>Committee Member Ⅱ:</strong> I didn't expect you to compromise.
 
-**Z:** It's not a compromise. It's a reasonable amendment to the draft.
+<strong>Z:</strong> It's not a compromise. It's a reasonable amendment to the draft.
 
-**Z:** Transferring the power of education and discipline to the Foundation will help lower the budget and reduce the pressure on Vertin.
+<strong>Z:</strong> Transferring the power of education and discipline to the Foundation will help lower the budget and reduce the pressure on Vertin.
 
-**Committee Member Ⅱ:** And you would even lobby an opponent, me, for this amendment.
+<strong>Committee Member Ⅱ:</strong> And you would even lobby an opponent, me, for this amendment.
 
-**Z:** A reasonable appeal shouldn't be rejected just because it is raised by a different faction.
+<strong>Z:</strong> A reasonable appeal shouldn't be rejected just because it is raised by a different faction.
 
-**Z:** The Foundation needs solidarity, not contradiction.
+<strong>Z:</strong> The Foundation needs solidarity, not contradiction.
 
-**Z:** If the draft is meant to pass, I will do whatever I can to make it meet most expectations.
+<strong>Z:</strong> If the draft is meant to pass, I will do whatever I can to make it meet most expectations.
 
-**Z:** Just like this ping-pong game …
+<strong>Z:</strong> Just like this ping-pong game …
 
-**Z:** Friendship first, competition second.
+<strong>Z:</strong> Friendship first, competition second.
 
-**Z:** Legislation shall serve the people.
+<strong>Z:</strong> Legislation shall serve the people.
 
-**Committee Member Ⅱ:** You have my vote, Madam Z.
+<strong>Committee Member Ⅱ:</strong> You have my vote, Madam Z.
 
-**Z:** Heh heh ... A vote is not the only thing I need, Katz.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Z:</strong> Heh heh ... A vote is not the only thing I need, Katz.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ① Ball Game
 
@@ -4659,8 +3315,6 @@ Ball Game
 
 You received applause and admiration.
 
-
-
 ---
 
 <a id="episode-10417"></a>
@@ -4669,279 +3323,136 @@ You received applause and admiration.
 > A sentence falls down in to a cave, and breaks into countless words.
 
 <!-- reader-body:start -->
-Days later
+<em>Days later</em>
 
 Foundation Chamber
 
-**Chairwoman:** Constantine.
+<strong>Chairwoman:</strong> Constantine.
 
-Constantine, sitting behind the rostrum, looks up. She takes off her reading glasses and closes the book in her hand.
+<em>Constantine, sitting behind the rostrum, looks up. She takes off her reading glasses and closes the book in her hand.</em>
 
-**Constantine:** Has the voting started?
+<strong>Constantine:</strong> Has the voting started?
 
-**Constantine:** You see, here is the number of votes I have estimated. The pro-drafts will lose by five votes to their opponent.
+<strong>Constantine:</strong> You see, here is the number of votes I have estimated. The pro-drafts will lose by five votes to their opponent.
 
-**Constantine:** Don't forget our bet.
+<strong>Constantine:</strong> Don't forget our bet.
 
-**Constantine:** The one who loses will pay for the new stamps.
+<strong>Constantine:</strong> The one who loses will pay for the new stamps.
 
-**Chairwoman:** The final vote is not today ... I'm afraid.
+<strong>Chairwoman:</strong> The final vote is not today ... I'm afraid.
 
-She has a complicated look on her face.
+<em>She has a complicated look on her face.</em>
 
-**Chairwoman:** Z's speech is still ongoing.
+<strong>Chairwoman:</strong> Z's speech is still ongoing.
 
-**Chairwoman:** She has just started the part on Article 3, Section 5 of the rules of procedure ...
+<strong>Chairwoman:</strong> She has just started the part on Article 3, Section 5 of the rules of procedure ...
 
-**Chairwoman:** But the speech has already lasted seven hours.
+<strong>Chairwoman:</strong> But the speech has already lasted seven hours.
 
-**Chairwoman:** Even some delegates have left.
+<strong>Chairwoman:</strong> Even some delegates have left.
 
-**Constantine:** What ...
+<strong>Constantine:</strong> What ...
 
-She smiles, surprised.
+<em>She smiles, surprised.</em>
 
-**Constantine:** A filibuster?
+<strong>Constantine:</strong> A filibuster?
 
-**Chairwoman:** Yes, and Katz's speech will be right after that.
+<strong>Chairwoman:</strong> Yes, and Katz's speech will be right after that.
 
-**Chairwoman:** So I guess the final vote won't start until tomorrow.
+<strong>Chairwoman:</strong> So I guess the final vote won't start until tomorrow.
 
-**Constantine:** ...
+<strong>Constantine:</strong> ...
 
-**Chairwoman:** That won't make a difference. Delaying the vote won't change the result.
+<strong>Chairwoman:</strong> That won't make a difference. Delaying the vote won't change the result.
 
-Constantine sighs.
+<em>Constantine sighs.</em>
 
-**Constantine:** \*sighs\* We don't know yet.
+<strong>Constantine:</strong> \*sighs\* We don't know yet.
 
-**Constantine:** I didn't expect that she would be trying so hard.
+<strong>Constantine:</strong> I didn't expect that she would be trying so hard.
 
-**Constantine:** But for me, this is not necessarily bad news.
+<strong>Constantine:</strong> But for me, this is not necessarily bad news.
 
-**Constantine:** The filibuster will only have two outcomes.
+<strong>Constantine:</strong> The filibuster will only have two outcomes.
 
-**Constantine:** It is either one of the parties wins over two-thirds of support and gains victory, or both parties get stuck in a tug of war.
+<strong>Constantine:</strong> It is either one of the parties wins over two-thirds of support and gains victory, or both parties get stuck in a tug of war.
 
-**Constantine:** If this tug of war doesn't end with a clear outcome, the Storm Reformation will end up completely dead and forbidden to be discussed within five years.
+<strong>Constantine:</strong> If this tug of war doesn't end with a clear outcome, the <em>Storm Reformation</em> will end up completely dead and forbidden to be discussed within five years.
 
-**Constantine:** Are the stakes ... getting too high?
+<strong>Constantine:</strong> Are the stakes ... getting too high?
 
-Someone trots over from the doorway. As he comes up to them, he bends over so that only Constantine can hear him.
+<em>Someone trots over from the doorway. As he comes up to them, he bends over so that only Constantine can hear him.</em>
 
-**Chief of Staff:** Madam Vice President.
+<strong>Chief of Staff:</strong> Madam Vice President.
 
-**Chief of Staff:** Mr. President came back from the Pax House.
+<strong>Chief of Staff:</strong> Mr. President came back from the Pax House.
 
-**Constantine:** ...!
+<strong>Constantine:</strong> ...!
 
-**Constantine:** I will go see him now.
+<strong>Constantine:</strong> I will go see him now.
 
-**Chief of Staff:** He is waiting for you in the office.
+<strong>Chief of Staff:</strong> He is waiting for you in the office.
 
-It has been over a year since they last met.
+<em>It has been over a year since they last met.</em>
 
-Constantine quickly trots along the hallway.
+<em>Constantine quickly trots along the hallway.</em>
 
-The window is clear enough to give reflections. She stops and fixes her collar.
+<em>The window is clear enough to give reflections. She stops and fixes her collar.</em>
 
-The door is left half open.
+<em>The door is left half open.</em>
 
-**Constantine:** Mr. President …
+<strong>Constantine:</strong> Mr. President …
 
-**Constantine:** Good day to you, sir. May the peace be with us.
+<strong>Constantine:</strong> Good day to you, sir. May the peace be with us.
 
-**President:** May the peace be with us.
+<strong>President:</strong> May the peace be with us.
 
-**Constantine:** Are you feeling better these days?
+<strong>Constantine:</strong> Are you feeling better these days?
 
-**President:** I can still hang in for a few years. Thank you.
+<strong>President:</strong> I can still hang in for a few years. Thank you.
 
-**Constantine:** Are they doing alright?
+<strong>Constantine:</strong> Are they doing alright?
 
-**President:** Just as usual. Nothing to worry about.
+<strong>President:</strong> Just as usual. Nothing to worry about.
 
-He gives Constantine a small wave in the shadow.
+<em>He gives Constantine a small wave in the shadow.</em>
 
-She walks up to him.
+<em>She walks up to him.</em>
 
-**President:** I'll stay in the Foundation these months.
+<strong>President:</strong> I'll stay in the Foundation these months.
 
-**President:** The agenda is well arranged.
+<strong>President:</strong> The agenda is well arranged.
 
-**President:** There is something more important that I must tell you in person.
+<strong>President:</strong> There is something more important that I must tell you in person.
 
-Constantine nods, and bends over to listen.
+<em>Constantine nods, and bends over to listen.</em>
 
-The shadow of the president casts on her.
+<em>The shadow of the president casts on her.</em>
 
-The rusty, feeble words are difficult to catch, but the meaning of every word makes her eyes wide open out of shock.
+<em>The rusty, feeble words are difficult to catch, but the meaning of every word makes her eyes wide open out of shock.</em>
 
-**Constantine:** ...!
+<strong>Constantine:</strong> ...!
 
-**Constantine:** This, is their judgment?
+<strong>Constantine:</strong> This, is their judgment?
 
-**President:** Yes.
+<strong>President:</strong> Yes.
 
-**Constantine:** ...
+<strong>Constantine:</strong> ...
 
-**Constantine:** Then ... I have no objection to it.
+<strong>Constantine:</strong> Then ... I have no objection to it.
 
-She slowly resumes standing, then retreats for a few steps and almost falls on the floor.
+<em>She slowly resumes standing, then retreats for a few steps and almost falls on the floor.</em>
 
-**President:** Hold tight, my friend.
+<strong>President:</strong> Hold tight, my friend.
 
-She supports herself by the file cabinet.
+<em>She supports herself by the file cabinet.</em>
 
-**Constantine:** Excuse me.
+<strong>Constantine:</strong> Excuse me.
 
-**Constantine:** I have to admit I was surprised.
+<strong>Constantine:</strong> I have to admit I was surprised.
 
-**Constantine:** Thank you for telling me this.
+<strong>Constantine:</strong> Thank you for telling me this.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A sentence falls down in to a cave, and breaks into countless words.
-
-> **Title card：** Echoes in the Dark
-
-Days later
-
-> **Title card：** Foundation Chamber
-
-**Chairwoman**：Constantine.
-
-Constantine, sitting behind the rostrum, looks up. She takes off her reading glasses and closes the book in her hand.
-
-**Constantine**：Has the voting started?
-
-**Constantine**：You see, here is the number of votes I have estimated. The pro-drafts will lose by five votes to their opponent.
-
-**Constantine**：Don't forget our bet.
-
-**Constantine**：The one who loses will pay for the new stamps.
-
-**Chairwoman**：The final vote is not today ... I'm afraid.
-
-She has a complicated look on her face.
-
-**Chairwoman**：Z's speech is still ongoing.
-
-**Chairwoman**：She has just started the part on Article 3, Section 5 of the rules of procedure ...
-
-**Chairwoman**：But the speech has already lasted seven hours.
-
-**Chairwoman**：Even some delegates have left.
-
-**Constantine**：What ...
-
-She smiles, surprised.
-
-**Constantine**：A filibuster?
-
-**Chairwoman**：Yes, and Katz's speech will be right after that.
-
-**Chairwoman**：So I guess the final vote won't start until tomorrow.
-
-**Constantine**：...
-
-**Chairwoman**：That won't make a difference. Delaying the vote won't change the result.
-
-Constantine sighs.
-
-**Constantine**：*sighs* We don't know yet.
-
-**Constantine**：I didn't expect that she would be trying so hard.
-
-**Constantine**：But for me, this is not necessarily bad news.
-
-**Constantine**：The filibuster will only have two outcomes.
-
-**Constantine**：It is either one of the parties wins over two-thirds of support and gains victory, or both parties get stuck in a tug of war.
-
-**Constantine**：If this tug of war doesn't end with a clear outcome, the Storm Reformation will end up completely dead and forbidden to be discussed within five years.
-
-**Constantine**：Are the stakes ... getting too high?
-
-Someone trots over from the doorway. As he comes up to them, he bends over so that only Constantine can hear him.
-
-**Chief of Staff**：Madam Vice President.
-
-**Chief of Staff**：Mr. President came back from the Pax House.
-
-**Constantine**：...!
-
-**Constantine**：I will go see him now.
-
-**Chief of Staff**：He is waiting for you in the office.
-
-It has been over a year since they last met.
-
-Constantine quickly trots along the hallway.
-
-The window is clear enough to give reflections. She stops and fixes her collar.
-
-The door is left half open.
-
-**Constantine**：Mr. President …
-
-**Constantine**：Good day to you, sir. May the peace be with us.
-
-**President**：May the peace be with us.
-
-**Constantine**：Are you feeling better these days?
-
-**President**：I can still hang in for a few years. Thank you.
-
-**Constantine**：Are they doing alright?
-
-**President**：Just as usual. Nothing to worry about.
-
-He gives Constantine a small wave in the shadow.
-
-She walks up to him.
-
-**President**：I'll stay in the Foundation these months.
-
-**President**：The agenda is well arranged.
-
-**President**：There is something more important that I must tell you in person.
-
-Constantine nods, and bends over to listen.
-
-The shadow of the president casts on her.
-
-The rusty, feeble words are difficult to catch, but the meaning of every word makes her eyes wide open out of shock.
-
-**Constantine**：...!
-
-**Constantine**：This, is their judgment?
-
-**President**：Yes.
-
-**Constantine**：...
-
-**Constantine**：Then ... I have no objection to it.
-
-She slowly resumes standing, then retreats for a few steps and almost falls on the floor.
-
-**President**：Hold tight, my friend.
-
-She supports herself by the file cabinet.
-
-**Constantine**：Excuse me.
-
-**Constantine**：I have to admit I was surprised.
-
-**Constantine**：Thank you for telling me this.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Dances with Fire
 
@@ -5031,7 +3542,6 @@ Dances with Fire
 
 ???: ... Look at where you are. Paulina also once stood here.
 
-
 ---
 
 <a id="episode-10418"></a>
@@ -5040,113 +3550,111 @@ Dances with Fire
 > Footprints. Muddy, determined footprints in lines on the white marble floor are easily recognizable.
 
 <!-- reader-body:start -->
-> **Title card：** Road of a Puppy
+<strong>Sonetto:</strong> As witness?
 
-**Sonetto:** As witness?
+<strong>Z:</strong> Yes. Your report means a lot to him.
 
-**Z:** Yes. Your report means a lot to him.
+<strong>Sonetto:</strong> I ... I can provide the report, but I have no experience in court hearings ...
 
-**Sonetto:** I ... I can provide the report, but I have no experience in court hearings ...
+<strong>Sonetto:</strong> If I say something wrong, will it affect the special prosecutor's decision?
 
-**Sonetto:** If I say something wrong, will it affect the special prosecutor's decision?
+<em>That's an unexpected question. Madam Z's voice turns gentle and soft after a moment of speechlessness.</em>
 
-That's an unexpected question. Madam Z's voice turns gentle and soft after a moment of speechlessness.
+<strong>Z:</strong> Sonetto, testifying is not taking exams. The court doesn't need a skillful witness.
 
-**Z:** Sonetto, testifying is not taking exams. The court doesn't need a skillful witness.
+<strong>Z:</strong> Just honestly tell them what you saw. Focus on the point and don't distort the facts.
 
-**Z:** Just honestly tell them what you saw. Focus on the point and don't distort the facts.
+<strong>Z:</strong> The Supreme Court ... they value the sense of justice of the youth.
 
-**Z:** The Supreme Court ... they value the sense of justice of the youth.
+<strong>Sonetto:</strong> Sense of justice ...
 
-**Sonetto:** Sense of justice ...
+<strong>Z:</strong> And that's a noble quality you have.
 
-**Z:** And that's a noble quality you have.
-
-**Sonetto:** I will do my best, Madam Z.
+<strong>Sonetto:</strong> I will do my best, Madam Z.
 
 The meeting room
 
-**Special Prosecutor:** Call the witness.
+<strong>Special Prosecutor:</strong> Call the witness.
 
-Entangled by the crowd, Sonetto walks into the court.
+<em>Entangled by the crowd, Sonetto walks into the court.</em>
 
-In front of her, the special prosecutor has an almost godlike solemn look on her face.
+<em>In front of her, the special prosecutor has an almost godlike solemn look on her face.</em>
 
-**Sonetto:** Greetings. May the peace be with us.
+<strong>Sonetto:</strong> Greetings. May the peace be with us.
 
-**Special Prosecutor:** May the peace be with us.
+<strong>Special Prosecutor:</strong> May the peace be with us.
 
-**Special Prosecutor:** Sonetto, as informed by the subpoena, you have been called forth by the accuser, Bernard Wilson, to testify as the witness in court. Could you specify the relationship between you and the accuser?
+<strong>Special Prosecutor:</strong> Sonetto, as informed by the subpoena, you have been called forth by the accuser, Bernard Wilson, to testify as the witness in court. Could you specify the relationship between you and the accuser?
 
-**Sonetto:** We did not know each other. I heard of him at work, but we rarely worked together.
+<strong>Sonetto:</strong> We did not know each other. I heard of him at work, but we rarely worked together.
 
-**Special Prosecutor:** Then why did he call you?
+<strong>Special Prosecutor:</strong> Then why did he call you?
 
-**Sonetto:** I was one of the parties involved in the 1929 "Storm" incident. I submitted a detailed report of that. He searched the database and found the report, so he made a request for access to my supervisor, Madam Z.
+<strong>Sonetto:</strong> I was one of the parties involved in the 1929 "Storm" incident. I submitted a detailed report of that. He searched the database and found the report, so he made a request for access to my supervisor, Madam Z.
 
-**Sonetto:** Then, Madam Z asked if I would be willing to provide the report and attend court as witness.
+<strong>Sonetto:</strong> Then, Madam Z asked if I would be willing to provide the report and attend court as witness.
 
-**Special Prosecutor:** Could you tell me the reason why you agreed to testify?
+<strong>Special Prosecutor:</strong> Could you tell me the reason why you agreed to testify?
 
-**Sonetto:** I ... My immediate supervisor is having a long-term treatment, and there are more time slots available on my schedule.
+<strong>Sonetto:</strong> I ... My immediate supervisor is having a long-term treatment, and there are more time slots available on my schedule.
 
-**Sonetto:** I am happy to be able to make a difference during the time, and defend the established facts.
+<strong>Sonetto:</strong> I am happy to be able to make a difference during the time, and defend the established facts.
 
-**Sonetto:** More importantly ...
+<strong>Sonetto:</strong> More importantly ...
 
-Sonetto musters her courage and presents a box of files on the desk.
+<em>Sonetto musters her courage and presents a box of files on the desk.</em>
 
-**Sonetto:** I, personally, believe that there is still much room for improvement for the Foundation's office in Chicago in the United States.
+<strong>Sonetto:</strong> I, personally, believe that there is still much room for improvement for the Foundation's office in Chicago in the United States.
 
-The special prosecutor seems slightly surprised.
+<em>The special prosecutor seems slightly surprised.</em>
 
-**Special Prosecutor:** What is this? Ms. Sonetto.
+<strong>Special Prosecutor:</strong> What is this? Ms. Sonetto.
 
-**Sonetto:** This is a record of all my travels from the time I received the promotion order in the research center to go to the office in Chicago in the United States, to the time I went back to the headquarters of the Foundation when the "Storm" came.
+<strong>Sonetto:</strong> This is a record of all my travels from the time I received the promotion order in the research center to go to the office in Chicago in the United States, to the time I went back to the headquarters of the Foundation when the "Storm" came.
 
-**Sonetto:** This is the field report and diary I wrote about the "Storm" in 1929.
+<strong>Sonetto:</strong> This is the field report and diary I wrote about the "Storm" in 1929.
 
-**Special Prosecutor:** What point do you make?
+<strong>Special Prosecutor:</strong> What point do you make?
 
-**Sonetto:** I would like to prove that the Foundation's office in Chicago in the United States violated the declaration "Fight for the Peace and Order of Mankind" and the rights of some humans and arcanists.
+<strong>Sonetto:</strong> I would like to prove that the Foundation's office in Chicago in the United States violated the declaration "Fight for the Peace and Order of Mankind" and the rights of some humans and arcanists.
 
-**???:** You are tarnishing our reputation!
+<strong>???:</strong> You are tarnishing our reputation!
 
-Someone leaps to his feet on the other side of the table.
+<em>Someone leaps to his feet on the other side of the table.</em>
 
-He is the assigned director of this constituency, the defendant of this court.
+<em>He is the assigned director of this constituency, the defendant of this court.</em>
 
-**The Defendant:** I request a debate duel. I won't allow her to distort the truth like this.
+<strong>The Defendant:</strong> I request a debate duel. I won't allow her to distort the truth like this.
 
-**Special Prosecutor:** Mr. Seth, I haven't checked these files yet.
+<strong>Special Prosecutor:</strong> Mr. Seth, I haven't checked these files yet.
 
-**Special Prosecutor:** Silence, please.
+<strong>Special Prosecutor:</strong> Silence, please.
 
-**The Defendant:** Your Honor, you can examine the files one by one while we're having the debate duel.
+<strong>The Defendant:</strong> Your Honor, you can examine the files one by one while we're having the debate duel.
 
-**The Defendant:** I can't bear to see the long history of our office slandered in this way by a newcomer. I demand a duel with her.
+<strong>The Defendant:</strong> I can't bear to see the long history of our office slandered in this way by a newcomer. I demand a duel with her.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Special Prosecutor:** Sonetto is an investigator with rich combat experience. There is no good dueling with her.
+<strong>Special Prosecutor:</strong> Sonetto is an investigator with rich combat experience. There is no good dueling with her.
 
-The special prosecutor turns to Sonetto.
+<em>The special prosecutor turns to Sonetto.</em>
 
-**Special Prosecutor:** Do you accept the debate duel?
+<strong>Special Prosecutor:</strong> Do you accept the debate duel?
 
-**Sonetto:** I have no objection, madam.
+<strong>Sonetto:</strong> I have no objection, madam.
 
-The defendant's neck has turned scarlet out of anger.
+<em>The defendant's neck has turned scarlet out of anger.</em>
 
-The special prosecutor stands up and raises both of her arms.
+<em>The special prosecutor stands up and raises both of her arms.</em>
 
-**Special Prosecutor:** Please, to the stage, duelists.
+<strong>Special Prosecutor:</strong> Please, to the stage, duelists.
 
-**Special Prosecutor:** The debate during your duel will be faithfully recorded.
+<strong>Special Prosecutor:</strong> The debate during your duel will be faithfully recorded.
 
-**Special Prosecutor:** Three defeats in the debate of one side will end the duel.
+<strong>Special Prosecutor:</strong> Three defeats in the debate of one side will end the duel.
 
-**Special Prosecutor:** You have the floor now.
+<strong>Special Prosecutor:</strong> You have the floor now.
 
 ***
 
@@ -5154,134 +3662,128 @@ COMBAT:
 
 ***
 
-I have decades of historical materials of the office and know it better than anyone else.
+<em>I have decades of historical materials of the office and know it better than anyone else.</em>
 
-While you were in office for just ... three days?
+<em>While you were in office for just ... three days?</em>
 
-What makes you think your testimony is more valuable than my materials?
+<em>What makes you think your testimony is more valuable than my materials?</em>
 
-Whether the history is long or short, it does not affect the validity of the facts.
+<em>Whether the history is long or short, it does not affect the validity of the facts.</em>
 
-Article 78 of the International Law of Procedure states: any individual who has knowledge of the case and has an independent will is obliged to testify as witness.
+<em>Article 78 of the International Law of Procedure states: any individual who has knowledge of the case and has an independent will is obliged to testify as witness.</em>
 
-Hereon I shall prove the value of my testimony.
+<em>Hereon I shall prove the value of my testimony.</em>
 
-February 14th, 1929, after the "Storm."
+<em>February 14th, 1929, after the "Storm."</em>
 
-Half of the staff in the office were absent from work. I learned that "this was permitted by the director."
+<em>Half of the staff in the office were absent from work. I learned that "this was permitted by the director."</em>
 
-They were required to sell alcohol in speakeasies at night to make a profit for the office.
+<em>They were required to sell alcohol in speakeasies at night to make a profit for the office.</em>
 
-The malpractice at daytime was therefore tacitly approved. This can be found in Photo Appendix number 3-12-8.
+<em>The malpractice at daytime was therefore tacitly approved. This can be found in Photo Appendix number 3-12-8.</em>
 
-...?!
+<em>...?!</em>
 
-Slander! It's individual behavior of the employees who do not comply with the rules!
+<em>Slander! It's individual behavior of the employees who do not comply with the rules!</em>
 
-That morning, an hour and a half before my encounter with Timekeeper ...
+<em>That morning, an hour and a half before my encounter with Timekeeper ...</em>
 
-A procession appeared in the square in front of the office. They were mostly humans, with a few arcanists.
+<em>A procession appeared in the square in front of the office. They were mostly humans, with a few arcanists.</em>
 
-They were protesting against the high "registration fee" charged by the office for registering their identity information.
+<em>They were protesting against the high "registration fee" charged by the office for registering their identity information.</em>
 
-In addition, there was a racial brawl in the square, but the office did not send anyone to pacify the crowd or maintain the order.
+<em>In addition, there was a racial brawl in the square, but the office did not send anyone to pacify the crowd or maintain the order.</em>
 
-...
+<em>...</em>
 
-Do you have any evidence?
+<em>Do you have any evidence?</em>
 
-I wrote them in my diary ... Does that count as evidence?
+<em>I wrote them in my diary ... Does that count as evidence?</em>
 
-Yes. Please tell me which page it is on.
+<em>Yes. Please tell me which page it is on.</em>
 
-...
+<em>...</em>
 
-These are all insignificant glitches!
+<em>These are all insignificant glitches!</em>
 
-To be honest, you can find similar problems in any large institution in the world.
+<em>To be honest, you can find similar problems in any large institution in the world.</em>
 
-As long as we manage the office in a different way or change the staff, it would be improved!
+<em>As long as we manage the office in a different way or change the staff, it would be improved!</em>
 
-But you claimed that we violated the Declaration of Peace ... This is pure slander, gross defamation!
+<em>But you claimed that we violated the Declaration of Peace ... This is pure slander, gross defamation!</em>
 
-I am not slandering the office.
+<em>I am not slandering the office.</em>
 
-Schneider …
+<em>Schneider …</em>
 
-You refused to offer a human ... No, an entire family, the shelter of the Foundation.
+<em>You refused to offer a human ... No, an entire family, the shelter of the Foundation.</em>
 
 ***
 
-**Sonetto:** Schneider ... a friend we met in Chicago.
+<strong>Sonetto:</strong> Schneider ... a friend we met in Chicago.
 
-**Sonetto:** She once chose to join the Foundation under the pressure of both the "Storm" and Manus Vindictae.
+<strong>Sonetto:</strong> She once chose to join the Foundation under the pressure of both the "Storm" and Manus Vindictae.
 
-**Sonetto:** But instead of offering any solution or help, you just gave her a rejection letter.
+<strong>Sonetto:</strong> But instead of offering any solution or help, you just gave her a rejection letter.
 
-**Sonetto:** I found this letter in her suit pocket.
+<strong>Sonetto:</strong> I found this letter in her suit pocket.
 
-**Sonetto:** It had a small line written on it, "Paupers f\*\*k off."
+<strong>Sonetto:</strong> It had a small line written on it, "Paupers f\*\*k off."
 
-**The Defendant:** I-I had completely no idea what this was about ...
+<strong>The Defendant:</strong> I-I had completely no idea what this was about ...
 
-**The Defendant:** Not to mention the fact that no one at the office had ever heard of the "Storm" ... What help could they offer?
+<strong>The Defendant:</strong> Not to mention the fact that no one at the office had ever heard of the "Storm" ... What help could they offer?
 
-**Sonetto:** In this particular case, you should have reported to the headquarters or to the investigators out there, instead of doing nothing but leaving an insult.
+<strong>Sonetto:</strong> In this particular case, you should have reported to the headquarters or to the investigators out there, instead of doing nothing but leaving an insult.
 
-**Sonetto:** I do not understand ... why there was such wording on it.
+<strong>Sonetto:</strong> I do not understand ... why there was such wording on it.
 
-**Sonetto:** Was it because she did not pay enough "shelter fee" to qualify for sheltering?
+<strong>Sonetto:</strong> Was it because she did not pay enough "shelter fee" to qualify for sheltering?
 
-**Sonetto:** Or was it because the wand she used was transformed by arcanum, which made you think she was an arcanist?
+<strong>Sonetto:</strong> Or was it because the wand she used was transformed by arcanum, which made you think she was an arcanist?
 
-**Sonetto:** Does not the Declaration of Peace say "Everyone, strong or weak, rich or poor, of any race, deserves a helping hand so that the existing peace and order shall be maintained"?
+<strong>Sonetto:</strong> Does not the Declaration of Peace say "Everyone, strong or weak, rich or poor, of any race, deserves a helping hand so that the existing peace and order shall be maintained"?
 
-**The Defendant:** ...
+<strong>The Defendant:</strong> ...
 
-**Sonetto:** They were humans. If only they had made it to the headquarters sooner ... maybe … they …
+<strong>Sonetto:</strong> They were humans. If only they had made it to the headquarters sooner ... maybe … they …
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Special Prosecutor:** In the particular circumstance at present, it's impossible for the headquarters to take in humans from all over the world.
+<strong>Special Prosecutor:</strong> In the particular circumstance at present, it's impossible for the headquarters to take in humans from all over the world.
 
-**Special Prosecutor:** But you bring out a possibility, a possibility better than anything that happened.
+<strong>Special Prosecutor:</strong> But you bring out a possibility, a possibility better than anything that happened.
 
-**Special Prosecutor:** Thank you very much for your testimony, Ms. Sonetto.
+<strong>Special Prosecutor:</strong> Thank you very much for your testimony, Ms. Sonetto.
 
-**Special Prosecutor:** And also for the debate, Mr. Seth.
+<strong>Special Prosecutor:</strong> And also for the debate, Mr. Seth.
 
-The special prosecutor and the jury get up, gathering the papers on the desk.
+<em>The special prosecutor and the jury get up, gathering the papers on the desk.</em>
 
-Sonetto's ears are gradually cooling off.
+<em>Sonetto's ears are gradually cooling off.</em>
 
-**Sonetto:** I seemed to be ... too emotional just now ...
+<strong>Sonetto:</strong> I seemed to be ... too emotional just now ...
 
-She passes the hallway, feeling completely lost.
+<em>She passes the hallway, feeling completely lost.</em>
 
-She feels the court session is not over, and she is still in the middle of the storm.
+<em>She feels the court session is not over, and she is still in the middle of the storm.</em>
 
-**Special Prosecutor:** Ms. Sonetto.
+<strong>Special Prosecutor:</strong> Ms. Sonetto.
 
-The special prosecutor stops her from behind.
+<em>The special prosecutor stops her from behind.</em>
 
-**Special Prosecutor:** You brought us a great debate.
+<strong>Special Prosecutor:</strong> You brought us a great debate.
 
-In the bright daylight in the hallway, Sonetto finally takes a good look at the special prosecutor.
+<em>In the bright daylight in the hallway, Sonetto finally takes a good look at the special prosecutor.</em>
 
-This is quite an extraordinary face.
+<em>This is quite an extraordinary face.</em>
 
-White, hard, and of a skin texture different from any creature's.
+<em>White, hard, and of a skin texture different from any creature's.</em>
 
-**Special Prosecutor:** Have you heard of the Supreme Court?
+<strong>Special Prosecutor:</strong> Have you heard of the Supreme Court?
 
-**Special Prosecutor:** You should come when you are free.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Special Prosecutor:</strong> You should come when you are free.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Trail ①
 
@@ -5293,9 +3795,27 @@ White, hard, and of a skin texture different from any creature's.
 
 Déjà Vu
 
-An undefiled scale, Sitting high up in the hall of judgement, with the listening ears, the sniffing nose, the watching eyes, the raising brows, and the speaking mouth. Being the well-polished, the bright, the spacious, it is the dazzling daylight itself. It is the carrier of a noble virtue, as untouchable as the feathers on a bird's throat, as unsullied as the unexplored snowy ground, as undisturbed as the ripple-less milk in the glass. I trust myself, that I have encountered such whiteness before, sometime, somewhere.
+An undefiled scale,
 
+Sitting high up in the hall of judgement,
 
+with the listening ears, the sniffing nose, the watching eyes,
+
+the raising brows, and the speaking mouth.
+
+Being the well-polished, the bright, the spacious,
+
+it is the dazzling daylight itself.
+
+It is the carrier of a noble virtue,
+
+as untouchable as the feathers on a bird's throat,
+
+as unsullied as the unexplored snowy ground,
+
+as undisturbed as the ripple-less milk in the glass.
+
+I trust myself, that I have encountered such whiteness before, sometime, somewhere.
 
 ---
 
@@ -5305,124 +3825,116 @@ An undefiled scale, Sitting high up in the hall of judgement, with the listening
 > After a life-long moment of waiting, two pieces are carefully placed here.
 
 <!-- reader-body:start -->
-> **Title card：** A Corner of the Board
+<strong>Constantine:</strong> I was told you have something important to share?
 
-**Constantine:** I was told you have something important to share?
+<strong>Chairwoman:</strong> Yes, the filibuster is about to end.
 
-**Chairwoman:** Yes, the filibuster is about to end.
+<strong>Chairwoman:</strong> Z told me they are going to end the speech and apply for the official vote at noon.
 
-**Chairwoman:** Z told me they are going to end the speech and apply for the official vote at noon.
+<strong>Chairwoman:</strong> If you are going to continue with the debate, don't forget to send your men.
 
-**Chairwoman:** If you are going to continue with the debate, don't forget to send your men.
+<em>Constantine doesn't reply. She glances at the delegates on their seats.</em>
 
-Constantine doesn't reply. She glances at the delegates on their seats.
+<strong>Constantine:</strong> Do you see Bernard over there?
 
-**Constantine:** Do you see Bernard over there?
+<strong>Chairwoman:</strong> Yes.
 
-**Chairwoman:** Yes.
+<strong>Chairwoman:</strong> Quite a lot of his men attended today.
 
-**Chairwoman:** Quite a lot of his men attended today.
+<strong>Chairwoman:</strong> They have remained uncommitted to Storm Reformation so far. I thought they wouldn't bother to attend ...
 
-**Chairwoman:** They have remained uncommitted to Storm Reformation so far. I thought they wouldn't bother to attend ...
+<strong>Chairwoman:</strong> The opposition side doesn't need a dozen more votes to win, after all.
 
-**Chairwoman:** The opposition side doesn't need a dozen more votes to win, after all.
+<strong>Constantine:</strong> But the advocates of the draft do.
 
-**Constantine:** But the advocates of the draft do.
+<em>The chairwoman casts an eye on her, perplexed.</em>
 
-The chairwoman casts an eye on her, perplexed.
+<em>Yet Constantine doesn't intend to explain.</em>
 
-Yet Constantine doesn't intend to explain.
+<em>She looks weary.</em>
 
-She looks weary.
+<strong>Constantine:</strong> There will be a new draft given to you in two hours.
 
-**Constantine:** There will be a new draft given to you in two hours.
+<strong>Constantine:</strong> I brought together a revision group last night with some hired experts. We have adjusted some of the articles in the previous draft.
 
-**Constantine:** I brought together a revision group last night with some hired experts. We have adjusted some of the articles in the previous draft.
+<strong>Constantine:</strong> I will need you to present it to everyone when the time comes.
 
-**Constantine:** I will need you to present it to everyone when the time comes.
+<strong>Chairwoman:</strong> What for?
 
-**Chairwoman:** What for?
+<strong>Chairwoman:</strong> Is their draft going to be adopted?
 
-**Chairwoman:** Is their draft going to be adopted?
+<strong>Constantine:</strong> ...
 
-**Constantine:** ...
+<em>The chairwoman looks ghastly. She can't help but ask again to confirm her suspicion.</em>
 
-The chairwoman looks ghastly. She can't help but ask again to confirm her suspicion.
+<strong>Chairwoman:</strong> The draft is going to be adopted, isn't it?
 
-**Chairwoman:** The draft is going to be adopted, isn't it?
+<strong>Constantine:</strong> ... There are things that even I cannot manoeuvre.
 
-**Constantine:** ... There are things that even I cannot manoeuvre.
+<strong>Constantine:</strong> All I can do is bring benefits to as many people as possible.
 
-**Constantine:** All I can do is bring benefits to as many people as possible.
+<strong>Constantine:</strong> I have specifically made some amendments to the clearance to educate and discipline unregistered arcanists in section 3 on page 21, as well as the duties and obligations of the Timekeeper's special team in section 1 on page 40.
 
-**Constantine:** I have specifically made some amendments to the clearance to educate and discipline unregistered arcanists in section 3 on page 21, as well as the duties and obligations of the Timekeeper's special team in section 1 on page 40.
+<strong>Constantine:</strong> Every arcanist assigned to the Timekeeper's department will be put through the Foundation's risk assessment and graded accordingly.
 
-**Constantine:** Every arcanist assigned to the Timekeeper's department will be put through the Foundation's risk assessment and graded accordingly.
+<strong>Constantine:</strong> Ordinary arcanists only need to receive primary Artificial Somnambulism training. The more extraordinary ones will be sent to the School of Discipline for re-education.
 
-**Constantine:** Ordinary arcanists only need to receive primary Artificial Somnambulism training. The more extraordinary ones will be sent to the School of Discipline for re-education.
+<strong>Chairwoman:</strong> Delegate Mark also submitted another edition which was quite similar to this one.
 
-**Chairwoman:** Delegate Mark also submitted another edition which was quite similar to this one.
+<strong>Constantine:</strong> Is that so?
 
-**Constantine:** Is that so?
+<em>She chuckles. It is a half-relaxed and half-bitter smile.</em>
 
-She chuckles. It is a half-relaxed and half-bitter smile.
+<strong>Constantine:</strong> Heh heh, well ... very well.
 
-**Constantine:** Heh heh, well ... very well.
+<strong>Constantine:</strong> I'm pleased we have reached a consensus even before we meet.
 
-**Constantine:** I'm pleased we have reached a consensus even before we meet.
+<strong>Constantine:</strong> Here are more things we have revised.
 
-**Constantine:** Here are more things we have revised.
+<strong>Constantine:</strong> Given their resistance to the "Storm," the Timekeeper's special team will take up more work related to Manus Vindictae.
 
-**Constantine:** Given their resistance to the "Storm," the Timekeeper's special team will take up more work related to Manus Vindictae.
+<strong>Constantine:</strong> The Foundation will utilize their abilities.
 
-**Constantine:** The Foundation will utilize their abilities.
+<em>She sits down on her chair.</em>
 
-She sits down on her chair.
+<strong>Constantine:</strong> We have also fine-tuned the details.
 
-**Constantine:** We have also fine-tuned the details.
+<strong>Constantine:</strong> They will be given more executive power, while the Foundation retains control over all things.
 
-**Constantine:** They will be given more executive power, while the Foundation retains control over all things.
+<strong>Constantine:</strong> Remember, we have to make everyone aware of these changes before the voting starts.
 
-**Constantine:** Remember, we have to make everyone aware of these changes before the voting starts.
+<strong>Constantine:</strong> We have to make sure THIS version of the proposal is the one that gets the final approval in the end.
 
-**Constantine:** We have to make sure THIS version of the proposal is the one that gets the final approval in the end.
+<strong>Chairwoman:</strong> Understood.
 
-**Chairwoman:** Understood.
+<em>The chairwoman looks up. Lights shed on her reading glasses and give out a bluish white color.</em>
 
-The chairwoman looks up. Lights shed on her reading glasses and give out a bluish white color.
+<strong>Chairwoman:</strong> Can't believe this is happening ... Heh ...
 
-**Chairwoman:** Can't believe this is happening ... Heh ...
+<strong>Chairwoman:</strong> The first revolution targeting arcanists in the past decades ...
 
-**Chairwoman:** The first revolution targeting arcanists in the past decades ...
+<strong>Chairwoman:</strong> Don't forget my stamps for this quarter, Constantine.
 
-**Chairwoman:** Don't forget my stamps for this quarter, Constantine.
+<em>The right side of the hall is where the most eloquent people gather—the lecture area.</em>
 
-The right side of the hall is where the most eloquent people gather—the lecture area.
+<em>Madam Z stands on the podium. After the long speech lasting for days, she feels herself physically struggling to go on.</em>
 
-Madam Z stands on the podium. After the long speech lasting for days, she feels herself physically struggling to go on.
+<em>But her mind is getting clearer and clearer, more and more excited. Every cell in her body is ready to wake up at the very moment the voting starts.</em>
 
-But her mind is getting clearer and clearer, more and more excited. Every cell in her body is ready to wake up at the very moment the voting starts.
+<em>She looks at the rostrum. Constantine is sitting next to the chairwoman calmly.</em>
 
-She looks at the rostrum. Constantine is sitting next to the chairwoman calmly.
+<em>That is a strange calmness.</em>
 
-That is a strange calmness.
+<em>So strange that she is almost certain that she is watching Constantine place a piece on the bottom-right corner of the board.</em>
 
-So strange that she is almost certain that she is watching Constantine place a piece on the bottom-right corner of the board.
+<strong>Z:</strong> ...
 
-**Z:** ...
+<strong>Z:</strong> Am I so tired that my eyes are failing me?
 
-**Z:** Am I so tired that my eyes are failing me?
+<strong>Z:</strong> No. It's not the time to relax.
 
-**Z:** No. It's not the time to relax.
-
-**Z:** Just two more hours. Hang in there. It will end soon …
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Z:</strong> Just two more hours. Hang in there. It will end soon …
 <!-- reader-body:end -->
-
-
 
 ### Trail · IMPORTANT NOTICE
 
@@ -5434,9 +3946,25 @@ So strange that she is almost certain that she is watching Constantine place a p
 
 Supreme Court's Response to Use of Filibusters
 
-Based on the current circumstances, this interpretation is hereby given in accordance with the relevant regulations and laws, in order to ensure the debates in the legislative process are carried out to serve its designated purpose, and the rights of the parties and interest groups involved are respected in the process. Article 1 During the legislative debates, any member of the Joint Committee of the St. Pavlov Foundation who has doubt on the bill itself and requires explanation has the right to request an open debate from the chairperson. The chairperson in charge of the matter is obliged to accept this request. ... ... Article 12 Within the 60 days of the legislative process and on the premise that all the parties are in compliance with the universally ratified Code of Conduct in the legislative period, both parties are entitled to an unlimited number of debates before the official voting on the bill and have the right to give up and withdraw from the debates. Article 13 Termination of speech by either of the two parties will be considered as their withdrawal from the debate. The debate will hence end and the voting on the bill will be initiated. If the other party requests to continue with the speech, the Supreme Court will approve the proceeding of the debate. The debate will then last until that party requests voting or withdraw from the debate. Article 14 Had no conclusion been drawn within 60 days, the Supreme Court shall determine the bill to be repealed. Any repealed bill will not be allowed to re-enter the legislative process within the next 5 years. Article 15 In 10 days after the debate starts, both parties involved will be allowed to request voting to end the debate. ... Article 20 The filibuster is a special legislative process established for controversial issues. Any bill being put through the filibuster process will require two thirds of the votes of the Committee members' to pass. The Supreme Court will determine the bills which has less than two thirds of the votes to be repealed.
+Based on the current circumstances, this interpretation is hereby given in accordance with the relevant regulations and laws, in order to ensure the debates in the legislative process are carried out to serve its designated purpose, and the rights of the parties and interest groups involved are respected in the process.
 
+Article 1 During the legislative debates, any member of the Joint Committee of the St. Pavlov Foundation who has doubt on the bill itself and requires explanation has the right to request an open debate from the chairperson. The chairperson in charge of the matter is obliged to accept this request.
 
+...
+
+...
+
+Article 12 Within the 60 days of the legislative process and on the premise that all the parties are in compliance with the universally ratified Code of Conduct in the legislative period, both parties are entitled to an unlimited number of debates before the official voting on the bill and have the right to give up and withdraw from the debates.
+
+Article 13 Termination of speech by either of the two parties will be considered as their withdrawal from the debate. The debate will hence end and the voting on the bill will be initiated. If the other party requests to continue with the speech, the Supreme Court will approve the proceeding of the debate. The debate will then last until that party requests voting or withdraw from the debate.
+
+Article 14 Had no conclusion been drawn within 60 days, the Supreme Court shall determine the bill to be repealed. Any repealed bill will not be allowed to re-enter the legislative process within the next 5 years.
+
+Article 15 In 10 days after the debate starts, both parties involved will be allowed to request voting to end the debate.
+
+...
+
+Article 20 The filibuster is a special legislative process established for controversial issues. Any bill being put through the filibuster process will require two thirds of the votes of the Committee members' to pass. The Supreme Court will determine the bills which has less than two thirds of the votes to be repealed.
 
 ---
 
@@ -5446,101 +3974,101 @@ Based on the current circumstances, this interpretation is hereby given in accor
 > Ham, bread and drink ... I assume they taste much better than critters.
 
 <!-- reader-body:start -->
-**Regulus:** Ah ...
+<strong>Regulus:</strong> Ah ...
 
-**Regulus:** Roast leg of lamb ... Wellington steak ...
+<strong>Regulus:</strong> Roast leg of lamb ... Wellington steak ...
 
-**Regulus:** Turkish kebab ...
+<strong>Regulus:</strong> Turkish kebab ...
 
-**Regulus:** Ah ... I want meat ...
+<strong>Regulus:</strong> Ah ... I want meat ...
 
-**Sotheby:** Hmm? Are you hungry?
+<strong>Sotheby:</strong> Hmm? Are you hungry?
 
-**Sotheby:** Worry not, worry not. The leaves of the potatoes we planted have turned yellow!
+<strong>Sotheby:</strong> Worry not, worry not. The leaves of the potatoes we planted have turned yellow!
 
-**Sotheby:** Ms. Druvis said this is the harvest time! Let's dig them out and make shepherd's pie!
+<strong>Sotheby:</strong> Ms. Druvis said this is the harvest time! Let's dig them out and make shepherd's pie!
 
-**Regulus:** Potato? Vegetable? ... No. I don't want them anymore.
+<strong>Regulus:</strong> Potato? Vegetable? ... No. I don't want them anymore.
 
-**Regulus:** I've been eating healthy salads for a month!
+<strong>Regulus:</strong> I've been eating healthy salads for a month!
 
-**Regulus:** I want meat ...
+<strong>Regulus:</strong> I want meat ...
 
-**Regulus:** I want rich, juicy, meaty, sinewy, savory, sizzling meat!!
+<strong>Regulus:</strong> I want rich, juicy, meaty, sinewy, savory, sizzling meat!!
 
-Regulus suddenly springs to her feet.
+<em>Regulus suddenly springs to her feet.</em>
 
-**Regulus:** Wait! ... It smells so good. That's meat!
+<strong>Regulus:</strong> Wait! ... It smells so good. That's meat!
 
-**Regulus:** Where's that smell coming from?
+<strong>Regulus:</strong> Where's that smell coming from?
 
-**Sotheby:** Hmm ... I do smell something good as well ...
+<strong>Sotheby:</strong> Hmm ... I do smell something good as well ...
 
-Sotheby stands on tiptoe, seeking the source of the incredible smell.
+<em>Sotheby stands on tiptoe, seeking the source of the incredible smell.</em>
 
-**Regulus:** I'll take a look!
+<strong>Regulus:</strong> I'll take a look!
 
-Regulus rubs her stomach, grabs her bag, and dashes out.
+<em>Regulus rubs her stomach, grabs her bag, and dashes out.</em>
 
-**Sotheby:** Wait, Regulus! The critters' lair is over there!
+<strong>Sotheby:</strong> Wait, Regulus! The critters' lair is over there!
 
-**Regulus:** Critters?
+<strong>Regulus:</strong> Critters?
 
-**Regulus:** Haha, no worries! Critter is a type of meat! Roast it over fire and a square meal is here!
+<strong>Regulus:</strong> Haha, no worries! Critter is a type of meat! Roast it over fire and a square meal is here!
 
-**Regulus:** Ah, it smells so good ...
+<strong>Regulus:</strong> Ah, it smells so good ...
 
-**Regulus:** It's over here ...
+<strong>Regulus:</strong> It's over here ...
 
-She has gone.
+<em>She has gone.</em>
 
-**Sotheby:** Oh no, what can I do ...
+<strong>Sotheby:</strong> Oh no, what can I do ...
 
-**Sotheby:** Father said some critters could cause hallucination and diarrhea if eaten ...!
+<strong>Sotheby:</strong> Father said some critters could cause hallucination and diarrhea if eaten ...!
 
-**APPLe:** What's going on, Ms. Sotheby? Why are you here walking around alone?
+<strong>APPLe:</strong> What's going on, Ms. Sotheby? Why are you here walking around alone?
 
-APPLe floats in the air and looks around them.
+<em>APPLe floats in the air and looks around them.</em>
 
-**APPLe:** Em, where is Captain?
+<strong>APPLe:</strong> Em, where is Captain?
 
-**Sotheby:** Oh, good to see you here!
+<strong>Sotheby:</strong> Oh, good to see you here!
 
-**Sotheby:** Regulus said she smelled meat ... and went straight to the forest to catch critters!
+<strong>Sotheby:</strong> Regulus said she smelled meat ... and went straight to the forest to catch critters!
 
-**APPLe:** ... Waffle!
+<strong>APPLe:</strong> ... Waffle!
 
-**APPLe:** It has been too long since we last had Dr. Papper. Does Captain finally start to have a senior moment?
+<strong>APPLe:</strong> It has been too long since we last had Dr. Papper. Does Captain finally start to have a senior moment?
 
-**Druvis Ⅲ:** Let's hurry over and take a look.
+<strong>Druvis Ⅲ:</strong> Let's hurry over and take a look.
 
-**Druvis Ⅲ:** The smell of food is unusual. It's verdant over there. There may well be other dangers lurking somewhere.
+<strong>Druvis Ⅲ:</strong> The smell of food is unusual. It's verdant over there. There may well be other dangers lurking somewhere.
 
-Regulus's figure appears among the trees.
+<em>Regulus's figure appears among the trees.</em>
 
-The aroma of food has also become more intense.
+<em>The aroma of food has also become more intense.</em>
 
-**Sotheby:** This is weird. Where on earth does the smell come from?
+<strong>Sotheby:</strong> This is weird. Where on earth does the smell come from?
 
-Regulus is also looking for the answer to the same question.
+<em>Regulus is also looking for the answer to the same question.</em>
 
-She looks down, scrabbling in the weeds. As she goes through them, the weeds unexpectedly shake, out of which springs up a black shadow.
+<em>She looks down, scrabbling in the weeds. As she goes through them, the weeds unexpectedly shake, out of which springs up a black shadow.</em>
 
-**Regulus:** Whoa!
+<strong>Regulus:</strong> Whoa!
 
-**Sotheby:** Blimey, it's a Carbuncle! Regulus, it's not edible!
+<strong>Sotheby:</strong> Blimey, it's a Carbuncle! Regulus, it's not edible!
 
-There comes another one.
+<em>There comes another one.</em>
 
-One after another, until Regulus has an armful of angry Carbuncles.
+<em>One after another, until Regulus has an armful of angry Carbuncles.</em>
 
-**Druvis Ⅲ:** That's the lair of Carbuncles. They've been stirred up!
+<strong>Druvis Ⅲ:</strong> That's the lair of Carbuncles. They've been stirred up!
 
-**Regulus:** Whoa ... a bumper harvest of critters ...
+<strong>Regulus:</strong> Whoa ... a bumper harvest of critters ...
 
-**Regulus:** Come and help!
+<strong>Regulus:</strong> Come and help!
 
-**APPLe:** Hold on, Captain! We're coming!
+<strong>APPLe:</strong> Hold on, Captain! We're coming!
 
 ***
 
@@ -5548,355 +4076,124 @@ COMBAT:      …
 
 ***
 
-**Regulus:** Oooh ... Are they really all inedible?
+<strong>Regulus:</strong> Oooh ... Are they really all inedible?
 
-**Regulus:** I did smell the sizzling meat ...
+<strong>Regulus:</strong> I did smell the sizzling meat ...
 
-**Regulus:** It's somewhere around here, right around ...
+<strong>Regulus:</strong> It's somewhere around here, right around ...
 
-**Lilya:** Oh, hi.
+<strong>Lilya:</strong> Oh, hi.
 
-**Regulus:** Whoaaaa—!
+<strong>Regulus:</strong> Whoaaaa—!
 
-**Regulus:** Who are you?!
+<strong>Regulus:</strong> Who are you?!
 
-An athletic figure shows up from behind the bushes.
+<em>An athletic figure shows up from behind the bushes.</em>
 
-**Druvis Ⅲ:** Lilya?
+<strong>Druvis Ⅲ:</strong> Lilya?
 
-**Druvis Ⅲ:** What are you doing here ...
+<strong>Druvis Ⅲ:</strong> What are you doing here ...
 
-Lilya throws her bag at their feet ...
+<em>Lilya throws her bag at their feet ...</em>
 
-A roasted leg of lamb, wrapped in tinfoil, falls out of her bag.
+<em>A roasted leg of lamb, wrapped in tinfoil, falls out of her bag.</em>
 
-**Lilya:** I got you something good.
+<strong>Lilya:</strong> I got you something good.
 
-Roasted pork knuckle, farmers sausage, black forest ham, some unknown drinks, leba bread, leba bread, and leba bread.
+<em>Roasted pork knuckle, farmers sausage, black forest ham, some unknown drinks, leba bread, leba bread, and leba bread.</em>
 
-**Regulus:** Whoa—!
+<strong>Regulus:</strong> Whoa—!
 
-Regulus pulls out the lamb as quickly as a flash and devours the meat.
+<em>Regulus pulls out the lamb as quickly as a flash and devours the meat.</em>
 
-**Regulus:** Ah! Lamb! It tastes so good ... sooo gooood! I barely know what grease is supposed to taste like oooooooh ...
+<strong>Regulus:</strong> Ah! Lamb! It tastes so good ... sooo gooood! I barely know what grease is supposed to taste like oooooooh ...
 
-**Regulus:** \*chewing\* ... Thank the great god of rock for his blessings! This Pirate finally gets some meat to eat!
+<strong>Regulus:</strong> \*chewing\* ... Thank the great god of rock for his blessings! This Pirate finally gets some meat to eat!
 
-**Lilya:** Huh? It is me you should thank, the goddess of victory who soon brings you freedom.
+<strong>Lilya:</strong> Huh? It is me you should thank, the goddess of victory who soon brings you freedom.
 
-**Druvis Ⅲ:** Bring us freedom soon? May I ask ... how should I interpret your words?
+<strong>Druvis Ⅲ:</strong> Bring us freedom soon? May I ask ... how should I interpret your words?
 
-**Lilya:** Heh heh.
+<strong>Lilya:</strong> Heh heh.
 
-Lilya sits down on the ground.
+<em>Lilya sits down on the ground.</em>
 
-She opens one of the cans and pours the drink into her mouth.
+<em>She opens one of the cans and pours the drink into her mouth.</em>
 
-**Lilya:** You want some?
+<strong>Lilya:</strong> You want some?
 
-Druvis takes the drink from her and takes a sip.
+<em>Druvis takes the drink from her and takes a sip.</em>
 
-**Druvis Ⅲ:** Thank you so much for coming alone and providing us with supplies, Lilya ...
+<strong>Druvis Ⅲ:</strong> Thank you so much for coming alone and providing us with supplies, Lilya ...
 
-**Druvis Ⅲ:** However, please tell us why you are here.
+<strong>Druvis Ⅲ:</strong> However, please tell us why you are here.
 
-**Druvis Ⅲ:** ... Did Madam Z send you?
+<strong>Druvis Ⅲ:</strong> ... Did Madam Z send you?
 
-Lilya shakes her head. She gives out four fingers.
+<em>Lilya shakes her head. She gives out four fingers.</em>
 
-**Lilya:** Already been four and a half weeks. Right?
+<strong>Lilya:</strong> Already been four and a half weeks. Right?
 
-**Lilya:** This is not the first time I visit you guys here.
+<strong>Lilya:</strong> This is not the first time I visit you guys here.
 
-**Druvis Ⅲ:** ...!
+<strong>Druvis Ⅲ:</strong> ...!
 
-**Druvis Ⅲ:** The one hiding in the shadow last time ... It's you?
+<strong>Druvis Ⅲ:</strong> The one hiding in the shadow last time ... It's you?
 
-**Lilya:** I wonder how much longer you can hold on for Vertin.
+<strong>Lilya:</strong> I wonder how much longer you can hold on for Vertin.
 
-**Lilya:** You see, saying is one thing, fighting is another.
+<strong>Lilya:</strong> You see, saying is one thing, fighting is another.
 
-**Lilya:** I've seen many deserters. Way too many.
+<strong>Lilya:</strong> I've seen many deserters. Way too many.
 
-**Lilya:** Crying out loud, peeing their pants, drooling all over on their rabbit foot ...
+<strong>Lilya:</strong> Crying out loud, peeing their pants, drooling all over on their rabbit foot ...
 
-**Lilya:** But you guys are different.
+<strong>Lilya:</strong> But you guys are different.
 
-**Lilya:** You actually did it. You conquered places in the Foundation, defended your own places, and put pressure on those in white till this day, the last day in this four weeks and a half.
+<strong>Lilya:</strong> You actually did it. You conquered places in the Foundation, defended your own places, and put pressure on those in white till this day, the last day in this four weeks and a half.
 
-**Lilya:** That's the iron will I appreciate.
+<strong>Lilya:</strong> That's the iron will I appreciate.
 
-**Lilya:** And if I didn't come today, would you eat your boots tomorrow?
+<strong>Lilya:</strong> And if I didn't come today, would you eat your boots tomorrow?
 
-**Regulus:** Of course not. We still have potatoes. Almost ripe.
+<strong>Regulus:</strong> Of course not. We still have potatoes. Almost ripe.
 
-**Sotheby:** And carrots!
+<strong>Sotheby:</strong> And carrots!
 
-**Lilya:** Hahahahaha!
+<strong>Lilya:</strong> Hahahahaha!
 
-**Druvis Ⅲ:** Thank you for your kindness, Ms. Lilya. May I take it that you are coming to bring us the good news?
+<strong>Druvis Ⅲ:</strong> Thank you for your kindness, Ms. Lilya. May I take it that you are coming to bring us the good news?
 
-**Druvis Ⅲ:** Is there a final result for Madam Z's draft?
+<strong>Druvis Ⅲ:</strong> Is there a final result for Madam Z's draft?
 
-**Lilya:** So far as I know, Madam Z hasn't given up yet.
+<strong>Lilya:</strong> So far as I know, Madam Z hasn't given up yet.
 
-**Lilya:** Just like you, when she gets serious, she looks like a fierce doe.
+<strong>Lilya:</strong> Just like you, when she gets serious, she looks like a fierce doe.
 
-**Lilya:** But I already lost my patience.
+<strong>Lilya:</strong> But I already lost my patience.
 
-**Lilya:** Tons of "processes" need to be done before it can be performed, even if the draft is passed at the final vote.
+<strong>Lilya:</strong> Tons of "processes" need to be done before it can be performed, even if the draft is passed at the final vote.
 
-**Lilya:** As long as Vertin is still on that bed in the ward, you are just an isolated island.
+<strong>Lilya:</strong> As long as Vertin is still on that bed in the ward, you are just an isolated island.
 
-**Lilya:** Everyone can step on you.
+<strong>Lilya:</strong> Everyone can step on you.
 
-Lilya stands up and pats off the dust on her carelessly.
+<em>Lilya stands up and pats off the dust on her carelessly.</em>
 
-**Lilya:** "Take care of them for me when necessary."
+<strong>Lilya:</strong> "Take care of them for me when necessary."
 
-**Lilya:** That's what Vertin said when she gave me the vodka.
+<strong>Lilya:</strong> That's what Vertin said when she gave me the vodka.
 
-**Lilya:** It's time to deliver on my promise.
+<strong>Lilya:</strong> It's time to deliver on my promise.
 
-**Druvis Ⅲ:** Are you going to do something dangerous?
+<strong>Druvis Ⅲ:</strong> Are you going to do something dangerous?
 
-**Lilya:** A thing that is worth the risk.
+<strong>Lilya:</strong> A thing that is worth the risk.
 
-**Lilya:** I've been waiting for this moment for so long.
+<strong>Lilya:</strong> I've been waiting for this moment for so long.
 
-**Lilya:** Someone needs to wake up from the dream.
+<strong>Lilya:</strong> Someone needs to wake up from the dream.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Ham, bread and drink ... I assume they taste much better than critters.
-
-### Segment 1 · `script 100434`
-
-> **Title card：** Picnic on the Lawn
-
-**Regulus**：Ah ...
-
-**Regulus**：Roast leg of lamb ... Wellington steak ...
-
-**Regulus**：Turkish kebab ...
-
-**Regulus**：Ah ... I want meat ...
-
-**Sotheby**：Hmm? Are you hungry?
-
-**Sotheby**：Worry not, worry not. The leaves of the potatoes we planted have turned yellow!
-
-**Sotheby**：Ms. Druvis said this is the harvest time! Let's dig them out and make shepherd's pie!
-
-**Regulus**：Potato? Vegetable? ... No. I don't want them anymore.
-
-**Regulus**：I've been eating healthy salads for a month!
-
-**Regulus**：I want meat ...
-
-**Regulus**：I want rich, juicy, meaty, sinewy, savory, sizzling meat!!
-
-Regulus suddenly springs to her feet.
-
-**Regulus**：Wait! ... It smells so good. That's meat!
-
-**Regulus**：Where's that smell coming from?
-
-**Sotheby**：Hmm ... I do smell something good as well ...
-
-Sotheby stands on tiptoe, seeking the source of the incredible smell.
-
-**Regulus**：I'll take a look!
-
-Regulus rubs her stomach, grabs her bag, and dashes out.
-
-**Sotheby**：Wait, Regulus! The critters' lair is over there!
-
-**Regulus**：Critters?
-
-**Regulus**：Haha, no worries! Critter is a type of meat! Roast it over fire and a square meal is here!
-
-**Regulus**：Ah, it smells so good ...
-
-**Regulus**：It's over here ...
-
-She has gone.
-
-**Sotheby**：Oh no, what can I do ...
-
-**Sotheby**：Father said some critters could cause hallucination and diarrhea if eaten ...!
-
-**APPLe**：What's going on, Ms. Sotheby? Why are you here walking around alone?
-
-APPLe floats in the air and looks around them.
-
-**APPLe**：Em, where is Captain?
-
-**Sotheby**：Oh, good to see you here!
-
-**Sotheby**：Regulus said she smelled meat ... and went straight to the forest to catch critters!
-
-**APPLe**：... Waffle!
-
-**APPLe**：It has been too long since we last had Dr. Papper. Does Captain finally start to have a senior moment?
-
-**Druvis Ⅲ**：Let's hurry over and take a look.
-
-**Druvis Ⅲ**：The smell of food is unusual. It's verdant over there. There may well be other dangers lurking somewhere.
-
-Regulus's figure appears among the trees.
-
-The aroma of food has also become more intense.
-
-**Sotheby**：This is weird. Where on earth does the smell come from?
-
-Regulus is also looking for the answer to the same question.
-
-She looks down, scrabbling in the weeds. As she goes through them, the weeds unexpectedly shake, out of which springs up a black shadow.
-
-**Regulus**：Whoa!
-
-**Sotheby**：Blimey, it's a Carbuncle! Regulus, it's not edible!
-
-There comes another one.
-
-One after another, until Regulus has an armful of angry Carbuncles.
-
-**Druvis Ⅲ**：That's the lair of Carbuncles. They've been stirred up!
-
-**Regulus**：Whoa ... a bumper harvest of critters ...
-
-**Regulus**：Come and help!
-
-**APPLe**：Hold on, Captain! We're coming!
-
-### Segment 2 · `script 100435`
-
-**Regulus**：Oooh ... Are they really all inedible?
-
-**Regulus**：I did smell the sizzling meat ...
-
-**Regulus**：It's somewhere around here, right around ...
-
-**Lilya**：Oh, hi.
-
-**Regulus**：Whoaaaa—!
-
-**Regulus**：Who are you?!
-
-An athletic figure shows up from behind the bushes.
-
-**Druvis Ⅲ**：Lilya?
-
-**Druvis Ⅲ**：What are you doing here ...
-
-Lilya throws her bag at their feet ...
-
-A roasted leg of lamb, wrapped in tinfoil, falls out of her bag.
-
-**Lilya**：I got you something good.
-
-Roasted pork knuckle, farmers sausage, black forest ham, some unknown drinks, leba bread, leba bread, and leba bread.
-
-**Regulus**：Whoa—!
-
-Regulus pulls out the lamb as quickly as a flash and devours the meat.
-
-**Regulus**：Ah! Lamb! It tastes so good ... sooo gooood! I barely know what grease is supposed to taste like oooooooh ...
-
-**Regulus**：*chewing* ... Thank the great god of rock for his blessings! This Pirate finally gets some meat to eat!
-
-**Lilya**：Huh? It is me you should thank, the goddess of victory who soon brings you freedom.
-
-**Druvis Ⅲ**：Bring us freedom soon? May I ask ... how should I interpret your words?
-
-**Lilya**：Heh heh.
-
-Lilya sits down on the ground.
-
-She opens one of the cans and pours the drink into her mouth.
-
-**Lilya**：You want some?
-
-Druvis takes the drink from her and takes a sip.
-
-**Druvis Ⅲ**：Thank you so much for coming alone and providing us with supplies, Lilya ...
-
-**Druvis Ⅲ**：However, please tell us why you are here.
-
-**Druvis Ⅲ**：... Did Madam Z send you?
-
-Lilya shakes her head. She gives out four fingers.
-
-**Lilya**：Already been four and a half weeks. Right?
-
-**Lilya**：This is not the first time I visit you guys here.
-
-**Druvis Ⅲ**：...!
-
-**Druvis Ⅲ**：The one hiding in the shadow last time ... It's you?
-
-**Lilya**：I wonder how much longer you can hold on for Vertin.
-
-**Lilya**：You see, saying is one thing, fighting is another.
-
-**Lilya**：I've seen many deserters. Way too many.
-
-**Lilya**：Crying out loud, peeing their pants, drooling all over on their rabbit foot ...
-
-**Lilya**：But you guys are different.
-
-**Lilya**：You actually did it. You conquered places in the Foundation, defended your own places, and put pressure on those in white till this day, the last day in this four weeks and a half.
-
-**Lilya**：That's the iron will I appreciate.
-
-**Lilya**：And if I didn't come today, would you eat your boots tomorrow?
-
-**Regulus**：Of course not. We still have potatoes. Almost ripe.
-
-**Sotheby**：And carrots!
-
-**Lilya**：Hahahahaha!
-
-**Druvis Ⅲ**：Thank you for your kindness, Ms. Lilya. May I take it that you are coming to bring us the good news?
-
-**Druvis Ⅲ**：Is there a final result for Madam Z's draft?
-
-**Lilya**：So far as I know, Madam Z hasn't given up yet.
-
-**Lilya**：Just like you, when she gets serious, she looks like a fierce doe.
-
-**Lilya**：But I already lost my patience.
-
-**Lilya**：Tons of "processes" need to be done before it can be performed, even if the draft is passed at the final vote.
-
-**Lilya**：As long as Vertin is still on that bed in the ward, you are just an isolated island.
-
-**Lilya**：Everyone can step on you.
-
-Lilya stands up and pats off the dust on her carelessly.
-
-**Lilya**："Take care of them for me when necessary."
-
-**Lilya**：That's what Vertin said when she gave me the vodka.
-
-**Lilya**：It's time to deliver on my promise.
-
-**Druvis Ⅲ**：Are you going to do something dangerous?
-
-**Lilya**：A thing that is worth the risk.
-
-**Lilya**：I've been waiting for this moment for so long.
-
-**Lilya**：Someone needs to wake up from the dream.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Outside the Spotlight
 
@@ -5996,7 +4293,6 @@ Outside the Spotlight
 
 ???: Especially when you can't leave this shitty place.
 
-
 ---
 
 <a id="episode-10421"></a>
@@ -6005,65 +4301,65 @@ Outside the Spotlight
 > The sunlight shed on our face — we've never been so close to the clouds.
 
 <!-- reader-body:start -->
-**Chairwoman:** Final round of the vote.
+<strong>Chairwoman:</strong> Final round of the vote.
 
-**Chairwoman:** Voters, please hurry up.
+<strong>Chairwoman:</strong> Voters, please hurry up.
 
-**Chairwoman:** One minute to go.
+<strong>Chairwoman:</strong> One minute to go.
 
-**Mesmer Jr.:** ...
+<strong>Mesmer Jr.:</strong> ...
 
-**Chairwoman:** Please be responsible to your votes in every round.
+<strong>Chairwoman:</strong> Please be responsible to your votes in every round.
 
-**Chairwoman:** Vote as soon as possible.
+<strong>Chairwoman:</strong> Vote as soon as possible.
 
-**Debate Moderator:** The draft-avocates have more votes now, but they still need more than that to meet the supermajoritarian requirement.
+<strong>Debate Moderator:</strong> The draft-avocates have more votes now, but they still need more than that to meet the supermajoritarian requirement.
 
-**Mesmer Jr.:** What ...!
+<strong>Mesmer Jr.:</strong> What ...!
 
-**Chairwoman:** Please vote now.
+<strong>Chairwoman:</strong> Please vote now.
 
-**Chairwoman:** Thirty seconds to go.
+<strong>Chairwoman:</strong> Thirty seconds to go.
 
-**Chairwoman:** Final countdown.
+<strong>Chairwoman:</strong> Final countdown.
 
-**Chairwoman:** Ten seconds to go.
+<strong>Chairwoman:</strong> Ten seconds to go.
 
-**Chairwoman:** This will be your last chance to vote. Please hurry up!
+<strong>Chairwoman:</strong> This will be your last chance to vote. Please hurry up!
 
-**Chairwoman:** Voting closed.
+<strong>Chairwoman:</strong> Voting closed.
 
-**Chairwoman:** Storm Reformation: Manpower and Discipline passed.
+<strong>Chairwoman:</strong> Storm Reformation: Manpower and Discipline passed.
 
-**Mesmer Jr.:** ...!!
+<strong>Mesmer Jr.:</strong> ...!!
 
-**Lilya:** Bucket list, one less!
+<strong>Lilya:</strong> Bucket list, one less!
 
-**Lilya:** The glass is not as hard as I thought.
+<strong>Lilya:</strong> The glass is not as hard as I thought.
 
-**Lilya:** Hey, time to wake up, Vertin.
+<strong>Lilya:</strong> Hey, time to wake up, Vertin.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Senior Guard:** What's that sound? What's going on?!
+<strong>Senior Guard:</strong> What's that sound? What's going on?!
 
-Staff staying outside the ward rush into the room.
+<em>Staff staying outside the ward rush into the room.</em>
 
-**Lilya:** That was a quick reaction.
+<strong>Lilya:</strong> That was a quick reaction.
 
-**Lilya:** Oдин, две, три ... Well, relax. I'll keep the acceptable damage under eight.
+<strong>Lilya:</strong> Oдин, две, три ... Well, relax. I'll keep the acceptable damage under eight.
 
-**Mesmer Jr.:** What ... w-what is this ...
+<strong>Mesmer Jr.:</strong> What ... w-what is this ...
 
-Mesmer Jr. crouches next to the stool, rubbing her hands aimlessly.
+<em>Mesmer Jr. crouches next to the stool, rubbing her hands aimlessly.</em>
 
-The staff are putting on well-designed helmets as they come in.
+<em>The staff are putting on well-designed helmets as they come in.</em>
 
-**Senior Guard:** Everyone, get your gear, formation one ...
+<strong>Senior Guard:</strong> Everyone, get your gear, formation one ...
 
-**Senior Guard:** Capture the intruder!
+<strong>Senior Guard:</strong> Capture the intruder!
 
-**Lilya:** Hahaha! Bring it on! Let me have my dear long-lost real fight!
+<strong>Lilya:</strong> Hahaha! Bring it on! Let me have my dear long-lost real fight!
 
 ***
 
@@ -6071,191 +4367,60 @@ COMBAT:
 
 ***
 
-**Lilya:** Heh ... heh heh ... hahaha ...
+<strong>Lilya:</strong> Heh ... heh heh ... hahaha ...
 
-**Senior Guard:** Emergency! Room 1525 calling for backup!
+<strong>Senior Guard:</strong> Emergency! Room 1525 calling for backup!
 
-Lilya whisks away his walkie-talkie.
+<em>Lilya whisks away his walkie-talkie.</em>
 
-**Lilya:** Hey, no backup! I need to strictly follow the damage control standard.
+<strong>Lilya:</strong> Hey, no backup! I need to strictly follow the damage control standard.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** L- ... Lilya ...?
+<strong>Vertin:</strong> L- ... Lilya ...?
 
-**Lilya:** Finally awake?
+<strong>Lilya:</strong> Finally awake?
 
-**Lilya:** Nice, time for us to leave.
+<strong>Lilya:</strong> Nice, time for us to leave.
 
-**Lilya:** Come here and sit on the broom ... yes, behind me ... Grab tight! Don't say I didn't warn you if you fall down and die!
+<strong>Lilya:</strong> Come here and sit on the broom ... yes, behind me ... Grab tight! Don't say I didn't warn you if you fall down and die!
 
-**Vertin:** Urgh ...
+<strong>Vertin:</strong> Urgh ...
 
-Neither the mind nor the body is responding to her calling.
+<em>Neither the mind nor the body is responding to her calling.</em>
 
-No reaction can be given to what is happening.
+<em>No reaction can be given to what is happening.</em>
 
-She only knows to grab the handrail tightly.
+<em>She only knows to grab the handrail tightly.</em>
 
-The metal handrail feels cold and hard. This is the result of everyone's effort.
+<em>The metal handrail feels cold and hard. This is the result of everyone's effort.</em>
 
-**Lilya:** Alright, Red 38, let's go!
+<strong>Lilya:</strong> Alright, Red 38, let's go!
 
-A strong shake.
+<em>A strong shake.</em>
 
-**Senior Guard:** Mesmer Jr., Mesmer Jr.! What are you doing?! They are running away! Go ... Get them!
+<strong>Senior Guard:</strong> Mesmer Jr., Mesmer Jr.! What are you doing?! They are running away! Go ... Get them!
 
-**Mesmer Jr.:** \*sobs\* They are, mad people …
+<strong>Mesmer Jr.:</strong> \*sobs\* They are, mad people …
 
-**Lilya:** Save your whining for Constantine!
+<strong>Lilya:</strong> Save your whining for Constantine!
 
-The broom rises into the air.
+<em>The broom rises into the air.</em>
 
-It doesn't waste a second to pause, flying towards the open windows.
+<em>It doesn't waste a second to pause, flying towards the open windows.</em>
 
-The dazzling, glaring white light—so strange, but also so familiar.
+<em>The dazzling, glaring white light—so strange, but also so familiar.</em>
 
-Warm wind blows in through the window.
+<em>Warm wind blows in through the window.</em>
 
-It's a cloudless, sunny day outside.
+<em>It's a cloudless, sunny day outside.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** What good weather.
+<strong>Vertin:</strong> What good weather.
 
-**Vertin:** My friends.
+<strong>Vertin:</strong> My friends.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The sunlight shed on our face — we've never been so close to the clouds.
-
-### Segment 1 · `script 100436`
-
-> **Title card：** Good Weather
-
-**Chairwoman**：Final round of the vote.
-
-**Chairwoman**：Voters, please hurry up.
-
-**Chairwoman**：One minute to go.
-
-**Mesmer Jr.**：...
-
-**Chairwoman**：Please be responsible to your votes in every round.
-
-**Chairwoman**：Vote as soon as possible.
-
-**Debate Moderator**：The draft-avocates have more votes now, but they still need more than that to meet the supermajoritarian requirement.
-
-**Mesmer Jr.**：What ...!
-
-**Chairwoman**：Please vote now.
-
-**Chairwoman**：Thirty seconds to go.
-
-**Chairwoman**：Final countdown.
-
-**Chairwoman**：Ten seconds to go.
-
-**Chairwoman**：This will be your last chance to vote. Please hurry up!
-
-**Chairwoman**：Voting closed.
-
-**Chairwoman**：Storm Reformation: Manpower and Discipline passed.
-
-**Mesmer Jr.**：...!!
-
-**Lilya**：Bucket list, one less!
-
-**Lilya**：The glass is not as hard as I thought.
-
-**Lilya**：Hey, time to wake up, Vertin.
-
-**Vertin**：...
-
-**Senior Guard**：What's that sound? What's going on?!
-
-Staff staying outside the ward rush into the room.
-
-**Lilya**：That was a quick reaction.
-
-**Lilya**：Oдин, две, три ... Well, relax. I'll keep the acceptable damage under eight.
-
-**Mesmer Jr.**：What ... w-what is this ...
-
-Mesmer Jr. crouches next to the stool, rubbing her hands aimlessly.
-
-The staff are putting on well-designed helmets as they come in.
-
-**Senior Guard**：Everyone, get your gear, formation one ...
-
-**Senior Guard**：Capture the intruder!
-
-**Lilya**：Hahaha! Bring it on! Let me have my dear long-lost real fight!
-
-### Segment 2 · `script 100437`
-
-**Lilya**：Heh ... heh heh ... hahaha ...
-
-**Senior Guard**：Emergency! Room 1525 calling for backup!
-
-Lilya whisks away his walkie-talkie.
-
-**Lilya**：Hey, no backup! I need to strictly follow the damage control standard.
-
-**Vertin**：...
-
-**Vertin**：L- ... Lilya ...?
-
-**Lilya**：Finally awake?
-
-**Lilya**：Nice, time for us to leave.
-
-**Lilya**：Come here and sit on the broom ... yes, behind me ... Grab tight! Don't say I didn't warn you if you fall down and die!
-
-**Vertin**：Urgh ...
-
-Neither the mind nor the body is responding to her calling.
-
-No reaction can be given to what is happening.
-
-She only knows to grab the handrail tightly.
-
-The metal handrail feels cold and hard. This is the result of everyone's effort.
-
-**Lilya**：Alright, Red 38, let's go!
-
-A strong shake.
-
-**Senior Guard**：Mesmer Jr., Mesmer Jr.! What are you doing?! They are running away! Go ... Get them!
-
-**Mesmer Jr.**：*sobs* They are, mad people …
-
-**Lilya**：Save your whining for Constantine!
-
-The broom rises into the air.
-
-It doesn't waste a second to pause, flying towards the open windows.
-
-The dazzling, glaring white light—so strange, but also so familiar.
-
-Warm wind blows in through the window.
-
-It's a cloudless, sunny day outside.
-
-**Vertin**：...
-
-**Vertin**：What good weather.
-
-**Vertin**：My friends.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① A Clipping of Old Newspaper
 
@@ -6267,9 +4432,23 @@ It's a cloudless, sunny day outside.
 
 A Clipping of Old Newspaper
 
-**What Does Abstained Vote Mean And The Necessity of Abstention Ballot Box** Abstained Vote is one of many forms of protest votes. It usually turns up next to an empty seat, inside a dustbin, between the washing machine and the wall, in the middle of a book, or in one of the inner pockets of an old jacket. It is the invalid vote cast because the voter has abstained from voting, and thus would not be counted into the election result. Different from other reasons which caused failure to vote, voters cast abstained votes because they neither approve nor disapprove of the available options of the voting. They may have swung between different answers, or even were once slightly more in favor of one motion/candidate over the rest of them, or hold a pessimistic opinion to all the options provided; whatever the reason might be, in the end, they decide to not support any motions/candidates in the election. Many have also argued that abstention from voting is, in fact, an action guided by a clear awareness of their given rights. As the subjects of rights, voters are entitled to the freedom not to vote. It is also argued by the same group of scholars that, when the voters are requested to choose between unfavorable options, it takes courage and determination to stay true to their own ideas and become the dissidents in this case. Such action is worthy of praise. They are individual thinkers who know what they need and are strong enough not to compromise. The Abstention Ballot Box is specially set up to count the votes of this group of people. It stands for a new possibility, a new way to the yet unknown solution to the problem, a relatively bumpy path compared to the easy way. Those who know its value and seek for the difficult path will eventually find their way in, and along which they shall find places they truly belong to. The New York Daily Jan 19th, 1961 Written by: John Greymirror Brown
+<strong>What Does Abstained Vote Mean And The Necessity of Abstention Ballot Box</strong>
 
+Abstained Vote is one of many forms of protest votes.
 
+It usually turns up next to an empty seat, inside a dustbin, between the washing machine and the wall, in the middle of a book, or in one of the inner pockets of an old jacket. It is the invalid vote cast because the voter has abstained from voting, and thus would not be counted into the election result.
+
+Different from other reasons which caused failure to vote, voters cast abstained votes because they neither approve nor disapprove of the available options of the voting. They may have swung between different answers, or even were once slightly more in favor of one motion/candidate over the rest of them, or hold a pessimistic opinion to all the options provided; whatever the reason might be, in the end, they decide to not support any motions/candidates in the election.
+
+Many have also argued that abstention from voting is, in fact, an action guided by a clear awareness of their given rights. As the subjects of rights, voters are entitled to the freedom not to vote.
+
+It is also argued by the same group of scholars that, when the voters are requested to choose between unfavorable options, it takes courage and determination to stay true to their own ideas and become the dissidents in this case. Such action is worthy of praise. They are individual thinkers who know what they need and are strong enough not to compromise.
+
+The Abstention Ballot Box is specially set up to count the votes of this group of people. It stands for a new possibility, a new way to the yet unknown solution to the problem, a relatively bumpy path compared to the easy way. Those who know its value and seek for the difficult path will eventually find their way in, and along which they shall find places they truly belong to.
+
+The New York Daily Jan 19th, 1961
+
+Written by: John Greymirror Brown
 
 ---
 
@@ -6279,423 +4458,208 @@ A Clipping of Old Newspaper
 > Welcome back to your warm nest. Welcome back to a good ending.
 
 <!-- reader-body:start -->
-**Lilya:** How do you feel?
+<strong>Lilya:</strong> How do you feel?
 
-**Lilya:** Getting used to the light?
+<strong>Lilya:</strong> Getting used to the light?
 
-**Vertin:** Hmm ...
+<strong>Vertin:</strong> Hmm ...
 
-**Vertin:** The wind feels ... so good ...
+<strong>Vertin:</strong> The wind feels ... so good ...
 
-**Lilya:** Haha, this is just an appetizer. I'll be gentle since you are just "discharged."
+<strong>Lilya:</strong> Haha, this is just an appetizer. I'll be gentle since you are just "discharged."
 
-**Vertin:** Are they alright?
+<strong>Vertin:</strong> Are they alright?
 
-**Lilya:** Good as new.
+<strong>Lilya:</strong> Good as new.
 
-**Lilya:** They stayed up all night, just to save you.
+<strong>Lilya:</strong> They stayed up all night, just to save you.
 
-**Lilya:** Haha, I guess you are the only one who has slept tight.
+<strong>Lilya:</strong> Haha, I guess you are the only one who has slept tight.
 
-**Vertin:** Haha ...
+<strong>Vertin:</strong> Haha ...
 
-**Lilya:** Madam Z, Druvis, Sonetto ...
+<strong>Lilya:</strong> Madam Z, Druvis, Sonetto ...
 
-**Lilya:** From the bill, and the protesting, to countless debates, planning and ...
+<strong>Lilya:</strong> From the bill, and the protesting, to countless debates, planning and ...
 
-**Lilya:** Everyone is holding their umbrellas for you, Vertin.
+<strong>Lilya:</strong> Everyone is holding their umbrellas for you, Vertin.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Lilya:** The "Storm"...
+<strong>Lilya:</strong> The "Storm"...
 
-**Lilya:** It will pass, one day.
+<strong>Lilya:</strong> It will pass, one day.
 
-**Vertin:** Thank you. Thank you all.
+<strong>Vertin:</strong> Thank you. Thank you all.
 
-**Vertin:** Yes. Everything is going to be alright.
+<strong>Vertin:</strong> Yes. Everything is going to be alright.
 
-**Lilya:** Enough flying. Time to head back.
+<strong>Lilya:</strong> Enough flying. Time to head back.
 
-**Vertin:** What are we doing next?
+<strong>Vertin:</strong> What are we doing next?
 
-**Lilya:** Hmm ... no idea. Meet your friends first.
+<strong>Lilya:</strong> Hmm ... no idea. Meet your friends first.
 
-**Lilya:** Fight with your comrade in arms, fear no danger ahead.
+<strong>Lilya:</strong> Fight with your comrade in arms, fear no danger ahead.
 
-**Lilya:** Grab tight, I'm going to speed up.
+<strong>Lilya:</strong> Grab tight, I'm going to speed up.
 
-The wind flows through them like waves.
+<em>The wind flows through them like waves.</em>
 
-**Lilya:** Charge! The great Red 38!
+<strong>Lilya:</strong> Charge! The great Red 38!
 
-**Lilya:** Long live Su-01ве!
+<strong>Lilya:</strong> Long live Su-01ве!
 
-**Druvis Ⅲ:** How are you feeling? Better now?
+<strong>Druvis Ⅲ:</strong> How are you feeling? Better now?
 
-**Regulus:** \*coughs\* ... It's ... it's killing me …
+<strong>Regulus:</strong> \*coughs\* ... It's ... it's killing me …
 
-**APPLe:** Here's water! Captain, sip, please. Don't put too much pressure on your esophagus.
+<strong>APPLe:</strong> Here's water! Captain, sip, please. Don't put too much pressure on your esophagus.
 
-**APPLe:** \*sighs\* This APPLe told you not to swallow leba in haste ...
+<strong>APPLe:</strong> \*sighs\* This APPLe told you not to swallow leba in haste ...
 
-**Regulus:** \*drinks water\*
+<strong>Regulus:</strong> \*drinks water\*
 
-**Regulus:** Ah ... \*coughing\* …
+<strong>Regulus:</strong> Ah ... \*coughing\* …
 
-**Regulus:** I'm ... I'm alive ... Ah ...
+<strong>Regulus:</strong> I'm ... I'm alive ... Ah ...
 
-**Regulus:** Oooh, I thought I wouldn't be able to see the sun tomorrow or see Vertin discharged!
+<strong>Regulus:</strong> Oooh, I thought I wouldn't be able to see the sun tomorrow or see Vertin discharged!
 
 > **Choice 1：** You will.
 
-**Regulus:** Who's talking?
+<strong>Regulus:</strong> Who's talking?
 
-Is it because they have been apart for too long?
+<em>Is it because they have been apart for too long?</em>
 
-Or is this an illusion generated by their longingness?
+<em>Or is this an illusion generated by their longingness?</em>
 
-They turn around in slow motion, straining their eyes.
+<em>They turn around in slow motion, straining their eyes.</em>
 
-**Regulus:** Vertin!!!
+<strong>Regulus:</strong> Vertin!!!
 
-**Regulus:** You're back!
+<strong>Regulus:</strong> You're back!
 
 > **Choice 2：** Why are the leba bread here?
 
-**Regulus:** Because Lilya—
+<strong>Regulus:</strong> Because Lilya—
 
-**Regulus:** Wait, whose voice was that ...
+<strong>Regulus:</strong> Wait, whose voice was that ...
 
-**Regulus:** Is it ...
+<strong>Regulus:</strong> Is it ...
 
-Mixed feelings turn into tears running out of her eyes. Is it out of shock, or ecstasy?
+<em>Mixed feelings turn into tears running out of her eyes. Is it out of shock, or ecstasy?</em>
 
-So many struggling days and nights.
+<em>So many struggling days and nights.</em>
 
-This is the finish line of desperation. Ahead of them, hopes await.
+<em>This is the finish line of desperation. Ahead of them, hopes await.</em>
 
-**Regulus:** Vertin! You silly git!
+<strong>Regulus:</strong> Vertin! You silly git!
 
-**Regulus:** Now you come back!
+<strong>Regulus:</strong> Now you come back!
 
-**APPLe:** Vertin!
+<strong>APPLe:</strong> Vertin!
 
-**Druvis Ⅲ:** Vertin!!
+<strong>Druvis Ⅲ:</strong> Vertin!!
 
-**Sotheby:** Vertin!!!
+<strong>Sotheby:</strong> Vertin!!!
 
-**Regulus:** Whoa ... \*sobbing\* ...
+<strong>Regulus:</strong> Whoa ... \*sobbing\* ...
 
-**Druvis Ⅲ:** Are you feeling okay? There was a lot of equipment connected to you ...
+<strong>Druvis Ⅲ:</strong> Are you feeling okay? There was a lot of equipment connected to you ...
 
-**Druvis Ⅲ:** Do you feel any discomfort?
+<strong>Druvis Ⅲ:</strong> Do you feel any discomfort?
 
-**APPLe:** Do you need any nutritional supplements, Ms. Vertin? We have a lot of healthy, fresh salads here ...
+<strong>APPLe:</strong> Do you need any nutritional supplements, Ms. Vertin? We have a lot of healthy, fresh salads here ...
 
-**Sotheby:** Where did you come back from? What are all these white pigeons doing after you?
+<strong>Sotheby:</strong> Where did you come back from? What are all these white pigeons doing after you?
 
-**Sotheby:** You seem to have gained weight ... No no, lost weight? Um, no ...
+<strong>Sotheby:</strong> You seem to have gained weight ... No no, lost weight? Um, no ...
 
-**Vertin:** I'm fine. Fit as a fiddle.
+<strong>Vertin:</strong> I'm fine. Fit as a fiddle.
 
-**Vertin:** Just a bit of headache, nothing else.
+<strong>Vertin:</strong> Just a bit of headache, nothing else.
 
-**Vertin:** It's good to see you again.
+<strong>Vertin:</strong> It's good to see you again.
 
-**Vertin:** Thank you for being here ... being around me.
+<strong>Vertin:</strong> Thank you for being here ... being around me.
 
-Regulus wipes her face on the coat in front of her.
+<em>Regulus wipes her face on the coat in front of her.</em>
 
-**Regulus:** ... Of course!
+<strong>Regulus:</strong> ... Of course!
 
-**Regulus:** Of course we ... we're waiting for you!
+<strong>Regulus:</strong> Of course we ... we're waiting for you!
 
-**Regulus:** You're the only ... friend we have in this world!
+<strong>Regulus:</strong> You're the only ... friend we have in this world!
 
-All the waiting has been worthwhile.
+<em>All the waiting has been worthwhile.</em>
 
-In the meantime, footsteps come from a distance.
+<em>In the meantime, footsteps come from a distance.</em>
 
-Footsteps of well-trained, strong soldiers.
+<em>Footsteps of well-trained, strong soldiers.</em>
 
-**Constantine:** Welcome back, Vertin.
+<strong>Constantine:</strong> Welcome back, Vertin.
 
-A figure in a white robe emerges in the woods.
+<em>A figure in a white robe emerges in the woods.</em>
 
-**Constantine:** We have good news to share.
+<strong>Constantine:</strong> We have good news to share.
 
-**Vertin:** ...!
+<strong>Vertin:</strong> ...!
 
-Next to her, stand Sonetto, Madam Z, and some unfamiliar faces.
+<em>Next to her, stand Sonetto, Madam Z, and some unfamiliar faces.</em>
 
-The moment their eyes meet in the air, Sonetto opens her mouth—but she eventually doesn't speak a word.
+<em>The moment their eyes meet in the air, Sonetto opens her mouth—but she eventually doesn't speak a word.</em>
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** ... This is good. This is great.
+<strong>Sonetto:</strong> ... This is good. This is great.
 
-**Vertin:** May I ask what good news?
+<strong>Vertin:</strong> May I ask what good news?
 
-**Constantine:** The passage of the bill—Storm Reformation: Manpower and Discipline.
+<strong>Constantine:</strong> The passage of the bill—<em>Storm Reformation: Manpower and Discipline</em>.
 
-**Constantine:** Once it's approved by the Pax Security Council, it will become law.
+<strong>Constantine:</strong> Once it's approved by the Pax Security Council, it will become law.
 
-**Constantine:** Your friends and you will enjoy more autonomy, and a life with even fewer restrictions.
+<strong>Constantine:</strong> Your friends and you will enjoy more autonomy, and a life with even fewer restrictions.
 
-**Constantine:** You will also have a more respectable status in the Foundation.
+<strong>Constantine:</strong> You will also have a more respectable status in the Foundation.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Constantine:** Ms. Z will fill you in with more details.
+<strong>Constantine:</strong> Ms. Z will fill you in with more details.
 
-**Vertin:** Thank you for telling me this.
+<strong>Vertin:</strong> Thank you for telling me this.
 
-Lilya, who has been quiet by their side the whole time, suddenly speaks up.
+<em>Lilya, who has been quiet by their side the whole time, suddenly speaks up.</em>
 
-**Lilya:** What about the treatment?
+<strong>Lilya:</strong> What about the treatment?
 
-**Constantine:** Treatment?
+<strong>Constantine:</strong> Treatment?
 
-**Constantine:** Didn't it finish just now?
+<strong>Constantine:</strong> Didn't it finish just now?
 
-**Constantine:** This treatment has an investigative purpose, and the Timekeeper has passed the examination as a safe, low-risk individual. As Ms. Z has said, Ms. Vertin is strong enough to be the Timekeeper.
+<strong>Constantine:</strong> This treatment has an investigative purpose, and the Timekeeper has passed the examination as a safe, low-risk individual. As Ms. Z has said, Ms. Vertin is strong enough to be the Timekeeper.
 
-**Constantine:** However, you will receive punishments for the damage to public property. I suggest you heed it as a warning.
+<strong>Constantine:</strong> However, you will receive punishments for the damage to public property. I suggest you heed it as a warning.
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-Constantine waves to the crowd. The rest of them are about to leave.
+<em>Constantine waves to the crowd. The rest of them are about to leave.</em>
 
-**Constantine:** We should say our goodbye. Please rest well.
+<strong>Constantine:</strong> We should say our goodbye. Please rest well.
 
-She suddenly notices the white dove on the tree and stops.
+<em>She suddenly notices the white dove on the tree and stops.</em>
 
-**Constantine:** Hmm, seems like the dove of the white marble house is paying you a visit.
+<strong>Constantine:</strong> Hmm, seems like the dove of the white marble house is paying you a visit.
 
-**Vertin:** What do you mean?
+<strong>Vertin:</strong> What do you mean?
 
-**Constantine:** Heh heh ... Nothing peculiar.
+<strong>Constantine:</strong> Heh heh ... Nothing peculiar.
 
-**Constantine:** It just means you have come to their notice.
+<strong>Constantine:</strong> It just means you have come to their notice.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Welcome back to your warm nest. Welcome back to a good ending.
-
-> **Title card：** Returning Birds
-
-**Lilya**：How do you feel?
-
-**Lilya**：Getting used to the light?
-
-**Vertin**：Hmm ...
-
-**Vertin**：The wind feels ... so good ...
-
-**Lilya**：Haha, this is just an appetizer. I'll be gentle since you are just "discharged."
-
-**Vertin**：Are they alright?
-
-**Lilya**：Good as new.
-
-**Lilya**：They stayed up all night, just to save you.
-
-**Lilya**：Haha, I guess you are the only one who has slept tight.
-
-**Vertin**：Haha ...
-
-**Lilya**：Madam Z, Druvis, Sonetto ...
-
-**Lilya**：From the bill, and the protesting, to countless debates, planning and ...
-
-**Lilya**：Everyone is holding their umbrellas for you, Vertin.
-
-**Vertin**：...
-
-**Lilya**：The "Storm"...
-
-**Lilya**：It will pass, one day.
-
-**Vertin**：Thank you. Thank you all.
-
-**Vertin**：Yes. Everything is going to be alright.
-
-**Lilya**：Enough flying. Time to head back.
-
-**Vertin**：What are we doing next?
-
-**Lilya**：Hmm ... no idea. Meet your friends first.
-
-**Lilya**：Fight with your comrade in arms, fear no danger ahead.
-
-**Lilya**：Grab tight, I'm going to speed up.
-
-The wind flows through them like waves.
-
-**Lilya**：Charge! The great Red 38!
-
-**Lilya**：Long live Su-01ве!
-
-**Druvis Ⅲ**：How are you feeling? Better now?
-
-**Regulus**：*coughs* ... It's ... it's killing me …
-
-**APPLe**：Here's water! Captain, sip, please. Don't put too much pressure on your esophagus.
-
-**APPLe**：*sighs* This APPLe told you not to swallow leba in haste ...
-
-**Regulus**：*drinks water*
-
-**Regulus**：Ah ... *coughing* …
-
-**Regulus**：I'm ... I'm alive ... Ah ...
-
-**Regulus**：Oooh, I thought I wouldn't be able to see the sun tomorrow or see Vertin discharged!
-
-- **Choice：** You will.
-  - **Regulus**：Who's talking?
-
-  - Is it because they have been apart for too long?
-
-  - Or is this an illusion generated by their longingness?
-
-  - They turn around in slow motion, straining their eyes.
-
-  - **Regulus**：Vertin!!!
-
-  - **Regulus**：You're back!
-
-
-- **Choice：** Why are the leba bread here?
-  - **Regulus**：Because Lilya—
-
-  - **Regulus**：Wait, whose voice was that ...
-
-  - **Regulus**：Is it ...
-
-  - Mixed feelings turn into tears running out of her eyes. Is it out of shock, or ecstasy?
-
-  - So many struggling days and nights.
-
-  - This is the finish line of desperation. Ahead of them, hopes await.
-
-  - **Regulus**：Vertin! You silly git!
-
-  - **Regulus**：Now you come back!
-
-
-**APPLe**：Vertin!
-
-**Druvis Ⅲ**：Vertin!!
-
-**Sotheby**：Vertin!!!
-
-**Regulus**：Whoa ... *sobbing* ...
-
-**Druvis Ⅲ**：Are you feeling okay? There was a lot of equipment connected to you ...
-
-**Druvis Ⅲ**：Do you feel any discomfort?
-
-**APPLe**：Do you need any nutritional supplements, Ms. Vertin? We have a lot of healthy, fresh salads here ...
-
-**Sotheby**：Where did you come back from? What are all these white pigeons doing after you?
-
-**Sotheby**：You seem to have gained weight ... No no, lost weight? Um, no ...
-
-**Vertin**：I'm fine. Fit as a fiddle.
-
-**Vertin**：Just a bit of headache, nothing else.
-
-**Vertin**：It's good to see you again.
-
-**Vertin**：Thank you for being here ... being around me.
-
-Regulus wipes her face on the coat in front of her.
-
-**Regulus**：... Of course!
-
-**Regulus**：Of course we ... we're waiting for you!
-
-**Regulus**：You're the only ... friend we have in this world!
-
-All the waiting has been worthwhile.
-
-In the meantime, footsteps come from a distance.
-
-Footsteps of well-trained, strong soldiers.
-
-**Constantine**：Welcome back, Vertin.
-
-A figure in a white robe emerges in the woods.
-
-**Constantine**：We have good news to share.
-
-**Vertin**：...!
-
-Next to her, stand Sonetto, Madam Z, and some unfamiliar faces.
-
-The moment their eyes meet in the air, Sonetto opens her mouth—but she eventually doesn't speak a word.
-
-**Sonetto**：...!
-
-**Sonetto**：...
-
-**Sonetto**：... This is good. This is great.
-
-**Vertin**：May I ask what good news?
-
-**Constantine**：The passage of the bill—Storm Reformation: Manpower and Discipline.
-
-**Constantine**：Once it's approved by the Pax Security Council, it will become law.
-
-**Constantine**：Your friends and you will enjoy more autonomy, and a life with even fewer restrictions.
-
-**Constantine**：You will also have a more respectable status in the Foundation.
-
-**Vertin**：...
-
-**Constantine**：Ms. Z will fill you in with more details.
-
-**Vertin**：Thank you for telling me this.
-
-Lilya, who has been quiet by their side the whole time, suddenly speaks up.
-
-**Lilya**：What about the treatment?
-
-**Constantine**：Treatment?
-
-**Constantine**：Didn't it finish just now?
-
-**Constantine**：This treatment has an investigative purpose, and the Timekeeper has passed the examination as a safe, low-risk individual. As Ms. Z has said, Ms. Vertin is strong enough to be the Timekeeper.
-
-**Constantine**：However, you will receive punishments for the damage to public property. I suggest you heed it as a warning.
-
-**Lilya**：...
-
-Constantine waves to the crowd. The rest of them are about to leave.
-
-**Constantine**：We should say our goodbye. Please rest well.
-
-She suddenly notices the white dove on the tree and stops.
-
-**Constantine**：Hmm, seems like the dove of the white marble house is paying you a visit.
-
-**Vertin**：What do you mean?
-
-**Constantine**：Heh heh ... Nothing peculiar.
-
-**Constantine**：It just means you have come to their notice.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① The Song of A Puppy
 
@@ -6707,9 +4671,23 @@ She suddenly notices the white dove on the tree and stops.
 
 The Song of A Puppy
 
-I once looked down at a brave young dog, It was gallant, the most courageous of all. It wears a hat in piebald, and has eyes of emerald. The first-magnitude stars sprinkle on its spine. Its tail was as green as the moss. It was once asleep, once hungry, once afraid, once in tears, once an umbrella, once a tree, once a jumping coat rack and a ship Oh, but then, but then -- It's again the brave young dog. Loyal and gutsy, it walks among the hearts of gold.
+I once looked down at a brave young dog,
 
+It was gallant, the most courageous of all.
 
+It wears a hat in piebald, and has eyes of emerald.
+
+The first-magnitude stars sprinkle on its spine. Its tail was as green as the moss.
+
+It was once asleep, once hungry, once afraid, once in tears,
+
+once an umbrella, once a tree,
+
+once a jumping coat rack and a ship
+
+Oh, but then, but then --
+
+It's again the brave young dog. Loyal and gutsy, it walks among the hearts of gold.
 
 ---
 
@@ -6719,188 +4697,90 @@ I once looked down at a brave young dog, It was gallant, the most courageous of 
 > Perhaps whipping cream only belongs to the past. Nowadays, they are soft and light, so unfamiliar.
 
 <!-- reader-body:start -->
-This is the end. Everything has been settled.
+<em>This is the end. Everything has been settled.</em>
 
-Time flows by like water flows over a perfectly flat plain.
+<em>Time flows by like water flows over a perfectly flat plain.</em>
 
-**Z:** Yes. That's right. En, I got it.
+<strong>Z:</strong> Yes. That's right. En, I got it.
 
-**Z:** I'll reply tomorrow.
+<strong>Z:</strong> I'll reply tomorrow.
 
-Madam Z returns to her office as usual.
+<em>Madam Z returns to her office as usual.</em>
 
-But this time, the secretary, who always fully engages in the daily agenda, looks up to her.
+<em>But this time, the secretary, who always fully engages in the daily agenda, looks up to her.</em>
 
-**Secretary Sharon:** Please wait, Madam Z.
+<strong>Secretary Sharon:</strong> Please wait, Madam Z.
 
-She passes her a box.
+<em>She passes her a box.</em>
 
-**Secretary Sharon:** Madam Constantine asked me to give this to you.
+<strong>Secretary Sharon:</strong> Madam Constantine asked me to give this to you.
 
-**Z:** Did she say why?
+<strong>Z:</strong> Did she say why?
 
-**Secretary Sharon:** No, she didn't explain it.
+<strong>Secretary Sharon:</strong> No, she didn't explain it.
 
-Sharon quickly goes through her head.
+<em>Sharon quickly goes through her head.</em>
 
-**Secretary Sharon:** Wait, I think she mentioned ... it's September 11 in the Chinese calendar today.
+<strong>Secretary Sharon:</strong> Wait, I think she mentioned ... it's September 11 in the Chinese calendar today.
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Z:** I see. Please send my thanks to her.
+<strong>Z:</strong> I see. Please send my thanks to her.
 
-Sharon nods and quietly returns to her seat.
+<em>Sharon nods and quietly returns to her seat.</em>
 
-Madam Z looks at the box.
+<em>Madam Z looks at the box.</em>
 
-A faint smell of red sandalwood wafts in the air.
+<em>A faint smell of red sandalwood wafts in the air.</em>
 
-A set of brand new Go.
+<em>A set of brand new Go.</em>
 
-A gift card is attached.
+<em>A gift card is attached.</em>
 
-**Constantine:** "I'm glad to witness your progress."
+<strong>Constantine:</strong> "I'm glad to witness your progress."
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-Madam Z closes the box calmly and puts it into her pocket.
+<em>Madam Z closes the box calmly and puts it into her pocket.</em>
 
-She opens the door and walks into her office.
+<em>She opens the door and walks into her office.</em>
 
-She looks around.
+<em>She looks around.</em>
 
-This is just an ordinary room. Normal, but practical.
+<em>This is just an ordinary room. Normal, but practical.</em>
 
-There are regulation documents, academic journals, and calendars and agendas. An old photo is placed next to the mirror.
+<em>There are regulation documents, academic journals, and calendars and agendas. An old photo is placed next to the mirror.</em>
 
-She sees herself in that mirror.
+<em>She sees herself in that mirror.</em>
 
-The face in the mirror is a lot more mature than the young girl in that old photo.
+<em>The face in the mirror is a lot more mature than the young girl in that old photo.</em>
 
-... Will a doe become a tigress?
+<em>... Will a doe become a tigress?</em>
 
-She runs her hand through her hair.
+<em>She runs her hand through her hair.</em>
 
-It doesn't seem too long ago when she still had a braid to her shoulder.
+<em>It doesn't seem too long ago when she still had a braid to her shoulder.</em>
 
-She combs her hair and splits it into three strands.
+<em>She combs her hair and splits it into three strands.</em>
 
-Lay the leftmost strand on top of the rightmost, go across, then the right goes on top of the left, cross, and tie it up.
+<em>Lay the leftmost strand on top of the rightmost, go across, then the right goes on top of the left, cross, and tie it up.</em>
 
-The braid bristles, like an awkward sheep tail.
+<em>The braid bristles, like an awkward sheep tail.</em>
 
-**Z:** Heh heh ...
+<strong>Z:</strong> Heh heh ...
 
-She opens the refrigerator and takes out a plain cake under the cold light.
+<em>She opens the refrigerator and takes out a plain cake under the cold light.</em>
 
-With a tight pull, the lamp turns off.
+<em>With a tight pull, the lamp turns off.</em>
 
-The room quiets down again.
+<em>The room quiets down again.</em>
 
-Happy birthday to you, happy birthday to you.
+<em>Happy birthday to you, happy birthday to you.</em>
 
-May the good luck go with you. Happy birthday to you.
+<em>May the good luck go with you. Happy birthday to you.</em>
 
-\*blows out the candle\*
+<em>\*blows out the candle\*</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Perhaps whipping cream only belongs to the past. Nowadays, they are soft and light, so unfamiliar.
-
-> **Title card：** Old Days Once More
-
-This is the end. Everything has been settled.
-
-Time flows by like water flows over a perfectly flat plain.
-
-**Z**：Yes. That's right. En, I got it.
-
-**Z**：I'll reply tomorrow.
-
-Madam Z returns to her office as usual.
-
-But this time, the secretary, who always fully engages in the daily agenda, looks up to her.
-
-**Secretary Sharon**：Please wait, Madam Z.
-
-She passes her a box.
-
-**Secretary Sharon**：Madam Constantine asked me to give this to you.
-
-**Z**：Did she say why?
-
-**Secretary Sharon**：No, she didn't explain it.
-
-Sharon quickly goes through her head.
-
-**Secretary Sharon**：Wait, I think she mentioned ... it's September 11 in the Chinese calendar today.
-
-**Z**：...
-
-**Z**：I see. Please send my thanks to her.
-
-Sharon nods and quietly returns to her seat.
-
-Madam Z looks at the box.
-
-A faint smell of red sandalwood wafts in the air.
-
-A set of brand new Go.
-
-A gift card is attached.
-
-**Constantine**："I'm glad to witness your progress."
-
-**Z**：...
-
-Madam Z closes the box calmly and puts it into her pocket.
-
-She opens the door and walks into her office.
-
-She looks around.
-
-This is just an ordinary room. Normal, but practical.
-
-There are regulation documents, academic journals, and calendars and agendas. An old photo is placed next to the mirror.
-
-She sees herself in that mirror.
-
-The face in the mirror is a lot more mature than the young girl in that old photo.
-
-... Will a doe become a tigress?
-
-She runs her hand through her hair.
-
-It doesn't seem too long ago when she still had a braid to her shoulder.
-
-She combs her hair and splits it into three strands.
-
-Lay the leftmost strand on top of the rightmost, go across, then the right goes on top of the left, cross, and tie it up.
-
-The braid bristles, like an awkward sheep tail.
-
-**Z**：Heh heh ...
-
-She opens the refrigerator and takes out a plain cake under the cold light.
-
-With a tight pull, the lamp turns off.
-
-The room quiets down again.
-
-Happy birthday to you, happy birthday to you.
-
-May the good luck go with you. Happy birthday to you.
-
-*blows out the candle*
-
-> **Title card：** THE END
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 

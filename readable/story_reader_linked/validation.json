@@ -1,6 +1,6 @@
 {
-  "format": "reverse1999-linked-reader-index-validation-v5",
-  "date": "2026-11-28",
+  "format": "reverse1999-linked-reader-index-validation-v6",
+  "date": "2026-12-01",
   "editions": {
     "zh-CN": {
       "chapters": 147,
@@ -55,8 +55,8 @@
   "missing_navigation": [],
   "coverage_report": "../../structured/story_reader_completion_20261123/README.md",
   "passed": true,
-  "relative_links_checked": 12485,
-  "readme_files_checked": 15,
+  "relative_links_checked": 12467,
+  "readme_files_checked": 16,
   "body_proofreading_report": "../../structured/story_reader_proofreading_20261125/README.md",
   "body_proofreading": {
     "text_parts_compared": 7622,
@@ -85,5 +85,8 @@
       "zh-TW": 84
     },
     "original_ids_choices_and_supplements_preserved": true
-  }
+  },
+  "mainline_revision_report": "../../structured/story_reader_mainline_20261201/README.md",
+  "date_scope": "repository_markdown_and_reader_index",
+  "historical_body_checks_as_of": "2026-11-28"
 }

@@ -45,195 +45,195 @@
 > And quiet flows the river, and quickly flies the bullet.
 
 <!-- reader-body:start -->
-**Sergey:** Did you see the bandits?
+<strong>Sergey:</strong> Did you see the bandits?
 
-**Lilya:** Not even a sign; just some chipmunks.
+<strong>Lilya:</strong> Not even a sign; just some chipmunks.
 
-**Sergey:** \*sigh\* Think we should take a rest, Lieutenant? Sun's beating down, and we need to get the horses watered.
+<strong>Sergey:</strong> \*sigh\* Think we should take a rest, Lieutenant? Sun's beating down, and we need to get the horses watered.
 
-**Sergey:** We've gone quite a way farther than the assigned watchpoint. Even if we can push on, the horses can't. Never exhaust your horse, remember.
+<strong>Sergey:</strong> We've gone quite a way farther than the assigned watchpoint. Even if we can push on, the horses can't. Never exhaust your horse, remember.
 
-**Lilya:** Fine. Take a break, team.
+<strong>Lilya:</strong> Fine. Take a break, team.
 
-**Lilya:** And Sergey, if you shine the light off that telescope into my eyes one more time ...
+<strong>Lilya:</strong> And Sergey, if you shine the light off that telescope into my eyes one more time ...
 
-**Lilya:** The last thing you'll see is a missile to the face. Understood?
+<strong>Lilya:</strong> The last thing you'll see is a missile to the face. Understood?
 
-**Sergey:** Ahh. Understood, Lieutenant.
+<strong>Sergey:</strong> Ahh. Understood, Lieutenant.
 
 Riverside, Steppe
 
-Lieutenant Lilya retracts the telescope and hands it to Sergey. She hops off her horse and pulls a handful of oats from her saddlebag.
+<em>Lieutenant Lilya retracts the telescope and hands it to Sergey. She hops off her horse and pulls a handful of oats from her saddlebag.</em>
 
-**War Horse:** \*neigh\*
+<strong>War Horse:</strong> \*neigh\*
 
-The horse snorts as it eats, then nudges Lilya's neck affectionately with its nose.
+<em>The horse snorts as it eats, then nudges Lilya's neck affectionately with its nose.</em>
 
-**Lilya:** Hey, soldier, you want some more?
+<strong>Lilya:</strong> Hey, soldier, you want some more?
 
-Just as she reaches for more feed, Sergey leans in.
+<em>Just as she reaches for more feed, Sergey leans in.</em>
 
-**Sergey:** This your first time riding this horse, Lieutenant?
+<strong>Sergey:</strong> This your first time riding this horse, Lieutenant?
 
-**Lilya:** Yeah. He's a hungry fella.
+<strong>Lilya:</strong> Yeah. He's a hungry fella.
 
-**Sergey:** \*chuckle\* No, he's just greedy. Uses the same trick on all the new riders. If he wants something else to eat, he'll have to find it himself.
+<strong>Sergey:</strong> \*chuckle\* No, he's just greedy. Uses the same trick on all the new riders. If he wants something else to eat, he'll have to find it himself.
 
-**Lilya:** Oh, little liar, you heard him. No more oats for you. Go get some water.
+<strong>Lilya:</strong> Oh, little liar, you heard him. No more oats for you. Go get some water.
 
-Lilya pats its neck a little harder. Denied another bite, the horse lowers its head before giving Sergey a dejected snort.
+<em>Lilya pats its neck a little harder. Denied another bite, the horse lowers its head before giving Sergey a dejected snort.</em>
 
-**Zeno Cavalryman I:** Leave him to me, Lieutenant.
+<strong>Zeno Cavalryman I:</strong> Leave him to me, Lieutenant.
 
-Another soldier steps forward, unfastens the flying broomstick from its saddle, and leads the disgruntled horse down to the river for a drink.
+<em>Another soldier steps forward, unfastens the flying broomstick from its saddle, and leads the disgruntled horse down to the river for a drink.</em>
 
-Lilya sets the broom down beside her. In the unseasonably warm air, she catches a dry scent, sharp with river water and wormwood.
+<em>Lilya sets the broom down beside her. In the unseasonably warm air, she catches a dry scent, sharp with river water and wormwood.</em>
 
-**Sergey:** This feels wrong, doesn't it? It really shouldn't be this warm. Ever seen a November like this, Lieutenant?
+<strong>Sergey:</strong> This feels wrong, doesn't it? It really shouldn't be this warm. Ever seen a November like this, Lieutenant?
 
-**Lilya:** Yeah, but on the other side of the world. This is weird for sure.
+<strong>Lilya:</strong> Yeah, but on the other side of the world. This is weird for sure.
 
-**Sergey:** Usually, the snow would be thick by now. But this feels like early autumn still.
+<strong>Sergey:</strong> Usually, the snow would be thick by now. But this feels like early autumn still.
 
-The newly enlisted cavalryman lifts a hand to wipe the sweat from his forehead, then points to the river, its surface glowing with a greenish light.
+<em>The newly enlisted cavalryman lifts a hand to wipe the sweat from his forehead, then points to the river, its surface glowing with a greenish light.</em>
 
-**Sergey:** The Don would usually be frozen over in the shallower parts, too. We'd be able to walk right over it.
+<strong>Sergey:</strong> The Don would usually be frozen over in the shallower parts, too. We'd be able to walk right over it.
 
-**Sergey:** The meander's just a little farther. Bereggrad would be too, if we could just cross it.
+<strong>Sergey:</strong> The meander's just a little farther. Bereggrad would be too, if we could just cross it.
 
-**Sergey:** You been to the city?
+<strong>Sergey:</strong> You been to the city?
 
-The city. To the people of this steppe, these words mean Bereggrad.
+<em>The city. To the people of this steppe, these words mean Bereggrad.</em>
 
-**Lilya:** Yeah. To go to the Foundation branch. Delivering letters, dealing with procedures. \*sigh\* Annoying stuff like that.
+<strong>Lilya:</strong> Yeah. To go to the Foundation branch. Delivering letters, dealing with procedures. \*sigh\* Annoying stuff like that.
 
-**Sergey:** Oh, speaking of letters, my townsfolk sent some back from the front. Seems they're on their way home.
+<strong>Sergey:</strong> Oh, speaking of letters, my townsfolk sent some back from the front. Seems they're on their way home.
 
-Sergey shakes his head, seemingly unhappy with the idea.
+<em>Sergey shakes his head, seemingly unhappy with the idea.</em>
 
-**Lilya:** What, they beat on you or something?
+<strong>Lilya:</strong> What, they beat on you or something?
 
-**Sergey:** Why'd you say that? I couldn't be happier to have them home safe.
+<strong>Sergey:</strong> Why'd you say that? I couldn't be happier to have them home safe.
 
-**Sergey:** It's just ... It should be farming season, but they'll come back to find nothing to farm.
+<strong>Sergey:</strong> It's just ... It should be farming season, but they'll come back to find nothing to farm.
 
-He squats down and grabs a fistful of the grass beneath his feet.
+<em>He squats down and grabs a fistful of the grass beneath his feet.</em>
 
-**Sergey:** The weather was just right last year, but something went seriously wrong. It grew fast, tall too, but didn't make any seed at all.
+<strong>Sergey:</strong> The weather was just right last year, but something went seriously wrong. It grew fast, tall too, but didn't make any seed at all.
 
-**Sergey:** Our summer harvest was a complete disaster. The barns are almost empty. At least they won't starve to death at the front.
+<strong>Sergey:</strong> Our summer harvest was a complete disaster. The barns are almost empty. At least they won't starve to death at the front.
 
-**Lilya:** But Manus Vindictae could strike at any time out there. Probably safer for them to come back.
+<strong>Lilya:</strong> But Manus Vindictae could strike at any time out there. Probably safer for them to come back.
 
-**Sergey:** Do you think the Manus will reach the Don?
+<strong>Sergey:</strong> Do you think the Manus will reach the Don?
 
-**Lilya:** Hard to say. The main force is in Western Europe for now, but the Manus are like rats. Who knows where they might show up next.
+<strong>Lilya:</strong> Hard to say. The main force is in Western Europe for now, but the Manus are like rats. Who knows where they might show up next.
 
-The young Cossack scratches at the few thin hairs on his upper lip—the boy's best attempt at any kind of moustache.
+<em>The young Cossack scratches at the few thin hairs on his upper lip—the boy's best attempt at any kind of moustache.</em>
 
-**Sergey:** Ugh, I swear I did more fighting during training than in actual service.
+<strong>Sergey:</strong> Ugh, I swear I did more fighting during training than in actual service.
 
-**Sergey:** All I do is wait around for orders, and this one's just stupid. "Find out where the bandits are hiding." Are you serious?
+<strong>Sergey:</strong> All I do is wait around for orders, and this one's just stupid. "Find out where the bandits are hiding." Are you serious?
 
-**Sergey:** You're telling me we have to find just a few dozen people who only come out at night somewhere in all this forest? They may as well have us search for a needle in a haystack.
+<strong>Sergey:</strong> You're telling me we have to find just a few dozen people who only come out at night somewhere in all this forest? They may as well have us search for a needle in a haystack.
 
-**Lilya:** Hm. So what do you think real war is like?
+<strong>Lilya:</strong> Hm. So what do you think real war is like?
 
-**Sergey:** Oh, I know what it's like. All the men in my family have fought on the battlefield: my grandfather, my father, and my brother.
+<strong>Sergey:</strong> Oh, I know what it's like. All the men in my family have fought on the battlefield: my grandfather, my father, and my brother.
 
-He dodges the question, fixing his eyes on the flying broom Lilya always carries.
+<em>He dodges the question, fixing his eyes on the flying broom Lilya always carries.</em>
 
-**Sergey:** Next ford's a few kilometers off yet. Why don't you just fly over and take a look?
+<strong>Sergey:</strong> Next ford's a few kilometers off yet. Why don't you just fly over and take a look?
 
-**Sergey:** It'll be a heck of a lot faster. Be able to return to camp before dark.
+<strong>Sergey:</strong> It'll be a heck of a lot faster. Be able to return to camp before dark.
 
-**Lilya:** Red 38 isn't fueled by grass like one of your horses, and its flight time is measured in minutes, not hours.
+<strong>Lilya:</strong> Red 38 isn't fueled by grass like one of your horses, and its flight time is measured in minutes, not hours.
 
-**Lilya:** Or are you trying to keep me grounded if we get into a fight?
+<strong>Lilya:</strong> Or are you trying to keep me grounded if we get into a fight?
 
-**Sergey:** I know! Why don't you teach me to fly a broomstick and apply for a new Su-01ве? Then we can take turns scouting.
+<strong>Sergey:</strong> I know! Why don't you teach me to fly a broomstick and apply for a new Su-01ве? Then we can take turns scouting.
 
-**Lilya:** Oh, I'd love to see your face when you fall from the sky, but I'd rather not tell your commander that his cavalryman broke a leg flying my broom.
+<strong>Lilya:</strong> Oh, I'd love to see your face when you fall from the sky, but I'd rather not tell your commander that his cavalryman broke a leg flying my broom.
 
-**Sergey:** \*chuckle\* It's not like you're any better. If it weren't for Colonel Sternova, you'd have gone face-first in the dirt your first day on a horse.
+<strong>Sergey:</strong> \*chuckle\* It's not like you're any better. If it weren't for Colonel Sternova, you'd have gone face-first in the dirt your first day on a horse.
 
-**Sergey:** I, on the other hand, was regularly riding from my village to Bereggrad with sacks full of beets at half your age.
+<strong>Sergey:</strong> I, on the other hand, was regularly riding from my village to Bereggrad with sacks full of beets at half your age.
 
-**Lilya:** Broomsticks aren't horses. And if I catch you sneaking in to steal it at night, you're a dead man. Got it?
+<strong>Lilya:</strong> Broomsticks aren't horses. And if I catch you sneaking in to steal it at night, you're a dead man. Got it?
 
-**Zeno Cavalryman I:** You're right to warn him, Lieutenant! Sergey's been stealing since he was a kid.
+<strong>Zeno Cavalryman I:</strong> You're right to warn him, Lieutenant! Sergey's been stealing since he was a kid.
 
-The cavalryman returns with the horse just in time to join the verbal beating.
+<em>The cavalryman returns with the horse just in time to join the verbal beating.</em>
 
-**Zeno Cavalryman I:** Just last year, he tried to nab our fishnet. My grandpa caught him, of course. Nearly broke Sergey's hand when he wrestled it from him!
+<strong>Zeno Cavalryman I:</strong> Just last year, he tried to nab our fishnet. My grandpa caught him, of course. Nearly broke Sergey's hand when he wrestled it from him!
 
-**Zeno Cavalryman II:** Hahahahaha!
+<strong>Zeno Cavalryman II:</strong> Hahahahaha!
 
-The other cavalrymen burst into laughter as Sergey's face flushes beet red. He turns away but barks a hasty rebuttal.
+<em>The other cavalrymen burst into laughter as Sergey's face flushes beet red. He turns away but barks a hasty rebuttal.</em>
 
-**Sergey:** Shut up! It's not like he ever used it anyway.
+<strong>Sergey:</strong> Shut up! It's not like he ever used it anyway.
 
-But he can't stop the taunts. The cavalrymen take obvious delight in dredging up his old scandals one by one.
+<em>But he can't stop the taunts. The cavalrymen take obvious delight in dredging up his old scandals one by one.</em>
 
-**Sergey:** Damn it! Stop making things up about me! Ugh, I can't stand it here!
+<strong>Sergey:</strong> Damn it! Stop making things up about me! Ugh, I can't stand it here!
 
-**Sergey:** You know what? When I get back, I'm going straight to the commander to get transferred to the Prisklonnaya company.
+<strong>Sergey:</strong> You know what? When I get back, I'm going straight to the commander to get transferred to the Prisklonnaya company.
 
-**Zeno Cavalryman I:** You mean the fifth company? Isn't their commander your old rival in love?
+<strong>Zeno Cavalryman I:</strong> You mean the fifth company? Isn't their commander your old rival in love?
 
-Even louder laughter erupts from the Cossacks.
+<em>Even louder laughter erupts from the Cossacks.</em>
 
-**Lilya:** Heh!
+<strong>Lilya:</strong> Heh!
 
-Ignoring their rowdy banter, Lilya lifts her gaze to the heavy clouds drifting beyond the river like white fortresses floating in the sky.
+<em>Ignoring their rowdy banter, Lilya lifts her gaze to the heavy clouds drifting beyond the river like white fortresses floating in the sky.</em>
 
-Dry, warm air sweeps across the plain, driving the floating castles forward and tugging at Lilya's sweat-soaked hair.
+<em>Dry, warm air sweeps across the plain, driving the floating castles forward and tugging at Lilya's sweat-soaked hair.</em>
 
-**Lilya:** Tsk, already sweating. This heat's not normal. No one in the Foundation got the time to look into this?
+<strong>Lilya:</strong> Tsk, already sweating. This heat's not normal. No one in the Foundation got the time to look into this?
 
-**Lilya:** Maybe they'll send Vertin? That wouldn't be so bad.
+<strong>Lilya:</strong> Maybe they'll send Vertin? That wouldn't be so bad.
 
-Her eyes are drawn to the merging line between earth and sky—a view she could never have seen from the Foundation, hidden away in the mountains.
+<em>Her eyes are drawn to the merging line between earth and sky—a view she could never have seen from the Foundation, hidden away in the mountains.</em>
 
-Then, along the slope, black figures burst into view, tearing ragged gaps into the horizon.
+<em>Then, along the slope, black figures burst into view, tearing ragged gaps into the horizon.</em>
 
-**Lilya:** Hm? Sergey?
+<strong>Lilya:</strong> Hm? Sergey?
 
-**Sergey:** Someone call me?
+<strong>Sergey:</strong> Someone call me?
 
-**Lilya:** Me. You got the telescope, right? Hand it over.
+<strong>Lilya:</strong> Me. You got the telescope, right? Hand it over.
 
-**Sergey:** What's that, Lieutenant? I can't hear you!
+<strong>Sergey:</strong> What's that, Lieutenant? I can't hear you!
 
-**Lilya:** I said—
+<strong>Lilya:</strong> I said—
 
-**Sergey:** Urgh!
+<strong>Sergey:</strong> Urgh!
 
-A bullet tears through Sergey—the price for a moment of carelessness.
+<em>A bullet tears through Sergey—the price for a moment of carelessness.</em>
 
-**Lilya:** Damn it!
+<strong>Lilya:</strong> Damn it!
 
-**Sergey:** Ah, ah! Ahhhhhh!
+<strong>Sergey:</strong> Ah, ah! Ahhhhhh!
 
-Before the cavalrymen can even react, Sergey has collapsed onto his back. The plain explodes into gunfire, screaming horses, and panicked shouts.
+<em>Before the cavalrymen can even react, Sergey has collapsed onto his back. The plain explodes into gunfire, screaming horses, and panicked shouts.</em>
 
-Among the chaos, Red 38 roars to life.
+<em>Among the chaos, Red 38 roars to life.</em>
 
 Above the Steppe
 
-Lilya kicks off, circling low to draw the enemy's fire.
+<em>Lilya kicks off, circling low to draw the enemy's fire.</em>
 
-**Lilya:** Bandits! Across the river! Sasha, get Sergey behind the rocks!
+<strong>Lilya:</strong> Bandits! Across the river! Sasha, get Sergey behind the rocks!
 
-**Lilya:** The rest of you, cover fire in this direction! Empty a clip, and mount your horses!
+<strong>Lilya:</strong> The rest of you, cover fire in this direction! Empty a clip, and mount your horses!
 
-**Zeno Cavalryman I:** C-Copy! What about you, Lieutenant?
+<strong>Zeno Cavalryman I:</strong> C-Copy! What about you, Lieutenant?
 
-**Lilya:** I'll take a little trip to their rear. Stand back! Wouldn't want to swallow my exhaust!
+<strong>Lilya:</strong> I'll take a little trip to their rear. Stand back! Wouldn't want to swallow my exhaust!
 
-Seconds later, the battle-tested Su-01ве soars a hundred feet in the air, effortlessly carrying its pilot over her enemies.
+<em>Seconds later, the battle-tested Su-01ве soars a hundred feet in the air, effortlessly carrying its pilot over her enemies.</em>
 
-**Lilya:** Alright, let's see what you got.
+<strong>Lilya:</strong> Alright, let's see what you got.
 
 ***
 
@@ -241,341 +241,70 @@ COMBAT:
 
 ***
 
-The brief exchange of fire ends quickly under air superiority. The riverside grows quiet again.
+<em>The brief exchange of fire ends quickly under air superiority. The riverside grows quiet again.</em>
 
-Lilya hovers above, keeping a bird's-eye view of the area.
+<em>Lilya hovers above, keeping a bird's-eye view of the area.</em>
 
-**Lilya:** Two bandits down, last three heading north. Looks like they're taking cover in the woods.
+<strong>Lilya:</strong> Two bandits down, last three heading north. Looks like they're taking cover in the woods.
 
-**Lilya:** Only one injured, and Sasha's with him. Nothing to worry about there.
+<strong>Lilya:</strong> Only one injured, and Sasha's with him. Nothing to worry about there.
 
-**Lilya:** Rest are headed to the ford. They can deal with the downed two.
+<strong>Lilya:</strong> Rest are headed to the ford. They can deal with the downed two.
 
-Lilya turns in the direction of the fleeing bandits.
+<em>Lilya turns in the direction of the fleeing bandits.</em>
 
-**Lilya:** I'll find their hideout.
+<strong>Lilya:</strong> I'll find their hideout.
 
-The shadows of the trees may veil the ground below, but they cannot stop the eagle that soars above.
+<em>The shadows of the trees may veil the ground below, but they cannot stop the eagle that soars above.</em>
 
-Most of the yellowing leaves have been swept away by the autumn wind, leaving their slender branches thrusting out in all directions, like a sparse web strung up into the sky.
+<em>Most of the yellowing leaves have been swept away by the autumn wind, leaving their slender branches thrusting out in all directions, like a sparse web strung up into the sky.</em>
 
-**Lilya:** Come on. Can't you run faster? Wasting my time.
+<strong>Lilya:</strong> Come on. Can't you run faster? Wasting my time.
 
-For a pilot accustomed to the high speeds of the Su-01ве, this hunt is closer to herding livestock.
+<em>For a pilot accustomed to the high speeds of the Su-01ве, this hunt is closer to herding livestock.</em>
 
-**Lilya:** At this rate, I'll have time to spare for a drink.
+<strong>Lilya:</strong> At this rate, I'll have time to spare for a drink.
 
-**Lilya:** ...!!
+<strong>Lilya:</strong> ...!!
 
-A black cloud explodes beside her ear.
+<em>A black cloud explodes beside her ear.</em>
 
-Then another. And a third. Hundreds of tiny metal fragments slice countless cuts into her clothes.
+<em>Then another. And a third. Hundreds of tiny metal fragments slice countless cuts into her clothes.</em>
 
-**Lilya:** Triple-A? How the hell did they get that?
+<strong>Lilya:</strong> Triple-A? How the hell did they get that?
 
-She drops down, flying so low that the tips of the branches nearly catch her as she presses on toward its source.
+<em>She drops down, flying so low that the tips of the branches nearly catch her as she presses on toward its source.</em>
 
-**Lilya:** Just a little closer. Let me see what you're hiding in there!
+<strong>Lilya:</strong> Just a little closer. Let me see what you're hiding in there!
 
-Bare branches slice her view into fragments. Black smoke smears everything dark.
+<em>Bare branches slice her view into fragments. Black smoke smears everything dark.</em>
 
-But her determination grants her a fleeting instant, just enough for her to catch sight of a small glade where an anti-aircraft gun stands.
+<em>But her determination grants her a fleeting instant, just enough for her to catch sight of a small glade where an anti-aircraft gun stands.</em>
 
-**Lilya:** Gotcha!
+<strong>Lilya:</strong> Gotcha!
 
-She pulls the Su-01ве upward, driving it into the heavy clouds at a near-vertical angle.
+<em>She pulls the Su-01ве upward, driving it into the heavy clouds at a near-vertical angle.</em>
 
-**Lilya:** Weapon's not from this era. No way bandits could get their hands on it. Yeah, there's no mistaking the model.
+<strong>Lilya:</strong> Weapon's not from this era. No way bandits could get their hands on it. Yeah, there's no mistaking the model.
 
-**Lilya:** Automatic anti-aircraft gun 37—AZP-37. It's Zeno.
+<strong>Lilya:</strong> Automatic anti-aircraft gun 37—AZP-37. It's Zeno.
 
-**Lilya:** Need to report this to the commander. Vertin will want to know, too.
+<strong>Lilya:</strong> Need to report this to the commander. Vertin will want to know, too.
 
-\*eek-eek-eek\*
+<em>\*eek-eek-eek\*</em>
 
-**Lilya:** Huh?
+<strong>Lilya:</strong> Huh?
 
-Her broom's been hit. It's failing.
+<em>Her broom's been hit. It's failing.</em>
 
-**Lilya:** No, no, no. Not now, buddy! At least get me clear of the woods!
+<strong>Lilya:</strong> No, no, no. Not now, buddy! At least get me clear of the woods!
 
-It's too late. She's already pushed the broom beyond its limits. She's falling fast.
+<em>It's too late. She's already pushed the broom beyond its limits. She's falling fast.</em>
 
-**Lilya:** This is bad. Really bad.
+<strong>Lilya:</strong> This is bad. Really bad.
 
-**Lilya:** Steady!
+<strong>Lilya:</strong> Steady!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** And quiet flows the river, and quickly flies the bullet.
-
-### Segment 1 · `script 101201`
-
-> **Title card：** The Campaign's Tale
-
-> **Title card：** Quiet is the River Bank
-
-**Sergey**：Did you see the bandits?
-
-**Lilya**：Not even a sign; just some chipmunks.
-
-**Sergey**：*sigh* Think we should take a rest, Lieutenant? Sun's beating down, and we need to get the horses watered.
-
-**Sergey**：We've gone quite a way farther than the assigned watchpoint. Even if we can push on, the horses can't. Never exhaust your horse, remember.
-
-**Lilya**：Fine. Take a break, team.
-
-**Lilya**：And Sergey, if you shine the light off that telescope into my eyes one more time ...
-
-**Lilya**：The last thing you'll see is a missile to the face. Understood?
-
-**Sergey**：Ahh. Understood, Lieutenant.
-
-> **Title card：** Riverside, Steppe
-
-Lieutenant Lilya retracts the telescope and hands it to Sergey. She hops off her horse and pulls a handful of oats from her saddlebag.
-
-**War Horse**：*neigh*
-
-The horse snorts as it eats, then nudges Lilya's neck affectionately with its nose.
-
-**Lilya**：Hey, soldier, you want some more?
-
-Just as she reaches for more feed, Sergey leans in.
-
-**Sergey**：This your first time riding this horse, Lieutenant?
-
-**Lilya**：Yeah. He's a hungry fella.
-
-**Sergey**：*chuckle* No, he's just greedy. Uses the same trick on all the new riders. If he wants something else to eat, he'll have to find it himself.
-
-**Lilya**：Oh, little liar, you heard him. No more oats for you. Go get some water.
-
-Lilya pats its neck a little harder. Denied another bite, the horse lowers its head before giving Sergey a dejected snort.
-
-**Zeno Cavalryman I**：Leave him to me, Lieutenant.
-
-Another soldier steps forward, unfastens the flying broomstick from its saddle, and leads the disgruntled horse down to the river for a drink.
-
-Lilya sets the broom down beside her. In the unseasonably warm air, she catches a dry scent, sharp with river water and wormwood.
-
-**Sergey**：This feels wrong, doesn't it? It really shouldn't be this warm. Ever seen a November like this, Lieutenant?
-
-**Lilya**：Yeah, but on the other side of the world. This is weird for sure.
-
-**Sergey**：Usually, the snow would be thick by now. But this feels like early autumn still.
-
-The newly enlisted cavalryman lifts a hand to wipe the sweat from his forehead, then points to the river, its surface glowing with a greenish light.
-
-**Sergey**：The Don would usually be frozen over in the shallower parts, too. We'd be able to walk right over it.
-
-**Sergey**：The meander's just a little farther. Bereggrad would be too, if we could just cross it.
-
-**Sergey**：You been to the city?
-
-The city. To the people of this steppe, these words mean Bereggrad.
-
-**Lilya**：Yeah. To go to the Foundation branch. Delivering letters, dealing with procedures. *sigh* Annoying stuff like that.
-
-**Sergey**：Oh, speaking of letters, my townsfolk sent some back from the front. Seems they're on their way home.
-
-Sergey shakes his head, seemingly unhappy with the idea.
-
-**Lilya**：What, they beat on you or something?
-
-**Sergey**：Why'd you say that? I couldn't be happier to have them home safe.
-
-**Sergey**：It's just ... It should be farming season, but they'll come back to find nothing to farm.
-
-He squats down and grabs a fistful of the grass beneath his feet.
-
-**Sergey**：The weather was just right last year, but something went seriously wrong. It grew fast, tall too, but didn't make any seed at all.
-
-**Sergey**：Our summer harvest was a complete disaster. The barns are almost empty. At least they won't starve to death at the front.
-
-**Lilya**：But Manus Vindictae could strike at any time out there. Probably safer for them to come back.
-
-**Sergey**：Do you think the Manus will reach the Don?
-
-**Lilya**：Hard to say. The main force is in Western Europe for now, but the Manus are like rats. Who knows where they might show up next.
-
-The young Cossack scratches at the few thin hairs on his upper lip—the boy's best attempt at any kind of moustache.
-
-**Sergey**：Ugh, I swear I did more fighting during training than in actual service.
-
-**Sergey**：All I do is wait around for orders, and this one's just stupid. "Find out where the bandits are hiding." Are you serious?
-
-**Sergey**：You're telling me we have to find just a few dozen people who only come out at night somewhere in all this forest? They may as well have us search for a needle in a haystack.
-
-**Lilya**：Hm. So what do you think real war is like?
-
-**Sergey**：Oh, I know what it's like. All the men in my family have fought on the battlefield: my grandfather, my father, and my brother.
-
-He dodges the question, fixing his eyes on the flying broom Lilya always carries.
-
-**Sergey**：Next ford's a few kilometers off yet. Why don't you just fly over and take a look?
-
-**Sergey**：It'll be a heck of a lot faster. Be able to return to camp before dark.
-
-**Lilya**：Red 38 isn't fueled by grass like one of your horses, and its flight time is measured in minutes, not hours.
-
-**Lilya**：Or are you trying to keep me grounded if we get into a fight?
-
-**Sergey**：I know! Why don't you teach me to fly a broomstick and apply for a new Su-01ве? Then we can take turns scouting.
-
-**Lilya**：Oh, I'd love to see your face when you fall from the sky, but I'd rather not tell your commander that his cavalryman broke a leg flying my broom.
-
-**Sergey**：*chuckle* It's not like you're any better. If it weren't for Colonel Sternova, you'd have gone face-first in the dirt your first day on a horse.
-
-**Sergey**：I, on the other hand, was regularly riding from my village to Bereggrad with sacks full of beets at half your age.
-
-**Lilya**：Broomsticks aren't horses. And if I catch you sneaking in to steal it at night, you're a dead man. Got it?
-
-**Zeno Cavalryman I**：You're right to warn him, Lieutenant! Sergey's been stealing since he was a kid.
-
-The cavalryman returns with the horse just in time to join the verbal beating.
-
-**Zeno Cavalryman I**：Just last year, he tried to nab our fishnet. My grandpa caught him, of course. Nearly broke Sergey's hand when he wrestled it from him!
-
-**Zeno Cavalryman II**：Hahahahaha!
-
-The other cavalrymen burst into laughter as Sergey's face flushes beet red. He turns away but barks a hasty rebuttal.
-
-**Sergey**：Shut up! It's not like he ever used it anyway.
-
-But he can't stop the taunts. The cavalrymen take obvious delight in dredging up his old scandals one by one.
-
-**Sergey**：Damn it! Stop making things up about me! Ugh, I can't stand it here!
-
-**Sergey**：You know what? When I get back, I'm going straight to the commander to get transferred to the Prisklonnaya company.
-
-**Zeno Cavalryman I**：You mean the fifth company? Isn't their commander your old rival in love?
-
-Even louder laughter erupts from the Cossacks.
-
-**Lilya**：Heh!
-
-Ignoring their rowdy banter, Lilya lifts her gaze to the heavy clouds drifting beyond the river like white fortresses floating in the sky.
-
-Dry, warm air sweeps across the plain, driving the floating castles forward and tugging at Lilya's sweat-soaked hair.
-
-**Lilya**：Tsk, already sweating. This heat's not normal. No one in the Foundation got the time to look into this?
-
-**Lilya**：Maybe they'll send Vertin? That wouldn't be so bad.
-
-Her eyes are drawn to the merging line between earth and sky—a view she could never have seen from the Foundation, hidden away in the mountains.
-
-Then, along the slope, black figures burst into view, tearing ragged gaps into the horizon.
-
-**Lilya**：Hm? Sergey?
-
-**Sergey**：Someone call me?
-
-**Lilya**：Me. You got the telescope, right? Hand it over.
-
-**Sergey**：What's that, Lieutenant? I can't hear you!
-
-**Lilya**：I said—
-
-**Sergey**：Urgh!
-
-A bullet tears through Sergey—the price for a moment of carelessness.
-
-**Lilya**：Damn it!
-
-**Sergey**：Ah, ah! Ahhhhhh!
-
-Before the cavalrymen can even react, Sergey has collapsed onto his back. The plain explodes into gunfire, screaming horses, and panicked shouts.
-
-Among the chaos, Red 38 roars to life.
-
-> **Title card：** Above the Steppe
-
-Lilya kicks off, circling low to draw the enemy's fire.
-
-**Lilya**：Bandits! Across the river! Sasha, get Sergey behind the rocks!
-
-**Lilya**：The rest of you, cover fire in this direction! Empty a clip, and mount your horses!
-
-**Zeno Cavalryman I**：C-Copy! What about you, Lieutenant?
-
-**Lilya**：I'll take a little trip to their rear. Stand back! Wouldn't want to swallow my exhaust!
-
-Seconds later, the battle-tested Su-01ве soars a hundred feet in the air, effortlessly carrying its pilot over her enemies.
-
-**Lilya**：Alright, let's see what you got.
-
-### Segment 2 · `script 101202`
-
-The brief exchange of fire ends quickly under air superiority. The riverside grows quiet again.
-
-Lilya hovers above, keeping a bird's-eye view of the area.
-
-**Lilya**：Two bandits down, last three heading north. Looks like they're taking cover in the woods.
-
-**Lilya**：Only one injured, and Sasha's with him. Nothing to worry about there.
-
-**Lilya**：Rest are headed to the ford. They can deal with the downed two.
-
-Lilya turns in the direction of the fleeing bandits.
-
-**Lilya**：I'll find their hideout.
-
-The shadows of the trees may veil the ground below, but they cannot stop the eagle that soars above.
-
-Most of the yellowing leaves have been swept away by the autumn wind, leaving their slender branches thrusting out in all directions, like a sparse web strung up into the sky.
-
-**Lilya**：Come on. Can't you run faster? Wasting my time.
-
-For a pilot accustomed to the high speeds of the Su-01ве, this hunt is closer to herding livestock.
-
-**Lilya**：At this rate, I'll have time to spare for a drink.
-
-**Lilya**：...!!
-
-A black cloud explodes beside her ear.
-
-Then another. And a third. Hundreds of tiny metal fragments slice countless cuts into her clothes.
-
-**Lilya**：Triple-A? How the hell did they get that?
-
-She drops down, flying so low that the tips of the branches nearly catch her as she presses on toward its source.
-
-**Lilya**：Just a little closer. Let me see what you're hiding in there!
-
-Bare branches slice her view into fragments. Black smoke smears everything dark.
-
-But her determination grants her a fleeting instant, just enough for her to catch sight of a small glade where an anti-aircraft gun stands.
-
-**Lilya**：Gotcha!
-
-She pulls the Su-01ве upward, driving it into the heavy clouds at a near-vertical angle.
-
-**Lilya**：Weapon's not from this era. No way bandits could get their hands on it. Yeah, there's no mistaking the model.
-
-**Lilya**：Automatic anti-aircraft gun 37—AZP-37. It's Zeno.
-
-**Lilya**：Need to report this to the commander. Vertin will want to know, too.
-
-*eek-eek-eek*
-
-**Lilya**：Huh?
-
-Her broom's been hit. It's failing.
-
-**Lilya**：No, no, no. Not now, buddy! At least get me clear of the woods!
-
-It's too late. She's already pushed the broom beyond its limits. She's falling fast.
-
-**Lilya**：This is bad. Really bad.
-
-**Lilya**：Steady!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Battlefield Recording
 
@@ -585,10 +314,43 @@ It's too late. She's already pushed the broom beyond its limits. She's falling f
 
 > **Action：** Read the Report
 
-Zeno Arms Academy Recording Restoration Report
+<em>Zeno Arms Academy Recording Restoration Report</em>
 
-\[File Number: ΔZENO-201124\] Submitting Organization: The St. Pavlov Foundation (via the Timekeeper) Classification Level: IV (Non-Classified) File Status: Partial irreversible data loss Restoration Date: November 24, 1920 1. Technology Notes on Restoration The "Zeno Audio Restoration Technique" is based on hypotheses derived from the arcane theory of resonance particles. According to documented research, sound waves converted through the communicator leave microscopic arcane vibrations in surrounding media during transmission. When environmental materials (metal oxide layers, residual electric fields, or air density gradients) are reactivated, these disturbances can be reconstructed into audible signals through phase differences at extremely low frequencies. When portions of the signal exhibit semantic drift or narrative gaps due to disruption, the restored text represents a reconstructed version obtained through multiple iterative retranslations. Cross-referencing confirms the restoration achieves 99.97% accuracy compared to the original recording. 2. Restoration Report No. 00-1-1 "I've been on a mission on the Eastern Front, under the direct orders of Admiral Somme." No. 00-1-2 "Guess what I found, капитан?" No. 00-1-3 "A Zeno outpost without jurisdiction." No. 00-2-1 "As far as I'm aware, Zeno hasn't deployed any forces to this location. From the looks of it, I think it's the Igor rebels." No. 00-2-2 "Details remain unclear. I'll determine the next steps after consulting with the commander." No. 00-2-3 "If you're interested in Igor's movements, call me back as soon as you can." 3. Additional Notes Sound wave comparison results indicate a 96.34% match to Lieutenant Lilya's vocal sample in the Zeno Database, confirming the speaker's identity with high confidence. Analysis suggests the primary communicator experienced two sudden interferences. The nature of the interference remains undetermined.
+\[File Number: ΔZENO-201124\]
 
+Submitting Organization: The St. Pavlov Foundation (via the Timekeeper)
+
+Classification Level: IV (Non-Classified)
+
+File Status: Partial irreversible data loss
+
+Restoration Date: November 24, 1920
+
+1. Technology Notes on Restoration
+
+The "Zeno Audio Restoration Technique" is based on hypotheses derived from the arcane theory of resonance particles. According to documented research, sound waves converted through the communicator leave microscopic arcane vibrations in surrounding media during transmission. When environmental materials (metal oxide layers, residual electric fields, or air density gradients) are reactivated, these disturbances can be reconstructed into audible signals through phase differences at extremely low frequencies.
+
+When portions of the signal exhibit semantic drift or narrative gaps due to disruption, the restored text represents a reconstructed version obtained through multiple iterative retranslations. Cross-referencing confirms the restoration achieves 99.97% accuracy compared to the original recording.
+
+2. Restoration Report
+
+No. 00-1-1 "I've been on a mission on the Eastern Front, under the direct orders of Admiral Somme."
+
+No. 00-1-2 "Guess what I found, капитан?"
+
+No. 00-1-3 "A Zeno outpost without jurisdiction."
+
+No. 00-2-1 "As far as I'm aware, Zeno hasn't deployed any forces to this location. From the looks of it, I think it's the Igor rebels."
+
+No. 00-2-2 "Details remain unclear. I'll determine the next steps after consulting with the commander."
+
+No. 00-2-3 "If you're interested in Igor's movements, call me back as soon as you can."
+
+3. Additional Notes
+
+Sound wave comparison results indicate a 96.34% match to Lieutenant Lilya's vocal sample in the Zeno Database, confirming the speaker's identity with high confidence.
+
+Analysis suggests the primary communicator experienced two sudden interferences. The nature of the interference remains undetermined.
 
 ### Trail · The Profit Frontline
 
@@ -600,9 +362,35 @@ Zeno Arms Academy Recording Restoration Report
 
 A Conversation Among the Big Shots
 
-Inside a Foundation office, the sound of a ringing communicator interrupts a briefing. Irinei glances at the device—a direct line to Zeno headquarters. He nods, signaling the committee member to wrap up mid-report. Once the door closes, he picks up. "Somme here. According to Ivan's report, the cavalry has been harassed by bandits for weeks." "Oh? Are these bandits connected to the Manus?" "No evidence of that. More like a mix of local warlords and scattered gangs. Though a couple of the rapidly growing factions seem suspicious." "Have your people maintain surveillance. Contact the Foundation the moment anything develops—we'll send reinforcements." Irinei is rarely this cooperative, but Somme knows he can't stake the entire steppe's fate on so-called "reinforcements." "No need. Ivan has enough manpower." "Assuming the Cavalry Corps can be fully trusted—I looked into Commander Ivan. He was a trusted subordinate to that former admiral. Plus, I heard they're both from the Don River region ..." "I will handle him." Somme firmly cuts off his attempt at political maneuvering. "I hope you understand that the Don River region is a critical component of the Foundation's strategy. To ensure downstream stability and the safety of our new recruits, supporting the Cavalry Corps is our top priority." The leader of the Hawks leaves no room for argument. "Save it. Since 1999, I've dealt with more politicians like you than I've smoked cigarettes. The Don is just a crack in the dam. What really matters is the line of battle along the Black Sea and the Baltic Sea, right?" "Stay in touch, Admiral." After the call ends, Irinei straightens in his chair, drumming his fingers against the desk. He begins to ponder: could this small "crack" pose a risk of total collapse?
+Inside a Foundation office, the sound of a ringing communicator interrupts a briefing.
 
+Irinei glances at the device—a direct line to Zeno headquarters. He nods, signaling the committee member to wrap up mid-report. Once the door closes, he picks up.
 
+"Somme here. According to Ivan's report, the cavalry has been harassed by bandits for weeks."
+
+"Oh? Are these bandits connected to the Manus?"
+
+"No evidence of that. More like a mix of local warlords and scattered gangs. Though a couple of the rapidly growing factions seem suspicious."
+
+"Have your people maintain surveillance. Contact the Foundation the moment anything develops—we'll send reinforcements."
+
+Irinei is rarely this cooperative, but Somme knows he can't stake the entire steppe's fate on so-called "reinforcements."
+
+"No need. Ivan has enough manpower."
+
+"Assuming the Cavalry Corps can be fully trusted—I looked into Commander Ivan. He was a trusted subordinate to that former admiral. Plus, I heard they're both from the Don River region ..."
+
+"I will handle him." Somme firmly cuts off his attempt at political maneuvering.
+
+"I hope you understand that the Don River region is a critical component of the Foundation's strategy. To ensure downstream stability and the safety of our new recruits, supporting the Cavalry Corps is our top priority." The leader of the Hawks leaves no room for argument.
+
+"Save it. Since 1999, I've dealt with more politicians like you than I've smoked cigarettes. The Don is just a crack in the dam. What really matters is the line of battle along the Black Sea and the Baltic Sea, right?"
+
+"Stay in touch, Admiral."
+
+After the call ends, Irinei straightens in his chair, drumming his fingers against the desk.
+
+He begins to ponder: could this small "crack" pose a risk of total collapse?
 
 ---
 
@@ -614,555 +402,274 @@ Inside a Foundation office, the sound of a ringing communicator interrupts a bri
 <!-- reader-body:start -->
 Tent, Sich
 
-Downstream of the Don, on a stretch of flat meadow, a camp rises from mud-packed earth and stacked logs. It's no grand fortress, but it's enough to shelter an army at rest.
+<em>Downstream of the Don, on a stretch of flat meadow, a camp rises from mud-packed earth and stacked logs. It's no grand fortress, but it's enough to shelter an army at rest.</em>
 
-Zeno cavalry commander Ivan Ivanovich Burakov stands, tall and broad, watching the recruits drill their formations.
+<em>Zeno cavalry commander Ivan Ivanovich Burakov stands, tall and broad, watching the recruits drill their formations.</em>
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-**Sternova:** Commander.
+<strong>Sternova:</strong> Commander.
 
-With her usual brief greeting, Zeno cavalry chief of staff Sabina Sternova approaches.
+<em>With her usual brief greeting, Zeno cavalry chief of staff Sabina Sternova approaches.</em>
 
-**Commander Ivan:** Yes, Sabina?
+<strong>Commander Ivan:</strong> Yes, Sabina?
 
-**Sternova:** You've left the war room. Any commands?
+<strong>Sternova:</strong> You've left the war room. Any commands?
 
-**Commander Ivan:** Just catching a breath. That stuffy air will be the death of me.
+<strong>Commander Ivan:</strong> Just catching a breath. That stuffy air will be the death of me.
 
-**Commander Ivan:** Besides, a little more time among the pups won't hurt. Keep their spines straight and their commanding officer's face in their minds.
+<strong>Commander Ivan:</strong> Besides, a little more time among the pups won't hurt. Keep their spines straight and their commanding officer's face in their minds.
 
-**Sternova:** I think they know your face already. After all, many only joined the cavalry after you gave that speech in the village.
+<strong>Sternova:</strong> I think they know your face already. After all, many only joined the cavalry after you gave that speech in the village.
 
-**Commander Ivan:** Ah, Tamarovka. Tell me, Sabina, did the pups bring any news?
+<strong>Commander Ivan:</strong> Ah, Tamarovka. Tell me, Sabina, did the pups bring any news?
 
-**Sternova:** From Ms. Galina? She's fine. She says she wants to see you again at your convenience.
+<strong>Sternova:</strong> From Ms. Galina? She's fine. She says she wants to see you again at your convenience.
 
-**Commander Ivan:** There are no great rides ahead for now. I'll find the time to visit her.
+<strong>Commander Ivan:</strong> There are no great rides ahead for now. I'll find the time to visit her.
 
-**Commander Ivan:** \*sigh\* If this Golden Famine continues to gnaw at us, the Don will be no home for her.
+<strong>Commander Ivan:</strong> \*sigh\* If this Golden Famine continues to gnaw at us, the Don will be no home for her.
 
-**Commander Ivan:** No winter, no crops ... The steppe has turned her most brutal. I will find a way to persuade her to leave.
+<strong>Commander Ivan:</strong> No winter, no crops ... The steppe has turned her most brutal. I will find a way to persuade her to leave.
 
-**Sternova:** We reported the famine to the Foundation long ago, but there's still no sign of their investigators.
+<strong>Sternova:</strong> We reported the famine to the Foundation long ago, but there's still no sign of their investigators.
 
-**Commander Ivan:** This is far from the heart of the war, and with the Foundation so short on manpower, we're just dust on their boots.
+<strong>Commander Ivan:</strong> This is far from the heart of the war, and with the Foundation so short on manpower, we're just dust on their boots.
 
-Messy hoofbeats burst from the camp entrance—the familiar sound of bad news.
+<em>Messy hoofbeats burst from the camp entrance—the familiar sound of bad news.</em>
 
-**Sternova:** What's wrong?
+<strong>Sternova:</strong> What's wrong?
 
-**Lilya:** Out of the way, rookies. Wounded incoming.
+<strong>Lilya:</strong> Out of the way, rookies. Wounded incoming.
 
-**Zeno Cavalryman I:** Yeah, don't you hear his whimpering? I could almost cry.
+<strong>Zeno Cavalryman I:</strong> Yeah, don't you hear his whimpering? I could almost cry.
 
-At the rear, tied to a horse's back, sits a wailing injured boy.
+<em>At the rear, tied to a horse's back, sits a wailing injured boy.</em>
 
-**Sergey:** Sh-Shut up, Sasha! I got shot, for God's sake, shot!
+<strong>Sergey:</strong> Sh-Shut up, Sasha! I got shot, for God's sake, shot!
 
-**Sergey:** Argh, it hurts. I'm never going to walk again.
+<strong>Sergey:</strong> Argh, it hurts. I'm never going to walk again.
 
-The soldiers quickly clear the way for the reconnaissance team. Lilya dismounts first, followed by the rest of the team, except Sergey.
+<em>The soldiers quickly clear the way for the reconnaissance team. Lilya dismounts first, followed by the rest of the team, except Sergey.</em>
 
-**Zeno Cavalryman II:** Leave Sergey to me, Lieutenant. You should report to the commander.
+<strong>Zeno Cavalryman II:</strong> Leave Sergey to me, Lieutenant. You should report to the commander.
 
-**Lilya:** On it. And find a way to shut him up before the whole camp's forced to listen to the wails of his great military feat.
+<strong>Lilya:</strong> On it. And find a way to shut him up before the whole camp's forced to listen to the wails of his great military feat.
 
-She turns to see the commander striding forward.
+<em>She turns to see the commander striding forward.</em>
 
-**Commander Ivan:** No need to hunt me down, Lieutenant. What news?
+<strong>Commander Ivan:</strong> No need to hunt me down, Lieutenant. What news?
 
-**Lilya:** Bad is what. Broomstick's broken. Won't be flying until I get the parts to fix it.
+<strong>Lilya:</strong> Bad is what. Broomstick's broken. Won't be flying until I get the parts to fix it.
 
-**Lilya:** But it gets worse. We have a situation, sir. And I think it's a big one.
+<strong>Lilya:</strong> But it gets worse. We have a situation, sir. And I think it's a big one.
 
-**Commander Ivan:** To the war room. You too, Sabina.
+<strong>Commander Ivan:</strong> To the war room. You too, Sabina.
 
 Commander's Tent, Sich
 
-**Commander Ivan:** So, the bandits have Zeno AZP-37s and arcane-guided VT fuse anti-aircraft guns.
+<strong>Commander Ivan:</strong> So, the bandits have Zeno AZP-37s and arcane-guided VT fuse anti-aircraft guns.
 
-**Commander Ivan:** You swear it, Lieutenant?
+<strong>Commander Ivan:</strong> You swear it, Lieutenant?
 
-**Lilya:** Yes. We practiced how to dodge anti-aircraft shots with these kinds of guns when I was a trainee. Loaded with training ammo, of course.
+<strong>Lilya:</strong> Yes. We practiced how to dodge anti-aircraft shots with these kinds of guns when I was a trainee. Loaded with training ammo, of course.
 
-**Sternova:** There have been no reports of missing weapons, and we're not carrying any AZPs.
+<strong>Sternova:</strong> There have been no reports of missing weapons, and we're not carrying any AZPs.
 
-The chief of staff, keeping the entire supply chain in mind, quickly rules out several possibilities.
+<em>The chief of staff, keeping the entire supply chain in mind, quickly rules out several possibilities.</em>
 
-**Commander Ivan:** Then those weapons came from an outer source, and like as not, they have more of them.
+<strong>Commander Ivan:</strong> Then those weapons came from an outer source, and like as not, they have more of them.
 
-**Sternova:** An outer source ... Impossible through air, and all land and water routes are under our surveillance.
+<strong>Sternova:</strong> An outer source ... Impossible through air, and all land and water routes are under our surveillance.
 
-**Sternova:** And there's no reason the locals wouldn't know about any hidden bypaths they might have used.
+<strong>Sternova:</strong> And there's no reason the locals wouldn't know about any hidden bypaths they might have used.
 
-**Sternova:** I can't think of any way of transporting mass weaponry and personnel without drawing attention.
+<strong>Sternova:</strong> I can't think of any way of transporting mass weaponry and personnel without drawing attention.
 
-**Commander Ivan:** Then we look to the hand that fed them. Who would hold Zeno weaponry besides Zeno itself?
+<strong>Commander Ivan:</strong> Then we look to the hand that fed them. Who would hold Zeno weaponry besides Zeno itself?
 
-**Sternova:** Manus Vindictae? They might've captured them on another battlefield and given them to the bandits here.
+<strong>Sternova:</strong> Manus Vindictae? They might've captured them on another battlefield and given them to the bandits here.
 
-**Lilya:** Yeah, the Manus. That would save us some brain juice. But I don't think that's likely.
+<strong>Lilya:</strong> Yeah, the Manus. That would save us some brain juice. But I don't think that's likely.
 
-**Lilya:** Do you know how many humans there are among the bandits? Any Manus would blast them all to bits before they gave them so much as a pistol.
+<strong>Lilya:</strong> Do you know how many humans there are among the bandits? Any Manus would blast them all to bits before they gave them so much as a pistol.
 
-**Lilya:** Plus, these guys ran as soon as they suffered a loss. There's no way they're under Manus Vindictae's control.
+<strong>Lilya:</strong> Plus, these guys ran as soon as they suffered a loss. There's no way they're under Manus Vindictae's control.
 
-**Lilya:** There is a possibility we're ignoring here: Igor's rebels.
+<strong>Lilya:</strong> There is a possibility we're ignoring here: Igor's rebels.
 
-For a second, the faces of the Cavalry Corps's leaders freeze. Even the candlelight seems to stop flickering. Only Lilya seems immune to it.
+<em>For a second, the faces of the Cavalry Corps's leaders freeze. Even the candlelight seems to stop flickering. Only Lilya seems immune to it.</em>
 
-**Lilya:** You served under Igor, didn't you, Commander? He's more than capable of transporting personnel and supplies in unconventional ways, right?
+<strong>Lilya:</strong> You served under Igor, didn't you, Commander? He's more than capable of transporting personnel and supplies in unconventional ways, right?
 
-**Sternova:** I have to correct you, Lieutenant.
+<strong>Sternova:</strong> I have to correct you, Lieutenant.
 
-**Commander Ivan:** You're right. While under Igor, I saw his arcane skill in use. He could slip men and guns through stone as if it were air.
+<strong>Commander Ivan:</strong> You're right. While under Igor, I saw his arcane skill in use. He could slip men and guns through stone as if it were air.
 
-**Lilya:** Well, good news is, Igor cut ties with Manus Vindictae after the ritual in Antarctica. So whether it's him or them, we only need to deal with one.
+<strong>Lilya:</strong> Well, good news is, Igor cut ties with Manus Vindictae after the ritual in Antarctica. So whether it's him or them, we only need to deal with one.
 
-News like this cannot lift the iron-gray shadows sitting beneath the commander's eyes.
+<em>News like this cannot lift the iron-gray shadows sitting beneath the commander's eyes.</em>
 
-**Commander Ivan:** If it is Igor, the questions only grow. Why bring this Gryphon Legion of his to Bereggrad, so far from the front?
+<strong>Commander Ivan:</strong> If it is Igor, the questions only grow. Why bring this Gryphon Legion of his to Bereggrad, so far from the front?
 
-**Commander Ivan:** Even if he seeks something here, why ride with bandits? He never stomached their filth before.
+<strong>Commander Ivan:</strong> Even if he seeks something here, why ride with bandits? He never stomached their filth before.
 
-**Commander Ivan:** Is it supplies he wants? But the Golden Famine grips the entire basin. Or is this all by his hand?
+<strong>Commander Ivan:</strong> Is it supplies he wants? But the Golden Famine grips the entire basin. Or is this all by his hand?
 
-His questions quickly trail off into agitated muttering. He stops himself before more can leave his lips.
+<em>His questions quickly trail off into agitated muttering. He stops himself before more can leave his lips.</em>
 
-**Commander Ivan:** I'll send word to headquarters. Intelligence should reach a more solid conclusion.
+<strong>Commander Ivan:</strong> I'll send word to headquarters. Intelligence should reach a more solid conclusion.
 
-**Commander Ivan:** Sabina, double the patrols. I want eyes on the woods at all times.
+<strong>Commander Ivan:</strong> Sabina, double the patrols. I want eyes on the woods at all times.
 
-**Sternova:** Yes, sir.
+<strong>Sternova:</strong> Yes, sir.
 
-**Commander Ivan:** Lieutenant Lilya, since horsemanship is not your expertise, you will remain at camp until your broomstick is mended. That's an order.
+<strong>Commander Ivan:</strong> Lieutenant Lilya, since horsemanship is not your expertise, you will remain at camp until your broomstick is mended. That's an order.
 
-Lilya almost defends her riding skills but quickly swallows her words.
+<em>Lilya almost defends her riding skills but quickly swallows her words.</em>
 
-**Lilya:** Alright, understood.
+<strong>Lilya:</strong> Alright, understood.
 
-It's easy to find the field kitchen at this hour. The aroma of hot unleavened bread guides their rumbling stomachs through the maze of tents.
+<em>It's easy to find the field kitchen at this hour. The aroma of hot unleavened bread guides their rumbling stomachs through the maze of tents.</em>
 
-**Lilya:** Right in time for dinner.
+<strong>Lilya:</strong> Right in time for dinner.
 
-She glances at Sergey, who's standing among the other soldiers around a huge soup pot. He holds his bowl, talking between heavy mouthfuls.
+<em>She glances at Sergey, who's standing among the other soldiers around a huge soup pot. He holds his bowl, talking between heavy mouthfuls.</em>
 
-**Sergey:** ... In that moment, I saw the bullet coming at me! I'm telling you, my amulet worked!
+<strong>Sergey:</strong> ... In that moment, I saw the bullet coming at me! I'm telling you, my amulet worked!
 
-**Sergey:** Gave me just enough time to dodge the hit to the chest. Still hit the leg, though. You have no idea how much it hurts.
+<strong>Sergey:</strong> Gave me just enough time to dodge the hit to the chest. Still hit the leg, though. You have no idea how much it hurts.
 
-**Lilya:** Too bad it didn't hit your mouth.
+<strong>Lilya:</strong> Too bad it didn't hit your mouth.
 
-**Sergey:** H-Hey, Lieutenant.
+<strong>Sergey:</strong> H-Hey, Lieutenant.
 
-His legs snap to attention, some cabbage soup spilling from the bowl in his quivering hand onto his fingertips.
+<em>His legs snap to attention, some cabbage soup spilling from the bowl in his quivering hand onto his fingertips.</em>
 
-**Lilya:** Oh yeah, must really hurt. Still managed to drag yourself to the mess hall for some soup though, didn't you?
+<strong>Lilya:</strong> Oh yeah, must really hurt. Still managed to drag yourself to the mess hall for some soup though, didn't you?
 
-**Sergey:** W-Well, of course! It'll take more than a bullet to take me down. Speaking of soup—
+<strong>Sergey:</strong> W-Well, of course! It'll take more than a bullet to take me down. Speaking of soup—
 
-He raises the bowl in his hand. Inside, a few measly scraps of cabbage float around a single soaked scrap of bread.
+<em>He raises the bowl in his hand. Inside, a few measly scraps of cabbage float around a single soaked scrap of bread.</em>
 
-**Sergey:** Look at this stuff! We're soldiers, not rabbits!
+<strong>Sergey:</strong> Look at this stuff! We're soldiers, not rabbits!
 
-**Lilya:** Quit your whining. I know you've got some dried meat. Eat it.
+<strong>Lilya:</strong> Quit your whining. I know you've got some dried meat. Eat it.
 
-Lilya grabs a piece of bread from the table and spoons herself a bowl of soup. The thin cabbage leaves sink to the bottom of the bowl like damp gauze.
+<em>Lilya grabs a piece of bread from the table and spoons herself a bowl of soup. The thin cabbage leaves sink to the bottom of the bowl like damp gauze.</em>
 
-Like everyone else, she dips the dry unleavened bread into her soup to soften it.
+<em>Like everyone else, she dips the dry unleavened bread into her soup to soften it.</em>
 
-Sergey hands her some dried meat, then pulls a bottle from behind his back. The liquid inside is clear—seemingly harmless.
+<em>Sergey hands her some dried meat, then pulls a bottle from behind his back. The liquid inside is clear—seemingly harmless.</em>
 
-**Sergey:** Here, have some, Lieutenant.
+<strong>Sergey:</strong> Here, have some, Lieutenant.
 
-**Lilya:** Not bad.
+<strong>Lilya:</strong> Not bad.
 
-**Sergey:** So, what was it? How come the bandits have something powerful enough to shoot you down?
+<strong>Sergey:</strong> So, what was it? How come the bandits have something powerful enough to shoot you down?
 
-**Lilya:** Don't know how, don't know why. Nobody does.
+<strong>Lilya:</strong> Don't know how, don't know why. Nobody does.
 
-**Sergey:** Well, it isn't hard to guess. They're obviously going to rob the villages! Wait. This is bad. All the young and fit have gone to war. They won't be able to defend themselves.
+<strong>Sergey:</strong> Well, it isn't hard to guess. They're obviously going to rob the villages! Wait. This is bad. All the young and fit have gone to war. They won't be able to defend themselves.
 
-For a moment, a dark cloud falls upon his face. But soon, it's lightened by another idea.
+<em>For a moment, a dark cloud falls upon his face. But soon, it's lightened by another idea.</em>
 
-**Sergey:** Hey, no orders this afternoon, right? Want to go fishing with me? I'm going to the river.
+<strong>Sergey:</strong> Hey, no orders this afternoon, right? Want to go fishing with me? I'm going to the river.
 
-**Lilya:** Now? You forget that bullet so quick?
+<strong>Lilya:</strong> Now? You forget that bullet so quick?
 
-**Sergey:** I know a safe place where we can fish, and I've got the amulet! There's no bullet that can kill me. Trust me.
+<strong>Sergey:</strong> I know a safe place where we can fish, and I've got the amulet! There's no bullet that can kill me. Trust me.
 
-**Sergey:** You're not going to tell me you're full after that sorry excuse for a soup, are you? There may not be any crops, but I bet there are still plenty of fish in the river.
+<strong>Sergey:</strong> You're not going to tell me you're full after that sorry excuse for a soup, are you? There may not be any crops, but I bet there are still plenty of fish in the river.
 
-Lilya checks Sergey's allegedly shot leg.
+<em>Lilya checks Sergey's allegedly shot leg.</em>
 
-**Lilya:** Weren't you just wailing about your leg a few hours ago?
+<strong>Lilya:</strong> Weren't you just wailing about your leg a few hours ago?
 
-**Sergey:** It-It's no big deal!
+<strong>Sergey:</strong> It-It's no big deal!
 
-He finishes the last of his food, drops the bowl, and jogs away.
+<em>He finishes the last of his food, drops the bowl, and jogs away.</em>
 
-**Lilya:** "Shot in the leg." Pft. More like scratched.
+<strong>Lilya:</strong> "Shot in the leg." Pft. More like scratched.
 
 Field, Steppe
 
-The arid wind blows the needlegrass into a sea of rustling waves.
+<em>The arid wind blows the needlegrass into a sea of rustling waves.</em>
 
-**Andreas:** Neigh—
+<strong>Andreas:</strong> Neigh—
 
-A horse's playground. But for a fugitive on a long run from the authorities, it's hell.
+<em>A horse's playground. But for a fugitive on a long run from the authorities, it's hell.</em>
 
-**Merel:** \*sigh\* Charon, how far have we gone since we left the road?
+<strong>Merel:</strong> \*sigh\* Charon, how far have we gone since we left the road?
 
-On the open grassland, one might travel for hours without seeing another soul. Among the endless waves of grass, it's easy to lose your way.
+<em>On the open grassland, one might travel for hours without seeing another soul. Among the endless waves of grass, it's easy to lose your way.</em>
 
-**Charon:** Fifteen kilometers southeast, perhaps less. Our speed is slower than usual.
+<strong>Charon:</strong> Fifteen kilometers southeast, perhaps less. Our speed is slower than usual.
 
-**Charon:** Are you weary? Would you like to rest?
+<strong>Charon:</strong> Are you weary? Would you like to rest?
 
-**Merel:** Um, maybe later. This doesn't seem like the best place for a break. Do you think this map is reliable? The one the cart driver gave us?
+<strong>Merel:</strong> Um, maybe later. This doesn't seem like the best place for a break. Do you think this map is reliable? The one the cart driver gave us?
 
-**Charon:** The cart driver?
+<strong>Charon:</strong> The cart driver?
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-**Merel:** Alright, I'll refresh your memory one more time, or should I say, for the millionth time.
+<strong>Merel:</strong> Alright, I'll refresh your memory one more time, or should I say, for the millionth time.
 
-**Merel:** It all started after we left Poland. Somehow, we got ourselves on a train heading east—the one full of Czechoslovakians.
+<strong>Merel:</strong> It all started after we left Poland. Somehow, we got ourselves on a train heading east—the one full of Czechoslovakians.
 
-**Charon:** Memories of you insisting they let us aboard the train because "you can avoid the soldiers in black in the East" come to mind.
+<strong>Charon:</strong> Memories of you insisting they let us aboard the train because "you can avoid the soldiers in black in the East" come to mind.
 
-**Merel:** Of course you'd remember that of all things. Anyway, so we got on the train, but before we could get too far, it was stopped by some group.
+<strong>Merel:</strong> Of course you'd remember that of all things. Anyway, so we got on the train, but before we could get too far, it was stopped by some group.
 
-**Merel:** A fight must've broken out, because there were gunshots everywhere. It was utter bedlam, so we grabbed Andreas from the stock car and slipped away south.
+<strong>Merel:</strong> A fight must've broken out, because there were gunshots everywhere. It was utter bedlam, so we grabbed Andreas from the stock car and slipped away south.
 
-**Andreas:** Neigh ...
+<strong>Andreas:</strong> Neigh ...
 
-The warhorse seems grateful for the daring rescue.
+<em>The warhorse seems grateful for the daring rescue.</em>
 
-**Merel:** That's when we met the cart driver I mentioned. He'd lost a horse.
+<strong>Merel:</strong> That's when we met the cart driver I mentioned. He'd lost a horse.
 
-**Merel:** So we made a deal: we'd lend him Andreas for the day, and he'd take us somewhere safe.
+<strong>Merel:</strong> So we made a deal: we'd lend him Andreas for the day, and he'd take us somewhere safe.
 
-**Charon:** Then he has fulfilled his promise. This is indeed a peaceful and safe place.
+<strong>Charon:</strong> Then he has fulfilled his promise. This is indeed a peaceful and safe place.
 
-**Merel:** Hardly! We're in the middle of bloody nowhere! If we can't find people soon, we'll—no, I'll—starve to death!
+<strong>Merel:</strong> Hardly! We're in the middle of bloody nowhere! If we can't find people soon, we'll—no, I'll—starve to death!
 
-Charon lowers his head, troubled by his failure to consider the needs of the living. Andreas also turns his head aside. He can live off the grassland alone.
+<em>Charon lowers his head, troubled by his failure to consider the needs of the living. Andreas also turns his head aside. He can live off the grassland alone.</em>
 
-**Merel:** Oh, n-not to blame you two. \*sigh\* Forget it. Guess there's nothing for it but to keep moving forwards.
+<strong>Merel:</strong> Oh, n-not to blame you two. \*sigh\* Forget it. Guess there's nothing for it but to keep moving forwards.
 
-She lifts the messy, hand-drawn map again, squinting to make out the shape of a river among its chaotic lines.
+<em>She lifts the messy, hand-drawn map again, squinting to make out the shape of a river among its chaotic lines.</em>
 
-**Merel:** He said we could find his niece in Perevoznaya by the Don River. But which one is the Don?
+<strong>Merel:</strong> He said we could find his niece in Perevoznaya by the Don River. But which one is the Don?
 
-**Merel:** \*sigh\* If we're even going in the right direction, that is, or if this map is actually accurate. Um, Andreas?
+<strong>Merel:</strong> \*sigh\* If we're even going in the right direction, that is, or if this map is actually accurate. Um, Andreas?
 
-**Andreas:** Neigh?
+<strong>Andreas:</strong> Neigh?
 
-**Merel:** Could I stand on your back for a minute?
+<strong>Merel:</strong> Could I stand on your back for a minute?
 
-Andreas lowers himself, allowing the girl to clamber onto his back.
+<em>Andreas lowers himself, allowing the girl to clamber onto his back.</em>
 
-Then, they both rise at the same time, Merel's feet trembling.
+<em>Then, they both rise at the same time, Merel's feet trembling.</em>
 
-**Charon:** What are you doing, Merel? You could fall.
+<strong>Charon:</strong> What are you doing, Merel? You could fall.
 
-**Merel:** I-I'm fine. Just be ready to \*grunt\* catch me if I fall, alright?
+<strong>Merel:</strong> I-I'm fine. Just be ready to \*grunt\* catch me if I fall, alright?
 
-Merel shakily detaches the telescope she picked up in some ruins from her belt and looks toward what she believes to be the east.
+<em>Merel shakily detaches the telescope she picked up in some ruins from her belt and looks toward what she believes to be the east.</em>
 
-**Merel:** Where could it be? All I see is grass and trees.
+<strong>Merel:</strong> Where could it be? All I see is grass and trees.
 
-**Merel:** Alright, other side, other side. \*gasp\*
+<strong>Merel:</strong> Alright, other side, other side. \*gasp\*
 
-**Merel:** Ch-Charon! Charon, I see rooftops! Right ahead! You—
+<strong>Merel:</strong> Ch-Charon! Charon, I see rooftops! Right ahead! You—
 
-**Merel:** Wah! Help!
+<strong>Merel:</strong> Wah! Help!
 
-She hops in excitement and, as expected, loses her balance.
+<em>She hops in excitement and, as expected, loses her balance.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** O golden hue, no longer a gift from the Sun, nor a symbol of the harvest.
-
-> **Title card：** The Eternal Autumn
-
-> **Title card：** Tent, Sich
-
-Downstream of the Don, on a stretch of flat meadow, a camp rises from mud-packed earth and stacked logs. It's no grand fortress, but it's enough to shelter an army at rest.
-
-Zeno cavalry commander Ivan Ivanovich Burakov stands, tall and broad, watching the recruits drill their formations.
-
-**Commander Ivan**：...
-
-**Sternova**：Commander.
-
-With her usual brief greeting, Zeno cavalry chief of staff Sabina Sternova approaches.
-
-**Commander Ivan**：Yes, Sabina?
-
-**Sternova**：You've left the war room. Any commands?
-
-**Commander Ivan**：Just catching a breath. That stuffy air will be the death of me.
-
-**Commander Ivan**：Besides, a little more time among the pups won't hurt. Keep their spines straight and their commanding officer's face in their minds.
-
-**Sternova**：I think they know your face already. After all, many only joined the cavalry after you gave that speech in the village.
-
-**Commander Ivan**：Ah, Tamarovka. Tell me, Sabina, did the pups bring any news?
-
-**Sternova**：From Ms. Galina? She's fine. She says she wants to see you again at your convenience.
-
-**Commander Ivan**：There are no great rides ahead for now. I'll find the time to visit her.
-
-**Commander Ivan**：*sigh* If this Golden Famine continues to gnaw at us, the Don will be no home for her.
-
-**Commander Ivan**：No winter, no crops ... The steppe has turned her most brutal. I will find a way to persuade her to leave.
-
-**Sternova**：We reported the famine to the Foundation long ago, but there's still no sign of their investigators.
-
-**Commander Ivan**：This is far from the heart of the war, and with the Foundation so short on manpower, we're just dust on their boots.
-
-Messy hoofbeats burst from the camp entrance—the familiar sound of bad news.
-
-**Sternova**：What's wrong?
-
-**Lilya**：Out of the way, rookies. Wounded incoming.
-
-**Zeno Cavalryman I**：Yeah, don't you hear his whimpering? I could almost cry.
-
-At the rear, tied to a horse's back, sits a wailing injured boy.
-
-**Sergey**：Sh-Shut up, Sasha! I got shot, for God's sake, shot!
-
-**Sergey**：Argh, it hurts. I'm never going to walk again.
-
-The soldiers quickly clear the way for the reconnaissance team. Lilya dismounts first, followed by the rest of the team, except Sergey.
-
-**Zeno Cavalryman II**：Leave Sergey to me, Lieutenant. You should report to the commander.
-
-**Lilya**：On it. And find a way to shut him up before the whole camp's forced to listen to the wails of his great military feat.
-
-She turns to see the commander striding forward.
-
-**Commander Ivan**：No need to hunt me down, Lieutenant. What news?
-
-**Lilya**：Bad is what. Broomstick's broken. Won't be flying until I get the parts to fix it.
-
-**Lilya**：But it gets worse. We have a situation, sir. And I think it's a big one.
-
-**Commander Ivan**：To the war room. You too, Sabina.
-
-> **Title card：** Commander's Tent, Sich
-
-**Commander Ivan**：So, the bandits have Zeno AZP-37s and arcane-guided VT fuse anti-aircraft guns.
-
-**Commander Ivan**：You swear it, Lieutenant?
-
-**Lilya**：Yes. We practiced how to dodge anti-aircraft shots with these kinds of guns when I was a trainee. Loaded with training ammo, of course.
-
-**Sternova**：There have been no reports of missing weapons, and we're not carrying any AZPs.
-
-The chief of staff, keeping the entire supply chain in mind, quickly rules out several possibilities.
-
-**Commander Ivan**：Then those weapons came from an outer source, and like as not, they have more of them.
-
-**Sternova**：An outer source ... Impossible through air, and all land and water routes are under our surveillance.
-
-**Sternova**：And there's no reason the locals wouldn't know about any hidden bypaths they might have used.
-
-**Sternova**：I can't think of any way of transporting mass weaponry and personnel without drawing attention.
-
-**Commander Ivan**：Then we look to the hand that fed them. Who would hold Zeno weaponry besides Zeno itself?
-
-**Sternova**：Manus Vindictae? They might've captured them on another battlefield and given them to the bandits here.
-
-**Lilya**：Yeah, the Manus. That would save us some brain juice. But I don't think that's likely.
-
-**Lilya**：Do you know how many humans there are among the bandits? Any Manus would blast them all to bits before they gave them so much as a pistol.
-
-**Lilya**：Plus, these guys ran as soon as they suffered a loss. There's no way they're under Manus Vindictae's control.
-
-**Lilya**：There is a possibility we're ignoring here: Igor's rebels.
-
-For a second, the faces of the Cavalry Corps's leaders freeze. Even the candlelight seems to stop flickering. Only Lilya seems immune to it.
-
-**Lilya**：You served under Igor, didn't you, Commander? He's more than capable of transporting personnel and supplies in unconventional ways, right?
-
-**Sternova**：I have to correct you, Lieutenant.
-
-**Commander Ivan**：You're right. While under Igor, I saw his arcane skill in use. He could slip men and guns through stone as if it were air.
-
-**Lilya**：Well, good news is, Igor cut ties with Manus Vindictae after the ritual in Antarctica. So whether it's him or them, we only need to deal with one.
-
-News like this cannot lift the iron-gray shadows sitting beneath the commander's eyes.
-
-**Commander Ivan**：If it is Igor, the questions only grow. Why bring this Gryphon Legion of his to Bereggrad, so far from the front?
-
-**Commander Ivan**：Even if he seeks something here, why ride with bandits? He never stomached their filth before.
-
-**Commander Ivan**：Is it supplies he wants? But the Golden Famine grips the entire basin. Or is this all by his hand?
-
-His questions quickly trail off into agitated muttering. He stops himself before more can leave his lips.
-
-**Commander Ivan**：I'll send word to headquarters. Intelligence should reach a more solid conclusion.
-
-**Commander Ivan**：Sabina, double the patrols. I want eyes on the woods at all times.
-
-**Sternova**：Yes, sir.
-
-**Commander Ivan**：Lieutenant Lilya, since horsemanship is not your expertise, you will remain at camp until your broomstick is mended. That's an order.
-
-Lilya almost defends her riding skills but quickly swallows her words.
-
-**Lilya**：Alright, understood.
-
-It's easy to find the field kitchen at this hour. The aroma of hot unleavened bread guides their rumbling stomachs through the maze of tents.
-
-**Lilya**：Right in time for dinner.
-
-She glances at Sergey, who's standing among the other soldiers around a huge soup pot. He holds his bowl, talking between heavy mouthfuls.
-
-**Sergey**：... In that moment, I saw the bullet coming at me! I'm telling you, my amulet worked!
-
-**Sergey**：Gave me just enough time to dodge the hit to the chest. Still hit the leg, though. You have no idea how much it hurts.
-
-**Lilya**：Too bad it didn't hit your mouth.
-
-**Sergey**：H-Hey, Lieutenant.
-
-His legs snap to attention, some cabbage soup spilling from the bowl in his quivering hand onto his fingertips.
-
-**Lilya**：Oh yeah, must really hurt. Still managed to drag yourself to the mess hall for some soup though, didn't you?
-
-**Sergey**：W-Well, of course! It'll take more than a bullet to take me down. Speaking of soup—
-
-He raises the bowl in his hand. Inside, a few measly scraps of cabbage float around a single soaked scrap of bread.
-
-**Sergey**：Look at this stuff! We're soldiers, not rabbits!
-
-**Lilya**：Quit your whining. I know you've got some dried meat. Eat it.
-
-Lilya grabs a piece of bread from the table and spoons herself a bowl of soup. The thin cabbage leaves sink to the bottom of the bowl like damp gauze.
-
-Like everyone else, she dips the dry unleavened bread into her soup to soften it.
-
-Sergey hands her some dried meat, then pulls a bottle from behind his back. The liquid inside is clear—seemingly harmless.
-
-**Sergey**：Here, have some, Lieutenant.
-
-**Lilya**：Not bad.
-
-**Sergey**：So, what was it? How come the bandits have something powerful enough to shoot you down?
-
-**Lilya**：Don't know how, don't know why. Nobody does.
-
-**Sergey**：Well, it isn't hard to guess. They're obviously going to rob the villages! Wait. This is bad. All the young and fit have gone to war. They won't be able to defend themselves.
-
-For a moment, a dark cloud falls upon his face. But soon, it's lightened by another idea.
-
-**Sergey**：Hey, no orders this afternoon, right? Want to go fishing with me? I'm going to the river.
-
-**Lilya**：Now? You forget that bullet so quick?
-
-**Sergey**：I know a safe place where we can fish, and I've got the amulet! There's no bullet that can kill me. Trust me.
-
-**Sergey**：You're not going to tell me you're full after that sorry excuse for a soup, are you? There may not be any crops, but I bet there are still plenty of fish in the river.
-
-Lilya checks Sergey's allegedly shot leg.
-
-**Lilya**：Weren't you just wailing about your leg a few hours ago?
-
-**Sergey**：It-It's no big deal!
-
-He finishes the last of his food, drops the bowl, and jogs away.
-
-**Lilya**："Shot in the leg." Pft. More like scratched.
-
-> **Title card：** Field, Steppe
-
-The arid wind blows the needlegrass into a sea of rustling waves.
-
-**Andreas**：Neigh—
-
-A horse's playground. But for a fugitive on a long run from the authorities, it's hell.
-
-**Merel**：*sigh* Charon, how far have we gone since we left the road?
-
-On the open grassland, one might travel for hours without seeing another soul. Among the endless waves of grass, it's easy to lose your way.
-
-**Charon**：Fifteen kilometers southeast, perhaps less. Our speed is slower than usual.
-
-**Charon**：Are you weary? Would you like to rest?
-
-**Merel**：Um, maybe later. This doesn't seem like the best place for a break. Do you think this map is reliable? The one the cart driver gave us?
-
-**Charon**：The cart driver?
-
-**Merel**：...
-
-**Merel**：Alright, I'll refresh your memory one more time, or should I say, for the millionth time.
-
-**Merel**：It all started after we left Poland. Somehow, we got ourselves on a train heading east—the one full of Czechoslovakians.
-
-**Charon**：Memories of you insisting they let us aboard the train because "you can avoid the soldiers in black in the East" come to mind.
-
-**Merel**：Of course you'd remember that of all things. Anyway, so we got on the train, but before we could get too far, it was stopped by some group.
-
-**Merel**：A fight must've broken out, because there were gunshots everywhere. It was utter bedlam, so we grabbed Andreas from the stock car and slipped away south.
-
-**Andreas**：Neigh ...
-
-The warhorse seems grateful for the daring rescue.
-
-**Merel**：That's when we met the cart driver I mentioned. He'd lost a horse.
-
-**Merel**：So we made a deal: we'd lend him Andreas for the day, and he'd take us somewhere safe.
-
-**Charon**：Then he has fulfilled his promise. This is indeed a peaceful and safe place.
-
-**Merel**：Hardly! We're in the middle of bloody nowhere! If we can't find people soon, we'll—no, I'll—starve to death!
-
-Charon lowers his head, troubled by his failure to consider the needs of the living. Andreas also turns his head aside. He can live off the grassland alone.
-
-**Merel**：Oh, n-not to blame you two. *sigh* Forget it. Guess there's nothing for it but to keep moving forwards.
-
-She lifts the messy, hand-drawn map again, squinting to make out the shape of a river among its chaotic lines.
-
-**Merel**：He said we could find his niece in Perevoznaya by the Don River. But which one is the Don?
-
-**Merel**：*sigh* If we're even going in the right direction, that is, or if this map is actually accurate. Um, Andreas?
-
-**Andreas**：Neigh?
-
-**Merel**：Could I stand on your back for a minute?
-
-Andreas lowers himself, allowing the girl to clamber onto his back.
-
-Then, they both rise at the same time, Merel's feet trembling.
-
-**Charon**：What are you doing, Merel? You could fall.
-
-**Merel**：I-I'm fine. Just be ready to *grunt* catch me if I fall, alright?
-
-Merel shakily detaches the telescope she picked up in some ruins from her belt and looks toward what she believes to be the east.
-
-**Merel**：Where could it be? All I see is grass and trees.
-
-**Merel**：Alright, other side, other side. *gasp*
-
-**Merel**：Ch-Charon! Charon, I see rooftops! Right ahead! You—
-
-**Merel**：Wah! Help!
-
-She hops in excitement and, as expected, loses her balance.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Behind the Golden Famine
 
@@ -1174,9 +681,29 @@ She hops in excitement and, as expected, loses her balance.
 
 A Poem Written on a Riverside Tree Trunk
 
-Weeping Wheat Glittering golden plains A gentle breeze passes, yet no grain dances The earth is like a misunderstood mother Again and again Reaching out her withered hands I see sunlight fall on the fields The wheat stands quiet and clean, almost cruel O weeping wheat! May you bear silent fruit, enough to sustain. Even if only enough to fill a child's smile —Anonymous poet, wandering along the Don
+Weeping Wheat
 
+Glittering golden plains
 
+A gentle breeze passes, yet no grain dances
+
+The earth is like a misunderstood mother
+
+Again and again
+
+Reaching out her withered hands
+
+I see sunlight fall on the fields
+
+The wheat stands quiet and clean, almost cruel
+
+O weeping wheat!
+
+May you bear silent fruit, enough to sustain.
+
+Even if only enough to fill a child's smile
+
+—Anonymous poet, wandering along the Don
 
 ---
 
@@ -1188,125 +715,125 @@ Weeping Wheat Glittering golden plains A gentle breeze passes, yet no grain danc
 <!-- reader-body:start -->
 Perevoznaya
 
-**Young Villager:** You fell off your horse? Haha, I wouldn't worry. I bet even the mighty Ataman has fallen once or twice.
+<strong>Young Villager:</strong> You fell off your horse? Haha, I wouldn't worry. I bet even the mighty Ataman has fallen once or twice.
 
-The young man in uniform comes to the tall, fruitless pear tree Merel is seated under and offers her a bowl of steamed rice mixed with wheat. She gazes at him longingly.
+<em>The young man in uniform comes to the tall, fruitless pear tree Merel is seated under and offers her a bowl of steamed rice mixed with wheat. She gazes at him longingly.</em>
 
-**Young Villager:** Here you are. Thanks again for helping my uncle with his cart. I know it's not much, but this is all we have right now.
+<strong>Young Villager:</strong> Here you are. Thanks again for helping my uncle with his cart. I know it's not much, but this is all we have right now.
 
-**Merel:** I ...
+<strong>Merel:</strong> I ...
 
-She reaches out a hand, then pulls it back awkwardly.
+<em>She reaches out a hand, then pulls it back awkwardly.</em>
 
-**Merel:** I'm sorry. I thought I heard you had a strong harvest this year.
+<strong>Merel:</strong> I'm sorry. I thought I heard you had a strong harvest this year.
 
-**Young Villager:** The past few years were good. It's true. People had to leave to fight, but the land still blessed us.
+<strong>Young Villager:</strong> The past few years were good. It's true. People had to leave to fight, but the land still blessed us.
 
-**Young Villager:** But this year has been strange. Certainly the winter. Soon after planting, the wheat grew wild. The fields are gold, yes, but there's no grain.
+<strong>Young Villager:</strong> But this year has been strange. Certainly the winter. Soon after planting, the wheat grew wild. The fields are gold, yes, but there's no grain.
 
-Even as he speaks of the failed crops, he still hands the bowl to Merel.
+<em>Even as he speaks of the failed crops, he still hands the bowl to Merel.</em>
 
-**Young Villager:** Eat. You look starving. I've enlisted with the cavalry. There will be plenty enough food for me there.
+<strong>Young Villager:</strong> Eat. You look starving. I've enlisted with the cavalry. There will be plenty enough food for me there.
 
-**Merel:** The cavalry?
+<strong>Merel:</strong> The cavalry?
 
-**Young Villager:** The Zeno Cavalry.
+<strong>Young Villager:</strong> The Zeno Cavalry.
 
-**Merel:** ...?!
+<strong>Merel:</strong> ...?!
 
-Merel forces her cry of "Zeno" down, lowers her head, and begins to eat.
+<em>Merel forces her cry of "Zeno" down, lowers her head, and begins to eat.</em>
 
-The young man turns toward the shadow that has been hiding behind the tree.
+<em>The young man turns toward the shadow that has been hiding behind the tree.</em>
 
-**Young Villager:** Are you sure you wouldn't like any food?
+<strong>Young Villager:</strong> Are you sure you wouldn't like any food?
 
-**Charon:** I need no sustenance. Thank you for sharing the little food you have left. How may this kindness be repaid?
+<strong>Charon:</strong> I need no sustenance. Thank you for sharing the little food you have left. How may this kindness be repaid?
 
-**Young Villager:** Ah, no need. I'll be leaving soon, and there's no work to do right now.
+<strong>Young Villager:</strong> Ah, no need. I'll be leaving soon, and there's no work to do right now.
 
-**Young Villager:** You have a beautiful horse. Wish I could have one as lovely as him. Oh, don't get me wrong. I'm not asking for him.
+<strong>Young Villager:</strong> You have a beautiful horse. Wish I could have one as lovely as him. Oh, don't get me wrong. I'm not asking for him.
 
-**Zeno Conscription Officer:** Alexei.
+<strong>Zeno Conscription Officer:</strong> Alexei.
 
-A commanding voice stops the new recruit mid-sentence.
+<em>A commanding voice stops the new recruit mid-sentence.</em>
 
-**Zeno Conscription Officer:** What are you dawdling for? The team is leaving. Who are you talking to?
+<strong>Zeno Conscription Officer:</strong> What are you dawdling for? The team is leaving. Who are you talking to?
 
-**Young Villager:** Just two refugees, sir.
+<strong>Young Villager:</strong> Just two refugees, sir.
 
-The conscription officer steps forward, his eyes lingering on the strange man covered in white cloth.
+<em>The conscription officer steps forward, his eyes lingering on the strange man covered in white cloth.</em>
 
-**Zeno Conscription Officer:** Refugees? From where?
+<strong>Zeno Conscription Officer:</strong> Refugees? From where?
 
-**Merel:** F-From Poland. I was looking for a friend there, but because of the war, I couldn't find ... um ...
+<strong>Merel:</strong> F-From Poland. I was looking for a friend there, but because of the war, I couldn't find ... um ...
 
-She stammers, blinking wildly over her clumsy lie.
+<em>She stammers, blinking wildly over her clumsy lie.</em>
 
-Fortunately, the officer is too distracted to notice her embarrassment.
+<em>Fortunately, the officer is too distracted to notice her embarrassment.</em>
 
-**Zeno Conscription Officer:** Arcanists, aren't you? We could use your talents in the Zeno Cavalry. Room, board, and meals provided.
+<strong>Zeno Conscription Officer:</strong> Arcanists, aren't you? We could use your talents in the Zeno Cavalry. Room, board, and meals provided.
 
-**Charon:** Apologies, sir. I am only a wanderer. There is no desire to join any party within me.
+<strong>Charon:</strong> Apologies, sir. I am only a wanderer. There is no desire to join any party within me.
 
-**Merel:** A-And I-I don't have any talents at all, officer. Sir, I can't even hold a gun.
+<strong>Merel:</strong> A-And I-I don't have any talents at all, officer. Sir, I can't even hold a gun.
 
-Another lie erupts from her—another bid to escape desperate times. But the conscription officer takes no interest.
+<em>Another lie erupts from her—another bid to escape desperate times. But the conscription officer takes no interest.</em>
 
-**Zeno Conscription Officer:** Then you'd better leave soon. This place is crawling with bandits.
+<strong>Zeno Conscription Officer:</strong> Then you'd better leave soon. This place is crawling with bandits.
 
-**Merel:** Bandits?
+<strong>Merel:</strong> Bandits?
 
-**Zeno Conscription Officer:** Brigands, raiders, ruffians. You didn't bump into any on your way here? Lucky dogs. Though you can thank the Cavalry Corps for that.
+<strong>Zeno Conscription Officer:</strong> Brigands, raiders, ruffians. You didn't bump into any on your way here? Lucky dogs. Though you can thank the Cavalry Corps for that.
 
-**Zeno Conscription Officer:** But even with our efforts, the situation's been getting worse. Somehow, they've got new weapons. We might be facing a serious battle.
+<strong>Zeno Conscription Officer:</strong> But even with our efforts, the situation's been getting worse. Somehow, they've got new weapons. We might be facing a serious battle.
 
-**Merel:** Even all this way away, there's still fighting?
+<strong>Merel:</strong> Even all this way away, there's still fighting?
 
-**Zeno Conscription Officer:** The flames of conflict burn everywhere. This is why I'm asking you to join us. Zeno needs new blood if we're to ever know peace.
+<strong>Zeno Conscription Officer:</strong> The flames of conflict burn everywhere. This is why I'm asking you to join us. Zeno needs new blood if we're to ever know peace.
 
-**Zeno Conscription Officer:** If you change your mind, come to our camp. It's downstream of the Don, past the city.
+<strong>Zeno Conscription Officer:</strong> If you change your mind, come to our camp. It's downstream of the Don, past the city.
 
-The conscription officer turns around. Just then, a dozen newly enlisted Cossacks gather behind him, standing in the little groups of those they know.
+<em>The conscription officer turns around. Just then, a dozen newly enlisted Cossacks gather behind him, standing in the little groups of those they know.</em>
 
-They show off their new uniforms, competing over who takes better care of his horse and whose shashka has the most legendary history.
+<em>They show off their new uniforms, competing over who takes better care of his horse and whose shashka has the most legendary history.</em>
 
-**Zeno Conscription Officer:** Quit milling around like chickens and form rank—
+<strong>Zeno Conscription Officer:</strong> Quit milling around like chickens and form rank—
 
-**Zeno Cavalryman:** Sir!
+<strong>Zeno Cavalryman:</strong> Sir!
 
-A fully armed cavalryman gallops in from outside the village, plunging himself between the panicking ranks of recruits.
+<em>A fully armed cavalryman gallops in from outside the village, plunging himself between the panicking ranks of recruits.</em>
 
-Half of his body is smeared dark with blood, the horse beneath him snorting heavily.
+<em>Half of his body is smeared dark with blood, the horse beneath him snorting heavily.</em>
 
-**Zeno Cavalryman:** Bandit cavalry incoming. The size of a platoon! What do we do?
+<strong>Zeno Cavalryman:</strong> Bandit cavalry incoming. The size of a platoon! What do we do?
 
-**Zeno Conscription Officer:** Can you still ride?
+<strong>Zeno Conscription Officer:</strong> Can you still ride?
 
-**Zeno Cavalryman:** Yes, sir!
+<strong>Zeno Cavalryman:</strong> Yes, sir!
 
-**Zeno Conscription Officer:** Then hurry to the sich and report this. The rest of you form a blockade. Do not allow the bandits to enter the village.
+<strong>Zeno Conscription Officer:</strong> Then hurry to the sich and report this. The rest of you form a blockade. Do not allow the bandits to enter the village.
 
-**Zeno Cavalryman:** Sir, yes, sir!
+<strong>Zeno Cavalryman:</strong> Sir, yes, sir!
 
-The conscription officer scans the area. The unsettled young cavalrymen, enlisted less than half an hour ago, look to him as if he is their only savior.
+<em>The conscription officer scans the area. The unsettled young cavalrymen, enlisted less than half an hour ago, look to him as if he is their only savior.</em>
 
-**Zeno Conscription Officer:** Rookies, there is no escape! Turn your back to the enemy, and they will take the opportunity! Take up your weapons! Protect your families!
+<strong>Zeno Conscription Officer:</strong> Rookies, there is no escape! Turn your back to the enemy, and they will take the opportunity! Take up your weapons! Protect your families!
 
-The boys shake off their scared looks, leaving their huddled groups and shouldering their weapons, albeit a little clumsily.
+<em>The boys shake off their scared looks, leaving their huddled groups and shouldering their weapons, albeit a little clumsily.</em>
 
-**Merel:** What? Bandits?
+<strong>Merel:</strong> What? Bandits?
 
-As Merel's mind goes blank, she feels Charon press the reins into her hands.
+<em>As Merel's mind goes blank, she feels Charon press the reins into her hands.</em>
 
-**Charon:** Let Andreas take you. Leave here, Merel.
+<strong>Charon:</strong> Let Andreas take you. Leave here, Merel.
 
-**Merel:** What? What about you?
+<strong>Merel:</strong> What? What about you?
 
-**Charon:** "I'll just run off when danger comes." That is what you said. Do not waste any more time.
+<strong>Charon:</strong> "I'll just run off when danger comes." That is what you said. Do not waste any more time.
 
-**Merel:** I don't even know where to—
+<strong>Merel:</strong> I don't even know where to—
 
-**Charon:** Downstream of the Don River, like the officer said. Now go.
+<strong>Charon:</strong> Downstream of the Don River, like the officer said. Now go.
 
 ***
 
@@ -1314,583 +841,226 @@ COMBAT:
 
 ***
 
-**Merel:** Andreas! I-I'm slipping!!
+<strong>Merel:</strong> Andreas! I-I'm slipping!!
 
-**Andreas:** Neigh—!
+<strong>Andreas:</strong> Neigh—!
 
-She clings to the horse with all her might as he charges at full speed. She can't even spare a hand to draw her weapon and fight back.
+<em>She clings to the horse with all her might as he charges at full speed. She can't even spare a hand to draw her weapon and fight back.</em>
 
-**???:** Don't let her get away! Fire!
+<strong>???:</strong> Don't let her get away! Fire!
 
-A series of crackling gunshots blasts past her on all sides.
+<em>A series of crackling gunshots blasts past her on all sides.</em>
 
-**Merel:** Ah! Run, Andreas, run! I'll hold on. Go!
+<strong>Merel:</strong> Ah! Run, Andreas, run! I'll hold on. Go!
 
-**Andreas:** Neigh!
+<strong>Andreas:</strong> Neigh!
 
-**???:** She can't cross the Don! Spread out and surround her!
+<strong>???:</strong> She can't cross the Don! Spread out and surround her!
 
-**Merel:** What? The-The Don?
+<strong>Merel:</strong> What? The-The Don?
 
-She gathers her courage and opens her eyes, only to find a broad river blocking her escape.
+<em>She gathers her courage and opens her eyes, only to find a broad river blocking her escape.</em>
 
-**Merel:** Oh. Oh no!
+<strong>Merel:</strong> Oh. Oh no!
 
-Her mind goes blank again. Andreas can only slow down before the rushing water.
+<em>Her mind goes blank again. Andreas can only slow down before the rushing water.</em>
 
-**???:** She's slowing down. Don't shoot. You might hit that beauty she's riding.
+<strong>???:</strong> She's slowing down. Don't shoot. You might hit that beauty she's riding.
 
-**???:** I'll take her out, and I'll get the horse.
+<strong>???:</strong> I'll take her out, and I'll get the horse.
 
-**Merel:** Aaargh!
+<strong>Merel:</strong> Aaargh!
 
-It's like a hammer has struck her arm. She loses her balance and falls to one side.
+<em>It's like a hammer has struck her arm. She loses her balance and falls to one side.</em>
 
-Dark, freezing water swallows her in an instant, followed by the piercing pain of a bullet.
+<em>Dark, freezing water swallows her in an instant, followed by the piercing pain of a bullet.</em>
 
-**Merel:** No. Don't ... \*gulp\*
+<strong>Merel:</strong> No. Don't ... \*gulp\*
 
-The shimmering light through the water above turns dark.
+<em>The shimmering light through the water above turns dark.</em>
 
-**Sternova:** Commander.
+<strong>Sternova:</strong> Commander.
 
-The chief of staff enters the tent.
+<em>The chief of staff enters the tent.</em>
 
-**Commander Ivan:** Speak.
+<strong>Commander Ivan:</strong> Speak.
 
-The commander's voice is hoarse, yet Sternova delivers her report without pause.
+<em>The commander's voice is hoarse, yet Sternova delivers her report without pause.</em>
 
-**Sternova:** Perevoznaya is lost. We don't know the details of the situation, but it's surely devastating. The refugees said they saw a huge smoke cloud coming from the village.
+<strong>Sternova:</strong> Perevoznaya is lost. We don't know the details of the situation, but it's surely devastating. The refugees said they saw a huge smoke cloud coming from the village.
 
-**Sternova:** At least three settlements have been attacked. The survivors say the weapons employed were unconventional.
+<strong>Sternova:</strong> At least three settlements have been attacked. The survivors say the weapons employed were unconventional.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-**Sternova:** The villages struck are all upstream from here, northeast of Bereggrad. I suggest we quickly position the main force here, here, and here to seize advantageous terrain.
+<strong>Sternova:</strong> The villages struck are all upstream from here, northeast of Bereggrad. I suggest we quickly position the main force here, here, and here to seize advantageous terrain.
 
-The chief of staff points out the positions on the military map spread across the table, only to find the commander's focus is elsewhere.
+<em>The chief of staff points out the positions on the military map spread across the table, only to find the commander's focus is elsewhere.</em>
 
-The heavy air closes in around Sternova. She falters.
+<em>The heavy air closes in around Sternova. She falters.</em>
 
-**Sternova:** Sir?
+<strong>Sternova:</strong> Sir?
 
-**Commander Ivan:** Headquarters has spoken.
+<strong>Commander Ivan:</strong> Headquarters has spoken.
 
-**Sternova:** What did they say? They wouldn't interfere with the Cavalry Corps's tactics, would they?
+<strong>Sternova:</strong> What did they say? They wouldn't interfere with the Cavalry Corps's tactics, would they?
 
-**Commander Ivan:** We withdraw from the Don in two weeks. We will engage Manus Vindictae in Hungary next month.
+<strong>Commander Ivan:</strong> We withdraw from the Don in two weeks. We will engage Manus Vindictae in Hungary next month.
 
-Her military instincts prevent her from making sense of this order.
+<em>Her military instincts prevent her from making sense of this order.</em>
 
-**Sternova:** I ... I don't understand, sir. Bandits are killing and robbing civilians in higher numbers than ever, and we've just been told to leave? Are you certain headquarters is fully aware of the situation?
+<strong>Sternova:</strong> I ... I don't understand, sir. Bandits are killing and robbing civilians in higher numbers than ever, and we've just been told to leave? Are you certain headquarters is fully aware of the situation?
 
-**Commander Ivan:** They are more aware than any of us. Intelligence gave their conclusion. We've stumbled upon Igor's army.
+<strong>Commander Ivan:</strong> They are more aware than any of us. Intelligence gave their conclusion. We've stumbled upon Igor's army.
 
-**Sternova:** Then they should send reinforcements, end the rebels once and for all, not ask us to run away with our tails between our legs!
+<strong>Sternova:</strong> Then they should send reinforcements, end the rebels once and for all, not ask us to run away with our tails between our legs!
 
-**Commander Ivan:** There are no reinforcements. Manus Vindictae's army marches on the Foundation headquarters as we speak. The front is under immense pressure.
+<strong>Commander Ivan:</strong> There are no reinforcements. Manus Vindictae's army marches on the Foundation headquarters as we speak. The front is under immense pressure.
 
-**Commander Ivan:** Don't forget that our mission here was to recruit new blood to bolster headquarters defenses.
+<strong>Commander Ivan:</strong> Don't forget that our mission here was to recruit new blood to bolster headquarters defenses.
 
-**Commander Ivan:** As for Igor—he cut ties with Manus Vindictae after Antarctica. They say some kind of bargain was struck, though the terms remain unknown.
+<strong>Commander Ivan:</strong> As for Igor—he cut ties with Manus Vindictae after Antarctica. They say some kind of bargain was struck, though the terms remain unknown.
 
-**Commander Ivan:** Since then, the rebels have crossed no blades with either the Foundation or Zeno. The Joint Committee wants to keep it that way.
+<strong>Commander Ivan:</strong> Since then, the rebels have crossed no blades with either the Foundation or Zeno. The Joint Committee wants to keep it that way.
 
-**Sternova:** So, they want us to leave so we won't fight Igor?
+<strong>Sternova:</strong> So, they want us to leave so we won't fight Igor?
 
-**Commander Ivan:** Correct.
+<strong>Commander Ivan:</strong> Correct.
 
-**Sternova:** To hell! All this time, the Foundation, especially those Hawks, has been belittling Zeno for Igor's betrayal, yet here they are, still trying to stay in his good graces?!
+<strong>Sternova:</strong> To hell! All this time, the Foundation, especially those Hawks, has been belittling Zeno for Igor's betrayal, yet here they are, still trying to stay in his good graces?!
 
-**Commander Ivan:** Politicians, Sabina. For them, the two don't clash.
+<strong>Commander Ivan:</strong> Politicians, Sabina. For them, the two don't clash.
 
-**Sternova:** Politicians, ha! I'm sick to death of the conniving bastards! To hell with the Foundation, to hell with those ridiculous bird parties, to hell with Irinei, and to hell with—
+<strong>Sternova:</strong> Politicians, ha! I'm sick to death of the conniving bastards! To hell with the Foundation, to hell with those ridiculous bird parties, to hell with Irinei, and to hell with—
 
-**Commander Ivan:** Sabina.
+<strong>Commander Ivan:</strong> Sabina.
 
-The hint of warning in his tone fails to stop her.
+<em>The hint of warning in his tone fails to stop her.</em>
 
-**Sternova:** —Their lapdog, Lilya! "Air support"? Don't make me laugh. I know why they sent her!
+<strong>Sternova:</strong> —Their lapdog, Lilya! "Air support"? Don't make me laugh. I know why they sent her!
 
-**Sternova:** She's both Zeno and Foundation. Her file says "loyalty guaranteed after investigation."
+<strong>Sternova:</strong> She's both Zeno and Foundation. Her file says "loyalty guaranteed after investigation."
 
-**Sternova:** She's a surveillant! A Foundation babysitter monitoring you, me, everyone, so the Don doesn't become the next São Paulo!
+<strong>Sternova:</strong> She's a surveillant! A Foundation babysitter monitoring you, me, everyone, so the Don doesn't become the next São Paulo!
 
-**Sternova:** It's an insult! A humiliation! Zeno should never have to yield to those so-called Hawks!
+<strong>Sternova:</strong> It's an insult! A humiliation! Zeno should never have to yield to those so-called Hawks!
 
-**Commander Ivan:** Colonel Sabina Sternova! Have you lost your senses?
+<strong>Commander Ivan:</strong> Colonel Sabina Sternova! Have you lost your senses?
 
-His gentle warning proving ineffective, the commander turns to harsh reprimand.
+<em>His gentle warning proving ineffective, the commander turns to harsh reprimand.</em>
 
-**Sternova:** ...
+<strong>Sternova:</strong> ...
 
-**Commander Ivan:** Do you accuse Lieutenant Lilya based on proof? Or only because of her ties to the Foundation?
+<strong>Commander Ivan:</strong> Do you accuse Lieutenant Lilya based on proof? Or only because of her ties to the Foundation?
 
-**Sternova:** I ...
+<strong>Sternova:</strong> I ...
 
-The commander purses his lips, his jaw grinding as if he were chewing on a piece of steel.
+<em>The commander purses his lips, his jaw grinding as if he were chewing on a piece of steel.</em>
 
-He bends down, draws out a crumpled letter, and passes it across the table. Sternova takes it, her brows knitting together.
+<em>He bends down, draws out a crumpled letter, and passes it across the table. Sternova takes it, her brows knitting together.</em>
 
-**Sternova:** "Ivan, Irinei's people have done it. Zeno's fate is inevitable. I write this letter only as a reminder from one friend to another."
+<strong>Sternova:</strong> "Ivan, Irinei's people have done it. Zeno's fate is inevitable. I write this letter only as a reminder from one friend to another."
 
-**Sternova:** "The Joint Committee is tightening its control over Zeno's military operations. Every commander stationed outside of HQ must be accompanied by a liaison entrusted by the Foundation."
+<strong>Sternova:</strong> "The Joint Committee is tightening its control over Zeno's military operations. Every commander stationed outside of HQ must be accompanied by a liaison entrusted by the Foundation."
 
-**Sternova:** "You were once Igor's most trusted subordinate. For that reason alone, the Hawks were planning to torture you during the trial."
+<strong>Sternova:</strong> "You were once Igor's most trusted subordinate. For that reason alone, the Hawks were planning to torture you during the trial."
 
-**Sternova:** "All I could do was assure the Committee of your loyalty and assign the least capable liaison to you—the flying witch."
+<strong>Sternova:</strong> "All I could do was assure the Committee of your loyalty and assign the least capable liaison to you—the flying witch."
 
-**Sternova:** "I'm sure you've heard this title before. She has no interest in politics, never writes reports unless forced to, and, in many ways, shares your temperament."
+<strong>Sternova:</strong> "I'm sure you've heard this title before. She has no interest in politics, never writes reports unless forced to, and, in many ways, shares your temperament."
 
-**Sternova:** "That said, ensure you strictly follow every order, both from Zeno and the Foundation. We must be smart."
+<strong>Sternova:</strong> "That said, ensure you strictly follow every order, both from Zeno and the Foundation. We must be smart."
 
-**Sternova:** "The burden on you is much heavier than you realize. Do not embarrass us. Somme."
+<strong>Sternova:</strong> "The burden on you is much heavier than you realize. Do not embarrass us. Somme."
 
-The letter is set down. Silence falls.
+<em>The letter is set down. Silence falls.</em>
 
-After a few heartbeats, muffled shouts carry through the canvas. The Cossacks are struggling with a fierce horse.
+<em>After a few heartbeats, muffled shouts carry through the canvas. The Cossacks are struggling with a fierce horse.</em>
 
-**Sternova:** I ... I'll begin preparations for the withdrawal, if that is your order.
+<strong>Sternova:</strong> I ... I'll begin preparations for the withdrawal, if that is your order.
 
-The commander lets out a long, weary sigh.
+<em>The commander lets out a long, weary sigh.</em>
 
-**Commander Ivan:** \*sigh\* Orders are to assemble all cavalrymen in Bereggrad. We hold the city for two weeks. Then, we withdraw.
+<strong>Commander Ivan:</strong> \*sigh\* Orders are to assemble all cavalrymen in Bereggrad. We hold the city for two weeks. Then, we withdraw.
 
-**Sternova:** We're withdrawing anyway. Why risk the two weeks?
+<strong>Sternova:</strong> We're withdrawing anyway. Why risk the two weeks?
 
-**Commander Ivan:** For the safety of the Timekeeper.
+<strong>Commander Ivan:</strong> For the safety of the Timekeeper.
 
-**Sternova:** The Timekeeper?
+<strong>Sternova:</strong> The Timekeeper?
 
 Vice President's Office
 
-**Z:** We've contacted the Cavalry Corps in the Don River basin. Lieutenant Lilya's communication device was damaged during the battle, but she has returned to her post safely.
+<strong>Z:</strong> We've contacted the Cavalry Corps in the Don River basin. Lieutenant Lilya's communication device was damaged during the battle, but she has returned to her post safely.
 
-**Vertin:** That's a relief.
+<strong>Vertin:</strong> That's a relief.
 
-**Z:** However, according to her report, it's all but confirmed that Igor's rebels have shown up at the Eastern Front.
+<strong>Z:</strong> However, according to her report, it's all but confirmed that Igor's rebels have shown up at the Eastern Front.
 
-**Z:** Vertin, is it possible to delay your plans to travel to Bereggrad? A conflict is highly likely to break out there.
+<strong>Z:</strong> Vertin, is it possible to delay your plans to travel to Bereggrad? A conflict is highly likely to break out there.
 
-There's no need to hide intel from the trusted few.
+<em>There's no need to hide intel from the trusted few.</em>
 
-**Vertin:** Creius privately conveyed to me a message about Urd. It said there's some information to be gleaned about her in Bereggrad. I'm not sure how dependable it is.
+<strong>Vertin:</strong> Creius privately conveyed to me a message about Urd. It said there's some information to be gleaned about her in Bereggrad. I'm not sure how dependable it is.
 
-**Vertin:** But since it concerns Urd's whereabouts, I have no choice but to go.
+<strong>Vertin:</strong> But since it concerns Urd's whereabouts, I have no choice but to go.
 
-**Z:** I appreciate you sharing the source of your information with me, but, Creius?
+<strong>Z:</strong> I appreciate you sharing the source of your information with me, but, Creius?
 
-Madam Z betrays a rare look of surprise.
+<em>Madam Z betrays a rare look of surprise.</em>
 
-**Z:** Before the Antarctic Operation, he was just a liaison of the Foundation's military department, responsible for communication and coordination between the Foundation and the Zeno Task Force.
+<strong>Z:</strong> Before the Antarctic Operation, he was just a liaison of the Foundation's military department, responsible for communication and coordination between the Foundation and the Zeno Task Force.
 
-**Z:** He got promoted after we entered this era, but ...
+<strong>Z:</strong> He got promoted after we entered this era, but ...
 
-**Z:** All information held by the Foundation concerning Urd is strictly controlled, only accessible to the authorized few.
+<strong>Z:</strong> All information held by the Foundation concerning Urd is strictly controlled, only accessible to the authorized few.
 
-**Z:** And he's not one of them.
+<strong>Z:</strong> And he's not one of them.
 
-**Z:** More likely than not, this information came directly from the Hawks. They're using you to obtain information they can't legally acquire themselves, and Creius is their intermediary.
+<strong>Z:</strong> More likely than not, this information came directly from the Hawks. They're using you to obtain information they can't legally acquire themselves, and Creius is their intermediary.
 
-**Vertin:** Locating Urd has been my primary mission since the eighth "Storm."
+<strong>Vertin:</strong> Locating Urd has been my primary mission since the eighth "Storm."
 
-**Vertin:** A mission that may prove useful to the Foundation, don't you think?
+<strong>Vertin:</strong> A mission that may prove useful to the Foundation, don't you think?
 
-**Z:** If this information really does help you find Urd, then yes, it would be good news for everyone, no matter their affiliation.
+<strong>Z:</strong> If this information really does help you find Urd, then yes, it would be good news for everyone, no matter their affiliation.
 
-**Z:** But in the Hawks' eyes, you'd owe them one. They might hold this over you if and when the time comes for you to choose a side.
+<strong>Z:</strong> But in the Hawks' eyes, you'd owe them one. They might hold this over you if and when the time comes for you to choose a side.
 
-**Z:** What's more, the expansion of Team Timekeeper was spearheaded by the Hawks. It's only natural that people are starting to doubt the Timekeeper's neutrality.
+<strong>Z:</strong> What's more, the expansion of Team Timekeeper was spearheaded by the Hawks. It's only natural that people are starting to doubt the Timekeeper's neutrality.
 
-Madam Z's voice is gentle but persuasive. She sincerely hopes the young lady before her will not be drawn into the whirlpool of politics.
+<em>Madam Z's voice is gentle but persuasive. She sincerely hopes the young lady before her will not be drawn into the whirlpool of politics.</em>
 
-**Z:** I know you have no political inclinations, but the Hawks are creating an image that you're working with them.
+<strong>Z:</strong> I know you have no political inclinations, but the Hawks are creating an image that you're working with them.
 
-**Z:** I'm not saying this to stop you, Vertin. I simply want to keep you abreast of what's happening inside the Foundation.
+<strong>Z:</strong> I'm not saying this to stop you, Vertin. I simply want to keep you abreast of what's happening inside the Foundation.
 
-**Vertin:** Thank you, Madam Z. I'm ready for whatever lies ahead.
+<strong>Vertin:</strong> Thank you, Madam Z. I'm ready for whatever lies ahead.
 
-**Vertin:** Please accept my official application to travel to Bereggrad.
+<strong>Vertin:</strong> Please accept my official application to travel to Bereggrad.
 
-Only by stepping into the flood can one uncover the secrets hidden beneath the water.
+<em>Only by stepping into the flood can one uncover the secrets hidden beneath the water.</em>
 
-**Z:** I see.
+<strong>Z:</strong> I see.
 
-**Z:** After the Joint Committee's admonition, Admiral Somme ordered the Cavalry Corps to prioritize the safety of the city. Bereggrad should be safe for a time.
+<strong>Z:</strong> After the Joint Committee's admonition, Admiral Somme ordered the Cavalry Corps to prioritize the safety of the city. Bereggrad should be safe for a time.
 
-**Vertin:** What's the Committee's attitude towards Igor now?
+<strong>Vertin:</strong> What's the Committee's attitude towards Igor now?
 
-**Z:** Igor is the enemy. However, reports from the Western Front state he's no longer working with the Manus.
+<strong>Z:</strong> Igor is the enemy. However, reports from the Western Front state he's no longer working with the Manus.
 
-**Z:** We're currently re-evaluating Igor's motivations. That said, the Committee does hope to avoid making enemies. Our relationship with Zeno has become somewhat fragile since the real war began.
+<strong>Z:</strong> We're currently re-evaluating Igor's motivations. That said, the Committee does hope to avoid making enemies. Our relationship with Zeno has become somewhat fragile since the real war began.
 
-**Z:** Permission granted, Timekeeper.
+<strong>Z:</strong> Permission granted, Timekeeper.
 
-**Z:** Pack your bags. I'll have Sharon deliver the paperwork to Sonetto.
+<strong>Z:</strong> Pack your bags. I'll have Sharon deliver the paperwork to Sonetto.
 
-**Vertin:** Thank you, Madam Z. I'll do my best to return before the war breaks out.
+<strong>Vertin:</strong> Thank you, Madam Z. I'll do my best to return before the war breaks out.
 
-As she turns, a soft sigh comes from behind her.
+<em>As she turns, a soft sigh comes from behind her.</em>
 
-**Z:** \*sigh\* You always follow your own judgment, Vertin. A precious quality in this era. I hope it never changes.
+<strong>Z:</strong> \*sigh\* You always follow your own judgment, Vertin. A precious quality in this era. I hope it never changes.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The currents converge here.
-
-### Segment 1 · `script 101204`
-
-> **Title card：** Intersection
-
-> **Title card：** Perevoznaya
-
-**Young Villager**：You fell off your horse? Haha, I wouldn't worry. I bet even the mighty Ataman has fallen once or twice.
-
-The young man in uniform comes to the tall, fruitless pear tree Merel is seated under and offers her a bowl of steamed rice mixed with wheat. She gazes at him longingly.
-
-**Young Villager**：Here you are. Thanks again for helping my uncle with his cart. I know it's not much, but this is all we have right now.
-
-**Merel**：I ...
-
-She reaches out a hand, then pulls it back awkwardly.
-
-**Merel**：I'm sorry. I thought I heard you had a strong harvest this year.
-
-**Young Villager**：The past few years were good. It's true. People had to leave to fight, but the land still blessed us.
-
-**Young Villager**：But this year has been strange. Certainly the winter. Soon after planting, the wheat grew wild. The fields are gold, yes, but there's no grain.
-
-Even as he speaks of the failed crops, he still hands the bowl to Merel.
-
-**Young Villager**：Eat. You look starving. I've enlisted with the cavalry. There will be plenty enough food for me there.
-
-**Merel**：The cavalry?
-
-**Young Villager**：The Zeno Cavalry.
-
-**Merel**：...?!
-
-Merel forces her cry of "Zeno" down, lowers her head, and begins to eat.
-
-The young man turns toward the shadow that has been hiding behind the tree.
-
-**Young Villager**：Are you sure you wouldn't like any food?
-
-**Charon**：I need no sustenance. Thank you for sharing the little food you have left. How may this kindness be repaid?
-
-**Young Villager**：Ah, no need. I'll be leaving soon, and there's no work to do right now.
-
-**Young Villager**：You have a beautiful horse. Wish I could have one as lovely as him. Oh, don't get me wrong. I'm not asking for him.
-
-**Zeno Conscription Officer**：Alexei.
-
-A commanding voice stops the new recruit mid-sentence.
-
-**Zeno Conscription Officer**：What are you dawdling for? The team is leaving. Who are you talking to?
-
-**Young Villager**：Just two refugees, sir.
-
-The conscription officer steps forward, his eyes lingering on the strange man covered in white cloth.
-
-**Zeno Conscription Officer**：Refugees? From where?
-
-**Merel**：F-From Poland. I was looking for a friend there, but because of the war, I couldn't find ... um ...
-
-She stammers, blinking wildly over her clumsy lie.
-
-Fortunately, the officer is too distracted to notice her embarrassment.
-
-**Zeno Conscription Officer**：Arcanists, aren't you? We could use your talents in the Zeno Cavalry. Room, board, and meals provided.
-
-**Charon**：Apologies, sir. I am only a wanderer. There is no desire to join any party within me.
-
-**Merel**：A-And I-I don't have any talents at all, officer. Sir, I can't even hold a gun.
-
-Another lie erupts from her—another bid to escape desperate times. But the conscription officer takes no interest.
-
-**Zeno Conscription Officer**：Then you'd better leave soon. This place is crawling with bandits.
-
-**Merel**：Bandits?
-
-**Zeno Conscription Officer**：Brigands, raiders, ruffians. You didn't bump into any on your way here? Lucky dogs. Though you can thank the Cavalry Corps for that.
-
-**Zeno Conscription Officer**：But even with our efforts, the situation's been getting worse. Somehow, they've got new weapons. We might be facing a serious battle.
-
-**Merel**：Even all this way away, there's still fighting?
-
-**Zeno Conscription Officer**：The flames of conflict burn everywhere. This is why I'm asking you to join us. Zeno needs new blood if we're to ever know peace.
-
-**Zeno Conscription Officer**：If you change your mind, come to our camp. It's downstream of the Don, past the city.
-
-The conscription officer turns around. Just then, a dozen newly enlisted Cossacks gather behind him, standing in the little groups of those they know.
-
-They show off their new uniforms, competing over who takes better care of his horse and whose shashka has the most legendary history.
-
-**Zeno Conscription Officer**：Quit milling around like chickens and form rank—
-
-**Zeno Cavalryman**：Sir!
-
-A fully armed cavalryman gallops in from outside the village, plunging himself between the panicking ranks of recruits.
-
-Half of his body is smeared dark with blood, the horse beneath him snorting heavily.
-
-**Zeno Cavalryman**：Bandit cavalry incoming. The size of a platoon! What do we do?
-
-**Zeno Conscription Officer**：Can you still ride?
-
-**Zeno Cavalryman**：Yes, sir!
-
-**Zeno Conscription Officer**：Then hurry to the sich and report this. The rest of you form a blockade. Do not allow the bandits to enter the village.
-
-**Zeno Cavalryman**：Sir, yes, sir!
-
-The conscription officer scans the area. The unsettled young cavalrymen, enlisted less than half an hour ago, look to him as if he is their only savior.
-
-**Zeno Conscription Officer**：Rookies, there is no escape! Turn your back to the enemy, and they will take the opportunity! Take up your weapons! Protect your families!
-
-The boys shake off their scared looks, leaving their huddled groups and shouldering their weapons, albeit a little clumsily.
-
-**Merel**：What? Bandits?
-
-As Merel's mind goes blank, she feels Charon press the reins into her hands.
-
-**Charon**：Let Andreas take you. Leave here, Merel.
-
-**Merel**：What? What about you?
-
-**Charon**："I'll just run off when danger comes." That is what you said. Do not waste any more time.
-
-**Merel**：I don't even know where to—
-
-**Charon**：Downstream of the Don River, like the officer said. Now go.
-
-### Segment 2 · `script 101205`
-
-**Merel**：Andreas! I-I'm slipping!!
-
-**Andreas**：Neigh—!
-
-She clings to the horse with all her might as he charges at full speed. She can't even spare a hand to draw her weapon and fight back.
-
-**???**：Don't let her get away! Fire!
-
-A series of crackling gunshots blasts past her on all sides.
-
-**Merel**：Ah! Run, Andreas, run! I'll hold on. Go!
-
-**Andreas**：Neigh!
-
-**???**：She can't cross the Don! Spread out and surround her!
-
-**Merel**：What? The-The Don?
-
-She gathers her courage and opens her eyes, only to find a broad river blocking her escape.
-
-**Merel**：Oh. Oh no!
-
-Her mind goes blank again. Andreas can only slow down before the rushing water.
-
-**???**：She's slowing down. Don't shoot. You might hit that beauty she's riding.
-
-**???**：I'll take her out, and I'll get the horse.
-
-**Merel**：Aaargh!
-
-It's like a hammer has struck her arm. She loses her balance and falls to one side.
-
-Dark, freezing water swallows her in an instant, followed by the piercing pain of a bullet.
-
-**Merel**：No. Don't ... *gulp*
-
-The shimmering light through the water above turns dark.
-
-**Sternova**：Commander.
-
-The chief of staff enters the tent.
-
-**Commander Ivan**：Speak.
-
-The commander's voice is hoarse, yet Sternova delivers her report without pause.
-
-**Sternova**：Perevoznaya is lost. We don't know the details of the situation, but it's surely devastating. The refugees said they saw a huge smoke cloud coming from the village.
-
-**Sternova**：At least three settlements have been attacked. The survivors say the weapons employed were unconventional.
-
-**Commander Ivan**：...
-
-**Sternova**：The villages struck are all upstream from here, northeast of Bereggrad. I suggest we quickly position the main force here, here, and here to seize advantageous terrain.
-
-The chief of staff points out the positions on the military map spread across the table, only to find the commander's focus is elsewhere.
-
-The heavy air closes in around Sternova. She falters.
-
-**Sternova**：Sir?
-
-**Commander Ivan**：Headquarters has spoken.
-
-**Sternova**：What did they say? They wouldn't interfere with the Cavalry Corps's tactics, would they?
-
-**Commander Ivan**：We withdraw from the Don in two weeks. We will engage Manus Vindictae in Hungary next month.
-
-Her military instincts prevent her from making sense of this order.
-
-**Sternova**：I ... I don't understand, sir. Bandits are killing and robbing civilians in higher numbers than ever, and we've just been told to leave? Are you certain headquarters is fully aware of the situation?
-
-**Commander Ivan**：They are more aware than any of us. Intelligence gave their conclusion. We've stumbled upon Igor's army.
-
-**Sternova**：Then they should send reinforcements, end the rebels once and for all, not ask us to run away with our tails between our legs!
-
-**Commander Ivan**：There are no reinforcements. Manus Vindictae's army marches on the Foundation headquarters as we speak. The front is under immense pressure.
-
-**Commander Ivan**：Don't forget that our mission here was to recruit new blood to bolster headquarters defenses.
-
-**Commander Ivan**：As for Igor—he cut ties with Manus Vindictae after Antarctica. They say some kind of bargain was struck, though the terms remain unknown.
-
-**Commander Ivan**：Since then, the rebels have crossed no blades with either the Foundation or Zeno. The Joint Committee wants to keep it that way.
-
-**Sternova**：So, they want us to leave so we won't fight Igor?
-
-**Commander Ivan**：Correct.
-
-**Sternova**：To hell! All this time, the Foundation, especially those Hawks, has been belittling Zeno for Igor's betrayal, yet here they are, still trying to stay in his good graces?!
-
-**Commander Ivan**：Politicians, Sabina. For them, the two don't clash.
-
-**Sternova**：Politicians, ha! I'm sick to death of the conniving bastards! To hell with the Foundation, to hell with those ridiculous bird parties, to hell with Irinei, and to hell with—
-
-**Commander Ivan**：Sabina.
-
-The hint of warning in his tone fails to stop her.
-
-**Sternova**：—Their lapdog, Lilya! "Air support"? Don't make me laugh. I know why they sent her!
-
-**Sternova**：She's both Zeno and Foundation. Her file says "loyalty guaranteed after investigation."
-
-**Sternova**：She's a surveillant! A Foundation babysitter monitoring you, me, everyone, so the Don doesn't become the next São Paulo!
-
-**Sternova**：It's an insult! A humiliation! Zeno should never have to yield to those so-called Hawks!
-
-**Commander Ivan**：Colonel Sabina Sternova! Have you lost your senses?
-
-His gentle warning proving ineffective, the commander turns to harsh reprimand.
-
-**Sternova**：...
-
-**Commander Ivan**：Do you accuse Lieutenant Lilya based on proof? Or only because of her ties to the Foundation?
-
-**Sternova**：I ...
-
-The commander purses his lips, his jaw grinding as if he were chewing on a piece of steel.
-
-He bends down, draws out a crumpled letter, and passes it across the table. Sternova takes it, her brows knitting together.
-
-**Sternova**："Ivan, Irinei's people have done it. Zeno's fate is inevitable. I write this letter only as a reminder from one friend to another."
-
-**Sternova**："The Joint Committee is tightening its control over Zeno's military operations. Every commander stationed outside of HQ must be accompanied by a liaison entrusted by the Foundation."
-
-**Sternova**："You were once Igor's most trusted subordinate. For that reason alone, the Hawks were planning to torture you during the trial."
-
-**Sternova**："All I could do was assure the Committee of your loyalty and assign the least capable liaison to you—the flying witch."
-
-**Sternova**："I'm sure you've heard this title before. She has no interest in politics, never writes reports unless forced to, and, in many ways, shares your temperament."
-
-**Sternova**："That said, ensure you strictly follow every order, both from Zeno and the Foundation. We must be smart."
-
-**Sternova**："The burden on you is much heavier than you realize. Do not embarrass us. Somme."
-
-The letter is set down. Silence falls.
-
-After a few heartbeats, muffled shouts carry through the canvas. The Cossacks are struggling with a fierce horse.
-
-**Sternova**：I ... I'll begin preparations for the withdrawal, if that is your order.
-
-The commander lets out a long, weary sigh.
-
-**Commander Ivan**：*sigh* Orders are to assemble all cavalrymen in Bereggrad. We hold the city for two weeks. Then, we withdraw.
-
-**Sternova**：We're withdrawing anyway. Why risk the two weeks?
-
-**Commander Ivan**：For the safety of the Timekeeper.
-
-**Sternova**：The Timekeeper?
-
-> **Title card：** Vice President's Office
-
-**Z**：We've contacted the Cavalry Corps in the Don River basin. Lieutenant Lilya's communication device was damaged during the battle, but she has returned to her post safely.
-
-**Vertin**：That's a relief.
-
-**Z**：However, according to her report, it's all but confirmed that Igor's rebels have shown up at the Eastern Front.
-
-**Z**：Vertin, is it possible to delay your plans to travel to Bereggrad? A conflict is highly likely to break out there.
-
-There's no need to hide intel from the trusted few.
-
-**Vertin**：Creius privately conveyed to me a message about Urd. It said there's some information to be gleaned about her in Bereggrad. I'm not sure how dependable it is.
-
-**Vertin**：But since it concerns Urd's whereabouts, I have no choice but to go.
-
-**Z**：I appreciate you sharing the source of your information with me, but, Creius?
-
-Madam Z betrays a rare look of surprise.
-
-**Z**：Before the Antarctic Operation, he was just a liaison of the Foundation's military department, responsible for communication and coordination between the Foundation and the Zeno Task Force.
-
-**Z**：He got promoted after we entered this era, but ...
-
-**Z**：All information held by the Foundation concerning Urd is strictly controlled, only accessible to the authorized few.
-
-**Z**：And he's not one of them.
-
-**Z**：More likely than not, this information came directly from the Hawks. They're using you to obtain information they can't legally acquire themselves, and Creius is their intermediary.
-
-**Vertin**：Locating Urd has been my primary mission since the eighth "Storm."
-
-**Vertin**：A mission that may prove useful to the Foundation, don't you think?
-
-**Z**：If this information really does help you find Urd, then yes, it would be good news for everyone, no matter their affiliation.
-
-**Z**：But in the Hawks' eyes, you'd owe them one. They might hold this over you if and when the time comes for you to choose a side.
-
-**Z**：What's more, the expansion of Team Timekeeper was spearheaded by the Hawks. It's only natural that people are starting to doubt the Timekeeper's neutrality.
-
-Madam Z's voice is gentle but persuasive. She sincerely hopes the young lady before her will not be drawn into the whirlpool of politics.
-
-**Z**：I know you have no political inclinations, but the Hawks are creating an image that you're working with them.
-
-**Z**：I'm not saying this to stop you, Vertin. I simply want to keep you abreast of what's happening inside the Foundation.
-
-**Vertin**：Thank you, Madam Z. I'm ready for whatever lies ahead.
-
-**Vertin**：Please accept my official application to travel to Bereggrad.
-
-Only by stepping into the flood can one uncover the secrets hidden beneath the water.
-
-**Z**：I see.
-
-**Z**：After the Joint Committee's admonition, Admiral Somme ordered the Cavalry Corps to prioritize the safety of the city. Bereggrad should be safe for a time.
-
-**Vertin**：What's the Committee's attitude towards Igor now?
-
-**Z**：Igor is the enemy. However, reports from the Western Front state he's no longer working with the Manus.
-
-**Z**：We're currently re-evaluating Igor's motivations. That said, the Committee does hope to avoid making enemies. Our relationship with Zeno has become somewhat fragile since the real war began.
-
-**Z**：Permission granted, Timekeeper.
-
-**Z**：Pack your bags. I'll have Sharon deliver the paperwork to Sonetto.
-
-**Vertin**：Thank you, Madam Z. I'll do my best to return before the war breaks out.
-
-As she turns, a soft sigh comes from behind her.
-
-**Z**：*sigh* You always follow your own judgment, Vertin. A precious quality in this era. I hope it never changes.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Imprint
 
@@ -1954,9 +1124,27 @@ Imprint
 
 A Tea-Scented Letter
 
-Dear Vertin, I hope this letter finds you well. I'm sorry I won't able to see you off—things have piled up due to factional disputes within the Foundation. We live in such chaos that even an organization as self-professedly rational as the Foundation cannot avoid being swept into the political whirlpool. I wish you safe travels to the Eastern Front. I've enclosed a copy of Commander Ivan Ivanovich Burakov's file. You're about to enter the jurisdiction of the Zeno Cavalry Corps. Ivan and Igor have known each other since childhood. Both come from an old village downstream of the Don, yet fate drove them apart along the same muddy roads. They once commanded two separate units within Zeno, nominally independent but with an unspoken understanding that lingered between them. Commander Ivan is difficult to gauge. According to the records, he's plainspoken and awkward in social settings, which has earned him Admiral Somme's high praise as a "loyal and trustworthy" man. However, I must caution you: don't place complete trust in him. Hearts rust in wartime, especially those of soldiers who've endured betrayal and hard choices. Moreover, the bond between Ivan and Igor may pose hidden risks. In times like these, you'll have to weigh trust and suspicion for yourself. Winter is coming to the Don. The damp cold settles heavily over riverside cities this time of year. Along with the file, I've included several packets of ginger tea. Steep it in hot water and drink—it helps ward off the chill. Stay in touch if you can. Safe travels. Zhang Zhizhi November 25, 1920
+Dear Vertin,
 
+I hope this letter finds you well.
 
+I'm sorry I won't able to see you off—things have piled up due to factional disputes within the Foundation. We live in such chaos that even an organization as self-professedly rational as the Foundation cannot avoid being swept into the political whirlpool. I wish you safe travels to the Eastern Front.
+
+I've enclosed a copy of Commander Ivan Ivanovich Burakov's file. You're about to enter the jurisdiction of the Zeno Cavalry Corps. Ivan and Igor have known each other since childhood. Both come from an old village downstream of the Don, yet fate drove them apart along the same muddy roads. They once commanded two separate units within Zeno, nominally independent but with an unspoken understanding that lingered between them.
+
+Commander Ivan is difficult to gauge. According to the records, he's plainspoken and awkward in social settings, which has earned him Admiral Somme's high praise as a "loyal and trustworthy" man.
+
+However, I must caution you: don't place complete trust in him. Hearts rust in wartime, especially those of soldiers who've endured betrayal and hard choices. Moreover, the bond between Ivan and Igor may pose hidden risks. In times like these, you'll have to weigh trust and suspicion for yourself.
+
+Winter is coming to the Don. The damp cold settles heavily over riverside cities this time of year. Along with the file, I've included several packets of ginger tea. Steep it in hot water and drink—it helps ward off the chill.
+
+Stay in touch if you can.
+
+Safe travels.
+
+Zhang Zhizhi
+
+November 25, 1920
 
 ---
 
@@ -1968,588 +1156,290 @@ Dear Vertin, I hope this letter finds you well. I'm sorry I won't able to see yo
 <!-- reader-body:start -->
 Riverside, Steppe
 
-**Sergey:** Hey! I got something! Sasha, come give me a hand!
+<strong>Sergey:</strong> Hey! I got something! Sasha, come give me a hand!
 
-Not far from the camp, Sergey has been watering the horses while he fishes, undeterred by the danger brewing across the steppe.
+<em>Not far from the camp, Sergey has been watering the horses while he fishes, undeterred by the danger brewing across the steppe.</em>
 
-The fishnet he failed to steal last year ended up in his pack before he left home. Old Somov put it there himself.
+<em>The fishnet he failed to steal last year ended up in his pack before he left home. Old Somov put it there himself.</em>
 
-**Zeno Cavalryman I:** Got it! Dear Lord, this is heavy!
+<strong>Zeno Cavalryman I:</strong> Got it! Dear Lord, this is heavy!
 
-**Sergey:** Must be a big one. Come on, Sasha, put your back into it.
+<strong>Sergey:</strong> Must be a big one. Come on, Sasha, put your back into it.
 
-The two young men, children of this very river, use all their strength to drag the fishnet to the riverbank.
+<em>The two young men, children of this very river, use all their strength to drag the fishnet to the riverbank.</em>
 
-**Zeno Cavalryman I:** Have you ever caught a fish this big before?
+<strong>Zeno Cavalryman I:</strong> Have you ever caught a fish this big before?
 
-**Sergey:** Never! The fish done all the growing this year instead of the crops?
+<strong>Sergey:</strong> Never! The fish done all the growing this year instead of the crops?
 
-**Sergey:** Just a bit further. Grab tight. On my mark. One! Two! Three!
+<strong>Sergey:</strong> Just a bit further. Grab tight. On my mark. One! Two! Three!
 
-They stumble back as they finally haul the net ashore.
+<em>They stumble back as they finally haul the net ashore.</em>
 
-**Zeno Cavalryman I:** Go check it out. I dare say even my grandpa has never seen fish so big.
+<strong>Zeno Cavalryman I:</strong> Go check it out. I dare say even my grandpa has never seen fish so big.
 
-Sergey runs to the net and untangles the cords like an expert.
+<em>Sergey runs to the net and untangles the cords like an expert.</em>
 
-**???:** \*cough\*
+<strong>???:</strong> \*cough\*
 
-That's not a sound a fish would make.
+<em>That's not a sound a fish would make.</em>
 
-**Sergey:** Huh? Thi-This is—
+<strong>Sergey:</strong> Huh? Thi-This is—
 
-**???:** \*cough\*
+<strong>???:</strong> \*cough\*
 
-**Zeno Cavalryman I:** What kind of fish is it, Sergey?
+<strong>Zeno Cavalryman I:</strong> What kind of fish is it, Sergey?
 
-Sasha hurries over to join him.
+<em>Sasha hurries over to join him.</em>
 
-**Sergey:** I'll be damned! Sasha! It's a person?
+<strong>Sergey:</strong> I'll be damned! Sasha! It's a person?
 
-**Zeno Cavalryman I:** A person? Have you lost your mind?
+<strong>Zeno Cavalryman I:</strong> A person? Have you lost your mind?
 
-**???:** \*cough\* Help. Help me.
+<strong>???:</strong> \*cough\* Help. Help me.
 
-**Sergey:** Damn it! Hurry up, will you? It's a living person! We have to take her to camp!
+<strong>Sergey:</strong> Damn it! Hurry up, will you? It's a living person! We have to take her to camp!
 
-**Merel:** Hmm?
+<strong>Merel:</strong> Hmm?
 
-The sound of dozens of horses neighing at once echoes from somewhere far away.
+<em>The sound of dozens of horses neighing at once echoes from somewhere far away.</em>
 
-**Merel:** Andreas? Charon? Where \*cough\* where am I?
+<strong>Merel:</strong> Andreas? Charon? Where \*cough\* where am I?
 
-Warm, dry air sweeps across her cheeks. She hears the crackle of burning willow sticks.
+<em>Warm, dry air sweeps across her cheeks. She hears the crackle of burning willow sticks.</em>
 
-**Sergey:** You're awake? Try getting to your feet.
+<strong>Sergey:</strong> You're awake? Try getting to your feet.
 
-**Merel:** Ergh. My head's spinning. I can hardly ...
+<strong>Merel:</strong> Ergh. My head's spinning. I can hardly ...
 
-**Sergey:** Whoa, whoa, easy now. Just try and take a few steps. It'll help, trust me.
+<strong>Sergey:</strong> Whoa, whoa, easy now. Just try and take a few steps. It'll help, trust me.
 
-Merel doesn't know how she gets to her feet. All she remembers is swaying as she somehow pulled herself upright.
+<em>Merel doesn't know how she gets to her feet. All she remembers is swaying as she somehow pulled herself upright.</em>
 
-**Merel:** I ... What is this place?
+<strong>Merel:</strong> I ... What is this place?
 
-**Sergey:** Relax. You're in the Zeno Cavalry Corps camp. It's safe here.
+<strong>Sergey:</strong> Relax. You're in the Zeno Cavalry Corps camp. It's safe here.
 
-**Merel:** Z-Zeno? Oh, you've got to be kidding.
+<strong>Merel:</strong> Z-Zeno? Oh, you've got to be kidding.
 
-That name is like a hell-bent killer pursuing her to the ends of the earth.
+<em>That name is like a hell-bent killer pursuing her to the ends of the earth.</em>
 
-Sergey doesn't notice the unusual panic that grips her. To him, she's simply a frightened lost girl.
+<em>Sergey doesn't notice the unusual panic that grips her. To him, she's simply a frightened lost girl.</em>
 
-Merel looks around and sees a soldier in a different uniform walking toward her.
+<em>Merel looks around and sees a soldier in a different uniform walking toward her.</em>
 
-**Lilya:** Sergey, I heard you found a girl.
+<strong>Lilya:</strong> Sergey, I heard you found a girl.
 
-**Merel:** No. It can't be ...
+<strong>Merel:</strong> No. It can't be ...
 
-**Sergey:** We fished her out of the river, Lieutenant. She just woke up.
+<strong>Sergey:</strong> We fished her out of the river, Lieutenant. She just woke up.
 
-**Lilya:** And you just brought her straight into camp? She's obviously not a local. What if she's a rebel spy, huh?
+<strong>Lilya:</strong> And you just brought her straight into camp? She's obviously not a local. What if she's a rebel spy, huh?
 
-**Sergey:** Sure, she's not a local, but she doesn't seem like a bandit either.
+<strong>Sergey:</strong> Sure, she's not a local, but she doesn't seem like a bandit either.
 
-Lilya steps closer and stares at her for a long while.
+<em>Lilya steps closer and stares at her for a long while.</em>
 
-**Lilya:** Hm. Fair enough. What's your name?
+<strong>Lilya:</strong> Hm. Fair enough. What's your name?
 
-**Merel:** I—
+<strong>Merel:</strong> I—
 
-She falters before she can say the false name she created. Under Lieutenant Lilya's piercing gaze, the girl loses the courage to lie.
+<em>She falters before she can say the false name she created. Under Lieutenant Lilya's piercing gaze, the girl loses the courage to lie.</em>
 
-**Merel:** M-Merel.
+<strong>Merel:</strong> M-Merel.
 
-**Lilya:** Merel? Not from around here, then. How'd you end up in the water?
+<strong>Lilya:</strong> Merel? Not from around here, then. How'd you end up in the water?
 
-**Merel:** I, uh, I came seeking refuge near the river, and then, I ... I was chased by some people—bandits or something.
+<strong>Merel:</strong> I, uh, I came seeking refuge near the river, and then, I ... I was chased by some people—bandits or something.
 
-**Merel:** I tried to escape, but I fell off my horse and into the river.
+<strong>Merel:</strong> I tried to escape, but I fell off my horse and into the river.
 
-Hearing her tale of misfortune, Lilya shakes her head helplessly and turns to Sergey.
+<em>Hearing her tale of misfortune, Lilya shakes her head helplessly and turns to Sergey.</em>
 
-**Lilya:** Send her somewhere safe after she recovers. We'll decamp tomorrow morning, station in Tamarovka for a day, and then head to the city. Commander's orders.
+<strong>Lilya:</strong> Send her somewhere safe after she recovers. We'll decamp tomorrow morning, station in Tamarovka for a day, and then head to the city. Commander's orders.
 
-**Sergey:** Really? That's my home! I can visit my aunt and uncle! I can sleep in my own bed for a night!
+<strong>Sergey:</strong> Really? That's my home! I can visit my aunt and uncle! I can sleep in my own bed for a night!
 
-**Lilya:** You'll have to apply for leave to do that. You eaten anything, Merel? We still got some canned meat from the Foundation.
+<strong>Lilya:</strong> You'll have to apply for leave to do that. You eaten anything, Merel? We still got some canned meat from the Foundation.
 
-**Merel:** Canned meat ...
+<strong>Merel:</strong> Canned meat ...
 
-The temptation of canned meat outweighs all fear of the Foundation. She swallows her saliva.
+<em>The temptation of canned meat outweighs all fear of the Foundation. She swallows her saliva.</em>
 
-After the lieutenant leaves, Sergey returns to his usual complaining.
+<em>After the lieutenant leaves, Sergey returns to his usual complaining.</em>
 
-**Sergey:** Too bad I only caught you today, huh?
+<strong>Sergey:</strong> Too bad I only caught you today, huh?
 
-**Merel:** Um, s-sorry?
+<strong>Merel:</strong> Um, s-sorry?
 
-**Sergey:** Don't worry. It's not every day you fish a person out of the river, hahaha. Oh, by the way, you can stay at my uncle's when we arrive in Tamarovka if you like.
+<strong>Sergey:</strong> Don't worry. It's not every day you fish a person out of the river, hahaha. Oh, by the way, you can stay at my uncle's when we arrive in Tamarovka if you like.
 
-**Sergey:** It's no Winter Palace, but it's better than a tent, that's for sure.
+<strong>Sergey:</strong> It's no Winter Palace, but it's better than a tent, that's for sure.
 
-**Merel:** You live with your uncle?
+<strong>Merel:</strong> You live with your uncle?
 
-**Sergey:** Yeah. Father died at the front four years ago, and my mother was sick—lost her two years later. My aunt and uncle took me in.
+<strong>Sergey:</strong> Yeah. Father died at the front four years ago, and my mother was sick—lost her two years later. My aunt and uncle took me in.
 
-**Sergey:** I do have to do farm work to earn my keep, but that's no big deal.
+<strong>Sergey:</strong> I do have to do farm work to earn my keep, but that's no big deal.
 
-**Sergey:** How about you? Where are you from? You said you're a refugee. Where's your family now?
+<strong>Sergey:</strong> How about you? Where are you from? You said you're a refugee. Where's your family now?
 
-**Merel:** I ... I ...
+<strong>Merel:</strong> I ... I ...
 
-The girl stares at the empty ground before her.
+<em>The girl stares at the empty ground before her.</em>
 
-**Merel:** I don't have a family.
+<strong>Merel:</strong> I don't have a family.
 
-Even the ever-slippery Sergey loses his smile. He can't help but think of that winter when his mother lay dying.
+<em>Even the ever-slippery Sergey loses his smile. He can't help but think of that winter when his mother lay dying.</em>
 
-**Merel:** An, um, orphanage took me in. I grew up there.
+<strong>Merel:</strong> An, um, orphanage took me in. I grew up there.
 
-**Merel:** Are there many locals in the cavalry? Like you?
+<strong>Merel:</strong> Are there many locals in the cavalry? Like you?
 
-**Sergey:** Yeah, most of us actually. Back when Zeno first got here, there were only a thousand people. The Cavalry Corps didn't even exist.
+<strong>Sergey:</strong> Yeah, most of us actually. Back when Zeno first got here, there were only a thousand people. The Cavalry Corps didn't even exist.
 
-**Sergey:** When the famine struck the steppe, and even potatoes wouldn't grow, the cavalry gave us food and shelter.
+<strong>Sergey:</strong> When the famine struck the steppe, and even potatoes wouldn't grow, the cavalry gave us food and shelter.
 
-**Sergey:** So I thought, maybe it wouldn't be too bad to join them. At least then I could save some food for my family.
+<strong>Sergey:</strong> So I thought, maybe it wouldn't be too bad to join them. At least then I could save some food for my family.
 
-**Merel:** But you've enlisted in an army. You'll have to fight.
+<strong>Merel:</strong> But you've enlisted in an army. You'll have to fight.
 
-**Sergey:** But I haven't had to yet. And everyone's alive and fitter than ever. Isn't that enough?
+<strong>Sergey:</strong> But I haven't had to yet. And everyone's alive and fitter than ever. Isn't that enough?
 
-**Lilya:** Friends already, huh?
+<strong>Lilya:</strong> Friends already, huh?
 
-She precisely tosses a can of meat into Merel's arms.
+<em>She precisely tosses a can of meat into Merel's arms.</em>
 
-**Sergey:** Nothing for me, Lieutenant?
+<strong>Sergey:</strong> Nothing for me, Lieutenant?
 
-**Lilya:** Too slow. Got to get it yourself now.
+<strong>Lilya:</strong> Too slow. Got to get it yourself now.
 
-Merel, silent among their chatter, stares at the Foundation symbol on the can for a long while.
+<em>Merel, silent among their chatter, stares at the Foundation symbol on the can for a long while.</em>
 
-Finally, she slips her index finger under the ring and pulls the can open. She lowers her head and sips the oily gravy.
+<em>Finally, she slips her index finger under the ring and pulls the can open. She lowers her head and sips the oily gravy.</em>
 
-**???:** There was a time I thought you would lead us to the eternal. I thought you were like me—a man with ambition, a leader worth following.
+<strong>???:</strong> There was a time I thought you would lead us to the eternal. I thought you were like me—a man with ambition, a leader worth following.
 
-**???:** But look what you've become. A coward.
+<strong>???:</strong> But look what you've become. A coward.
 
-**???:** You buckled while I stood tall. I have far excelled you, Igor, and the world will worship me for it.
+<strong>???:</strong> You buckled while I stood tall. I have far excelled you, Igor, and the world will worship me for it.
 
-He whips out his pistol, aims at the tall figure blocking his way, and pulls the trigger, only to hear the faint click of the firing pin.
+<em>He whips out his pistol, aims at the tall figure blocking his way, and pulls the trigger, only to hear the faint click of the firing pin.</em>
 
-**Igor:** No mortal can transcend eternity, Krutov.
+<strong>Igor:</strong> No mortal can transcend eternity, Krutov.
 
-His opponent calmly draws his shashka.
+<em>His opponent calmly draws his shashka.</em>
 
-**Igor:** Your arrogance has gone beyond your means, turning you cruel and foolish. How disappointing.
+<strong>Igor:</strong> Your arrogance has gone beyond your means, turning you cruel and foolish. How disappointing.
 
-**Krutov:** You can't kill me, Igor. You—
+<strong>Krutov:</strong> You can't kill me, Igor. You—
 
-**Krutov:** ...!!
+<strong>Krutov:</strong> ...!!
 
-Shouts, gunfire, curses, as men shove past one another and hooves kick up an almost scalding dust.
+<em>Shouts, gunfire, curses, as men shove past one another and hooves kick up an almost scalding dust.</em>
 
-**Escort Soldier:** Bring everyone here! Separate the arcanists from the humans! Zeno's captives in their own line! Move it, slackers!
+<strong>Escort Soldier:</strong> Bring everyone here! Separate the arcanists from the humans! Zeno's captives in their own line! Move it, slackers!
 
-**Krutov:** ...
+<strong>Krutov:</strong> ...
 
-He wakes from his restless dreams. Incense still lingers in the air around him, the hateful scent of henbane clinging to his nostrils.
+<em>He wakes from his restless dreams. Incense still lingers in the air around him, the hateful scent of henbane clinging to his nostrils.</em>
 
 Tent, Krutov's Encampment
 
-**Krutov:** Useless. I knew that witless ritualist was not to be trusted.
+<strong>Krutov:</strong> Useless. I knew that witless ritualist was not to be trusted.
 
-**Ritualist:** General Krutov.
+<strong>Ritualist:</strong> General Krutov.
 
-As if having foreseen that the man in the tent would awake, an oddly dressed ritualist slips inside.
+<em>As if having foreseen that the man in the tent would awake, an oddly dressed ritualist slips inside.</em>
 
-**Ritualist:** You have awoken, yet the incense has yet to fade. I suggest you return to your dreams until you're capable of overcoming your nightmare.
+<strong>Ritualist:</strong> You have awoken, yet the incense has yet to fade. I suggest you return to your dreams until you're capable of overcoming your nightmare.
 
-**Krutov:** Enough of your riddles and trickery. Why are you here?
+<strong>Krutov:</strong> Enough of your riddles and trickery. Why are you here?
 
-**Ritualist:** Captives. The first batch has arrived.
+<strong>Ritualist:</strong> Captives. The first batch has arrived.
 
-**Krutov:** Then you do as we agreed: Take the arcanists and leave the rest to me. What part of that do you not understand?
+<strong>Krutov:</strong> Then you do as we agreed: Take the arcanists and leave the rest to me. What part of that do you not understand?
 
-**Ritualist:** There is a peculiar individual among the captives—an Awakened. We didn't discuss how to deal with them.
+<strong>Ritualist:</strong> There is a peculiar individual among the captives—an Awakened. We didn't discuss how to deal with them.
 
-**Krutov:** An Awakened. Those can be particularly useful. What do you know of it?
+<strong>Krutov:</strong> An Awakened. Those can be particularly useful. What do you know of it?
 
-**Ritualist:** Thanks to the knowledge bestowed by Her, I was able to glean some insight. Though, I'm surprised to have encountered it here.
+<strong>Ritualist:</strong> Thanks to the knowledge bestowed by Her, I was able to glean some insight. Though, I'm surprised to have encountered it here.
 
-**Ritualist:** It seems the human fools named it after a mythological deity, as if by doing so, it would somehow render it capable of resting their sinful souls in peace.
+<strong>Ritualist:</strong> It seems the human fools named it after a mythological deity, as if by doing so, it would somehow render it capable of resting their sinful souls in peace.
 
-**Krutov:** Interesting. Take me to it.
+<strong>Krutov:</strong> Interesting. Take me to it.
 
 Tent, Krutov's Encampment
 
-Between the thudding of sandbags hitting the ground, bursts of gunfire echo through the camp.
+<em>Between the thudding of sandbags hitting the ground, bursts of gunfire echo through the camp.</em>
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-Having already given his life to the tragedy of this age, Charon has already sensed what is happening around him.
+<em>Having already given his life to the tragedy of this age, Charon has already sensed what is happening around him.</em>
 
-He wants to leave but cannot move. Not long ago, a ritualist scratched a series of symbols beneath his feet, binding him to the spot.
+<em>He wants to leave but cannot move. Not long ago, a ritualist scratched a series of symbols beneath his feet, binding him to the spot.</em>
 
-**Krutov:** Charon, is it?
+<strong>Krutov:</strong> Charon, is it?
 
-He senses the approaching footsteps only when they are already close, then turns toward the voice.
+<em>He senses the approaching footsteps only when they are already close, then turns toward the voice.</em>
 
-**Charon:** Why did you kill those who surrendered?
+<strong>Charon:</strong> Why did you kill those who surrendered?
 
-**Krutov:** Well, too many mouths to feed. There isn't enough food across the entire Don to keep everyone alive through the winter.
+<strong>Krutov:</strong> Well, too many mouths to feed. There isn't enough food across the entire Don to keep everyone alive through the winter.
 
-**Charon:** You could have set them free. They were only civilians. They would cause you no trouble.
+<strong>Charon:</strong> You could have set them free. They were only civilians. They would cause you no trouble.
 
-**Krutov:** Civilian implies civilization—civility, wouldn't you say? The Cossacks are barbarians. Setting them free would only bolster my enemies. I will not take the risk.
+<strong>Krutov:</strong> Civilian implies civilization—civility, wouldn't you say? The Cossacks are barbarians. Setting them free would only bolster my enemies. I will not take the risk.
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-Charon lowers his head in silence. It seems there are no words left in him.
+<em>Charon lowers his head in silence. It seems there are no words left in him.</em>
 
-**Krutov:** Intriguing. Just as the ritualist said. Tell me, are you able to foresee a man's death?
+<strong>Krutov:</strong> Intriguing. Just as the ritualist said. Tell me, are you able to foresee a man's death?
 
-**Charon:** The shadow of death lingers over these grasslands. Countless will die in a killing driven by starvation and hatred. That is what brought me here.
+<strong>Charon:</strong> The shadow of death lingers over these grasslands. Countless will die in a killing driven by starvation and hatred. That is what brought me here.
 
-Krutov looks off to the edge of the camp, where the yellow pasture grass bows gently on small rises.
+<em>Krutov looks off to the edge of the camp, where the yellow pasture grass bows gently on small rises.</em>
 
-Gunfire crackles again, along with the sound of something crashing to the ground.
+<em>Gunfire crackles again, along with the sound of something crashing to the ground.</em>
 
-**Krutov:** A shadow, you say? I see a man walking the grasslands, the dead nourishing the soil. He stands amid a bountiful harvest. I am that man.
+<strong>Krutov:</strong> A shadow, you say? I see a man walking the grasslands, the dead nourishing the soil. He stands amid a bountiful harvest. I am that man.
 
-**Krutov:** Your "shadow of death" means nothing. What I need is a precise prophecy, one for a single man, for me.
+<strong>Krutov:</strong> Your "shadow of death" means nothing. What I need is a precise prophecy, one for a single man, for me.
 
-**Charon:** I cannot do such a thing. Nor is there any desire to.
+<strong>Charon:</strong> I cannot do such a thing. Nor is there any desire to.
 
-**Krutov:** I am offering you a chance, Awakened. Serve me and my army, and I will spare you the ritualist's hand.
+<strong>Krutov:</strong> I am offering you a chance, Awakened. Serve me and my army, and I will spare you the ritualist's hand.
 
-**Charon:** Ritualist?
+<strong>Charon:</strong> Ritualist?
 
-Krutov gestures toward the binding ritual beneath Charon with his chin.
+<em>Krutov gestures toward the binding ritual beneath Charon with his chin.</em>
 
-**Krutov:** This is her work. She tells me you dispelled another incantation cast by her kind on a human soldier.
+<strong>Krutov:</strong> This is her work. She tells me you dispelled another incantation cast by her kind on a human soldier.
 
-**Krutov:** She's desperate to tear you apart and see how you did it. Some special arcane skill, she claims.
+<strong>Krutov:</strong> She's desperate to tear you apart and see how you did it. Some special arcane skill, she claims.
 
-**Krutov:** Trust me. What she will do to you is one thing you do not want to foresee.
+<strong>Krutov:</strong> Trust me. What she will do to you is one thing you do not want to foresee.
 
-**Charon:** Manus Vindictae.
+<strong>Charon:</strong> Manus Vindictae.
 
-**Krutov:** Ah, so you can see some specifics. Well? What is your decision?
+<strong>Krutov:</strong> Ah, so you can see some specifics. Well? What is your decision?
 
-**Charon:** No. Neither your enemy nor your ally. There is nothing I can do for you but bury the dead.
+<strong>Charon:</strong> No. Neither your enemy nor your ally. There is nothing I can do for you but bury the dead.
 
-Krutov fixes a sharp gaze on Charon, as if he could tear through the cloth covering his face with sight alone.
+<em>Krutov fixes a sharp gaze on Charon, as if he could tear through the cloth covering his face with sight alone.</em>
 
-**Krutov:** Difference of opinion, hmph?
+<strong>Krutov:</strong> Difference of opinion, hmph?
 
-**Krutov:** Why am I surprised? You're just like the rest of them. One bad decision after another!
+<strong>Krutov:</strong> Why am I surprised? You're just like the rest of them. One bad decision after another!
 
-His cursing seems to be directed at some invisible onlooker rather than at Charon.
+<em>His cursing seems to be directed at some invisible onlooker rather than at Charon.</em>
 
-**Krutov:** And I am left to right their wrongs. It seems only I can.
+<strong>Krutov:</strong> And I am left to right their wrongs. It seems only I can.
 
-**Krutov:** I gave you your chance, freak.
+<strong>Krutov:</strong> I gave you your chance, freak.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A newly emerging darkness covers the land.
-
-> **Title card：** Beneath the Silence
-
-> **Title card：** Riverside, Steppe
-
-**Sergey**：Hey! I got something! Sasha, come give me a hand!
-
-Not far from the camp, Sergey has been watering the horses while he fishes, undeterred by the danger brewing across the steppe.
-
-The fishnet he failed to steal last year ended up in his pack before he left home. Old Somov put it there himself.
-
-**Zeno Cavalryman I**：Got it! Dear Lord, this is heavy!
-
-**Sergey**：Must be a big one. Come on, Sasha, put your back into it.
-
-The two young men, children of this very river, use all their strength to drag the fishnet to the riverbank.
-
-**Zeno Cavalryman I**：Have you ever caught a fish this big before?
-
-**Sergey**：Never! The fish done all the growing this year instead of the crops?
-
-**Sergey**：Just a bit further. Grab tight. On my mark. One! Two! Three!
-
-They stumble back as they finally haul the net ashore.
-
-**Zeno Cavalryman I**：Go check it out. I dare say even my grandpa has never seen fish so big.
-
-Sergey runs to the net and untangles the cords like an expert.
-
-**???**：*cough*
-
-That's not a sound a fish would make.
-
-**Sergey**：Huh? Thi-This is—
-
-**???**：*cough*
-
-**Zeno Cavalryman I**：What kind of fish is it, Sergey?
-
-Sasha hurries over to join him.
-
-**Sergey**：I'll be damned! Sasha! It's a person?
-
-**Zeno Cavalryman I**：A person? Have you lost your mind?
-
-**???**：*cough* Help. Help me.
-
-**Sergey**：Damn it! Hurry up, will you? It's a living person! We have to take her to camp!
-
-**Merel**：Hmm?
-
-The sound of dozens of horses neighing at once echoes from somewhere far away.
-
-**Merel**：Andreas? Charon? Where *cough* where am I?
-
-Warm, dry air sweeps across her cheeks. She hears the crackle of burning willow sticks.
-
-**Sergey**：You're awake? Try getting to your feet.
-
-**Merel**：Ergh. My head's spinning. I can hardly ...
-
-**Sergey**：Whoa, whoa, easy now. Just try and take a few steps. It'll help, trust me.
-
-Merel doesn't know how she gets to her feet. All she remembers is swaying as she somehow pulled herself upright.
-
-**Merel**：I ... What is this place?
-
-**Sergey**：Relax. You're in the Zeno Cavalry Corps camp. It's safe here.
-
-**Merel**：Z-Zeno? Oh, you've got to be kidding.
-
-That name is like a hell-bent killer pursuing her to the ends of the earth.
-
-Sergey doesn't notice the unusual panic that grips her. To him, she's simply a frightened lost girl.
-
-Merel looks around and sees a soldier in a different uniform walking toward her.
-
-**Lilya**：Sergey, I heard you found a girl.
-
-**Merel**：No. It can't be ...
-
-**Sergey**：We fished her out of the river, Lieutenant. She just woke up.
-
-**Lilya**：And you just brought her straight into camp? She's obviously not a local. What if she's a rebel spy, huh?
-
-**Sergey**：Sure, she's not a local, but she doesn't seem like a bandit either.
-
-Lilya steps closer and stares at her for a long while.
-
-**Lilya**：Hm. Fair enough. What's your name?
-
-**Merel**：I—
-
-She falters before she can say the false name she created. Under Lieutenant Lilya's piercing gaze, the girl loses the courage to lie.
-
-**Merel**：M-Merel.
-
-**Lilya**：Merel? Not from around here, then. How'd you end up in the water?
-
-**Merel**：I, uh, I came seeking refuge near the river, and then, I ... I was chased by some people—bandits or something.
-
-**Merel**：I tried to escape, but I fell off my horse and into the river.
-
-Hearing her tale of misfortune, Lilya shakes her head helplessly and turns to Sergey.
-
-**Lilya**：Send her somewhere safe after she recovers. We'll decamp tomorrow morning, station in Tamarovka for a day, and then head to the city. Commander's orders.
-
-**Sergey**：Really? That's my home! I can visit my aunt and uncle! I can sleep in my own bed for a night!
-
-**Lilya**：You'll have to apply for leave to do that. You eaten anything, Merel? We still got some canned meat from the Foundation.
-
-**Merel**：Canned meat ...
-
-The temptation of canned meat outweighs all fear of the Foundation. She swallows her saliva.
-
-After the lieutenant leaves, Sergey returns to his usual complaining.
-
-**Sergey**：Too bad I only caught you today, huh?
-
-**Merel**：Um, s-sorry?
-
-**Sergey**：Don't worry. It's not every day you fish a person out of the river, hahaha. Oh, by the way, you can stay at my uncle's when we arrive in Tamarovka if you like.
-
-**Sergey**：It's no Winter Palace, but it's better than a tent, that's for sure.
-
-**Merel**：You live with your uncle?
-
-**Sergey**：Yeah. Father died at the front four years ago, and my mother was sick—lost her two years later. My aunt and uncle took me in.
-
-**Sergey**：I do have to do farm work to earn my keep, but that's no big deal.
-
-**Sergey**：How about you? Where are you from? You said you're a refugee. Where's your family now?
-
-**Merel**：I ... I ...
-
-The girl stares at the empty ground before her.
-
-**Merel**：I don't have a family.
-
-Even the ever-slippery Sergey loses his smile. He can't help but think of that winter when his mother lay dying.
-
-**Merel**：An, um, orphanage took me in. I grew up there.
-
-**Merel**：Are there many locals in the cavalry? Like you?
-
-**Sergey**：Yeah, most of us actually. Back when Zeno first got here, there were only a thousand people. The Cavalry Corps didn't even exist.
-
-**Sergey**：When the famine struck the steppe, and even potatoes wouldn't grow, the cavalry gave us food and shelter.
-
-**Sergey**：So I thought, maybe it wouldn't be too bad to join them. At least then I could save some food for my family.
-
-**Merel**：But you've enlisted in an army. You'll have to fight.
-
-**Sergey**：But I haven't had to yet. And everyone's alive and fitter than ever. Isn't that enough?
-
-**Lilya**：Friends already, huh?
-
-She precisely tosses a can of meat into Merel's arms.
-
-**Sergey**：Nothing for me, Lieutenant?
-
-**Lilya**：Too slow. Got to get it yourself now.
-
-Merel, silent among their chatter, stares at the Foundation symbol on the can for a long while.
-
-Finally, she slips her index finger under the ring and pulls the can open. She lowers her head and sips the oily gravy.
-
-**???**：There was a time I thought you would lead us to the eternal. I thought you were like me—a man with ambition, a leader worth following.
-
-**???**：But look what you've become. A coward.
-
-**???**：You buckled while I stood tall. I have far excelled you, Igor, and the world will worship me for it.
-
-He whips out his pistol, aims at the tall figure blocking his way, and pulls the trigger, only to hear the faint click of the firing pin.
-
-**Igor**：No mortal can transcend eternity, Krutov.
-
-His opponent calmly draws his shashka.
-
-**Igor**：Your arrogance has gone beyond your means, turning you cruel and foolish. How disappointing.
-
-**Krutov**：You can't kill me, Igor. You—
-
-**Krutov**：...!!
-
-Shouts, gunfire, curses, as men shove past one another and hooves kick up an almost scalding dust.
-
-**Escort Soldier**：Bring everyone here! Separate the arcanists from the humans! Zeno's captives in their own line! Move it, slackers!
-
-**Krutov**：...
-
-He wakes from his restless dreams. Incense still lingers in the air around him, the hateful scent of henbane clinging to his nostrils.
-
-> **Title card：** Tent, Krutov's Encampment
-
-**Krutov**：Useless. I knew that witless ritualist was not to be trusted.
-
-**Ritualist**：General Krutov.
-
-As if having foreseen that the man in the tent would awake, an oddly dressed ritualist slips inside.
-
-**Ritualist**：You have awoken, yet the incense has yet to fade. I suggest you return to your dreams until you're capable of overcoming your nightmare.
-
-**Krutov**：Enough of your riddles and trickery. Why are you here?
-
-**Ritualist**：Captives. The first batch has arrived.
-
-**Krutov**：Then you do as we agreed: Take the arcanists and leave the rest to me. What part of that do you not understand?
-
-**Ritualist**：There is a peculiar individual among the captives—an Awakened. We didn't discuss how to deal with them.
-
-**Krutov**：An Awakened. Those can be particularly useful. What do you know of it?
-
-**Ritualist**：Thanks to the knowledge bestowed by Her, I was able to glean some insight. Though, I'm surprised to have encountered it here.
-
-**Ritualist**：It seems the human fools named it after a mythological deity, as if by doing so, it would somehow render it capable of resting their sinful souls in peace.
-
-**Krutov**：Interesting. Take me to it.
-
-> **Title card：** Tent, Krutov's Encampment
-
-Between the thudding of sandbags hitting the ground, bursts of gunfire echo through the camp.
-
-**Charon**：...
-
-Having already given his life to the tragedy of this age, Charon has already sensed what is happening around him.
-
-He wants to leave but cannot move. Not long ago, a ritualist scratched a series of symbols beneath his feet, binding him to the spot.
-
-**Krutov**：Charon, is it?
-
-He senses the approaching footsteps only when they are already close, then turns toward the voice.
-
-**Charon**：Why did you kill those who surrendered?
-
-**Krutov**：Well, too many mouths to feed. There isn't enough food across the entire Don to keep everyone alive through the winter.
-
-**Charon**：You could have set them free. They were only civilians. They would cause you no trouble.
-
-**Krutov**：Civilian implies civilization—civility, wouldn't you say? The Cossacks are barbarians. Setting them free would only bolster my enemies. I will not take the risk.
-
-**Charon**：...
-
-Charon lowers his head in silence. It seems there are no words left in him.
-
-**Krutov**：Intriguing. Just as the ritualist said. Tell me, are you able to foresee a man's death?
-
-**Charon**：The shadow of death lingers over these grasslands. Countless will die in a killing driven by starvation and hatred. That is what brought me here.
-
-Krutov looks off to the edge of the camp, where the yellow pasture grass bows gently on small rises.
-
-Gunfire crackles again, along with the sound of something crashing to the ground.
-
-**Krutov**：A shadow, you say? I see a man walking the grasslands, the dead nourishing the soil. He stands amid a bountiful harvest. I am that man.
-
-**Krutov**：Your "shadow of death" means nothing. What I need is a precise prophecy, one for a single man, for me.
-
-**Charon**：I cannot do such a thing. Nor is there any desire to.
-
-**Krutov**：I am offering you a chance, Awakened. Serve me and my army, and I will spare you the ritualist's hand.
-
-**Charon**：Ritualist?
-
-Krutov gestures toward the binding ritual beneath Charon with his chin.
-
-**Krutov**：This is her work. She tells me you dispelled another incantation cast by her kind on a human soldier.
-
-**Krutov**：She's desperate to tear you apart and see how you did it. Some special arcane skill, she claims.
-
-**Krutov**：Trust me. What she will do to you is one thing you do not want to foresee.
-
-**Charon**：Manus Vindictae.
-
-**Krutov**：Ah, so you can see some specifics. Well? What is your decision?
-
-**Charon**：No. Neither your enemy nor your ally. There is nothing I can do for you but bury the dead.
-
-Krutov fixes a sharp gaze on Charon, as if he could tear through the cloth covering his face with sight alone.
-
-**Krutov**：Difference of opinion, hmph?
-
-**Krutov**：Why am I surprised? You're just like the rest of them. One bad decision after another!
-
-His cursing seems to be directed at some invisible onlooker rather than at Charon.
-
-**Krutov**：And I am left to right their wrongs. It seems only I can.
-
-**Krutov**：I gave you your chance, freak.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -2559,245 +1449,245 @@ His cursing seems to be directed at some invisible onlooker rather than at Charo
 > Soldiers. Heads lowered. Lips sealed with orders.
 
 <!-- reader-body:start -->
-Thousands of warhorses carrying fully armed cavalrymen travel to Tamarovka, their heavy hooves pounding the dirt road into hard-packed earth.
+<em>Thousands of warhorses carrying fully armed cavalrymen travel to Tamarovka, their heavy hooves pounding the dirt road into hard-packed earth.</em>
 
-The Cavalry Corps's reconnaissance team reaches the village first. The villagers are on alert, eyeing the soldiers from their doorways.
+<em>The Cavalry Corps's reconnaissance team reaches the village first. The villagers are on alert, eyeing the soldiers from their doorways.</em>
 
 Tamarovka
 
-**Sergey:** You heard, Merel? A Foundation big shot's coming to the village. That's a first!
+<strong>Sergey:</strong> You heard, Merel? A Foundation big shot's coming to the village. That's a first!
 
-**Merel:** Big shot? Who?
+<strong>Merel:</strong> Big shot? Who?
 
-Merel unconsciously reaches for her mask, suddenly realizing that she lost it during her escape.
+<em>Merel unconsciously reaches for her mask, suddenly realizing that she lost it during her escape.</em>
 
-**Sergey:** Not sure, but the commander needs to welcome them personally. \*sigh\* Forget it. None of our business.
+<strong>Sergey:</strong> Not sure, but the commander needs to welcome them personally. \*sigh\* Forget it. None of our business.
 
-**Sergey:** Natash—huh?
+<strong>Sergey:</strong> Natash—huh?
 
-As they pass a nearby house, Sergey seems to spot an old acquaintance in a doorway. He leans forward to greet her, but she shuts the door in his face.
+<em>As they pass a nearby house, Sergey seems to spot an old acquaintance in a doorway. He leans forward to greet her, but she shuts the door in his face.</em>
 
-The hostility radiating from the onlookers in every direction makes Merel want to curl into a ball.
+<em>The hostility radiating from the onlookers in every direction makes Merel want to curl into a ball.</em>
 
-**Merel:** Um, Sergey, isn't this your hometown? Why are they staring at you like that?
+<strong>Merel:</strong> Um, Sergey, isn't this your hometown? Why are they staring at you like that?
 
-**Sergey:** I don't know. It's not like I've made that many enemies. Just one or two at most.
+<strong>Sergey:</strong> I don't know. It's not like I've made that many enemies. Just one or two at most.
 
-**Sergey:** Anyway, let's go meet my uncle. See that house with the iron sheeting? That's our home.
+<strong>Sergey:</strong> Anyway, let's go meet my uncle. See that house with the iron sheeting? That's our home.
 
-Merel follows his finger to a house with a blue iron-sheet roof. A man holding a cane stands in the yard.
+<em>Merel follows his finger to a house with a blue iron-sheet roof. A man holding a cane stands in the yard.</em>
 
-Sergey takes off his hat and excitedly waves it in the air.
+<em>Sergey takes off his hat and excitedly waves it in the air.</em>
 
-**Sergey:** Uncle Petro!
+<strong>Sergey:</strong> Uncle Petro!
 
-The old man only strikes the ground with his cane. His heavy blink seems to say, "Don't start, boy."
+<em>The old man only strikes the ground with his cane. His heavy blink seems to say, "Don't start, boy."</em>
 
-**Sergey:** What's going on?
+<strong>Sergey:</strong> What's going on?
 
-**Merel:** Maybe something happened? Should we go ask him?
+<strong>Merel:</strong> Maybe something happened? Should we go ask him?
 
-Sergey never expected his return home to be so dispirited. His uncle pulls him aside. Merel follows behind.
+<em>Sergey never expected his return home to be so dispirited. His uncle pulls him aside. Merel follows behind.</em>
 
-**Sergey:** What's wrong, Uncle Petro?
+<strong>Sergey:</strong> What's wrong, Uncle Petro?
 
-**Sergey's Uncle:** You tell me! Did your commander say you'd fight those bandits or not?
+<strong>Sergey's Uncle:</strong> You tell me! Did your commander say you'd fight those bandits or not?
 
-**Sergey:** Of course!
+<strong>Sergey:</strong> Of course!
 
-**Sergey's Uncle:** When?
+<strong>Sergey's Uncle:</strong> When?
 
-**Sergey:** That-That I don't know. It's a military secret!
+<strong>Sergey:</strong> That-That I don't know. It's a military secret!
 
-**Sergey's Uncle:** Word is you're going to the city—the lot of you! So where does that leave the rest of us, hm? The villagers need protecting too!
+<strong>Sergey's Uncle:</strong> Word is you're going to the city—the lot of you! So where does that leave the rest of us, hm? The villagers need protecting too!
 
-The young man can't think of an answer. He can only stand in awkward silence. The uncle sighs and grips his nephew's shoulder hard with a slim yet powerful hand.
+<em>The young man can't think of an answer. He can only stand in awkward silence. The uncle sighs and grips his nephew's shoulder hard with a slim yet powerful hand.</em>
 
-**Sergey's Uncle:** Alright, Seryozha, I understand. Everything's packed and ready to go. Come, we're leaving to your cousin's in Petrovka.
+<strong>Sergey's Uncle:</strong> Alright, Seryozha, I understand. Everything's packed and ready to go. Come, we're leaving to your cousin's in Petrovka.
 
-**Sergey:** Uncle Petro! Could you just tell me what's going on? I'm not deserting Zeno!
+<strong>Sergey:</strong> Uncle Petro! Could you just tell me what's going on? I'm not deserting Zeno!
 
-Sergey shakes off his uncle's hand. The old man's neck flushes red with embarrassment and anger. He turns and glances at Merel.
+<em>Sergey shakes off his uncle's hand. The old man's neck flushes red with embarrassment and anger. He turns and glances at Merel.</em>
 
-**Sergey:** It's fine. She's a friend.
+<strong>Sergey:</strong> It's fine. She's a friend.
 
-**Sergey's Uncle:** The cavalry is leaving us here to die. And the refugees from upstream—they said there are tens of thousands of bandits up there.
+<strong>Sergey's Uncle:</strong> The cavalry is leaving us here to die. And the refugees from upstream—they said there are tens of thousands of bandits up there.
 
-**Sergey's Uncle:** I don't know where they all came from, but your cavalry's nothing compared to that, right? You'll never fight them all off.
+<strong>Sergey's Uncle:</strong> I don't know where they all came from, but your cavalry's nothing compared to that, right? You'll never fight them all off.
 
-**Sergey's Uncle:** And keep this quiet, but the kolduny left and joined the bandits!
+<strong>Sergey's Uncle:</strong> And keep this quiet, but the kolduny left and joined the bandits!
 
-**Sergey:** What?
+<strong>Sergey:</strong> What?
 
-**Sergey's Uncle:** Tch-tch-tch! They said they'd punish anyone who stands with the cavalry when they return.
+<strong>Sergey's Uncle:</strong> Tch-tch-tch! They said they'd punish anyone who stands with the cavalry when they return.
 
-He watches the Cavalry Corps soldiers passing by the village entrance.
+<em>He watches the Cavalry Corps soldiers passing by the village entrance.</em>
 
-**Sergey's Uncle:** If you can't fight them off, they'll burn the village to ashes. So, are you coming with us? Yes or no?
+<strong>Sergey's Uncle:</strong> If you can't fight them off, they'll burn the village to ashes. So, are you coming with us? Yes or no?
 
-**Vertin:** I see Lilya.
+<strong>Vertin:</strong> I see Lilya.
 
-A small group of reinforcements makes its slow advance across the grassland. A transport team carrying guns and artillery rumbles close behind.
+<em>A small group of reinforcements makes its slow advance across the grassland. A transport team carrying guns and artillery rumbles close behind.</em>
 
-**Sonetto:** Hmm. That must be the commander of the Zeno cavalry beside her.
+<strong>Sonetto:</strong> Hmm. That must be the commander of the Zeno cavalry beside her.
 
-The Cavalry Corps officers awaiting them ride out to the head of the team to guide them to their destination.
+<em>The Cavalry Corps officers awaiting them ride out to the head of the team to guide them to their destination.</em>
 
-Before the commander can reach them, an old friend steps forward to greet the Timekeeper.
+<em>Before the commander can reach them, an old friend steps forward to greet the Timekeeper.</em>
 
-**Lilya:** Captain! Why did the Foundation send you here? Isn't exactly the safest place in the world right now.
+<strong>Lilya:</strong> Captain! Why did the Foundation send you here? Isn't exactly the safest place in the world right now.
 
-**Vertin:** I applied for it. There's something I need to find in Bereggrad.
+<strong>Vertin:</strong> I applied for it. There's something I need to find in Bereggrad.
 
-**Vertin:** Don't give me that look, Lilya. Madam Z approved it.
+<strong>Vertin:</strong> Don't give me that look, Lilya. Madam Z approved it.
 
-**Lilya:** Alright, what Z says goes.
+<strong>Lilya:</strong> Alright, what Z says goes.
 
-**Sonetto:** I'm glad to see you safe and sound, Ms. Lilya. Your message had us worried.
+<strong>Sonetto:</strong> I'm glad to see you safe and sound, Ms. Lilya. Your message had us worried.
 
-**Lilya:** Hah. The Foundation seriously needs to update their communication devices. At least, make them bulletproof.
+<strong>Lilya:</strong> Hah. The Foundation seriously needs to update their communication devices. At least, make them bulletproof.
 
-The commander approaches as they chat.
+<em>The commander approaches as they chat.</em>
 
-**Commander Ivan:** Timekeeper.
+<strong>Commander Ivan:</strong> Timekeeper.
 
-**Vertin:** Commander Ivan, it's a pleasure to meet you. If you could, a brief walk-through of the situation in Bereggrad and the surrounding areas would be most helpful.
+<strong>Vertin:</strong> Commander Ivan, it's a pleasure to meet you. If you could, a brief walk-through of the situation in Bereggrad and the surrounding areas would be most helpful.
 
-**Commander Ivan:** Of course. But tell me, where did that company behind you spring from? I received no word in our communications.
+<strong>Commander Ivan:</strong> Of course. But tell me, where did that company behind you spring from? I received no word in our communications.
 
-The commander's eyes settle on a small detachment within the reinforcements, about a hundred soldiers strong, led by a red-haired knight.
+<em>The commander's eyes settle on a small detachment within the reinforcements, about a hundred soldiers strong, led by a red-haired knight.</em>
 
-The knight notices him, too. She dismounts and steps forward.
+<em>The knight notices him, too. She dismounts and steps forward.</em>
 
-**Marsha:** Vice Admiral Burakov, I am the medic of the Foundation's special unit "XII." Behind me are the soldiers returning from the front lines and our field medical team.
+<strong>Marsha:</strong> Vice Admiral Burakov, I am the medic of the Foundation's special unit "XII." Behind me are the soldiers returning from the front lines and our field medical team.
 
-**Marsha:** Every one of them is willing to enlist in the cavalry and join the fight against the bandits.
+<strong>Marsha:</strong> Every one of them is willing to enlist in the cavalry and join the fight against the bandits.
 
-**Commander Ivan:** Good to know.
+<strong>Commander Ivan:</strong> Good to know.
 
-**Commander Ivan:** Go to Colonel Sabina Sternova. She will see your men settled.
+<strong>Commander Ivan:</strong> Go to Colonel Sabina Sternova. She will see your men settled.
 
-**Marsha:** Yes, Commander.
+<strong>Marsha:</strong> Yes, Commander.
 
-The knight leads the special unit away.
+<em>The knight leads the special unit away.</em>
 
-**Commander Ivan:** Follow me, if you will, Timekeeper.
+<strong>Commander Ivan:</strong> Follow me, if you will, Timekeeper.
 
 Indoors
 
-**Commander Ivan:** Intelligence has spoken: the scattered bandit forces are converging upstream of the Don. They carry Zeno weaponry, though their identity is yet unknown.
+<strong>Commander Ivan:</strong> Intelligence has spoken: the scattered bandit forces are converging upstream of the Don. They carry Zeno weaponry, though their identity is yet unknown.
 
-**Commander Ivan:** Most likely, this is Igor's doing, though we've kept clear of them thus far, as headquarters ordered.
+<strong>Commander Ivan:</strong> Most likely, this is Igor's doing, though we've kept clear of them thus far, as headquarters ordered.
 
-**Commander Ivan:** Villages have been plundered. Many have fled downstream, yet most cling to their homes.
+<strong>Commander Ivan:</strong> Villages have been plundered. Many have fled downstream, yet most cling to their homes.
 
-The commander lifts his eyes from the map, still deep in thought.
+<em>The commander lifts his eyes from the map, still deep in thought.</em>
 
-**Commander Ivan:** Zeno has ordered the cavalry station in Bereggrad until your mission is complete. We ride at dawn.
+<strong>Commander Ivan:</strong> Zeno has ordered the cavalry station in Bereggrad until your mission is complete. We ride at dawn.
 
-**Vertin:** Many of your cavalrymen are locals from the era. What do they think of Igor?
+<strong>Vertin:</strong> Many of your cavalrymen are locals from the era. What do they think of Igor?
 
-**Commander Ivan:** What happened in São Paulo is classified. To them, he's a warlord like any other.
+<strong>Commander Ivan:</strong> What happened in São Paulo is classified. To them, he's a warlord like any other.
 
-**Commander Ivan:** We do have a controlled route to the city, but Timekeeper, are you certain you wish to enter? The rebels could strike at any moment.
+<strong>Commander Ivan:</strong> We do have a controlled route to the city, but Timekeeper, are you certain you wish to enter? The rebels could strike at any moment.
 
-**Vertin:** Yes. I'll complete my mission quickly, hopefully before any conflict arises.
+<strong>Vertin:</strong> Yes. I'll complete my mission quickly, hopefully before any conflict arises.
 
-**Commander Ivan:** I see. Then tell me the details of your mission so that I may lend my hand.
+<strong>Commander Ivan:</strong> I see. Then tell me the details of your mission so that I may lend my hand.
 
-**Vertin:** There's a place in the city called the Amber Room. It's said to hold an important clue about the "Storm."
+<strong>Vertin:</strong> There's a place in the city called the Amber Room. It's said to hold an important clue about the "Storm."
 
-**Vertin:** Does it sound familiar at all, Commander?
+<strong>Vertin:</strong> Does it sound familiar at all, Commander?
 
-**Commander Ivan:** Not the Amber Room in St. Petersburg, I presume. We're a long way off from there.
+<strong>Commander Ivan:</strong> Not the Amber Room in St. Petersburg, I presume. We're a long way off from there.
 
-**Commander Ivan:** Then no, can't say it does. It seems I cannot aid you much in this.
+<strong>Commander Ivan:</strong> Then no, can't say it does. It seems I cannot aid you much in this.
 
-The commander pauses, then asks the question that's been gnawing at him since the Timekeeper's arrival.
+<em>The commander pauses, then asks the question that's been gnawing at him since the Timekeeper's arrival.</em>
 
-**Commander Ivan:** Timekeeper, may I ask: besides your "Storm" investigation, are you also here to deal with the Golden Famine?
+<strong>Commander Ivan:</strong> Timekeeper, may I ask: besides your "Storm" investigation, are you also here to deal with the Golden Famine?
 
-**Commander Ivan:** We tried ourselves, but Zeno soldiers have little experience in arcane matters. We couldn't unearth the root.
+<strong>Commander Ivan:</strong> We tried ourselves, but Zeno soldiers have little experience in arcane matters. We couldn't unearth the root.
 
-**Vertin:** I'm sorry. I didn't receive any information on that matter. But I'll keep an eye out for you.
+<strong>Vertin:</strong> I'm sorry. I didn't receive any information on that matter. But I'll keep an eye out for you.
 
-**Commander Ivan:** I see.
+<strong>Commander Ivan:</strong> I see.
 
-**Commander Ivan:** The cavalry will aid you in any way we can. But with our strength as it is, I cannot guarantee the safety of Bereggrad.
+<strong>Commander Ivan:</strong> The cavalry will aid you in any way we can. But with our strength as it is, I cannot guarantee the safety of Bereggrad.
 
-**Vertin:** I'm not sure how much it will help, but I heard reinforcements are on the way.
+<strong>Vertin:</strong> I'm not sure how much it will help, but I heard reinforcements are on the way.
 
-**Vertin:** The newly formed Flying Witch Company will arrive soon, along with a new broomstick for Lilya.
+<strong>Vertin:</strong> The newly formed Flying Witch Company will arrive soon, along with a new broomstick for Lilya.
 
-Lilya suddenly perks up.
+<em>Lilya suddenly perks up.</em>
 
-**Lilya:** Zeno reformed the Flying Witches?
+<strong>Lilya:</strong> Zeno reformed the Flying Witches?
 
-**Vertin:** No, this unit belongs to the Foundation.
+<strong>Vertin:</strong> No, this unit belongs to the Foundation.
 
-**Vertin:** Lilya, Committee member Irinei asks if you'll serve as its temporary captain. What do you say?
+<strong>Vertin:</strong> Lilya, Committee member Irinei asks if you'll serve as its temporary captain. What do you say?
 
-Sternova gestures to a lonely, empty house.
+<em>Sternova gestures to a lonely, empty house.</em>
 
-**Sternova:** We haven't seen the owner of this place for two years. The elder said you can stay here for a few days.
+<strong>Sternova:</strong> We haven't seen the owner of this place for two years. The elder said you can stay here for a few days.
 
-**Marsha:** This is spacious.
+<strong>Marsha:</strong> This is spacious.
 
-If you ignore its decrepit state, it is a fairly decent place for a short stay.
+<em>If you ignore its decrepit state, it is a fairly decent place for a short stay.</em>
 
-**Sternova:** Um, yeah. The stable in the yard still needs some fixing up, so the cavalry will have to take care of your horse, if you don't mind.
+<strong>Sternova:</strong> Um, yeah. The stable in the yard still needs some fixing up, so the cavalry will have to take care of your horse, if you don't mind.
 
-**Marsha:** That would be kind of you. Thank you very much.
+<strong>Marsha:</strong> That would be kind of you. Thank you very much.
 
-**Sternova:** It's no big deal. What's one more horse to feed?
+<strong>Sternova:</strong> It's no big deal. What's one more horse to feed?
 
-Sternova hands the key to Marsha and leads her horse away.
+<em>Sternova hands the key to Marsha and leads her horse away.</em>
 
-Just as Marsha is about to slip the key inside the lock, a rustling sound catches her attention.
+<em>Just as Marsha is about to slip the key inside the lock, a rustling sound catches her attention.</em>
 
-**Marsha:** Is that a rat?
+<strong>Marsha:</strong> Is that a rat?
 
-Not the sound a rat would make.
+<em>Not the sound a rat would make.</em>
 
-A small black shadow vanishes behind the once-leafy elm in the corner of the yard.
+<em>A small black shadow vanishes behind the once-leafy elm in the corner of the yard.</em>
 
-**Marsha:** Hm? Or a child from the village?
+<strong>Marsha:</strong> Hm? Or a child from the village?
 
-**Marsha:** Never mind. I need to rest.
+<strong>Marsha:</strong> Never mind. I need to rest.
 
-She hears it again. She looks over to the same spot.
+<em>She hears it again. She looks over to the same spot.</em>
 
-**Marsha:** Who's there?
+<strong>Marsha:</strong> Who's there?
 
-From behind the elm, a head peeks out, briefly meeting her eyes.
+<em>From behind the elm, a head peeks out, briefly meeting her eyes.</em>
 
-**???:** ...!
+<strong>???:</strong> ...!
 
-This time, the shadow doesn't hide itself behind the tree but disappears in the glow of an arcane skill.
+<em>This time, the shadow doesn't hide itself behind the tree but disappears in the glow of an arcane skill.</em>
 
-**Marsha:** Vanished? Just like that?
+<strong>Marsha:</strong> Vanished? Just like that?
 
-This could be a threat. Marsha draws her weapon and moves toward the fading arcane light.
+<em>This could be a threat. Marsha draws her weapon and moves toward the fading arcane light.</em>
 
-A shadow flashes past once more.
+<em>A shadow flashes past once more.</em>
 
-**Marsha:** What? That was definitely a person.
+<strong>Marsha:</strong> What? That was definitely a person.
 
-**Marsha:** A person sneaking in the shadows around the cavalry's station. Suspicious to be sure. A spy, perhaps?
+<strong>Marsha:</strong> A person sneaking in the shadows around the cavalry's station. Suspicious to be sure. A spy, perhaps?
 
-\*a strange sound\*
+<em>\*a strange sound\*</em>
 
-Its direction is exposed again.
+<em>Its direction is exposed again.</em>
 
-Turning, Marsha stares intently.
+<em>Turning, Marsha stares intently.</em>
 
-**Marsha:** Are my eyes playing tricks on me? Is that a fiddler crab? On the Don steppe?
+<strong>Marsha:</strong> Are my eyes playing tricks on me? Is that a fiddler crab? On the Don steppe?
 
-The knight runs toward the dubious fiddler crab at astonishing speed. Her heavy armor doesn't seem to slow her down in the slightest.
+<em>The knight runs toward the dubious fiddler crab at astonishing speed. Her heavy armor doesn't seem to slow her down in the slightest.</em>
 
-In its desperation, her opponent flees sideways toward the outskirts of the village.
+<em>In its desperation, her opponent flees sideways toward the outskirts of the village.</em>
 
-But there is no escape. The knight is closing in on the crab.
+<em>But there is no escape. The knight is closing in on the crab.</em>
 
 ***
 
@@ -2805,479 +1695,118 @@ COMBAT:
 
 ***
 
-Fiddler crabs are usually found along the coasts of the Baltic Sea and the Mediterranean; they're favored by diviners in those regions.
+<em>Fiddler crabs are usually found along the coasts of the Baltic Sea and the Mediterranean; they're favored by diviners in those regions.</em>
 
-There's no way one could have made it all the way from the sea to here!
+<em>There's no way one could have made it all the way from the sea to here!</em>
 
 ***
 
-**Marsha:** Got you!
+<strong>Marsha:</strong> Got you!
 
-Forced into a corner, the fiddler crab snaps its oversized claws in the air.
+<em>Forced into a corner, the fiddler crab snaps its oversized claws in the air.</em>
 
-**Fiddler Crab?:** Sssss, ssss!
+<strong>Fiddler Crab?:</strong> Sssss, ssss!
 
-**Marsha:** Enough, shapeshifter! This is absurd! How would a fiddler crab make it out here to the plain?
+<strong>Marsha:</strong> Enough, shapeshifter! This is absurd! How would a fiddler crab make it out here to the plain?
 
-**Marsha:** And might I remind you that you're too big to be a crab?
+<strong>Marsha:</strong> And might I remind you that you're too big to be a crab?
 
-**Fiddler Crab?:** Sss ...
+<strong>Fiddler Crab?:</strong> Sss ...
 
-The same glow returns, the light surrounding the fiddler crab bending and distorting.
+<em>The same glow returns, the light surrounding the fiddler crab bending and distorting.</em>
 
-It reveals the figure of a girl.
+<em>It reveals the figure of a girl.</em>
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-The newly appointed medic of the "XII" Squad locks eyes with her team's deserter.
+<em>The newly appointed medic of the "XII" Squad locks eyes with her team's deserter.</em>
 
-**Merel:** H-Hey, nice to see you again. Heh.
+<strong>Merel:</strong> H-Hey, nice to see you again. Heh.
 
-**Marsha:** Merel?
+<strong>Marsha:</strong> Merel?
 
-**Marsha:** H-How did you ...
+<strong>Marsha:</strong> H-How did you ...
 
-Marsha steps forward. Caught at last, Merel squats down, covering her head with both hands.
+<em>Marsha steps forward. Caught at last, Merel squats down, covering her head with both hands.</em>
 
-**Merel:** D-Don't hurt me! I'll tell you everything.
+<strong>Merel:</strong> D-Don't hurt me! I'll tell you everything.
 
-**Marsha:** You mean to say you plan to stay here until the war's over?
+<strong>Marsha:</strong> You mean to say you plan to stay here until the war's over?
 
-**Merel:** Well, I don't really have much choice. At least with the cavalry, I won't starve.
+<strong>Merel:</strong> Well, I don't really have much choice. At least with the cavalry, I won't starve.
 
-**Marsha:** And if the "Storm" comes? What then?
+<strong>Marsha:</strong> And if the "Storm" comes? What then?
 
-**Merel:** I'll be fine. I took an Equilibrium Umbrella with me. And maybe in the next era, I'll find a safer place to stay.
+<strong>Merel:</strong> I'll be fine. I took an Equilibrium Umbrella with me. And maybe in the next era, I'll find a safer place to stay.
 
-Her face sinks.
+<em>Her face sinks.</em>
 
-**Merel:** Oh. Oh no. I lost it when the bandits chased me.
+<strong>Merel:</strong> Oh. Oh no. I lost it when the bandits chased me.
 
-**Marsha:** ...
+<strong>Marsha:</strong> ...
 
-**Merel:** Oourgh!
+<strong>Merel:</strong> Oourgh!
 
-The knight grabs her face with both hands, pressing her cheeks tight together.
+<em>The knight grabs her face with both hands, pressing her cheeks tight together.</em>
 
-**Merel:** Let go.
+<strong>Merel:</strong> Let go.
 
-**Marsha:** This is serious, Merel! Do you have any idea what they do to deserters? Do you think hiding with Zeno will prevent the Foundation from finding you?
+<strong>Marsha:</strong> This is serious, Merel! Do you have any idea what they do to deserters? Do you think hiding with Zeno will prevent the Foundation from finding you?
 
-**Merel:** I ... I don't know.
+<strong>Merel:</strong> I ... I don't know.
 
-**Marsha:** You may survive one "Storm," but what about the next? And the others after that?
+<strong>Marsha:</strong> You may survive one "Storm," but what about the next? And the others after that?
 
-**Merel:** Please ... Marsha ...
+<strong>Merel:</strong> Please ... Marsha ...
 
-**Marsha:** How will you know which era the "Storm" will take us to next?
+<strong>Marsha:</strong> How will you know which era the "Storm" will take us to next?
 
-**Merel:** Marsha ... Can't ... breathe ...
+<strong>Merel:</strong> Marsha ... Can't ... breathe ...
 
-She lets go.
+<em>She lets go.</em>
 
-**Marsha:** Honestly! What am I to do with you?
+<strong>Marsha:</strong> Honestly! What am I to do with you?
 
-Merel hangs her head, rubbing her reddened cheeks.
+<em>Merel hangs her head, rubbing her reddened cheeks.</em>
 
-**Merel:** So, why are you here?
+<strong>Merel:</strong> So, why are you here?
 
-**Marsha:** I was taking a group of Don Cossacks home and heard the Timekeeper was going the same direction, so we met on the road and traveled the rest of the way together.
+<strong>Marsha:</strong> I was taking a group of Don Cossacks home and heard the Timekeeper was going the same direction, so we met on the road and traveled the rest of the way together.
 
-**Marsha:** Now that I have arrived, Creius has requested I stay by the Timekeeper's side until she completes her mission. Then I'll return with her.
+<strong>Marsha:</strong> Now that I have arrived, Creius has requested I stay by the Timekeeper's side until she completes her mission. Then I'll return with her.
 
-**Merel:** Y-You're not going to bring me back to Creius, are you?
+<strong>Merel:</strong> Y-You're not going to bring me back to Creius, are you?
 
-Marsha leans against a worn pillar, looking deeply downcast.
+<em>Marsha leans against a worn pillar, looking deeply downcast.</em>
 
-**Marsha:** If only I could. But with Creius comes the Foundation. Either way, I'll be sure to bring you back. Running around alone out here is far more dangerous than anything the Foundation could do.
+<strong>Marsha:</strong> If only I could. But with Creius comes the Foundation. Either way, I'll be sure to bring you back. Running around alone out here is far more dangerous than anything the Foundation could do.
 
-Merel knows there's nothing left she can do.
+<em>Merel knows there's nothing left she can do.</em>
 
-**Marsha:** Does anybody else here know you, aside from me?
+<strong>Marsha:</strong> Does anybody else here know you, aside from me?
 
-**Merel:** No.
+<strong>Merel:</strong> No.
 
-The image of the young Foundation "big shot" appears in Merel's mind. She shakes her head, trying to erase those gray eyes from her memory.
+<em>The image of the young Foundation "big shot" appears in Merel's mind. She shakes her head, trying to erase those gray eyes from her memory.</em>
 
-**Merel:** I know the Timekeeper and Lieutenant Lilya, but I don't think they know me.
+<strong>Merel:</strong> I know the Timekeeper and Lieutenant Lilya, but I don't think they know me.
 
-**Merel:** But Sonetto, Vertin's assistant ... I'm not so sure. We were classmates for a few years, but we didn't talk much.
+<strong>Merel:</strong> But Sonetto, Vertin's assistant ... I'm not so sure. We were classmates for a few years, but we didn't talk much.
 
-**Marsha:** I see. Stay close with me, then, and don't let Sonetto see you. It would be best if we solved this without any interference from a third party.
+<strong>Marsha:</strong> I see. Stay close with me, then, and don't let Sonetto see you. It would be best if we solved this without any interference from a third party.
 
-**Marsha:** Paravyan and I may be able to plead your case, but if we're to have any chance of being successful, you can't run away. Not again.
+<strong>Marsha:</strong> Paravyan and I may be able to plead your case, but if we're to have any chance of being successful, you can't run away. Not again.
 
-**Merel:** Urgh!
+<strong>Merel:</strong> Urgh!
 
-A sharp noise breaks the silence, startling the still-nervy Merel. She jerks her head up but sees only a few swirling trails of condensation lingering in the sky.
+<em>A sharp noise breaks the silence, startling the still-nervy Merel. She jerks her head up but sees only a few swirling trails of condensation lingering in the sky.</em>
 
-**Merel:** What is that?
+<strong>Merel:</strong> What is that?
 
-Marsha looks up too, but she shows no sign of alarm.
+<em>Marsha looks up too, but she shows no sign of alarm.</em>
 
-**Marsha:** It's the Foundation's flight unit. They're here.
+<strong>Marsha:</strong> It's the Foundation's flight unit. They're here.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Soldiers. Heads lowered. Lips sealed with orders.
-
-### Segment 1 · `script 101207`
-
-> **Title card：** Strange Gazes
-
-Thousands of warhorses carrying fully armed cavalrymen travel to Tamarovka, their heavy hooves pounding the dirt road into hard-packed earth.
-
-The Cavalry Corps's reconnaissance team reaches the village first. The villagers are on alert, eyeing the soldiers from their doorways.
-
-> **Title card：** Tamarovka
-
-**Sergey**：You heard, Merel? A Foundation big shot's coming to the village. That's a first!
-
-**Merel**：Big shot? Who?
-
-Merel unconsciously reaches for her mask, suddenly realizing that she lost it during her escape.
-
-**Sergey**：Not sure, but the commander needs to welcome them personally. *sigh* Forget it. None of our business.
-
-**Sergey**：Natash—huh?
-
-As they pass a nearby house, Sergey seems to spot an old acquaintance in a doorway. He leans forward to greet her, but she shuts the door in his face.
-
-The hostility radiating from the onlookers in every direction makes Merel want to curl into a ball.
-
-**Merel**：Um, Sergey, isn't this your hometown? Why are they staring at you like that?
-
-**Sergey**：I don't know. It's not like I've made that many enemies. Just one or two at most.
-
-**Sergey**：Anyway, let's go meet my uncle. See that house with the iron sheeting? That's our home.
-
-Merel follows his finger to a house with a blue iron-sheet roof. A man holding a cane stands in the yard.
-
-Sergey takes off his hat and excitedly waves it in the air.
-
-**Sergey**：Uncle Petro!
-
-The old man only strikes the ground with his cane. His heavy blink seems to say, "Don't start, boy."
-
-**Sergey**：What's going on?
-
-**Merel**：Maybe something happened? Should we go ask him?
-
-Sergey never expected his return home to be so dispirited. His uncle pulls him aside. Merel follows behind.
-
-**Sergey**：What's wrong, Uncle Petro?
-
-**Sergey's Uncle**：You tell me! Did your commander say you'd fight those bandits or not?
-
-**Sergey**：Of course!
-
-**Sergey's Uncle**：When?
-
-**Sergey**：That-That I don't know. It's a military secret!
-
-**Sergey's Uncle**：Word is you're going to the city—the lot of you! So where does that leave the rest of us, hm? The villagers need protecting too!
-
-The young man can't think of an answer. He can only stand in awkward silence. The uncle sighs and grips his nephew's shoulder hard with a slim yet powerful hand.
-
-**Sergey's Uncle**：Alright, Seryozha, I understand. Everything's packed and ready to go. Come, we're leaving to your cousin's in Petrovka.
-
-**Sergey**：Uncle Petro! Could you just tell me what's going on? I'm not deserting Zeno!
-
-Sergey shakes off his uncle's hand. The old man's neck flushes red with embarrassment and anger. He turns and glances at Merel.
-
-**Sergey**：It's fine. She's a friend.
-
-**Sergey's Uncle**：The cavalry is leaving us here to die. And the refugees from upstream—they said there are tens of thousands of bandits up there.
-
-**Sergey's Uncle**：I don't know where they all came from, but your cavalry's nothing compared to that, right? You'll never fight them all off.
-
-**Sergey's Uncle**：And keep this quiet, but the kolduny left and joined the bandits!
-
-**Sergey**：What?
-
-**Sergey's Uncle**：Tch-tch-tch! They said they'd punish anyone who stands with the cavalry when they return.
-
-He watches the Cavalry Corps soldiers passing by the village entrance.
-
-**Sergey's Uncle**：If you can't fight them off, they'll burn the village to ashes. So, are you coming with us? Yes or no?
-
-**Vertin**：I see Lilya.
-
-A small group of reinforcements makes its slow advance across the grassland. A transport team carrying guns and artillery rumbles close behind.
-
-**Sonetto**：Hmm. That must be the commander of the Zeno cavalry beside her.
-
-The Cavalry Corps officers awaiting them ride out to the head of the team to guide them to their destination.
-
-Before the commander can reach them, an old friend steps forward to greet the Timekeeper.
-
-**Lilya**：Captain! Why did the Foundation send you here? Isn't exactly the safest place in the world right now.
-
-**Vertin**：I applied for it. There's something I need to find in Bereggrad.
-
-**Vertin**：Don't give me that look, Lilya. Madam Z approved it.
-
-**Lilya**：Alright, what Z says goes.
-
-**Sonetto**：I'm glad to see you safe and sound, Ms. Lilya. Your message had us worried.
-
-**Lilya**：Hah. The Foundation seriously needs to update their communication devices. At least, make them bulletproof.
-
-The commander approaches as they chat.
-
-**Commander Ivan**：Timekeeper.
-
-**Vertin**：Commander Ivan, it's a pleasure to meet you. If you could, a brief walk-through of the situation in Bereggrad and the surrounding areas would be most helpful.
-
-**Commander Ivan**：Of course. But tell me, where did that company behind you spring from? I received no word in our communications.
-
-The commander's eyes settle on a small detachment within the reinforcements, about a hundred soldiers strong, led by a red-haired knight.
-
-The knight notices him, too. She dismounts and steps forward.
-
-**Marsha**：Vice Admiral Burakov, I am the medic of the Foundation's special unit "XII." Behind me are the soldiers returning from the front lines and our field medical team.
-
-**Marsha**：Every one of them is willing to enlist in the cavalry and join the fight against the bandits.
-
-**Commander Ivan**：Good to know.
-
-**Commander Ivan**：Go to Colonel Sabina Sternova. She will see your men settled.
-
-**Marsha**：Yes, Commander.
-
-The knight leads the special unit away.
-
-**Commander Ivan**：Follow me, if you will, Timekeeper.
-
-> **Title card：** Indoors
-
-**Commander Ivan**：Intelligence has spoken: the scattered bandit forces are converging upstream of the Don. They carry Zeno weaponry, though their identity is yet unknown.
-
-**Commander Ivan**：Most likely, this is Igor's doing, though we've kept clear of them thus far, as headquarters ordered.
-
-**Commander Ivan**：Villages have been plundered. Many have fled downstream, yet most cling to their homes.
-
-The commander lifts his eyes from the map, still deep in thought.
-
-**Commander Ivan**：Zeno has ordered the cavalry station in Bereggrad until your mission is complete. We ride at dawn.
-
-**Vertin**：Many of your cavalrymen are locals from the era. What do they think of Igor?
-
-**Commander Ivan**：What happened in São Paulo is classified. To them, he's a warlord like any other.
-
-**Commander Ivan**：We do have a controlled route to the city, but Timekeeper, are you certain you wish to enter? The rebels could strike at any moment.
-
-**Vertin**：Yes. I'll complete my mission quickly, hopefully before any conflict arises.
-
-**Commander Ivan**：I see. Then tell me the details of your mission so that I may lend my hand.
-
-**Vertin**：There's a place in the city called the Amber Room. It's said to hold an important clue about the "Storm."
-
-**Vertin**：Does it sound familiar at all, Commander?
-
-**Commander Ivan**：Not the Amber Room in St. Petersburg, I presume. We're a long way off from there.
-
-**Commander Ivan**：Then no, can't say it does. It seems I cannot aid you much in this.
-
-The commander pauses, then asks the question that's been gnawing at him since the Timekeeper's arrival.
-
-**Commander Ivan**：Timekeeper, may I ask: besides your "Storm" investigation, are you also here to deal with the Golden Famine?
-
-**Commander Ivan**：We tried ourselves, but Zeno soldiers have little experience in arcane matters. We couldn't unearth the root.
-
-**Vertin**：I'm sorry. I didn't receive any information on that matter. But I'll keep an eye out for you.
-
-**Commander Ivan**：I see.
-
-**Commander Ivan**：The cavalry will aid you in any way we can. But with our strength as it is, I cannot guarantee the safety of Bereggrad.
-
-**Vertin**：I'm not sure how much it will help, but I heard reinforcements are on the way.
-
-**Vertin**：The newly formed Flying Witch Company will arrive soon, along with a new broomstick for Lilya.
-
-Lilya suddenly perks up.
-
-**Lilya**：Zeno reformed the Flying Witches?
-
-**Vertin**：No, this unit belongs to the Foundation.
-
-**Vertin**：Lilya, Committee member Irinei asks if you'll serve as its temporary captain. What do you say?
-
-Sternova gestures to a lonely, empty house.
-
-**Sternova**：We haven't seen the owner of this place for two years. The elder said you can stay here for a few days.
-
-**Marsha**：This is spacious.
-
-If you ignore its decrepit state, it is a fairly decent place for a short stay.
-
-**Sternova**：Um, yeah. The stable in the yard still needs some fixing up, so the cavalry will have to take care of your horse, if you don't mind.
-
-**Marsha**：That would be kind of you. Thank you very much.
-
-**Sternova**：It's no big deal. What's one more horse to feed?
-
-Sternova hands the key to Marsha and leads her horse away.
-
-Just as Marsha is about to slip the key inside the lock, a rustling sound catches her attention.
-
-**Marsha**：Is that a rat?
-
-Not the sound a rat would make.
-
-A small black shadow vanishes behind the once-leafy elm in the corner of the yard.
-
-**Marsha**：Hm? Or a child from the village?
-
-**Marsha**：Never mind. I need to rest.
-
-She hears it again. She looks over to the same spot.
-
-**Marsha**：Who's there?
-
-From behind the elm, a head peeks out, briefly meeting her eyes.
-
-**???**：...!
-
-This time, the shadow doesn't hide itself behind the tree but disappears in the glow of an arcane skill.
-
-**Marsha**：Vanished? Just like that?
-
-This could be a threat. Marsha draws her weapon and moves toward the fading arcane light.
-
-A shadow flashes past once more.
-
-**Marsha**：What? That was definitely a person.
-
-**Marsha**：A person sneaking in the shadows around the cavalry's station. Suspicious to be sure. A spy, perhaps?
-
-*a strange sound*
-
-Its direction is exposed again.
-
-Turning, Marsha stares intently.
-
-**Marsha**：Are my eyes playing tricks on me? Is that a fiddler crab? On the Don steppe?
-
-The knight runs toward the dubious fiddler crab at astonishing speed. Her heavy armor doesn't seem to slow her down in the slightest.
-
-In its desperation, her opponent flees sideways toward the outskirts of the village.
-
-But there is no escape. The knight is closing in on the crab.
-
-### Segment 2 · `script 101208`
-
-**Marsha**：Got you!
-
-Forced into a corner, the fiddler crab snaps its oversized claws in the air.
-
-**Fiddler Crab?**：Sssss, ssss!
-
-**Marsha**：Enough, shapeshifter! This is absurd! How would a fiddler crab make it out here to the plain?
-
-**Marsha**：And might I remind you that you're too big to be a crab?
-
-**Fiddler Crab?**：Sss ...
-
-The same glow returns, the light surrounding the fiddler crab bending and distorting.
-
-It reveals the figure of a girl.
-
-**Merel**：...
-
-The newly appointed medic of the "XII" Squad locks eyes with her team's deserter.
-
-**Merel**：H-Hey, nice to see you again. Heh.
-
-**Marsha**：Merel?
-
-**Marsha**：H-How did you ...
-
-Marsha steps forward. Caught at last, Merel squats down, covering her head with both hands.
-
-**Merel**：D-Don't hurt me! I'll tell you everything.
-
-**Marsha**：You mean to say you plan to stay here until the war's over?
-
-**Merel**：Well, I don't really have much choice. At least with the cavalry, I won't starve.
-
-**Marsha**：And if the "Storm" comes? What then?
-
-**Merel**：I'll be fine. I took an Equilibrium Umbrella with me. And maybe in the next era, I'll find a safer place to stay.
-
-Her face sinks.
-
-**Merel**：Oh. Oh no. I lost it when the bandits chased me.
-
-**Marsha**：...
-
-**Merel**：Oourgh!
-
-The knight grabs her face with both hands, pressing her cheeks tight together.
-
-**Merel**：Let go.
-
-**Marsha**：This is serious, Merel! Do you have any idea what they do to deserters? Do you think hiding with Zeno will prevent the Foundation from finding you?
-
-**Merel**：I ... I don't know.
-
-**Marsha**：You may survive one "Storm," but what about the next? And the others after that?
-
-**Merel**：Please ... Marsha ...
-
-**Marsha**：How will you know which era the "Storm" will take us to next?
-
-**Merel**：Marsha ... Can't ... breathe ...
-
-She lets go.
-
-**Marsha**：Honestly! What am I to do with you?
-
-Merel hangs her head, rubbing her reddened cheeks.
-
-**Merel**：So, why are you here?
-
-**Marsha**：I was taking a group of Don Cossacks home and heard the Timekeeper was going the same direction, so we met on the road and traveled the rest of the way together.
-
-**Marsha**：Now that I have arrived, Creius has requested I stay by the Timekeeper's side until she completes her mission. Then I'll return with her.
-
-**Merel**：Y-You're not going to bring me back to Creius, are you?
-
-Marsha leans against a worn pillar, looking deeply downcast.
-
-**Marsha**：If only I could. But with Creius comes the Foundation. Either way, I'll be sure to bring you back. Running around alone out here is far more dangerous than anything the Foundation could do.
-
-Merel knows there's nothing left she can do.
-
-**Marsha**：Does anybody else here know you, aside from me?
-
-**Merel**：No.
-
-The image of the young Foundation "big shot" appears in Merel's mind. She shakes her head, trying to erase those gray eyes from her memory.
-
-**Merel**：I know the Timekeeper and Lieutenant Lilya, but I don't think they know me.
-
-**Merel**：But Sonetto, Vertin's assistant ... I'm not so sure. We were classmates for a few years, but we didn't talk much.
-
-**Marsha**：I see. Stay close with me, then, and don't let Sonetto see you. It would be best if we solved this without any interference from a third party.
-
-**Marsha**：Paravyan and I may be able to plead your case, but if we're to have any chance of being successful, you can't run away. Not again.
-
-**Merel**：Urgh!
-
-A sharp noise breaks the silence, startling the still-nervy Merel. She jerks her head up but sees only a few swirling trails of condensation lingering in the sky.
-
-**Merel**：What is that?
-
-Marsha looks up too, but she shows no sign of alarm.
-
-**Marsha**：It's the Foundation's flight unit. They're here.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Fool or Genius?
 
@@ -3289,9 +1818,31 @@ Marsha looks up too, but she shows no sign of alarm.
 
 SPDM Library Card
 
-Fiddler Crab Shapeshifting for Dummies —Call Number: F-4312-A —Category: Shapeshifting - Marine Critter Biology Branch **Borrowing Record** Sonetto: Returned after 2 hours and 36 minutes. Hans Levis: Returned after one week. ... Cyril Aman: Returned the following day at the same time (abandoned practice, claiming to hear the sound of tsunamis in their nightmares). Lark von Stuhr: Returned after 5 days and 6 hours. Merel: Returned after 2 days and 3 hours. \*Librarian's Note: Aside from Sonetto and Merel, all returns showed claw marks along the spine and traces of salt residue. Going forward, this book may only be borrowed under teacher supervision.
+<em>Fiddler Crab Shapeshifting for Dummies</em>
 
+—Call Number: F-4312-A
 
+—Category: Shapeshifting - Marine Critter Biology Branch
+
+<strong>Borrowing Record</strong>
+
+<em>Sonetto: Returned after 2 hours and 36 minutes.</em>
+
+<em>Hans Levis: Returned after one week.</em>
+
+<em>...</em>
+
+<em>Cyril Aman: Returned the following day at the same time (abandoned practice, claiming to hear the sound of tsunamis in their nightmares).</em>
+
+<em>Lark von Stuhr: Returned after 5 days and 6 hours.</em>
+
+<em>Merel: Returned after 2 days and 3 hours.</em>
+
+\*Librarian's Note:
+
+Aside from Sonetto and Merel, all returns showed claw marks along the spine and traces of salt residue.
+
+Going forward, this book may only be borrowed under teacher supervision.
 
 ---
 
@@ -3301,33 +1852,33 @@ Fiddler Crab Shapeshifting for Dummies —Call Number: F-4312-A —Category: Sha
 > Accept changing times, as farmers accept the coming of winter.
 
 <!-- reader-body:start -->
-**Lilya:** Faster!
+<strong>Lilya:</strong> Faster!
 
-Lilya speeds low across the plain, the newest flying broomstick model cutting a narrow V shape through the grass.
+<em>Lilya speeds low across the plain, the newest flying broomstick model cutting a narrow V shape through the grass.</em>
 
-**Alpha Two:** Lieutenant! We're losing sight of you!
+<strong>Alpha Two:</strong> Lieutenant! We're losing sight of you!
 
-**Lilya:** Then you better learn how to get your speed up to 240 in five seconds.
+<strong>Lilya:</strong> Then you better learn how to get your speed up to 240 in five seconds.
 
-A series of vague replies come through the communicator, their voices strained as they struggle to catch up to their captain.
+<em>A series of vague replies come through the communicator, their voices strained as they struggle to catch up to their captain.</em>
 
-**Alpha Two:** But at this height, according to the manual—
+<strong>Alpha Two:</strong> But at this height, according to the manual—
 
-**Lilya:** The manual? Pft, that's for nerds! Are you nerds?
+<strong>Lilya:</strong> The manual? Pft, that's for nerds! Are you nerds?
 
-**Lilya:** Move into split formation and prepare to climb! Brooms up!
+<strong>Lilya:</strong> Move into split formation and prepare to climb! Brooms up!
 
-**Alpha Two:** C-Copy that!
+<strong>Alpha Two:</strong> C-Copy that!
 
-Twenty-four Flying Witches follow their leader into the clouds above, slicing the sky in two with their vertical trails.
+<em>Twenty-four Flying Witches follow their leader into the clouds above, slicing the sky in two with their vertical trails.</em>
 
-**Lilya:** Hold altitude. See the targets by the river?
+<strong>Lilya:</strong> Hold altitude. See the targets by the river?
 
-**Alpha Two:** Yes, Lieutenant.
+<strong>Alpha Two:</strong> Yes, Lieutenant.
 
-**Lilya:** Good. Real enemies won't just stand around and wait for you to strike, but training like this can sharpen your eye.
+<strong>Lilya:</strong> Good. Real enemies won't just stand around and wait for you to strike, but training like this can sharpen your eye.
 
-**Lilya:** Flank the target from both sides, avoid friendly fire, and dive!
+<strong>Lilya:</strong> Flank the target from both sides, avoid friendly fire, and dive!
 
 ***
 
@@ -3335,605 +1886,296 @@ COMBAT:
 
 ***
 
-Listen, keep your eyes on the target, and fire as soon as you hear the command.
+<em>Listen, keep your eyes on the target, and fire as soon as you hear the command.</em>
 
-Wait, it's the Foundation's comms we're talking about ... Scratch that; we'll use a "flare" instead.
+<em>Wait, it's the Foundation's comms we're talking about ... Scratch that; we'll use a "flare" instead.</em>
 
-Open fire the next round after the "flare" goes up, clear?
-
-***
-
-Now watch closely: rain the firedragon down on the enemy like this and give them a nasty burn!
-
-Umm ... do you mean the Raven-3 Pyrodrake Phlogiston Incendiary?
-
-Tomayto, tomahto—it's a firedragon from now on. Use it to interrupt the target's channeling status, you got that?
+<em>Open fire the next round after the "flare" goes up, clear?</em>
 
 ***
 
-Nice! Keep the momentum—let's make another bombardment run straight away!
+<em>Now watch closely: rain the firedragon down on the enemy like this and give them a nasty burn!</em>
 
-Sorry, Lieutenant ... I think we need time to reload.
+<em>Umm ... do you mean the Raven-3 Pyrodrake Phlogiston Incendiary?</em>
 
-Yeah, yeah ... take your time, fledglings.
+<em>Tomayto, tomahto—it's a firedragon from now on. Use it to interrupt the target's channeling status, you got that?</em>
 
 ***
 
-\*boom\*
+<em>Nice! Keep the momentum—let's make another bombardment run straight away!</em>
 
-After a successful firing dive, the two flight teams effortlessly reunite in the sky. They rendezvous, hover, and merge into a single formation.
+<em>Sorry, Lieutenant ... I think we need time to reload.</em>
 
-**Commander Ivan:** ...
+<em>Yeah, yeah ... take your time, fledglings.</em>
 
-The howl of engines quickly drowns out the commander's conversation as the flight unit descends onto the open ground outside Tamarovka.
+***
 
-With her feet firm on the ground, Lilya passes her broom to her second-in-command.
+<em>\*boom\*</em>
 
-**Lilya:** Captain. Oh, Commander.
+<em>After a successful firing dive, the two flight teams effortlessly reunite in the sky. They rendezvous, hover, and merge into a single formation.</em>
 
-The swirling air around her sends Lilya's pristine uniform fluttering like a flag in the wind.
+<strong>Commander Ivan:</strong> ...
 
-She walks straight toward the cavalry and Foundation leaders, who stand at the entrance of the village, observing the training.
+<em>The howl of engines quickly drowns out the commander's conversation as the flight unit descends onto the open ground outside Tamarovka.</em>
 
-**Lilya:** New broom's nice. Rookies aren't too bad either. Only problem is, they rely on the tech too much. Should spend a little more time on their arcane skills.
+<em>With her feet firm on the ground, Lilya passes her broom to her second-in-command.</em>
 
-**Lilya:** Have to say, I never thought I'd wear a Foundation uniform. Wait. Don't tell me I have to follow the Committee's orders from now on.
+<strong>Lilya:</strong> Captain. Oh, Commander.
 
-**Vertin:** Don't worry. You're still on Team Timekeeper. Your new uniform's just for easy identification while you're acting as flight captain.
+<em>The swirling air around her sends Lilya's pristine uniform fluttering like a flag in the wind.</em>
 
-**Lilya:** Alright.
+<em>She walks straight toward the cavalry and Foundation leaders, who stand at the entrance of the village, observing the training.</em>
 
-**Commander Ivan:** You have some time to sharpen your little birds, but conflict rides fast. Work quick.
+<strong>Lilya:</strong> New broom's nice. Rookies aren't too bad either. Only problem is, they rely on the tech too much. Should spend a little more time on their arcane skills.
 
-**Commander Ivan:** The Foundation swore us enough fuel and ammunition for your entire unit and more besides.
+<strong>Lilya:</strong> Have to say, I never thought I'd wear a Foundation uniform. Wait. Don't tell me I have to follow the Committee's orders from now on.
 
-**Commander Ivan:** You alone have access to it. No applications, no paperwork, just go directly to the quartermaster.
+<strong>Vertin:</strong> Don't worry. You're still on Team Timekeeper. Your new uniform's just for easy identification while you're acting as flight captain.
 
-**Lilya:** Nice. I'll make sure the rookies never step foot on the ground.
+<strong>Lilya:</strong> Alright.
 
-**Vertin:** Mr. Irinei said that this is the Su-02ве's combat debut. He hopes to hear some feedback from you.
+<strong>Commander Ivan:</strong> You have some time to sharpen your little birds, but conflict rides fast. Work quick.
 
-**Lilya:** Well, it's faster, got stronger firepower and better maneuverability. Basically an all-round improvement.
+<strong>Commander Ivan:</strong> The Foundation swore us enough fuel and ammunition for your entire unit and more besides.
 
-**Lilya:** Haven't used it for long, though. Any major defects you know of?
+<strong>Commander Ivan:</strong> You alone have access to it. No applications, no paperwork, just go directly to the quartermaster.
 
-**Vertin:** The price.
+<strong>Lilya:</strong> Nice. I'll make sure the rookies never step foot on the ground.
 
-**Vertin:** One 02 costs nearly triple the amount of an 01, or even more.
+<strong>Vertin:</strong> Mr. Irinei said that this is the Su-02ве's combat debut. He hopes to hear some feedback from you.
 
-**Lilya:** Who's paying for repairs?
+<strong>Lilya:</strong> Well, it's faster, got stronger firepower and better maneuverability. Basically an all-round improvement.
 
-**Vertin:** Me. The Su-02ве assigned to you is the property of Team Timekeeper.
+<strong>Lilya:</strong> Haven't used it for long, though. Any major defects you know of?
 
-**Lilya:** Okay. I'll do my best not to break it.
+<strong>Vertin:</strong> The price.
 
-Noon descends. The sun hangs tilted in the sky, casting an unseasonable dryness across the grassland.
+<strong>Vertin:</strong> One 02 costs nearly triple the amount of an 01, or even more.
 
-The aroma of simple meals drifts from the households. Whether in times of famine or prosperity, the plain scent of wheat is equally tempting.
+<strong>Lilya:</strong> Who's paying for repairs?
 
-**Commander Ivan:** That is all. Dismissed.
+<strong>Vertin:</strong> Me. The Su-02ве assigned to you is the property of Team Timekeeper.
 
-With the order given, the high-ranking officials outside the village drift away. Lilya turns to glance at the unit still holding position.
+<strong>Lilya:</strong> Okay. I'll do my best not to break it.
 
-**Lilya:** Captain, I need to go take care of the baby birds.
+<em>Noon descends. The sun hangs tilted in the sky, casting an unseasonable dryness across the grassland.</em>
 
-**Vertin:** Alright. See you later, Lilya.
+<em>The aroma of simple meals drifts from the households. Whether in times of famine or prosperity, the plain scent of wheat is equally tempting.</em>
 
-The temporary captain of the flight unit turns away.
+<strong>Commander Ivan:</strong> That is all. Dismissed.
 
-**Commander Ivan:** Timekeeper.
+<em>With the order given, the high-ranking officials outside the village drift away. Lilya turns to glance at the unit still holding position.</em>
 
-**Vertin:** Anything I can help you with, Commander?
+<strong>Lilya:</strong> Captain, I need to go take care of the baby birds.
 
-**Commander Ivan:** Hungry? Come to my home for a meal, won't you? I'll send for your assistant too.
+<strong>Vertin:</strong> Alright. See you later, Lilya.
 
-**Commander Ivan:** My mother's stew could raise a fallen horse. She would love for you to try it.
+<em>The temporary captain of the flight unit turns away.</em>
 
-A simple invitation. Yet under the circumstances, its recipient perceives a subtle unease.
+<strong>Commander Ivan:</strong> Timekeeper.
 
-**Vertin:** ...
+<strong>Vertin:</strong> Anything I can help you with, Commander?
 
-**Vertin:** Sorry, I was just thinking about something. Do you mean to say that your home is in Tamarovka?
+<strong>Commander Ivan:</strong> Hungry? Come to my home for a meal, won't you? I'll send for your assistant too.
 
-**Commander Ivan:** That's right. Will you come?
+<strong>Commander Ivan:</strong> My mother's stew could raise a fallen horse. She would love for you to try it.
+
+<em>A simple invitation. Yet under the circumstances, its recipient perceives a subtle unease.</em>
+
+<strong>Vertin:</strong> ...
+
+<strong>Vertin:</strong> Sorry, I was just thinking about something. Do you mean to say that your home is in Tamarovka?
+
+<strong>Commander Ivan:</strong> That's right. Will you come?
 
 Indoors
 
-The commander pushes open an old wooden door, followed by two special guests.
+<em>The commander pushes open an old wooden door, followed by two special guests.</em>
 
-Faint candlelight reveals a rope strung above their heads where dried vegetables and smoked meat should be hung, but now hangs bare.
+<em>Faint candlelight reveals a rope strung above their heads where dried vegetables and smoked meat should be hung, but now hangs bare.</em>
 
-**Commander Ivan:** Mama.
+<strong>Commander Ivan:</strong> Mama.
 
-**Galina:** Vanyusha? Did you bring guests?
+<strong>Galina:</strong> Vanyusha? Did you bring guests?
 
-**Vertin:** Good afternoon, madam. I'm Vertin, Timekeeper of the Foundation. And this is Sonetto, my assistant.
+<strong>Vertin:</strong> Good afternoon, madam. I'm Vertin, Timekeeper of the Foundation. And this is Sonetto, my assistant.
 
-**Galina:** Oh! So you're the one—
+<strong>Galina:</strong> Oh! So you're the one—
 
-The elderly lady fails to hide her surprise.
+<em>The elderly lady fails to hide her surprise.</em>
 
-**Galina:** When Vanyusha told me there would be important guests joining us, I hardly expected them to be so young.
+<strong>Galina:</strong> When Vanyusha told me there would be important guests joining us, I hardly expected them to be so young.
 
-**Galina:** Oh, I mean nothing by it, dear. Just the words of an old woman. Honestly, Vanyusha, you must tell me if you plan to bring growing young ladies to lunch.
+<strong>Galina:</strong> Oh, I mean nothing by it, dear. Just the words of an old woman. Honestly, Vanyusha, you must tell me if you plan to bring growing young ladies to lunch.
 
-Ms. Galina gives a sheepish look at the cabbage soup, hard bread, and smoked fish before her.
+<em>Ms. Galina gives a sheepish look at the cabbage soup, hard bread, and smoked fish before her.</em>
 
-**Commander Ivan:** We're just here for a simple meal, Mama. No feasts while others starve.
+<strong>Commander Ivan:</strong> We're just here for a simple meal, Mama. No feasts while others starve.
 
-**Sonetto:** The meal looks delicious, madam. More than enough for us.
+<strong>Sonetto:</strong> The meal looks delicious, madam. More than enough for us.
 
-Ivan pulls out his mother's chair and helps her to her seat.
+<em>Ivan pulls out his mother's chair and helps her to her seat.</em>
 
-**Commander Ivan:** Timekeeper, Ms. Sonetto, sit, eat.
+<strong>Commander Ivan:</strong> Timekeeper, Ms. Sonetto, sit, eat.
 
-**Vertin:** Thank you.
+<strong>Vertin:</strong> Thank you.
 
-**Galina:** You will have to forgive me. This is all I have to offer at the moment.
+<strong>Galina:</strong> You will have to forgive me. This is all I have to offer at the moment.
 
-Ivan takes a piece of rock-hard bread and softens it in the hot soup. His young guests follow suit.
+<em>Ivan takes a piece of rock-hard bread and softens it in the hot soup. His young guests follow suit.</em>
 
-**Commander Ivan:** You have food enough for the winter, Mama?
+<strong>Commander Ivan:</strong> You have food enough for the winter, Mama?
 
-**Galina:** Oh, don't worry about me. Though, if things go on like this, who can say?
+<strong>Galina:</strong> Oh, don't worry about me. Though, if things go on like this, who can say?
 
-**Galina:** Ms. Timekeeper, are you here to end the famine?
+<strong>Galina:</strong> Ms. Timekeeper, are you here to end the famine?
 
-**Vertin:** Please, call me Vertin, madam.
+<strong>Vertin:</strong> Please, call me Vertin, madam.
 
-**Vertin:** As for this Golden Famine, I will try my best to give it a thorough investigation.
+<strong>Vertin:</strong> As for this Golden Famine, I will try my best to give it a thorough investigation.
 
-Caught between frustration and hope, the old lady lets out a sigh.
+<em>Caught between frustration and hope, the old lady lets out a sigh.</em>
 
-**Galina:** You should know, Vanyusha, many have told me to leave with them. But I have stayed, trusting that you will find a way.
+<strong>Galina:</strong> You should know, Vanyusha, many have told me to leave with them. But I have stayed, trusting that you will find a way.
 
-**Galina:** Some of those fleeing south passed through the village. They said the attackers are different. They only take kalduny—arcanists—as captives.
+<strong>Galina:</strong> Some of those fleeing south passed through the village. They said the attackers are different. They only take kalduny—arcanists—as captives.
 
-**Vertin:** Arcanists?
+<strong>Vertin:</strong> Arcanists?
 
-**Galina:** Yes. The poor things who refused to cooperate were beaten half to death before they took them. As for the humans, well ...
+<strong>Galina:</strong> Yes. The poor things who refused to cooperate were beaten half to death before they took them. As for the humans, well ...
 
-She simply shakes her head.
+<em>She simply shakes her head.</em>
 
-**Sonetto:** But Igor's army would've taken humans too.
+<strong>Sonetto:</strong> But Igor's army would've taken humans too.
 
-**Galina:** Igor?
+<strong>Galina:</strong> Igor?
 
-**Vertin:** Sonetto, you must try this pickled watermelon.
+<strong>Vertin:</strong> Sonetto, you must try this pickled watermelon.
 
-A spoonful of sour, dark-red flesh is suddenly shoved into the chief assistant's mouth, stopping her from revealing any more.
+<em>A spoonful of sour, dark-red flesh is suddenly shoved into the chief assistant's mouth, stopping her from revealing any more.</em>
 
-**Sonetto:** Hm? O-Okay.
+<strong>Sonetto:</strong> Hm? O-Okay.
 
-**Vertin:** It really is delicious, madam. Quite different from any I've ever tasted. Might I ask how you made it?
+<strong>Vertin:</strong> It really is delicious, madam. Quite different from any I've ever tasted. Might I ask how you made it?
 
-**Galina:** Ah, it warms an old woman's heart to hear such things. Nothing special, really. Though many underestimate the importance of the barrel.
+<strong>Galina:</strong> Ah, it warms an old woman's heart to hear such things. Nothing special, really. Though many underestimate the importance of the barrel.
 
-As Ms. Galina steadily shares her years-tested method of pickling watermelon, they leave behind talk of these troubled times.
+<em>As Ms. Galina steadily shares her years-tested method of pickling watermelon, they leave behind talk of these troubled times.</em>
 
-The sounds of wooden spoons scraping against steel bowls mingle with chewing and swallowing.
+<em>The sounds of wooden spoons scraping against steel bowls mingle with chewing and swallowing.</em>
 
-...
+<em>...</em>
 
-The lunch finally ends in an uneasy silence. Leaning against the door, Ms. Galina says goodbye to her guests.
+<em>The lunch finally ends in an uneasy silence. Leaning against the door, Ms. Galina says goodbye to her guests.</em>
 
-**Galina:** Apologies again for the poor meal.
+<strong>Galina:</strong> Apologies again for the poor meal.
 
-**Commander Ivan:** Hush now. The meal was hearty, and our bellies are full. There are few stews better than yours.
+<strong>Commander Ivan:</strong> Hush now. The meal was hearty, and our bellies are full. There are few stews better than yours.
 
-**Vertin:** Yes, it was just what we needed, madam.
+<strong>Vertin:</strong> Yes, it was just what we needed, madam.
 
-After her son's reassuring words, the old lady finally closes the door.
+<em>After her son's reassuring words, the old lady finally closes the door.</em>
 
-**Commander Ivan:** I know you have questions, but this is not the place to talk.
+<strong>Commander Ivan:</strong> I know you have questions, but this is not the place to talk.
 
-**Commander Ivan:** Come. Walk with me.
+<strong>Commander Ivan:</strong> Come. Walk with me.
 
 Outskirts, Tamarovka
 
-Outside, layers of golden grass lap at the edge of the village like waves on a beach.
+<em>Outside, layers of golden grass lap at the edge of the village like waves on a beach.</em>
 
-**Vertin:** How could Ms. Galina be your mother?
+<strong>Vertin:</strong> How could Ms. Galina be your mother?
 
-The directness of this question adds a touch of chill to the unusually warm air. The commander smooths a wrinkle in his collar.
+<em>The directness of this question adds a touch of chill to the unusually warm air. The commander smooths a wrinkle in his collar.</em>
 
-**Commander Ivan:** Timekeeper, you know the same pain, yes? To witness the "Storm" take away those you love. We all do.
+<strong>Commander Ivan:</strong> Timekeeper, you know the same pain, yes? To witness the "Storm" take away those you love. We all do.
 
-**Commander Ivan:** If that face appeared again, full of light and life before your eyes, could you still your heart?
+<strong>Commander Ivan:</strong> If that face appeared again, full of light and life before your eyes, could you still your heart?
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Commander Ivan:** When I saw her again, she was no longer my mother, but a teacher with no children, devoted wholly to her students. She never once left home.
+<strong>Commander Ivan:</strong> When I saw her again, she was no longer my mother, but a teacher with no children, devoted wholly to her students. She never once left home.
 
-**Vertin:** The reason for this phenomenon still remains unknown.
+<strong>Vertin:</strong> The reason for this phenomenon still remains unknown.
 
-**Vertin:** However, observations have shown that each of them has a complete memory, identity, and social relations. Their independent will is undeniable. We can't force them to be the person we think they are.
+<strong>Vertin:</strong> However, observations have shown that each of them has a complete memory, identity, and social relations. Their independent will is undeniable. We can't force them to be the person we think they are.
 
-**Commander Ivan:** I know, I know. To speak of the "Storm" would only break her. She would shun me. But in time, she took me as her "child."
+<strong>Commander Ivan:</strong> I know, I know. To speak of the "Storm" would only break her. She would shun me. But in time, she took me as her "child."
 
-**Commander Ivan:** In the end, I have a mother again. That is enough for me.
+<strong>Commander Ivan:</strong> In the end, I have a mother again. That is enough for me.
 
-**Vertin:** I'm glad you figured it out.
+<strong>Vertin:</strong> I'm glad you figured it out.
 
-**Commander Ivan:** Figured it out? Heh, the truth is the opposite, Timekeeper.
+<strong>Commander Ivan:</strong> Figured it out? Heh, the truth is the opposite, Timekeeper.
 
-**Commander Ivan:** I chased Galina like a lost pup, hoping to find my mother in her.
+<strong>Commander Ivan:</strong> I chased Galina like a lost pup, hoping to find my mother in her.
 
-**Commander Ivan:** And I did.
+<strong>Commander Ivan:</strong> And I did.
 
-**Commander Ivan:** Her face, her body, every line and wrinkle—she is the mother I lost to the first "Storm," down to the gentle smile when she talks to me.
+<strong>Commander Ivan:</strong> Her face, her body, every line and wrinkle—she is the mother I lost to the first "Storm," down to the gentle smile when she talks to me.
 
-The commander takes several deep breaths to stop his teeth from chattering.
+<em>The commander takes several deep breaths to stop his teeth from chattering.</em>
 
-**Commander Ivan:** Think of it. Those you lost, standing before you again, only their clothes and memory changed.
+<strong>Commander Ivan:</strong> Think of it. Those you lost, standing before you again, only their clothes and memory changed.
 
-**Commander Ivan:** Would you call them dead and gone? Would you not hold them close, praying memory returns?
+<strong>Commander Ivan:</strong> Would you call them dead and gone? Would you not hold them close, praying memory returns?
 
-**Vertin:** It's hard to say.
+<strong>Vertin:</strong> It's hard to say.
 
-**Vertin:** I've never personally dealt with such a thing. Perhaps I'll have an answer if I do.
+<strong>Vertin:</strong> I've never personally dealt with such a thing. Perhaps I'll have an answer if I do.
 
-The commander stops his questioning and turns to the meadow bowing before him, withering amid abundance, stretching endlessly into the horizon.
+<em>The commander stops his questioning and turns to the meadow bowing before him, withering amid abundance, stretching endlessly into the horizon.</em>
 
-**Commander Ivan:** It was on land like this that my father first set me on a chestnut mare and showed me the reins.
+<strong>Commander Ivan:</strong> It was on land like this that my father first set me on a chestnut mare and showed me the reins.
 
-**Commander Ivan:** My mother watched on—afraid I would fall, no doubt. But she knew this was the way for every child.
+<strong>Commander Ivan:</strong> My mother watched on—afraid I would fall, no doubt. But she knew this was the way for every child.
 
-**Commander Ivan:** For centuries, the Cossacks have lived by the steppe. She feeds us, she fights us. Rebellion runs free in our blood.
+<strong>Commander Ivan:</strong> For centuries, the Cossacks have lived by the steppe. She feeds us, she fights us. Rebellion runs free in our blood.
 
-**Commander Ivan:** The steppe never changes, nor do her people. Sometimes, I find myself asking: Is this truly a false 1920?
+<strong>Commander Ivan:</strong> The steppe never changes, nor do her people. Sometimes, I find myself asking: Is this truly a false 1920?
 
-**Commander Ivan:** You, Timekeeper, you have lived through many eras. We will never wholly understand one another.
+<strong>Commander Ivan:</strong> You, Timekeeper, you have lived through many eras. We will never wholly understand one another.
 
-**Vertin:** From what I do understand, you are a survivor of the first "Storm." You've lived through all these eras too. I don't see the difference.
+<strong>Vertin:</strong> From what I do understand, you are a survivor of the first "Storm." You've lived through all these eras too. I don't see the difference.
 
-**Commander Ivan:** True. Yet I am marked by my hometown—my own time long before the "Storm" ever struck.
+<strong>Commander Ivan:</strong> True. Yet I am marked by my hometown—my own time long before the "Storm" ever struck.
 
-**Commander Ivan:** I was forged a Cossack, and a Cossack I remain, no matter the era.
+<strong>Commander Ivan:</strong> I was forged a Cossack, and a Cossack I remain, no matter the era.
 
-**Commander Ivan:** And you, Timekeeper? Which era is your home? Even 1999 must feel like another world to you.
+<strong>Commander Ivan:</strong> And you, Timekeeper? Which era is your home? Even 1999 must feel like another world to you.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Commander Ivan:** I do not belittle your path. I only say, losing time and home leaves a wound in the heart.
+<strong>Commander Ivan:</strong> I do not belittle your path. I only say, losing time and home leaves a wound in the heart.
 
-**Commander Ivan:** Politics aside, I respect you. You are the Timekeeper, the master of all ages and all people. Many consider you a savior.
+<strong>Commander Ivan:</strong> Politics aside, I respect you. You are the Timekeeper, the master of all ages and all people. Many consider you a savior.
 
-**Commander Ivan:** And I? I am but a man with mortal ties. Zeno has every reason to keep me at arm's length.
+<strong>Commander Ivan:</strong> And I? I am but a man with mortal ties. Zeno has every reason to keep me at arm's length.
 
-This is all the old Cossack has to say. He adjusts his wind-blown hat and makes to leave.
+<em>This is all the old Cossack has to say. He adjusts his wind-blown hat and makes to leave.</em>
 
-**Vertin:** Commander, wait.
+<strong>Vertin:</strong> Commander, wait.
 
-**Commander Ivan:** Yes? What more is there to say?
+<strong>Commander Ivan:</strong> Yes? What more is there to say?
 
-**Vertin:** I have no power to change your decision, but I have a mission here.
+<strong>Vertin:</strong> I have no power to change your decision, but I have a mission here.
 
-**Vertin:** I need to know. Will you follow Zeno's orders and lead your army to Bereggrad?
+<strong>Vertin:</strong> I need to know. Will you follow Zeno's orders and lead your army to Bereggrad?
 
-**Commander Ivan:** I will see you safe to the city and stand with you in your mission. This I swear.
+<strong>Commander Ivan:</strong> I will see you safe to the city and stand with you in your mission. This I swear.
 
-**Vertin:** I understand.
+<strong>Vertin:</strong> I understand.
 
-**???:** Commander!
+<strong>???:</strong> Commander!
 
-They turn back to see a figure rushing toward them, arms flailing.
+<em>They turn back to see a figure rushing toward them, arms flailing.</em>
 
-**Sergey:** Commander, what are you doing out here? I thought you were at home.
+<strong>Sergey:</strong> Commander, what are you doing out here? I thought you were at home.
 
-**Commander Ivan:** What's the matter?
+<strong>Commander Ivan:</strong> What's the matter?
 
-**Sergey:** Th-They got too drunk. A brawl's broken out!
+<strong>Sergey:</strong> Th-They got too drunk. A brawl's broken out!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Accept changing times, as farmers accept the coming of winter.
-
-### Segment 1 · `script 101209`
-
-> **Title card：** A Son's Confession
-
-**Lilya**：Faster!
-
-Lilya speeds low across the plain, the newest flying broomstick model cutting a narrow V shape through the grass.
-
-**Alpha Two**：Lieutenant! We're losing sight of you!
-
-**Lilya**：Then you better learn how to get your speed up to 240 in five seconds.
-
-A series of vague replies come through the communicator, their voices strained as they struggle to catch up to their captain.
-
-**Alpha Two**：But at this height, according to the manual—
-
-**Lilya**：The manual? Pft, that's for nerds! Are you nerds?
-
-**Lilya**：Move into split formation and prepare to climb! Brooms up!
-
-**Alpha Two**：C-Copy that!
-
-Twenty-four Flying Witches follow their leader into the clouds above, slicing the sky in two with their vertical trails.
-
-**Lilya**：Hold altitude. See the targets by the river?
-
-**Alpha Two**：Yes, Lieutenant.
-
-**Lilya**：Good. Real enemies won't just stand around and wait for you to strike, but training like this can sharpen your eye.
-
-**Lilya**：Flank the target from both sides, avoid friendly fire, and dive!
-
-### Segment 2 · `script 101210`
-
-*boom*
-
-After a successful firing dive, the two flight teams effortlessly reunite in the sky. They rendezvous, hover, and merge into a single formation.
-
-**Commander Ivan**：...
-
-The howl of engines quickly drowns out the commander's conversation as the flight unit descends onto the open ground outside Tamarovka.
-
-With her feet firm on the ground, Lilya passes her broom to her second-in-command.
-
-**Lilya**：Captain. Oh, Commander.
-
-The swirling air around her sends Lilya's pristine uniform fluttering like a flag in the wind.
-
-She walks straight toward the cavalry and Foundation leaders, who stand at the entrance of the village, observing the training.
-
-**Lilya**：New broom's nice. Rookies aren't too bad either. Only problem is, they rely on the tech too much. Should spend a little more time on their arcane skills.
-
-**Lilya**：Have to say, I never thought I'd wear a Foundation uniform. Wait. Don't tell me I have to follow the Committee's orders from now on.
-
-**Vertin**：Don't worry. You're still on Team Timekeeper. Your new uniform's just for easy identification while you're acting as flight captain.
-
-**Lilya**：Alright.
-
-**Commander Ivan**：You have some time to sharpen your little birds, but conflict rides fast. Work quick.
-
-**Commander Ivan**：The Foundation swore us enough fuel and ammunition for your entire unit and more besides.
-
-**Commander Ivan**：You alone have access to it. No applications, no paperwork, just go directly to the quartermaster.
-
-**Lilya**：Nice. I'll make sure the rookies never step foot on the ground.
-
-**Vertin**：Mr. Irinei said that this is the Su-02ве's combat debut. He hopes to hear some feedback from you.
-
-**Lilya**：Well, it's faster, got stronger firepower and better maneuverability. Basically an all-round improvement.
-
-**Lilya**：Haven't used it for long, though. Any major defects you know of?
-
-**Vertin**：The price.
-
-**Vertin**：One 02 costs nearly triple the amount of an 01, or even more.
-
-**Lilya**：Who's paying for repairs?
-
-**Vertin**：Me. The Su-02ве assigned to you is the property of Team Timekeeper.
-
-**Lilya**：Okay. I'll do my best not to break it.
-
-Noon descends. The sun hangs tilted in the sky, casting an unseasonable dryness across the grassland.
-
-The aroma of simple meals drifts from the households. Whether in times of famine or prosperity, the plain scent of wheat is equally tempting.
-
-**Commander Ivan**：That is all. Dismissed.
-
-With the order given, the high-ranking officials outside the village drift away. Lilya turns to glance at the unit still holding position.
-
-**Lilya**：Captain, I need to go take care of the baby birds.
-
-**Vertin**：Alright. See you later, Lilya.
-
-The temporary captain of the flight unit turns away.
-
-**Commander Ivan**：Timekeeper.
-
-**Vertin**：Anything I can help you with, Commander?
-
-**Commander Ivan**：Hungry? Come to my home for a meal, won't you? I'll send for your assistant too.
-
-**Commander Ivan**：My mother's stew could raise a fallen horse. She would love for you to try it.
-
-A simple invitation. Yet under the circumstances, its recipient perceives a subtle unease.
-
-**Vertin**：...
-
-**Vertin**：Sorry, I was just thinking about something. Do you mean to say that your home is in Tamarovka?
-
-**Commander Ivan**：That's right. Will you come?
-
-> **Title card：** Indoors
-
-The commander pushes open an old wooden door, followed by two special guests.
-
-Faint candlelight reveals a rope strung above their heads where dried vegetables and smoked meat should be hung, but now hangs bare.
-
-**Commander Ivan**：Mama.
-
-**Galina**：Vanyusha? Did you bring guests?
-
-**Vertin**：Good afternoon, madam. I'm Vertin, Timekeeper of the Foundation. And this is Sonetto, my assistant.
-
-**Galina**：Oh! So you're the one—
-
-The elderly lady fails to hide her surprise.
-
-**Galina**：When Vanyusha told me there would be important guests joining us, I hardly expected them to be so young.
-
-**Galina**：Oh, I mean nothing by it, dear. Just the words of an old woman. Honestly, Vanyusha, you must tell me if you plan to bring growing young ladies to lunch.
-
-Ms. Galina gives a sheepish look at the cabbage soup, hard bread, and smoked fish before her.
-
-**Commander Ivan**：We're just here for a simple meal, Mama. No feasts while others starve.
-
-**Sonetto**：The meal looks delicious, madam. More than enough for us.
-
-Ivan pulls out his mother's chair and helps her to her seat.
-
-**Commander Ivan**：Timekeeper, Ms. Sonetto, sit, eat.
-
-**Vertin**：Thank you.
-
-**Galina**：You will have to forgive me. This is all I have to offer at the moment.
-
-Ivan takes a piece of rock-hard bread and softens it in the hot soup. His young guests follow suit.
-
-**Commander Ivan**：You have food enough for the winter, Mama?
-
-**Galina**：Oh, don't worry about me. Though, if things go on like this, who can say?
-
-**Galina**：Ms. Timekeeper, are you here to end the famine?
-
-**Vertin**：Please, call me Vertin, madam.
-
-**Vertin**：As for this Golden Famine, I will try my best to give it a thorough investigation.
-
-Caught between frustration and hope, the old lady lets out a sigh.
-
-**Galina**：You should know, Vanyusha, many have told me to leave with them. But I have stayed, trusting that you will find a way.
-
-**Galina**：Some of those fleeing south passed through the village. They said the attackers are different. They only take kalduny—arcanists—as captives.
-
-**Vertin**：Arcanists?
-
-**Galina**：Yes. The poor things who refused to cooperate were beaten half to death before they took them. As for the humans, well ...
-
-She simply shakes her head.
-
-**Sonetto**：But Igor's army would've taken humans too.
-
-**Galina**：Igor?
-
-**Vertin**：Sonetto, you must try this pickled watermelon.
-
-A spoonful of sour, dark-red flesh is suddenly shoved into the chief assistant's mouth, stopping her from revealing any more.
-
-**Sonetto**：Hm? O-Okay.
-
-**Vertin**：It really is delicious, madam. Quite different from any I've ever tasted. Might I ask how you made it?
-
-**Galina**：Ah, it warms an old woman's heart to hear such things. Nothing special, really. Though many underestimate the importance of the barrel.
-
-As Ms. Galina steadily shares her years-tested method of pickling watermelon, they leave behind talk of these troubled times.
-
-The sounds of wooden spoons scraping against steel bowls mingle with chewing and swallowing.
-
-...
-
-The lunch finally ends in an uneasy silence. Leaning against the door, Ms. Galina says goodbye to her guests.
-
-**Galina**：Apologies again for the poor meal.
-
-**Commander Ivan**：Hush now. The meal was hearty, and our bellies are full. There are few stews better than yours.
-
-**Vertin**：Yes, it was just what we needed, madam.
-
-After her son's reassuring words, the old lady finally closes the door.
-
-**Commander Ivan**：I know you have questions, but this is not the place to talk.
-
-**Commander Ivan**：Come. Walk with me.
-
-> **Title card：** Outskirts, Tamarovka
-
-Outside, layers of golden grass lap at the edge of the village like waves on a beach.
-
-**Vertin**：How could Ms. Galina be your mother?
-
-The directness of this question adds a touch of chill to the unusually warm air. The commander smooths a wrinkle in his collar.
-
-**Commander Ivan**：Timekeeper, you know the same pain, yes? To witness the "Storm" take away those you love. We all do.
-
-**Commander Ivan**：If that face appeared again, full of light and life before your eyes, could you still your heart?
-
-**Vertin**：...
-
-**Commander Ivan**：When I saw her again, she was no longer my mother, but a teacher with no children, devoted wholly to her students. She never once left home.
-
-**Vertin**：The reason for this phenomenon still remains unknown.
-
-**Vertin**：However, observations have shown that each of them has a complete memory, identity, and social relations. Their independent will is undeniable. We can't force them to be the person we think they are.
-
-**Commander Ivan**：I know, I know. To speak of the "Storm" would only break her. She would shun me. But in time, she took me as her "child."
-
-**Commander Ivan**：In the end, I have a mother again. That is enough for me.
-
-**Vertin**：I'm glad you figured it out.
-
-**Commander Ivan**：Figured it out? Heh, the truth is the opposite, Timekeeper.
-
-**Commander Ivan**：I chased Galina like a lost pup, hoping to find my mother in her.
-
-**Commander Ivan**：And I did.
-
-**Commander Ivan**：Her face, her body, every line and wrinkle—she is the mother I lost to the first "Storm," down to the gentle smile when she talks to me.
-
-The commander takes several deep breaths to stop his teeth from chattering.
-
-**Commander Ivan**：Think of it. Those you lost, standing before you again, only their clothes and memory changed.
-
-**Commander Ivan**：Would you call them dead and gone? Would you not hold them close, praying memory returns?
-
-**Vertin**：It's hard to say.
-
-**Vertin**：I've never personally dealt with such a thing. Perhaps I'll have an answer if I do.
-
-The commander stops his questioning and turns to the meadow bowing before him, withering amid abundance, stretching endlessly into the horizon.
-
-**Commander Ivan**：It was on land like this that my father first set me on a chestnut mare and showed me the reins.
-
-**Commander Ivan**：My mother watched on—afraid I would fall, no doubt. But she knew this was the way for every child.
-
-**Commander Ivan**：For centuries, the Cossacks have lived by the steppe. She feeds us, she fights us. Rebellion runs free in our blood.
-
-**Commander Ivan**：The steppe never changes, nor do her people. Sometimes, I find myself asking: Is this truly a false 1920?
-
-**Commander Ivan**：You, Timekeeper, you have lived through many eras. We will never wholly understand one another.
-
-**Vertin**：From what I do understand, you are a survivor of the first "Storm." You've lived through all these eras too. I don't see the difference.
-
-**Commander Ivan**：True. Yet I am marked by my hometown—my own time long before the "Storm" ever struck.
-
-**Commander Ivan**：I was forged a Cossack, and a Cossack I remain, no matter the era.
-
-**Commander Ivan**：And you, Timekeeper? Which era is your home? Even 1999 must feel like another world to you.
-
-**Vertin**：...
-
-**Commander Ivan**：I do not belittle your path. I only say, losing time and home leaves a wound in the heart.
-
-**Commander Ivan**：Politics aside, I respect you. You are the Timekeeper, the master of all ages and all people. Many consider you a savior.
-
-**Commander Ivan**：And I? I am but a man with mortal ties. Zeno has every reason to keep me at arm's length.
-
-This is all the old Cossack has to say. He adjusts his wind-blown hat and makes to leave.
-
-**Vertin**：Commander, wait.
-
-**Commander Ivan**：Yes? What more is there to say?
-
-**Vertin**：I have no power to change your decision, but I have a mission here.
-
-**Vertin**：I need to know. Will you follow Zeno's orders and lead your army to Bereggrad?
-
-**Commander Ivan**：I will see you safe to the city and stand with you in your mission. This I swear.
-
-**Vertin**：I understand.
-
-**???**：Commander!
-
-They turn back to see a figure rushing toward them, arms flailing.
-
-**Sergey**：Commander, what are you doing out here? I thought you were at home.
-
-**Commander Ivan**：What's the matter?
-
-**Sergey**：Th-They got too drunk. A brawl's broken out!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Special Times
 
@@ -3945,9 +2187,39 @@ They turn back to see a figure rushing toward them, arms flailing.
 
 Ms. Galina's Wartime Recipes
 
-**Rye Bread** Aged flour, wheat husks, potato skins, a little salt. Dry and grind the potato skins, then mix them with the wheat husks into the aged flour. Add warm water and knead it into a dough, then bake beside the stove ashes. The Golden Famine leaves us short on oil and grain, so there's no oil for the bread. The baked loaf comes out hard and bitter, but at least it fills the stomach. Ivan loves smearing chilli paste on top—he says he's eaten it this way since childhood! I've made a note to prepare extra for him next time. **Smoked Fish** River carp, elm twigs, one old newspaper. Clean the fish, salt it, then smoke it with elm twigs and newspaper until the skin turns black and dry. The smell carries three houses down, but don't be greedy. Save the fish oil—freeze it for soup. **Grass Roots Soup** Ingredients: Wild grass roots, nettles, half a potato, a pinch of chili. Instructions: Boil the roots until soft, add chili, stove ash, and salted grass seeds to mimic borscht. The recipe came from a young man I met by the riverside wheat field. He claimed to be a nameless wandering poet. \*Missing Ingredients: Sour cream, carrots, and onions. Can't make proper borscht. Grass roots have been dug out nearly everywhere. I can only forage along the ditches now. **Jam from Neighbor Valia** Note: They hid two jars of real apple jam before the famine hit, and gave me one ... I've tucked it on the top shelf of the cupboard, wrapped in old cloth so the rats won't smell it. Her husband lost an entire wheat field's harvest ... May the Mother Earth bless this kind couple. \*I've told Ivan to stop bringing food home. The people at the front have it harder than we do. Besides, in the face of disaster, soldiers and civilians must be treated equally! Even with his position, I won't allow our family any special treatment.
+<strong>Rye Bread</strong>
 
+Aged flour, wheat husks, potato skins, a little salt.
 
+Dry and grind the potato skins, then mix them with the wheat husks into the aged flour. Add warm water and knead it into a dough, then bake beside the stove ashes.
+
+The Golden Famine leaves us short on oil and grain, so there's no oil for the bread. The baked loaf comes out hard and bitter, but at least it fills the stomach. Ivan loves smearing chilli paste on top—he says he's eaten it this way since childhood! I've made a note to prepare extra for him next time.
+
+<strong>Smoked Fish</strong>
+
+River carp, elm twigs, one old newspaper.
+
+Clean the fish, salt it, then smoke it with elm twigs and newspaper until the skin turns black and dry.
+
+The smell carries three houses down, but don't be greedy. Save the fish oil—freeze it for soup.
+
+<strong>Grass Roots Soup</strong>
+
+Ingredients: Wild grass roots, nettles, half a potato, a pinch of chili.
+
+Instructions: Boil the roots until soft, add chili, stove ash, and salted grass seeds to mimic borscht. The recipe came from a young man I met by the riverside wheat field. He claimed to be a nameless wandering poet.
+
+\*Missing Ingredients: Sour cream, carrots, and onions. Can't make proper borscht. Grass roots have been dug out nearly everywhere. I can only forage along the ditches now.
+
+<strong>Jam from Neighbor Valia</strong>
+
+Note: They hid two jars of real apple jam before the famine hit, and gave me one ... I've tucked it on the top shelf of the cupboard, wrapped in old cloth so the rats won't smell it.
+
+Her husband lost an entire wheat field's harvest ... May the Mother Earth bless this kind couple.
+
+\*I've told Ivan to stop bringing food home. The people at the front have it harder than we do.
+
+Besides, in the face of disaster, soldiers and civilians must be treated equally! Even with his position, I won't allow our family any special treatment.
 
 ---
 
@@ -3957,21 +2229,21 @@ Ms. Galina's Wartime Recipes
 > They weep for the grain trampled under the boots of friend and foe alike.
 
 <!-- reader-body:start -->
-Several young men in Zeno cavalry uniforms surround the house, along with some boys not yet old enough to serve.
+<em>Several young men in Zeno cavalry uniforms surround the house, along with some boys not yet old enough to serve.</em>
 
-A boy and a girl are trapped at the doorstep. Judging by their resemblance, they're siblings. The brother is covered in blood.
+<em>A boy and a girl are trapped at the doorstep. Judging by their resemblance, they're siblings. The brother is covered in blood.</em>
 
-**Zeno Cavalryman I:** Oourgh!
+<strong>Zeno Cavalryman I:</strong> Oourgh!
 
-A cavalryman, poised to charge, stumbles back and crashes into the line of men behind him.
+<em>A cavalryman, poised to charge, stumbles back and crashes into the line of men behind him.</em>
 
-A knight stands at the circle's center, the only barrier between the cavalrymen and the two children.
+<em>A knight stands at the circle's center, the only barrier between the cavalrymen and the two children.</em>
 
-**Marsha:** Who's next?
+<strong>Marsha:</strong> Who's next?
 
-**Zeno Cavalryman II:** This has nothing to do with you, outsider!
+<strong>Zeno Cavalryman II:</strong> This has nothing to do with you, outsider!
 
-Another cavalryman steps out of the crowd, ready to fight.
+<em>Another cavalryman steps out of the crowd, ready to fight.</em>
 
 ***
 
@@ -3979,509 +2251,242 @@ COMBAT:
 
 ***
 
-**Commander Ivan:** Scatter!
+<strong>Commander Ivan:</strong> Scatter!
 
-One word from the commander immediately silences the cavalrymen.
+<em>One word from the commander immediately silences the cavalrymen.</em>
 
-They instinctively step aside, clearing a path to the house for him.
+<em>They instinctively step aside, clearing a path to the house for him.</em>
 
-**Marsha:** Commander.
+<strong>Marsha:</strong> Commander.
 
-The knight puts away her weapon.
+<em>The knight puts away her weapon.</em>
 
-**Marsha:** Forgive me for bruising your soldiers.
+<strong>Marsha:</strong> Forgive me for bruising your soldiers.
 
-**Marsha:** I don't mean to interfere with the Cavalry Corps's internal affairs, but this incident could cause serious harm to people outside the military.
+<strong>Marsha:</strong> I don't mean to interfere with the Cavalry Corps's internal affairs, but this incident could cause serious harm to people outside the military.
 
-The commander raises a hand, prompting her to skip the formalities.
+<em>The commander raises a hand, prompting her to skip the formalities.</em>
 
-**Commander Ivan:** What is this?
+<strong>Commander Ivan:</strong> What is this?
 
-**Marsha:** Someone discovered a stash of unfamiliar weapons in these two children's house. It seems their uncle joined the bandits last night.
+<strong>Marsha:</strong> Someone discovered a stash of unfamiliar weapons in these two children's house. It seems their uncle joined the bandits last night.
 
-**Commander Ivan:** These children. They're from an arcanist family.
+<strong>Commander Ivan:</strong> These children. They're from an arcanist family.
 
-**Marsha:** Yes. Some arcanist villagers fled upstream, claiming they would join the bandits and return to rob the others.
+<strong>Marsha:</strong> Yes. Some arcanist villagers fled upstream, claiming they would join the bandits and return to rob the others.
 
-**Marsha:** Some soldiers thought it prudent to do a preemptive strike.
+<strong>Marsha:</strong> Some soldiers thought it prudent to do a preemptive strike.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-The commander looks over his soldiers sternly. Their evasive eyes prove the knight's words.
+<em>The commander looks over his soldiers sternly. Their evasive eyes prove the knight's words.</em>
 
-**Commander Ivan:** Are you hurt?
+<strong>Commander Ivan:</strong> Are you hurt?
 
-**Marsha:** No. They didn't harm me.
+<strong>Marsha:</strong> No. They didn't harm me.
 
-**Commander Ivan:** You've stopped the worst. Thank you, Ms. Marsha. Leave them to me.
+<strong>Commander Ivan:</strong> You've stopped the worst. Thank you, Ms. Marsha. Leave them to me.
 
-**Marsha:** Certainly.
+<strong>Marsha:</strong> Certainly.
 
-The knight has no intention to fight. She packs her equipment and takes the cleared path to leave.
+<em>The knight has no intention to fight. She packs her equipment and takes the cleared path to leave.</em>
 
-The commander approaches the young boy on the step. He appears to be below the enlistment age.
+<em>The commander approaches the young boy on the step. He appears to be below the enlistment age.</em>
 
-The commander tries to say something, but sees only refusal in the young boy's eyes. He gives a gentle gesture for them to enter their home.
+<em>The commander tries to say something, but sees only refusal in the young boy's eyes. He gives a gentle gesture for them to enter their home.</em>
 
-He turns, still standing tall at the doorstep, and faces his men.
+<em>He turns, still standing tall at the doorstep, and faces his men.</em>
 
-**Commander Ivan:** There may come a day when we cross blades with our townsfolk—a day none of us prays to see.
+<strong>Commander Ivan:</strong> There may come a day when we cross blades with our townsfolk—a day none of us prays to see.
 
-**Commander Ivan:** This war will scar us. It will scar our children, our children's children. The Don will carry our deeds for centuries.
+<strong>Commander Ivan:</strong> This war will scar us. It will scar our children, our children's children. The Don will carry our deeds for centuries.
 
-**Commander Ivan:** Those who take up arms with bandits are our enemies. And we will answer with bullet and blade.
+<strong>Commander Ivan:</strong> Those who take up arms with bandits are our enemies. And we will answer with bullet and blade.
 
-**Commander Ivan:** But their families will not suffer. They are our people, her people. No harm will come to them by our hand, else we become those we fight.
+<strong>Commander Ivan:</strong> But their families will not suffer. They are our people, her people. No harm will come to them by our hand, else we become those we fight.
 
-**Zeno Cavalryman I:** Then-Then what are we waiting for? Why are we stationing in the city?
+<strong>Zeno Cavalryman I:</strong> Then-Then what are we waiting for? Why are we stationing in the city?
 
-**Zeno Cavalryman II:** We aren't city guards. We're riders! We should be out on the steppe hunting down the bandits!
+<strong>Zeno Cavalryman II:</strong> We aren't city guards. We're riders! We should be out on the steppe hunting down the bandits!
 
-**Zeno Cavalryman I:** R-Right. These are our homes they're destroying. How can we just stay in the city and watch them burn?
+<strong>Zeno Cavalryman I:</strong> R-Right. These are our homes they're destroying. How can we just stay in the city and watch them burn?
 
-**Zeno Cavalryman II:** If the cavalry won't go, then we should go ourselves. Split up by village and defend our own!
+<strong>Zeno Cavalryman II:</strong> If the cavalry won't go, then we should go ourselves. Split up by village and defend our own!
 
-**Commander Ivan:** Then the enemy will seize the chance, and one by one, the blood of you and your families will water the Don.
+<strong>Commander Ivan:</strong> Then the enemy will seize the chance, and one by one, the blood of you and your families will water the Don.
 
-**Zeno Cavalryman:** ...
+<strong>Zeno Cavalryman:</strong> ...
 
-**Commander Ivan:** We fight for the peace of the steppe. If she is to flourish as she once did, then we must stand united upon her plains.
+<strong>Commander Ivan:</strong> We fight for the peace of the steppe. If she is to flourish as she once did, then we must stand united upon her plains.
 
-**Commander Ivan:** No more words on this. I forbid it. All those who brawled will be punished as necessary.
+<strong>Commander Ivan:</strong> No more words on this. I forbid it. All those who brawled will be punished as necessary.
 
-**Commander Ivan:** Now, go to your chief and get packed. The rest period is canceled. We ride in one hour.
+<strong>Commander Ivan:</strong> Now, go to your chief and get packed. The rest period is canceled. We ride in one hour.
 
-An hour later, the cavalry leaves Tamarovka, where they have barely paused, to make their advance upstream along the river toward Bereggrad.
+<em>An hour later, the cavalry leaves Tamarovka, where they have barely paused, to make their advance upstream along the river toward Bereggrad.</em>
 
-Thousands of cavalrymen make up most of the head of the marching column. Behind them follow a small number of infantry units and a long supply team.
+<em>Thousands of cavalrymen make up most of the head of the marching column. Behind them follow a small number of infantry units and a long supply team.</em>
 
-**Sergey:** Ah, so good you joined me at the vanguard. Interesting company, the two of you, what with all your stories from the west!
+<strong>Sergey:</strong> Ah, so good you joined me at the vanguard. Interesting company, the two of you, what with all your stories from the west!
 
-**Merel:** Pretty sure it was you who insisted on coming with us.
+<strong>Merel:</strong> Pretty sure it was you who insisted on coming with us.
 
-**Marsha:** Heh. Reminds me of my days scouting for the Order. It wasn't an easy position to be in.
+<strong>Marsha:</strong> Heh. Reminds me of my days scouting for the Order. It wasn't an easy position to be in.
 
-Sergey looks up at the sky.
+<em>Sergey looks up at the sky.</em>
 
-**Sergey:** Hm. At this rate, it'll be dark before half the Corps sees the city. Best we hop off and wait for the others to catch up.
+<strong>Sergey:</strong> Hm. At this rate, it'll be dark before half the Corps sees the city. Best we hop off and wait for the others to catch up.
 
-The scouting unit clearing the way for the march dismounts on a gentle slope, taking shelter in the shade of a tree.
+<em>The scouting unit clearing the way for the march dismounts on a gentle slope, taking shelter in the shade of a tree.</em>
 
-**Marsha:** Careful, Merel. You'll break a leg if you dismount like that. Here, take my hand.
+<strong>Marsha:</strong> Careful, Merel. You'll break a leg if you dismount like that. Here, take my hand.
 
-Having already dismounted, Marsha walks over and helps Merel off her horse.
+<em>Having already dismounted, Marsha walks over and helps Merel off her horse.</em>
 
-**Merel:** Th-Thank you, Marsha. Finally a bit of a break.
+<strong>Merel:</strong> Th-Thank you, Marsha. Finally a bit of a break.
 
-**Marsha:** Sergey, the sun will go down before we arrive? Then, we'll be transitioning to a night march.
+<strong>Marsha:</strong> Sergey, the sun will go down before we arrive? Then, we'll be transitioning to a night march.
 
-**Sergey:** Yeah. We were supposed to put up for a night in Tamarovka and leave at dawn. What kind of army starts a march in the afternoon?
+<strong>Sergey:</strong> Yeah. We were supposed to put up for a night in Tamarovka and leave at dawn. What kind of army starts a march in the afternoon?
 
-**Marsha:** Night marches come with considerable dangers, especially when we don't know the enemy's movements. What's got the commander so anxious?
+<strong>Marsha:</strong> Night marches come with considerable dangers, especially when we don't know the enemy's movements. What's got the commander so anxious?
 
-**Sergey:** He's a commander. He must have his reasons. Believe me. I know what it takes to lead a troop.
+<strong>Sergey:</strong> He's a commander. He must have his reasons. Believe me. I know what it takes to lead a troop.
 
-**Sergey:** My great-grandfather was a general, you know. Fought off Napoleon side by side with the Tsar himself! Came home with a chest of medals, too. Shame my family lost them.
+<strong>Sergey:</strong> My great-grandfather was a general, you know. Fought off Napoleon side by side with the Tsar himself! Came home with a chest of medals, too. Shame my family lost them.
 
-Without the taunts of his townsfolk, there's no one to rein in Sergey's bragging.
+<em>Without the taunts of his townsfolk, there's no one to rein in Sergey's bragging.</em>
 
-**Sergey:** If you ask me, it's because of the Timekeeper. The sooner she finishes up whatever it is she wants to do in the city, the sooner he can send her on her way.
+<strong>Sergey:</strong> If you ask me, it's because of the Timekeeper. The sooner she finishes up whatever it is she wants to do in the city, the sooner he can send her on her way.
 
-Sergey voices his opinion freely, not realizing that the person in front of him is a member of the Foundation.
+<em>Sergey voices his opinion freely, not realizing that the person in front of him is a member of the Foundation.</em>
 
-**Sergey:** Then we won't be stuck guarding the city, and we can finally show the bandits what's what. You know how dangerous they are.
+<strong>Sergey:</strong> Then we won't be stuck guarding the city, and we can finally show the bandits what's what. You know how dangerous they are.
 
-**Merel:** What's the Timekeeper doing here?
+<strong>Merel:</strong> What's the Timekeeper doing here?
 
-**Marsha:** You could always ask her. Aren't the two of you around the same age? Wouldn't you have been classmates at school?
+<strong>Marsha:</strong> You could always ask her. Aren't the two of you around the same age? Wouldn't you have been classmates at school?
 
-**Merel:** Seriously? Can't we just drop this? Vertin was already the Timekeeper by the time I got there. I never saw her in school.
+<strong>Merel:</strong> Seriously? Can't we just drop this? Vertin was already the Timekeeper by the time I got there. I never saw her in school.
 
-**Marsha:** The SPDM—a school full of arcanists. It should be an interesting place.
+<strong>Marsha:</strong> The SPDM—a school full of arcanists. It should be an interesting place.
 
-**Merel:** Not as much as you'd think.
+<strong>Merel:</strong> Not as much as you'd think.
 
-**Merel:** Everything we learnt was "for the benefit of humanity" and "the supreme mission of human survival."
+<strong>Merel:</strong> Everything we learnt was "for the benefit of humanity" and "the supreme mission of human survival."
 
-**Merel:** Every day, there's a morning broadcast of the school motto in 12 languages, and the Student Handbook's thicker than the Oxford Dictionary.
+<strong>Merel:</strong> Every day, there's a morning broadcast of the school motto in 12 languages, and the Student Handbook's thicker than the Oxford Dictionary.
 
-**Merel:** Oh, and the fence? It's electrocuted! Can you imagine? 230 volts of electricity buzzing day and night! It's more like a prison than a school.
+<strong>Merel:</strong> Oh, and the fence? It's electrocuted! Can you imagine? 230 volts of electricity buzzing day and night! It's more like a prison than a school.
 
-**Merel:** There was a rumor back then that a group of students managed to escape. People said it was the Timekeeper who organized it.
+<strong>Merel:</strong> There was a rumor back then that a group of students managed to escape. People said it was the Timekeeper who organized it.
 
-**Marsha:** The Timekeeper? That's difficult to imagine. She seems very level-headed.
+<strong>Marsha:</strong> The Timekeeper? That's difficult to imagine. She seems very level-headed.
 
-**Merel:** People were kind of scared of her. Apparently she was their leader.
+<strong>Merel:</strong> People were kind of scared of her. Apparently she was their leader.
 
-**Marsha:** Did she or the other children bully you?
+<strong>Marsha:</strong> Did she or the other children bully you?
 
-Merel freezes at the question.
+<em>Merel freezes at the question.</em>
 
-**Merel:** Not at all. Why do you ask?
+<strong>Merel:</strong> Not at all. Why do you ask?
 
-**Marsha:** I was bullied by someone of that type when I was in the Order.
+<strong>Marsha:</strong> I was bullied by someone of that type when I was in the Order.
 
-Marsha speaks as if it were nothing more than a passage from a textbook.
+<em>Marsha speaks as if it were nothing more than a passage from a textbook.</em>
 
-**Marsha:** I was about half the age I am now. As an arcanist, my physical fitness was poor before I received training from the Order.
+<strong>Marsha:</strong> I was about half the age I am now. As an arcanist, my physical fitness was poor before I received training from the Order.
 
-**Marsha:** Some older squires would give newcomers like me a hard time. We didn't stand a chance.
+<strong>Marsha:</strong> Some older squires would give newcomers like me a hard time. We didn't stand a chance.
 
-**Merel:** What's a squire?
+<strong>Merel:</strong> What's a squire?
 
-**Marsha:** They serve the knights and are usually candidates for knighthood. Newcomers take on menial tasks while they study the arcane skills of the Order. Those who master them become squires.
+<strong>Marsha:</strong> They serve the knights and are usually candidates for knighthood. Newcomers take on menial tasks while they study the arcane skills of the Order. Those who master them become squires.
 
-**Merel:** Wow, and you ended up a knight! Did you train thinking you'd go to war?
+<strong>Merel:</strong> Wow, and you ended up a knight! Did you train thinking you'd go to war?
 
-**Marsha:** War ... I had always pictured it as something far off—a legendary battle of dreams and ideals.
+<strong>Marsha:</strong> War ... I had always pictured it as something far off—a legendary battle of dreams and ideals.
 
-**Marsha:** Until it broke out. I'm no longer so naive.
+<strong>Marsha:</strong> Until it broke out. I'm no longer so naive.
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-**Merel:** You must've taught those bullies of yours a lesson, right?
+<strong>Merel:</strong> You must've taught those bullies of yours a lesson, right?
 
-Marsha's mouth curls into a mysterious smile.
+<em>Marsha's mouth curls into a mysterious smile.</em>
 
-**Marsha:** \*chuckle\* Very few squires are granted knighthood.
+<strong>Marsha:</strong> \*chuckle\* Very few squires are granted knighthood.
 
-Sergey, who has been listening along, cuts in.
+<em>Sergey, who has been listening along, cuts in.</em>
 
-**Sergey:** Alright, rest's over. Back in your saddles. Better not let the team see us lounging around.
+<strong>Sergey:</strong> Alright, rest's over. Back in your saddles. Better not let the team see us lounging around.
 
-Sergey straightens up and checks that the saddles are securely fastened. The others follow suit.
+<em>Sergey straightens up and checks that the saddles are securely fastened. The others follow suit.</em>
 
-**Sergey:** You'll see Bereggrad once we reach the top of the slope.
+<strong>Sergey:</strong> You'll see Bereggrad once we reach the top of the slope.
 
-He rides slowly toward the top.
+<em>He rides slowly toward the top.</em>
 
-**Sergey:** Those were some stories. Didn't have anything half as exciting in my childhood. By the way, I can show you around the city if you've got time. I know it well.
+<strong>Sergey:</strong> Those were some stories. Didn't have anything half as exciting in my childhood. By the way, I can show you around the city if you've got time. I know it well.
 
-**Sergey:** There's a Turkish place that makes the best kebabs! Ah, but they might've fled already.
+<strong>Sergey:</strong> There's a Turkish place that makes the best kebabs! Ah, but they might've fled already.
 
-Leading the way, Sergey quickly reaches the top of the slope.
+<em>Leading the way, Sergey quickly reaches the top of the slope.</em>
 
-**Sergey:** Behold! The Don's great—What?
+<strong>Sergey:</strong> Behold! The Don's great—What?
 
-Sergey pulls hard on the reins, stopping his horse just before the crest.
+<em>Sergey pulls hard on the reins, stopping his horse just before the crest.</em>
 
-**Marsha:** What's wrong?
+<strong>Marsha:</strong> What's wrong?
 
-**Sergey:** Wait. Am I seeing things? Why are there so many people outside the city?
+<strong>Sergey:</strong> Wait. Am I seeing things? Why are there so many people outside the city?
 
-They ride up to his side. A dark crowd forms a wall across the Cavalry Corps's route to Bereggrad.
+<em>They ride up to his side. A dark crowd forms a wall across the Cavalry Corps's route to Bereggrad.</em>
 
-**Marsha:** This is an army. They're blocking the entrance.
+<strong>Marsha:</strong> This is an army. They're blocking the entrance.
 
-**Sergey:** What? At this time of day?
+<strong>Sergey:</strong> What? At this time of day?
 
-**Marsha:** Sergey, tell the commander to halt the march. Merel and I will stay and observe their movements. Go!
+<strong>Marsha:</strong> Sergey, tell the commander to halt the march. Merel and I will stay and observe their movements. Go!
 
-**Sergey:** A-Alright!
+<strong>Sergey:</strong> A-Alright!
 
-**Commander Ivan:** Outside Bereggrad? Did you get a clear look? Bandits or other forces?
+<strong>Commander Ivan:</strong> Outside Bereggrad? Did you get a clear look? Bandits or other forces?
 
-**Sergey:** I ... I'm not sure. But they're definitely not bandits. There are too many of them and ... I think I saw armored cars.
+<strong>Sergey:</strong> I ... I'm not sure. But they're definitely not bandits. There are too many of them and ... I think I saw armored cars.
 
-**Sergey:** Oh, and a banner, with a gryphon on it.
+<strong>Sergey:</strong> Oh, and a banner, with a gryphon on it.
 
-**Commander Ivan:** A gryphon ...
+<strong>Commander Ivan:</strong> A gryphon ...
 
-The commander's brow darkens.
+<em>The commander's brow darkens.</em>
 
-**Commander Ivan:** Hold all regiments. Halt the advance and take the high ground outside Bereggrad. Do not engage.
+<strong>Commander Ivan:</strong> Hold all regiments. Halt the advance and take the high ground outside Bereggrad. Do not engage.
 
-**Sergey:** Yes, Commander.
+<strong>Sergey:</strong> Yes, Commander.
 
-The temporary liaison rushes off. The commander turns to the solemn chief of staff and Flying Witch captain at his side.
+<em>The temporary liaison rushes off. The commander turns to the solemn chief of staff and Flying Witch captain at his side.</em>
 
-**Sternova:** A gryphon ...
+<strong>Sternova:</strong> A gryphon ...
 
-**Commander Ivan:** Igor's banner.
+<strong>Commander Ivan:</strong> Igor's banner.
 
-**Sternova:** So he's here, just outside Bereggrad, only half a day's march away.
+<strong>Sternova:</strong> So he's here, just outside Bereggrad, only half a day's march away.
 
-**Sternova:** Our orders are to enter Bereggrad. If Igor blocks our way or tries to attack, we have reason to engage.
+<strong>Sternova:</strong> Our orders are to enter Bereggrad. If Igor blocks our way or tries to attack, we have reason to engage.
 
-**Commander Ivan:** But the city and its people may already be under his thumb.
+<strong>Commander Ivan:</strong> But the city and its people may already be under his thumb.
 
-**Commander Ivan:** If the upstream villages truly were pillaged by his hand, then he may threaten us with the lives of Bereggrad's people.
+<strong>Commander Ivan:</strong> If the upstream villages truly were pillaged by his hand, then he may threaten us with the lives of Bereggrad's people.
 
-The commander's hand instinctively reaches for the gun at his waist. The cold metal calms his nerves.
+<em>The commander's hand instinctively reaches for the gun at his waist. The cold metal calms his nerves.</em>
 
-**Commander Ivan:** Lieutenant Lilya, your unit will confirm the number and formation of Igor's army.
+<strong>Commander Ivan:</strong> Lieutenant Lilya, your unit will confirm the number and formation of Igor's army.
 
-**Commander Ivan:** Retreat if attacked. Suffer no losses.
+<strong>Commander Ivan:</strong> Retreat if attacked. Suffer no losses.
 
-**Lilya:** On it.
+<strong>Lilya:</strong> On it.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** They weep for the grain trampled under the boots of friend and foe alike.
-
-### Segment 1 · `script 101211`
-
-> **Title card：** Both Sides of the River
-
-Several young men in Zeno cavalry uniforms surround the house, along with some boys not yet old enough to serve.
-
-A boy and a girl are trapped at the doorstep. Judging by their resemblance, they're siblings. The brother is covered in blood.
-
-**Zeno Cavalryman I**：Oourgh!
-
-A cavalryman, poised to charge, stumbles back and crashes into the line of men behind him.
-
-A knight stands at the circle's center, the only barrier between the cavalrymen and the two children.
-
-**Marsha**：Who's next?
-
-**Zeno Cavalryman II**：This has nothing to do with you, outsider!
-
-Another cavalryman steps out of the crowd, ready to fight.
-
-### Segment 2 · `script 101212`
-
-**Commander Ivan**：Scatter!
-
-One word from the commander immediately silences the cavalrymen.
-
-They instinctively step aside, clearing a path to the house for him.
-
-**Marsha**：Commander.
-
-The knight puts away her weapon.
-
-**Marsha**：Forgive me for bruising your soldiers.
-
-**Marsha**：I don't mean to interfere with the Cavalry Corps's internal affairs, but this incident could cause serious harm to people outside the military.
-
-The commander raises a hand, prompting her to skip the formalities.
-
-**Commander Ivan**：What is this?
-
-**Marsha**：Someone discovered a stash of unfamiliar weapons in these two children's house. It seems their uncle joined the bandits last night.
-
-**Commander Ivan**：These children. They're from an arcanist family.
-
-**Marsha**：Yes. Some arcanist villagers fled upstream, claiming they would join the bandits and return to rob the others.
-
-**Marsha**：Some soldiers thought it prudent to do a preemptive strike.
-
-**Commander Ivan**：...
-
-The commander looks over his soldiers sternly. Their evasive eyes prove the knight's words.
-
-**Commander Ivan**：Are you hurt?
-
-**Marsha**：No. They didn't harm me.
-
-**Commander Ivan**：You've stopped the worst. Thank you, Ms. Marsha. Leave them to me.
-
-**Marsha**：Certainly.
-
-The knight has no intention to fight. She packs her equipment and takes the cleared path to leave.
-
-The commander approaches the young boy on the step. He appears to be below the enlistment age.
-
-The commander tries to say something, but sees only refusal in the young boy's eyes. He gives a gentle gesture for them to enter their home.
-
-He turns, still standing tall at the doorstep, and faces his men.
-
-**Commander Ivan**：There may come a day when we cross blades with our townsfolk—a day none of us prays to see.
-
-**Commander Ivan**：This war will scar us. It will scar our children, our children's children. The Don will carry our deeds for centuries.
-
-**Commander Ivan**：Those who take up arms with bandits are our enemies. And we will answer with bullet and blade.
-
-**Commander Ivan**：But their families will not suffer. They are our people, her people. No harm will come to them by our hand, else we become those we fight.
-
-**Zeno Cavalryman I**：Then-Then what are we waiting for? Why are we stationing in the city?
-
-**Zeno Cavalryman II**：We aren't city guards. We're riders! We should be out on the steppe hunting down the bandits!
-
-**Zeno Cavalryman I**：R-Right. These are our homes they're destroying. How can we just stay in the city and watch them burn?
-
-**Zeno Cavalryman II**：If the cavalry won't go, then we should go ourselves. Split up by village and defend our own!
-
-**Commander Ivan**：Then the enemy will seize the chance, and one by one, the blood of you and your families will water the Don.
-
-**Zeno Cavalryman**：...
-
-**Commander Ivan**：We fight for the peace of the steppe. If she is to flourish as she once did, then we must stand united upon her plains.
-
-**Commander Ivan**：No more words on this. I forbid it. All those who brawled will be punished as necessary.
-
-**Commander Ivan**：Now, go to your chief and get packed. The rest period is canceled. We ride in one hour.
-
-An hour later, the cavalry leaves Tamarovka, where they have barely paused, to make their advance upstream along the river toward Bereggrad.
-
-Thousands of cavalrymen make up most of the head of the marching column. Behind them follow a small number of infantry units and a long supply team.
-
-**Sergey**：Ah, so good you joined me at the vanguard. Interesting company, the two of you, what with all your stories from the west!
-
-**Merel**：Pretty sure it was you who insisted on coming with us.
-
-**Marsha**：Heh. Reminds me of my days scouting for the Order. It wasn't an easy position to be in.
-
-Sergey looks up at the sky.
-
-**Sergey**：Hm. At this rate, it'll be dark before half the Corps sees the city. Best we hop off and wait for the others to catch up.
-
-The scouting unit clearing the way for the march dismounts on a gentle slope, taking shelter in the shade of a tree.
-
-**Marsha**：Careful, Merel. You'll break a leg if you dismount like that. Here, take my hand.
-
-Having already dismounted, Marsha walks over and helps Merel off her horse.
-
-**Merel**：Th-Thank you, Marsha. Finally a bit of a break.
-
-**Marsha**：Sergey, the sun will go down before we arrive? Then, we'll be transitioning to a night march.
-
-**Sergey**：Yeah. We were supposed to put up for a night in Tamarovka and leave at dawn. What kind of army starts a march in the afternoon?
-
-**Marsha**：Night marches come with considerable dangers, especially when we don't know the enemy's movements. What's got the commander so anxious?
-
-**Sergey**：He's a commander. He must have his reasons. Believe me. I know what it takes to lead a troop.
-
-**Sergey**：My great-grandfather was a general, you know. Fought off Napoleon side by side with the Tsar himself! Came home with a chest of medals, too. Shame my family lost them.
-
-Without the taunts of his townsfolk, there's no one to rein in Sergey's bragging.
-
-**Sergey**：If you ask me, it's because of the Timekeeper. The sooner she finishes up whatever it is she wants to do in the city, the sooner he can send her on her way.
-
-Sergey voices his opinion freely, not realizing that the person in front of him is a member of the Foundation.
-
-**Sergey**：Then we won't be stuck guarding the city, and we can finally show the bandits what's what. You know how dangerous they are.
-
-**Merel**：What's the Timekeeper doing here?
-
-**Marsha**：You could always ask her. Aren't the two of you around the same age? Wouldn't you have been classmates at school?
-
-**Merel**：Seriously? Can't we just drop this? Vertin was already the Timekeeper by the time I got there. I never saw her in school.
-
-**Marsha**：The SPDM—a school full of arcanists. It should be an interesting place.
-
-**Merel**：Not as much as you'd think.
-
-**Merel**：Everything we learnt was "for the benefit of humanity" and "the supreme mission of human survival."
-
-**Merel**：Every day, there's a morning broadcast of the school motto in 12 languages, and the Student Handbook's thicker than the Oxford Dictionary.
-
-**Merel**：Oh, and the fence? It's electrocuted! Can you imagine? 230 volts of electricity buzzing day and night! It's more like a prison than a school.
-
-**Merel**：There was a rumor back then that a group of students managed to escape. People said it was the Timekeeper who organized it.
-
-**Marsha**：The Timekeeper? That's difficult to imagine. She seems very level-headed.
-
-**Merel**：People were kind of scared of her. Apparently she was their leader.
-
-**Marsha**：Did she or the other children bully you?
-
-Merel freezes at the question.
-
-**Merel**：Not at all. Why do you ask?
-
-**Marsha**：I was bullied by someone of that type when I was in the Order.
-
-Marsha speaks as if it were nothing more than a passage from a textbook.
-
-**Marsha**：I was about half the age I am now. As an arcanist, my physical fitness was poor before I received training from the Order.
-
-**Marsha**：Some older squires would give newcomers like me a hard time. We didn't stand a chance.
-
-**Merel**：What's a squire?
-
-**Marsha**：They serve the knights and are usually candidates for knighthood. Newcomers take on menial tasks while they study the arcane skills of the Order. Those who master them become squires.
-
-**Merel**：Wow, and you ended up a knight! Did you train thinking you'd go to war?
-
-**Marsha**：War ... I had always pictured it as something far off—a legendary battle of dreams and ideals.
-
-**Marsha**：Until it broke out. I'm no longer so naive.
-
-**Merel**：...
-
-**Merel**：You must've taught those bullies of yours a lesson, right?
-
-Marsha's mouth curls into a mysterious smile.
-
-**Marsha**：*chuckle* Very few squires are granted knighthood.
-
-Sergey, who has been listening along, cuts in.
-
-**Sergey**：Alright, rest's over. Back in your saddles. Better not let the team see us lounging around.
-
-Sergey straightens up and checks that the saddles are securely fastened. The others follow suit.
-
-**Sergey**：You'll see Bereggrad once we reach the top of the slope.
-
-He rides slowly toward the top.
-
-**Sergey**：Those were some stories. Didn't have anything half as exciting in my childhood. By the way, I can show you around the city if you've got time. I know it well.
-
-**Sergey**：There's a Turkish place that makes the best kebabs! Ah, but they might've fled already.
-
-Leading the way, Sergey quickly reaches the top of the slope.
-
-**Sergey**：Behold! The Don's great—What?
-
-Sergey pulls hard on the reins, stopping his horse just before the crest.
-
-**Marsha**：What's wrong?
-
-**Sergey**：Wait. Am I seeing things? Why are there so many people outside the city?
-
-They ride up to his side. A dark crowd forms a wall across the Cavalry Corps's route to Bereggrad.
-
-**Marsha**：This is an army. They're blocking the entrance.
-
-**Sergey**：What? At this time of day?
-
-**Marsha**：Sergey, tell the commander to halt the march. Merel and I will stay and observe their movements. Go!
-
-**Sergey**：A-Alright!
-
-**Commander Ivan**：Outside Bereggrad? Did you get a clear look? Bandits or other forces?
-
-**Sergey**：I ... I'm not sure. But they're definitely not bandits. There are too many of them and ... I think I saw armored cars.
-
-**Sergey**：Oh, and a banner, with a gryphon on it.
-
-**Commander Ivan**：A gryphon ...
-
-The commander's brow darkens.
-
-**Commander Ivan**：Hold all regiments. Halt the advance and take the high ground outside Bereggrad. Do not engage.
-
-**Sergey**：Yes, Commander.
-
-The temporary liaison rushes off. The commander turns to the solemn chief of staff and Flying Witch captain at his side.
-
-**Sternova**：A gryphon ...
-
-**Commander Ivan**：Igor's banner.
-
-**Sternova**：So he's here, just outside Bereggrad, only half a day's march away.
-
-**Sternova**：Our orders are to enter Bereggrad. If Igor blocks our way or tries to attack, we have reason to engage.
-
-**Commander Ivan**：But the city and its people may already be under his thumb.
-
-**Commander Ivan**：If the upstream villages truly were pillaged by his hand, then he may threaten us with the lives of Bereggrad's people.
-
-The commander's hand instinctively reaches for the gun at his waist. The cold metal calms his nerves.
-
-**Commander Ivan**：Lieutenant Lilya, your unit will confirm the number and formation of Igor's army.
-
-**Commander Ivan**：Retreat if attacked. Suffer no losses.
-
-**Lilya**：On it.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Salute to the New Sun
 
@@ -4493,9 +2498,25 @@ The commander's hand instinctively reaches for the gun at his waist. The cold me
 
 Sentinel Unit Internal Notice No. 47
 
-To all Sentinel Unit members: Intelligence confirmed that former chief of staff Captain Krutov deserted during the return voyage from the Antarctic Operation, taking critical documents and military equipment, including classified files and multiple communication devices. His whereabouts remain unknown. It is highly likely that he has defected to operate as an independent force or has entered into collaboration with Manus Vindictae. Admiral Igor has designated him as a top-priority threat. Any personnel who encounter Krutov during field missions or transit must report so immediately. Do not pursue or take unauthorized action. Additionally, according to the latest announcement from headquarters, Admiral Igor will personally lead elite forces to the Bereggrad region in the lower Don after completion of the Sanctuary's infrastructure. This operation involves coordination between the front line and the intelligence department. To prevent communication leaks, subsequent personnel assignments will be communicated under separate notice. Finally, in light of ongoing organizational restructuring, the Sentinel Unit will be renamed the "Gryphon Legion." We welcome alternative naming proposals. If you wish to submit one, please deliver your suggestion to Lieutenant Moldir within seven days. Note: Names must reflect our military ethos. Offensive, religious, or politically suggestive terms are prohibited. Issued by: Lieutenant Moldir Date: ██ ██
+To all Sentinel Unit members:
 
+Intelligence confirmed that former chief of staff Captain Krutov deserted during the return voyage from the Antarctic Operation, taking critical documents and military equipment, including classified files and multiple communication devices.
 
+His whereabouts remain unknown. It is highly likely that he has defected to operate as an independent force or has entered into collaboration with Manus Vindictae.
+
+Admiral Igor has designated him as a top-priority threat. Any personnel who encounter Krutov during field missions or transit must report so immediately. Do not pursue or take unauthorized action.
+
+Additionally, according to the latest announcement from headquarters, Admiral Igor will personally lead elite forces to the Bereggrad region in the lower Don after completion of the Sanctuary's infrastructure. This operation involves coordination between the front line and the intelligence department. To prevent communication leaks, subsequent personnel assignments will be communicated under separate notice.
+
+Finally, in light of ongoing organizational restructuring, the Sentinel Unit will be renamed the "Gryphon Legion."
+
+We welcome alternative naming proposals. If you wish to submit one, please deliver your suggestion to Lieutenant Moldir within seven days.
+
+Note: Names must reflect our military ethos. Offensive, religious, or politically suggestive terms are prohibited.
+
+Issued by: Lieutenant Moldir
+
+Date: ██ ██
 
 ---
 
@@ -4505,553 +2526,274 @@ To all Sentinel Unit members: Intelligence confirmed that former chief of staff 
 > It is simple to denounce the evildoer, and far more difficult to understand them.
 
 <!-- reader-body:start -->
-A shallow valley separates the two armies.
+<em>A shallow valley separates the two armies.</em>
 
-The wind stirs seeds and dust. The warhorses grow restless under the eerie silence.
+<em>The wind stirs seeds and dust. The warhorses grow restless under the eerie silence.</em>
 
-**Zeno Officer I:** I'll be damned. It's really him—Igor. After all this time, he just shows up here in Bereggrad? What's he trying to do, exactly?
+<strong>Zeno Officer I:</strong> I'll be damned. It's really him—Igor. After all this time, he just shows up here in Bereggrad? What's he trying to do, exactly?
 
-**Zeno Officer II:** Whatever it is, he should do it soon so we can end him. I bet he wants to take his chances against us too.
+<strong>Zeno Officer II:</strong> Whatever it is, he should do it soon so we can end him. I bet he wants to take his chances against us too.
 
-**Zeno Officer III:** Not so fast. You know Igor parted ways with Manus Vindictae after the Antarctic operation.
+<strong>Zeno Officer III:</strong> Not so fast. You know Igor parted ways with Manus Vindictae after the Antarctic operation.
 
-**Zeno Officer I:** Are you on that traitor's side?
+<strong>Zeno Officer I:</strong> Are you on that traitor's side?
 
-**Zeno Officer II:** He parted ways with us too!
+<strong>Zeno Officer II:</strong> He parted ways with us too!
 
-The roar of broom engines on their return flight briefly drowns out the quarrel below.
+<em>The roar of broom engines on their return flight briefly drowns out the quarrel below.</em>
 
-**Zeno Officer III:** Alright, alright! Quit your bickering! The flight unit's back.
+<strong>Zeno Officer III:</strong> Alright, alright! Quit your bickering! The flight unit's back.
 
-**Zeno Officer III:** It's all up to the commander now.
+<strong>Zeno Officer III:</strong> It's all up to the commander now.
 
-The commander lowers his telescope as he awaits the Flying Witches' news.
+<em>The commander lowers his telescope as he awaits the Flying Witches' news.</em>
 
-Lilya emerges from a whirl of dust stirred up by the Su-02ве.
+<em>Lilya emerges from a whirl of dust stirred up by the Su-02ве.</em>
 
-**Commander Ivan:** Status?
+<strong>Commander Ivan:</strong> Status?
 
-**Lilya:** It's weird. It's Igor all right, Triple-As and all, but they didn't attack.
+<strong>Lilya:</strong> It's weird. It's Igor all right, Triple-As and all, but they didn't attack.
 
-**Lilya:** I flew low, too, even looked eye-to-eye with the soldiers, but they still held fire.
+<strong>Lilya:</strong> I flew low, too, even looked eye-to-eye with the soldiers, but they still held fire.
 
-**Lilya:** As for the city, there's no signs of damage or Igor's men.
+<strong>Lilya:</strong> As for the city, there's no signs of damage or Igor's men.
 
-**Sternova:** His soldiers are all outside the city?
+<strong>Sternova:</strong> His soldiers are all outside the city?
 
-**Lilya:** Yeah. Got his main force positioned along the main road to it. It's like he wants us to see him.
+<strong>Lilya:</strong> Yeah. Got his main force positioned along the main road to it. It's like he wants us to see him.
 
-**Commander Ivan:** He wants us to see him.
+<strong>Commander Ivan:</strong> He wants us to see him.
 
-**Lilya:** If he wanted to stop our advance, capturing the city would've been the best bet.
+<strong>Lilya:</strong> If he wanted to stop our advance, capturing the city would've been the best bet.
 
-**Lilya:** It's almost like he's welcoming us.
+<strong>Lilya:</strong> It's almost like he's welcoming us.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-The commander raises his telescope again. This time, he spots a soldier riding out from Igor's army.
+<em>The commander raises his telescope again. This time, he spots a soldier riding out from Igor's army.</em>
 
-**Commander Ivan:** What?
+<strong>Commander Ivan:</strong> What?
 
-The messenger crosses the ground between the two forces, drawing closer to the cavalry. His rebel uniform causes quite a stir.
+<em>The messenger crosses the ground between the two forces, drawing closer to the cavalry. His rebel uniform causes quite a stir.</em>
 
-**Lilya:** That's—
+<strong>Lilya:</strong> That's—
 
-**Commander Ivan:** Calm yourself, Lieutenant. A rider must assess the terrain before he takes to a gallop.
+<strong>Commander Ivan:</strong> Calm yourself, Lieutenant. A rider must assess the terrain before he takes to a gallop.
 
-The commander holds fire. The messenger reaches the cavalry formation and approaches the commander, escorted by a guard.
+<em>The commander holds fire. The messenger reaches the cavalry formation and approaches the commander, escorted by a guard.</em>
 
-**Ptolemy:** Commander Ivan Ivanovich. It's been a while.
+<strong>Ptolemy:</strong> Commander Ivan Ivanovich. It's been a while.
 
-**Commander Ivan:** A long time indeed. What message do you bring, Ptolemy?
+<strong>Commander Ivan:</strong> A long time indeed. What message do you bring, Ptolemy?
 
-The messenger stares straight into the commander's eyes, intent on carrying out the mission entrusted to him by his father.
+<em>The messenger stares straight into the commander's eyes, intent on carrying out the mission entrusted to him by his father.</em>
 
-**Ptolemy:** Admiral Igor wishes to talk with you and the Timekeeper, who's currently under your protection.
+<strong>Ptolemy:</strong> Admiral Igor wishes to talk with you and the Timekeeper, who's currently under your protection.
 
-**Ptolemy:** There's something important he wants to discuss, about Bereggrad, the Don, and the Timekeeper's mission.
+<strong>Ptolemy:</strong> There's something important he wants to discuss, about Bereggrad, the Don, and the Timekeeper's mission.
 
-**Vertin:** Igor has the information I need.
+<strong>Vertin:</strong> Igor has the information I need.
 
-**Commander Ivan:** Seems he knows why you're here. Though this could be a ploy.
+<strong>Commander Ivan:</strong> Seems he knows why you're here. Though this could be a ploy.
 
-**Sonetto:** Hmm. It's too dangerous for the Timekeeper to meet Igor in person. They should speak via communication device instead.
+<strong>Sonetto:</strong> Hmm. It's too dangerous for the Timekeeper to meet Igor in person. They should speak via communication device instead.
 
-**Vertin:** They could easily have reached us through such devices. Given this message was brought by one of his most trusted subordinates ...
+<strong>Vertin:</strong> They could easily have reached us through such devices. Given this message was brought by one of his most trusted subordinates ...
 
-**Vertin:** I don't think it's negotiable.
+<strong>Vertin:</strong> I don't think it's negotiable.
 
-**Vertin:** What are your thoughts, Commander?
+<strong>Vertin:</strong> What are your thoughts, Commander?
 
-The commander finds himself the most unsure of his decision.
+<em>The commander finds himself the most unsure of his decision.</em>
 
-**Commander Ivan:** I want to know his purpose here, and him stationing outside the city does look like a gesture of goodwill.
+<strong>Commander Ivan:</strong> I want to know his purpose here, and him stationing outside the city does look like a gesture of goodwill.
 
-**Commander Ivan:** That said, I shouldn't meet him in private. Word will surely reach the Joint Committee.
+<strong>Commander Ivan:</strong> That said, I shouldn't meet him in private. Word will surely reach the Joint Committee.
 
-**Vertin:** I understand your concerns. But either way, I'll meet him.
+<strong>Vertin:</strong> I understand your concerns. But either way, I'll meet him.
 
-**Sonetto:** Timekeeper?!
+<strong>Sonetto:</strong> Timekeeper?!
 
-**Vertin:** I currently have almost no information on my mission. I'd like to know what he has to say, even if it's a lie.
+<strong>Vertin:</strong> I currently have almost no information on my mission. I'd like to know what he has to say, even if it's a lie.
 
-The commander pauses to consider.
+<em>The commander pauses to consider.</em>
 
-**Commander Ivan:** Our orders are to avoid confrontation. Accepting his request may be the way to do that. But ...
+<strong>Commander Ivan:</strong> Our orders are to avoid confrontation. Accepting his request may be the way to do that. But ...
 
-**Commander Ivan:** Whether I join the meeting is your decision.
+<strong>Commander Ivan:</strong> Whether I join the meeting is your decision.
 
-**Vertin:** Me?
+<strong>Vertin:</strong> Me?
 
-**Commander Ivan:** The Committee will not question your motivations. If I attend, let it be by your bidding.
+<strong>Commander Ivan:</strong> The Committee will not question your motivations. If I attend, let it be by your bidding.
 
-**Commander Ivan:** Then, if they question me, I will have my defense.
+<strong>Commander Ivan:</strong> Then, if they question me, I will have my defense.
 
-**Vertin:** I see. I'll make the decision.
+<strong>Vertin:</strong> I see. I'll make the decision.
 
-**Sonetto:** But how can we ensure the safety of the Timekeeper and the others?
+<strong>Sonetto:</strong> But how can we ensure the safety of the Timekeeper and the others?
 
-**Lilya:** Meeting Igor, huh? Take me with you, Vertin. I'd like to hear what he's got to say.
+<strong>Lilya:</strong> Meeting Igor, huh? Take me with you, Vertin. I'd like to hear what he's got to say.
 
-**Vertin:** Alright. I accept Igor's invitation, and I request the commander join me.
+<strong>Vertin:</strong> Alright. I accept Igor's invitation, and I request the commander join me.
 
-**Vertin:** To ensure the safety of both parties, I suggest we each bring our own bodyguards. Lilya will be ours.
+<strong>Vertin:</strong> To ensure the safety of both parties, I suggest we each bring our own bodyguards. Lilya will be ours.
 
-**Sonetto:** You could use another, Timekeeper.
+<strong>Sonetto:</strong> You could use another, Timekeeper.
 
-**Vertin:** Sonetto, you're the only one who knows the details of the mission besides myself. One of us should stay in a safe place.
+<strong>Vertin:</strong> Sonetto, you're the only one who knows the details of the mission besides myself. One of us should stay in a safe place.
 
-**Lilya:** Relax. I'll bring Vertin back in one piece.
+<strong>Lilya:</strong> Relax. I'll bring Vertin back in one piece.
 
-**Sonetto:** Understood. Please be careful, Timekeeper. I'll prepare a teleport disk for you.
+<strong>Sonetto:</strong> Understood. Please be careful, Timekeeper. I'll prepare a teleport disk for you.
 
-**Commander Ivan:** So it stands. I'll send a rider to Igor's messenger.
+<strong>Commander Ivan:</strong> So it stands. I'll send a rider to Igor's messenger.
 
-**Commander Ivan:** We meet on the open plain, within striking distance of both sides.
+<strong>Commander Ivan:</strong> We meet on the open plain, within striking distance of both sides.
 
-In that space between armies, the air seems to tighten under the antagonistic stares of the opposing sides.
+<em>In that space between armies, the air seems to tighten under the antagonistic stares of the opposing sides.</em>
 
-Tens of thousands of eyes are fixed on the few figures at the center of the valley. They walk toward each other across the open grassland.
+<em>Tens of thousands of eyes are fixed on the few figures at the center of the valley. They walk toward each other across the open grassland.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-Igor arrives first at the designated location and waits patiently.
+<em>Igor arrives first at the designated location and waits patiently.</em>
 
-He stands alone, not a single guard at his side.
+<em>He stands alone, not a single guard at his side.</em>
 
-**Igor:** I'm sorry that this is the way we meet again.
+<strong>Igor:</strong> I'm sorry that this is the way we meet again.
 
-**Vertin:** I feel the same, Igor. What did you want to talk about?
+<strong>Vertin:</strong> I feel the same, Igor. What did you want to talk about?
 
-The rebel leader seems unfazed by his opponent's omission of rank.
+<em>The rebel leader seems unfazed by his opponent's omission of rank.</em>
 
-**Igor:** After the last "Storm," you helped Moldir escape Antarctica and avoid investigation by the Foundation. You have my thanks.
+<strong>Igor:</strong> After the last "Storm," you helped Moldir escape Antarctica and avoid investigation by the Foundation. You have my thanks.
 
-**Vertin:** She provided us valuable support. I simply returned the favor.
+<strong>Vertin:</strong> She provided us valuable support. I simply returned the favor.
 
-**Lilya:** If that's all you got to say, then send a thank-you letter. Get to the point: what do you want?
+<strong>Lilya:</strong> If that's all you got to say, then send a thank-you letter. Get to the point: what do you want?
 
-Igor glances at Ivan, who watches in silence.
+<em>Igor glances at Ivan, who watches in silence.</em>
 
-**Igor:** There are some matters I want to clarify.
+<strong>Igor:</strong> There are some matters I want to clarify.
 
-**Lilya:** Where you want to start? From the first time you put on the Zeno uniform? Or from São Paulo?
+<strong>Lilya:</strong> Where you want to start? From the first time you put on the Zeno uniform? Or from São Paulo?
 
-**Igor:** São Paulo. Let's start there.
+<strong>Igor:</strong> São Paulo. Let's start there.
 
-To everyone's surprise, the admiral lets out the city's name. The sound of it almost stings.
+<em>To everyone's surprise, the admiral lets out the city's name. The sound of it almost stings.</em>
 
-The corner of Ivan's eye twitches.
+<em>The corner of Ivan's eye twitches.</em>
 
-**Igor:** Before I arrived in São Paulo, I struck a deal with the "dead" Arcana.
+<strong>Igor:</strong> Before I arrived in São Paulo, I struck a deal with the "dead" Arcana.
 
-**Vertin:** You communicated with Arcana after her death?
+<strong>Vertin:</strong> You communicated with Arcana after her death?
 
-**Igor:** Yes. You witnessed the events in Antarctica. I trust there is no need to explain why I heard Her voice.
+<strong>Igor:</strong> Yes. You witnessed the events in Antarctica. I trust there is no need to explain why I heard Her voice.
 
-**Igor:** Death and resurrection are part of the myth She aimed to construct. I refused to become Her follower, but I desperately needed the reward only She could provide.
+<strong>Igor:</strong> Death and resurrection are part of the myth She aimed to construct. I refused to become Her follower, but I desperately needed the reward only She could provide.
 
-**Vertin:** Arcana needed Urd to complete her resurrection ritual. What did you need?
+<strong>Vertin:</strong> Arcana needed Urd to complete her resurrection ritual. What did you need?
 
-**Igor:** A true shelter.
+<strong>Igor:</strong> A true shelter.
 
-**Igor:** A "boon," a "hidden place," a "promise" from the Surpassing Excellence. She used many words for this little cube.
+<strong>Igor:</strong> A "boon," a "hidden place," a "promise" from the Surpassing Excellence. She used many words for this little cube.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Igor:** Is it familiar to you, Timekeeper?
+<strong>Igor:</strong> Is it familiar to you, Timekeeper?
 
-**Vertin:** The material's similar to the Tear of Comala.
+<strong>Vertin:</strong> The material's similar to the Tear of Comala.
 
-**Igor:** The origin is the same, but their function is different.
+<strong>Igor:</strong> The origin is the same, but their function is different.
 
-Igor clenches his fist, and the black cube disappears.
+<em>Igor clenches his fist, and the black cube disappears.</em>
 
-**Vertin:** Why make a deal with Arcana if just to avoid the "Storm"? The Foundation already provides you shelter.
+<strong>Vertin:</strong> Why make a deal with Arcana if just to avoid the "Storm"? The Foundation already provides you shelter.
 
-**Igor:** When you learn of Urd and the Amber Room, you will understand why I cannot trust the Foundation's promises. They have chosen a perilous path.
+<strong>Igor:</strong> When you learn of Urd and the Amber Room, you will understand why I cannot trust the Foundation's promises. They have chosen a perilous path.
 
-The name, mentioned too many times of late, plucks at a golden thread in her mind.
+<em>The name, mentioned too many times of late, plucks at a golden thread in her mind.</em>
 
-**Vertin:** You know about the Amber Room too.
+<strong>Vertin:</strong> You know about the Amber Room too.
 
-**Igor:** I know what led you here—Urd, Amber Room—the words appear together. But whoever gave you this intelligence likely knows little more than that.
+<strong>Igor:</strong> I know what led you here—Urd, Amber Room—the words appear together. But whoever gave you this intelligence likely knows little more than that.
 
-**Igor:** Bereggrad is not a large city. But without guidance, you will never find the Amber Room, even if you turn it inside out.
+<strong>Igor:</strong> Bereggrad is not a large city. But without guidance, you will never find the Amber Room, even if you turn it inside out.
 
-**Igor:** Fortunately, its location is not a secret to me.
+<strong>Igor:</strong> Fortunately, its location is not a secret to me.
 
-**Igor:** Because I was involved in it all.
+<strong>Igor:</strong> Because I was involved in it all.
 
-**Vertin:** How much more do you know?
+<strong>Vertin:</strong> How much more do you know?
 
-**Igor:** No more questions. I am no longer bound by the Foundation's confidentiality rules. I can lead you directly to the answers.
+<strong>Igor:</strong> No more questions. I am no longer bound by the Foundation's confidentiality rules. I can lead you directly to the answers.
 
-Igor gives them space to consider the deal, then turns to the cavalry commander, who has not spoken a word.
+<em>Igor gives them space to consider the deal, then turns to the cavalry commander, who has not spoken a word.</em>
 
-**Igor:** Ivan, I know you care deeply for the Don. I admit some responsibility for the looting of the upstream villages.
+<strong>Igor:</strong> Ivan, I know you care deeply for the Don. I admit some responsibility for the looting of the upstream villages.
 
-**Commander Ivan:** Then it was you?
+<strong>Commander Ivan:</strong> Then it was you?
 
-**Igor:** It was Krutov.
+<strong>Igor:</strong> It was Krutov.
 
-**Commander Ivan:** Krutov? Hah. He or you, what difference is there? He betrayed Zeno at your side in São Paulo. He follows your orders.
+<strong>Commander Ivan:</strong> Krutov? Hah. He or you, what difference is there? He betrayed Zeno at your side in São Paulo. He follows your orders.
 
-**Igor:** Not since Antarctica. With the new era, Krutov has taken his own path. We have some differences of opinion.
+<strong>Igor:</strong> Not since Antarctica. With the new era, Krutov has taken his own path. We have some differences of opinion.
 
-**Igor:** The Manus deal was a one-off, but Krutov wants more.
+<strong>Igor:</strong> The Manus deal was a one-off, but Krutov wants more.
 
-**Igor:** He believed our reward should be greater, that receiving only a small black cube was like pleasing a child with a toy.
+<strong>Igor:</strong> He believed our reward should be greater, that receiving only a small black cube was like pleasing a child with a toy.
 
-**Lilya:** A traitor among traitors. Guess people do get what they deserve.
+<strong>Lilya:</strong> A traitor among traitors. Guess people do get what they deserve.
 
-**Igor:** Sharp. You're right. I should've known that without Zeno, his desire would grow beyond my control. I will take the blame for his madness.
+<strong>Igor:</strong> Sharp. You're right. I should've known that without Zeno, his desire would grow beyond my control. I will take the blame for his madness.
 
-**Lilya:** And for the Zeno soldiers you killed in São Paulo.
+<strong>Lilya:</strong> And for the Zeno soldiers you killed in São Paulo.
 
-**Igor:** I will not deny it. And I will atone.
+<strong>Igor:</strong> I will not deny it. And I will atone.
 
-**Igor:** But I must first stop what Krutov has done to the Don basin.
+<strong>Igor:</strong> But I must first stop what Krutov has done to the Don basin.
 
-**Igor:** I trusted him—trained him under my command—but failed to see his inflating ambition. I did not snuff it when I had the chance.
+<strong>Igor:</strong> I trusted him—trained him under my command—but failed to see his inflating ambition. I did not snuff it when I had the chance.
 
-**Igor:** In the end, he built an army, from my soldiers and weapons, and from the Manus and other sources.
+<strong>Igor:</strong> In the end, he built an army, from my soldiers and weapons, and from the Manus and other sources.
 
-**Igor:** In this era, our relationship has become rancorous. He hopes to snatch the "boon," and I hope to end this matter once and for all.
+<strong>Igor:</strong> In this era, our relationship has become rancorous. He hopes to snatch the "boon," and I hope to end this matter once and for all.
 
-**Commander Ivan:** Then he and his bandit forces now belong to Manus Vindictae.
+<strong>Commander Ivan:</strong> Then he and his bandit forces now belong to Manus Vindictae.
 
-**Igor:** He works with them as an ally, not a follower. He has not undergone the mask trial. Likely his arrogance is the reason.
+<strong>Igor:</strong> He works with them as an ally, not a follower. He has not undergone the mask trial. Likely his arrogance is the reason.
 
-**Commander Ivan:** Whether he has joined the Manus or not, it matters little.
+<strong>Commander Ivan:</strong> Whether he has joined the Manus or not, it matters little.
 
-**Commander Ivan:** These differences of opinion among you rebels are the cause of the Don's suffering. If an ounce of duty is left in you, end it. Quickly.
+<strong>Commander Ivan:</strong> These differences of opinion among you rebels are the cause of the Don's suffering. If an ounce of duty is left in you, end it. Quickly.
 
-**Igor:** I will launch an attack on Krutov when the time is right, but the battle will be hard-fought.
+<strong>Igor:</strong> I will launch an attack on Krutov when the time is right, but the battle will be hard-fought.
 
-The admiral frankly admits the trouble his army is facing.
+<em>The admiral frankly admits the trouble his army is facing.</em>
 
-**Igor:** I'm sure you already have some information, but Krutov is more powerful than you think.
+<strong>Igor:</strong> I'm sure you already have some information, but Krutov is more powerful than you think.
 
-**Igor:** Zeno weapons, Manus troops, the backing of Don warlords—he has them all. My army alone cannot defeat him.
+<strong>Igor:</strong> Zeno weapons, Manus troops, the backing of Don warlords—he has them all. My army alone cannot defeat him.
 
-**Igor:** That is why I ask your cooperation. With the Cavalry Corps, we will outnumber them. We will have the advantage.
+<strong>Igor:</strong> That is why I ask your cooperation. With the Cavalry Corps, we will outnumber them. We will have the advantage.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-Igor's words are like a shashka sunk into the mud, waiting for the other to pull it free.
+<em>Igor's words are like a shashka sunk into the mud, waiting for the other to pull it free.</em>
 
-Across the plain, tens of thousands of soldiers still face one another in tense silence.
+<em>Across the plain, tens of thousands of soldiers still face one another in tense silence.</em>
 
-**Commander Ivan:** Are you sure you know what you're doing?
+<strong>Commander Ivan:</strong> Are you sure you know what you're doing?
 
-**Igor:** I'm sure. And I hope I have proven my sincerity.
+<strong>Igor:</strong> I'm sure. And I hope I have proven my sincerity.
 
-**Igor:** This serves all parties. You will bring peace to the Don, and the Timekeeper will learn what she seeks of Urd.
+<strong>Igor:</strong> This serves all parties. You will bring peace to the Don, and the Timekeeper will learn what she seeks of Urd.
 
-**Igor:** If you agree, everything will be settled within a week. You have my word.
+<strong>Igor:</strong> If you agree, everything will be settled within a week. You have my word.
 
-**Igor:** The sunlight is fading, so is our time. I hope the deal can be made now.
+<strong>Igor:</strong> The sunlight is fading, so is our time. I hope the deal can be made now.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** It is simple to denounce the evildoer, and far more difficult to understand them.
-
-> **Title card：** The Negotiators and the Judge
-
-A shallow valley separates the two armies.
-
-The wind stirs seeds and dust. The warhorses grow restless under the eerie silence.
-
-**Zeno Officer I**：I'll be damned. It's really him—Igor. After all this time, he just shows up here in Bereggrad? What's he trying to do, exactly?
-
-**Zeno Officer II**：Whatever it is, he should do it soon so we can end him. I bet he wants to take his chances against us too.
-
-**Zeno Officer III**：Not so fast. You know Igor parted ways with Manus Vindictae after the Antarctic operation.
-
-**Zeno Officer I**：Are you on that traitor's side?
-
-**Zeno Officer II**：He parted ways with us too!
-
-The roar of broom engines on their return flight briefly drowns out the quarrel below.
-
-**Zeno Officer III**：Alright, alright! Quit your bickering! The flight unit's back.
-
-**Zeno Officer III**：It's all up to the commander now.
-
-The commander lowers his telescope as he awaits the Flying Witches' news.
-
-Lilya emerges from a whirl of dust stirred up by the Su-02ве.
-
-**Commander Ivan**：Status?
-
-**Lilya**：It's weird. It's Igor all right, Triple-As and all, but they didn't attack.
-
-**Lilya**：I flew low, too, even looked eye-to-eye with the soldiers, but they still held fire.
-
-**Lilya**：As for the city, there's no signs of damage or Igor's men.
-
-**Sternova**：His soldiers are all outside the city?
-
-**Lilya**：Yeah. Got his main force positioned along the main road to it. It's like he wants us to see him.
-
-**Commander Ivan**：He wants us to see him.
-
-**Lilya**：If he wanted to stop our advance, capturing the city would've been the best bet.
-
-**Lilya**：It's almost like he's welcoming us.
-
-**Commander Ivan**：...
-
-The commander raises his telescope again. This time, he spots a soldier riding out from Igor's army.
-
-**Commander Ivan**：What?
-
-The messenger crosses the ground between the two forces, drawing closer to the cavalry. His rebel uniform causes quite a stir.
-
-**Lilya**：That's—
-
-**Commander Ivan**：Calm yourself, Lieutenant. A rider must assess the terrain before he takes to a gallop.
-
-The commander holds fire. The messenger reaches the cavalry formation and approaches the commander, escorted by a guard.
-
-**Ptolemy**：Commander Ivan Ivanovich. It's been a while.
-
-**Commander Ivan**：A long time indeed. What message do you bring, Ptolemy?
-
-The messenger stares straight into the commander's eyes, intent on carrying out the mission entrusted to him by his father.
-
-**Ptolemy**：Admiral Igor wishes to talk with you and the Timekeeper, who's currently under your protection.
-
-**Ptolemy**：There's something important he wants to discuss, about Bereggrad, the Don, and the Timekeeper's mission.
-
-**Vertin**：Igor has the information I need.
-
-**Commander Ivan**：Seems he knows why you're here. Though this could be a ploy.
-
-**Sonetto**：Hmm. It's too dangerous for the Timekeeper to meet Igor in person. They should speak via communication device instead.
-
-**Vertin**：They could easily have reached us through such devices. Given this message was brought by one of his most trusted subordinates ...
-
-**Vertin**：I don't think it's negotiable.
-
-**Vertin**：What are your thoughts, Commander?
-
-The commander finds himself the most unsure of his decision.
-
-**Commander Ivan**：I want to know his purpose here, and him stationing outside the city does look like a gesture of goodwill.
-
-**Commander Ivan**：That said, I shouldn't meet him in private. Word will surely reach the Joint Committee.
-
-**Vertin**：I understand your concerns. But either way, I'll meet him.
-
-**Sonetto**：Timekeeper?!
-
-**Vertin**：I currently have almost no information on my mission. I'd like to know what he has to say, even if it's a lie.
-
-The commander pauses to consider.
-
-**Commander Ivan**：Our orders are to avoid confrontation. Accepting his request may be the way to do that. But ...
-
-**Commander Ivan**：Whether I join the meeting is your decision.
-
-**Vertin**：Me?
-
-**Commander Ivan**：The Committee will not question your motivations. If I attend, let it be by your bidding.
-
-**Commander Ivan**：Then, if they question me, I will have my defense.
-
-**Vertin**：I see. I'll make the decision.
-
-**Sonetto**：But how can we ensure the safety of the Timekeeper and the others?
-
-**Lilya**：Meeting Igor, huh? Take me with you, Vertin. I'd like to hear what he's got to say.
-
-**Vertin**：Alright. I accept Igor's invitation, and I request the commander join me.
-
-**Vertin**：To ensure the safety of both parties, I suggest we each bring our own bodyguards. Lilya will be ours.
-
-**Sonetto**：You could use another, Timekeeper.
-
-**Vertin**：Sonetto, you're the only one who knows the details of the mission besides myself. One of us should stay in a safe place.
-
-**Lilya**：Relax. I'll bring Vertin back in one piece.
-
-**Sonetto**：Understood. Please be careful, Timekeeper. I'll prepare a teleport disk for you.
-
-**Commander Ivan**：So it stands. I'll send a rider to Igor's messenger.
-
-**Commander Ivan**：We meet on the open plain, within striking distance of both sides.
-
-<speed=2>In that space between armies, the air seems to tighten under the antagonistic stares of the opposing sides.
-
-<speed=2>Tens of thousands of eyes are fixed on the few figures at the center of the valley. They walk toward each other across the open grassland.
-
-**Vertin**：...
-
-Igor arrives first at the designated location and waits patiently.
-
-He stands alone, not a single guard at his side.
-
-**Igor**：I'm sorry that this is the way we meet again.
-
-**Vertin**：I feel the same, Igor. What did you want to talk about?
-
-The rebel leader seems unfazed by his opponent's omission of rank.
-
-**Igor**：After the last "Storm," you helped Moldir escape Antarctica and avoid investigation by the Foundation. You have my thanks.
-
-**Vertin**：She provided us valuable support. I simply returned the favor.
-
-**Lilya**：If that's all you got to say, then send a thank-you letter. Get to the point: what do you want?
-
-Igor glances at Ivan, who watches in silence.
-
-**Igor**：There are some matters I want to clarify.
-
-**Lilya**：Where you want to start? From the first time you put on the Zeno uniform? Or from São Paulo?
-
-**Igor**：São Paulo. Let's start there.
-
-To everyone's surprise, the admiral lets out the city's name. The sound of it almost stings.
-
-The corner of Ivan's eye twitches.
-
-**Igor**：Before I arrived in São Paulo, I struck a deal with the "dead" Arcana.
-
-**Vertin**：You communicated with Arcana after her death?
-
-**Igor**：Yes. You witnessed the events in Antarctica. I trust there is no need to explain why I heard Her voice.
-
-**Igor**：Death and resurrection are part of the myth She aimed to construct. I refused to become Her follower, but I desperately needed the reward only She could provide.
-
-**Vertin**：Arcana needed Urd to complete her resurrection ritual. What did you need?
-
-**Igor**：A true shelter.
-
-**Igor**：A "boon," a "hidden place," a "promise" from the Surpassing Excellence. She used many words for this little cube.
-
-**Vertin**：...
-
-**Igor**：Is it familiar to you, Timekeeper?
-
-**Vertin**：The material's similar to the Tear of Comala.
-
-**Igor**：The origin is the same, but their function is different.
-
-Igor clenches his fist, and the black cube disappears.
-
-**Vertin**：Why make a deal with Arcana if just to avoid the "Storm"? The Foundation already provides you shelter.
-
-**Igor**：When you learn of Urd and the Amber Room, you will understand why I cannot trust the Foundation's promises. They have chosen a perilous path.
-
-The name, mentioned too many times of late, plucks at a golden thread in her mind.
-
-**Vertin**：You know about the Amber Room too.
-
-**Igor**：I know what led you here—Urd, Amber Room—the words appear together. But whoever gave you this intelligence likely knows little more than that.
-
-**Igor**：Bereggrad is not a large city. But without guidance, you will never find the Amber Room, even if you turn it inside out.
-
-**Igor**：Fortunately, its location is not a secret to me.
-
-**Igor**：Because I was involved in it all.
-
-**Vertin**：How much more do you know?
-
-**Igor**：No more questions. I am no longer bound by the Foundation's confidentiality rules. I can lead you directly to the answers.
-
-Igor gives them space to consider the deal, then turns to the cavalry commander, who has not spoken a word.
-
-**Igor**：Ivan, I know you care deeply for the Don. I admit some responsibility for the looting of the upstream villages.
-
-**Commander Ivan**：Then it was you?
-
-**Igor**：It was Krutov.
-
-**Commander Ivan**：Krutov? Hah. He or you, what difference is there? He betrayed Zeno at your side in São Paulo. He follows your orders.
-
-**Igor**：Not since Antarctica. With the new era, Krutov has taken his own path. We have some differences of opinion.
-
-**Igor**：The Manus deal was a one-off, but Krutov wants more.
-
-**Igor**：He believed our reward should be greater, that receiving only a small black cube was like pleasing a child with a toy.
-
-**Lilya**：A traitor among traitors. Guess people do get what they deserve.
-
-**Igor**：Sharp. You're right. I should've known that without Zeno, his desire would grow beyond my control. I will take the blame for his madness.
-
-**Lilya**：And for the Zeno soldiers you killed in São Paulo.
-
-**Igor**：I will not deny it. And I will atone.
-
-**Igor**：But I must first stop what Krutov has done to the Don basin.
-
-**Igor**：I trusted him—trained him under my command—but failed to see his inflating ambition. I did not snuff it when I had the chance.
-
-**Igor**：In the end, he built an army, from my soldiers and weapons, and from the Manus and other sources.
-
-**Igor**：In this era, our relationship has become rancorous. He hopes to snatch the "boon," and I hope to end this matter once and for all.
-
-**Commander Ivan**：Then he and his bandit forces now belong to Manus Vindictae.
-
-**Igor**：He works with them as an ally, not a follower. He has not undergone the mask trial. Likely his arrogance is the reason.
-
-**Commander Ivan**：Whether he has joined the Manus or not, it matters little.
-
-**Commander Ivan**：These differences of opinion among you rebels are the cause of the Don's suffering. If an ounce of duty is left in you, end it. Quickly.
-
-**Igor**：I will launch an attack on Krutov when the time is right, but the battle will be hard-fought.
-
-The admiral frankly admits the trouble his army is facing.
-
-**Igor**：I'm sure you already have some information, but Krutov is more powerful than you think.
-
-**Igor**：Zeno weapons, Manus troops, the backing of Don warlords—he has them all. My army alone cannot defeat him.
-
-**Igor**：That is why I ask your cooperation. With the Cavalry Corps, we will outnumber them. We will have the advantage.
-
-**Commander Ivan**：...
-
-Igor's words are like a shashka sunk into the mud, waiting for the other to pull it free.
-
-Across the plain, tens of thousands of soldiers still face one another in tense silence.
-
-**Commander Ivan**：Are you sure you know what you're doing?
-
-**Igor**：I'm sure. And I hope I have proven my sincerity.
-
-**Igor**：This serves all parties. You will bring peace to the Don, and the Timekeeper will learn what she seeks of Urd.
-
-**Igor**：If you agree, everything will be settled within a week. You have my word.
-
-**Igor**：The sunlight is fading, so is our time. I hope the deal can be made now.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Keyword
 
@@ -5063,9 +2805,21 @@ Across the plain, tens of thousands of soldiers still face one another in tense 
 
 A Note From Sonetto
 
-Timekeeper, Regarding the slips of paper covered in unknown symbols that were tucked into Mr. Creius's letter—I spent some time analyzing them and eventually found relevant information in an old tome in the library. They follow an ancient and rarely used encryption method. I deciphered them and extracted several key fragments from the mass of meaningless character strings. I've transcribed them below: █ █∮Ω≈ Bereggrad Ψ∫λ∂∇█ █ █ █∮Ω≈ List Ψ∫λ Amber Room ∂∇█ █ █ █∮Ω≈ The Foundation Ψ∫λ Related ∂∇█ █ █ █∮Ω≈ Secret Ψ∫λ Experiment ∂∇█ █ █ █∮Ω≈ Urd Ψ∫λ∂∇█ █
+Timekeeper,
 
+Regarding the slips of paper covered in unknown symbols that were tucked into Mr. Creius's letter—I spent some time analyzing them and eventually found relevant information in an old tome in the library.
 
+They follow an ancient and rarely used encryption method. I deciphered them and extracted several key fragments from the mass of meaningless character strings. I've transcribed them below:
+
+█ █∮Ω≈ Bereggrad Ψ∫λ∂∇█ █
+
+█ █∮Ω≈ List Ψ∫λ Amber Room ∂∇█ █
+
+█ █∮Ω≈ The Foundation Ψ∫λ Related ∂∇█ █
+
+█ █∮Ω≈ Secret Ψ∫λ Experiment ∂∇█ █
+
+█ █∮Ω≈ Urd Ψ∫λ∂∇█ █
 
 ---
 
@@ -5075,1202 +2829,597 @@ Timekeeper, Regarding the slips of paper covered in unknown symbols that were tu
 > Comrades may be united in loyalty or by other means—hatred will do.
 
 <!-- reader-body:start -->
-Under the cover of night, the Zeno Cavalry Corps resumes its march toward Bereggrad.
+<em>Under the cover of night, the Zeno Cavalry Corps resumes its march toward Bereggrad.</em>
 
-The Gryphon Legion holds position by the main road to the city. Both armies remain on high alert.
+<em>The Gryphon Legion holds position by the main road to the city. Both armies remain on high alert.</em>
 
-Alone on the fields comes the slow crunch of two pairs of heavy boots.
+<em>Alone on the fields comes the slow crunch of two pairs of heavy boots.</em>
 
-**Igor:** It must have taken some convincing, especially with Sternova. She's rarely easy to sway.
+<strong>Igor:</strong> It must have taken some convincing, especially with Sternova. She's rarely easy to sway.
 
-**Commander Ivan:** I swore it would bring peace to the Don. Sabina objected, of course. "Once a traitor, always a traitor." Her exact words.
+<strong>Commander Ivan:</strong> I swore it would bring peace to the Don. Sabina objected, of course. "Once a traitor, always a traitor." Her exact words.
 
-**Igor:** She's right.
+<strong>Igor:</strong> She's right.
 
-Igor pulls back his sleeve. A circle of neatly inscribed symbols glows faintly on his scarred arm.
+<em>Igor pulls back his sleeve. A circle of neatly inscribed symbols glows faintly on his scarred arm.</em>
 
-**Igor:** The arcane incantation customized by Zeno for every arcanist commander, preventing the misuse of arcane skills.
+<strong>Igor:</strong> The arcane incantation customized by Zeno for every arcanist commander, preventing the misuse of arcane skills.
 
-**Igor:** Never thought I'd see it again.
+<strong>Igor:</strong> Never thought I'd see it again.
 
-**Commander Ivan:** Your arcane skill can vanish an army in an instant. I must take precautions.
+<strong>Commander Ivan:</strong> Your arcane skill can vanish an army in an instant. I must take precautions.
 
-**Igor:** Ever cautious. Good. Though, I'm surprised you still remember how to write it.
+<strong>Igor:</strong> Ever cautious. Good. Though, I'm surprised you still remember how to write it.
 
-**Commander Ivan:** I knew a day would come when I'd need it. I never thought it would be for this.
+<strong>Commander Ivan:</strong> I knew a day would come when I'd need it. I never thought it would be for this.
 
-The commander has no desire to pursue the topic. He looks away.
+<em>The commander has no desire to pursue the topic. He looks away.</em>
 
-**Commander Ivan:** Keep your promise. The Hawks are circling. They will devour me and Somme if given the chance.
+<strong>Commander Ivan:</strong> Keep your promise. The Hawks are circling. They will devour me and Somme if given the chance.
 
-**Igor:** I know the Foundation wants no conflict between the cavalry and me, and the Timekeeper must have promised to vouch for you. Her words will not go unheard.
+<strong>Igor:</strong> I know the Foundation wants no conflict between the cavalry and me, and the Timekeeper must have promised to vouch for you. Her words will not go unheard.
 
-**Igor:** Were it not for the Timekeeper's mission in Bereggrad, they would have ordered you to leave the Don immediately. No two-week buffer.
+<strong>Igor:</strong> Were it not for the Timekeeper's mission in Bereggrad, they would have ordered you to leave the Don immediately. No two-week buffer.
 
-**Commander Ivan:** How did you learn this?
+<strong>Commander Ivan:</strong> How did you learn this?
 
-**Igor:** I do not need interception to know what the Joint Committee thinks, provided their membership remains unchanged.
+<strong>Igor:</strong> I do not need interception to know what the Joint Committee thinks, provided their membership remains unchanged.
 
-**Igor:** You're a Cossack, so they sent you here to recruit new riders. For the same reason, they do not want you stationed here in your hometown.
+<strong>Igor:</strong> You're a Cossack, so they sent you here to recruit new riders. For the same reason, they do not want you stationed here in your hometown.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** Don't speak like you know me, Igor. You and I are no longer brothers.
+<strong>Commander Ivan:</strong> Don't speak like you know me, Igor. You and I are no longer brothers.
 
-**Commander Ivan:** Demotion, imprisonment—no matter what they hang upon me, I will do what I must to defend my home.
+<strong>Commander Ivan:</strong> Demotion, imprisonment—no matter what they hang upon me, I will do what I must to defend my home.
 
-Igor's eyes follow the river upstream to Bereggrad's low rooftops gleaming beneath the starry sky.
+<em>Igor's eyes follow the river upstream to Bereggrad's low rooftops gleaming beneath the starry sky.</em>
 
-**Igor:** We were born and raised on this land. We both bade farewell to our families that day, leaving Bereggrad and the steppe for the cold walls of Zeno.
+<strong>Igor:</strong> We were born and raised on this land. We both bade farewell to our families that day, leaving Bereggrad and the steppe for the cold walls of Zeno.
 
-**Igor:** On a fine day, you can make out the church spire from here.
+<strong>Igor:</strong> On a fine day, you can make out the church spire from here.
 
-**Igor:** The city is not as large as it was in 99. Back then, we could easily see the suburbs too.
+<strong>Igor:</strong> The city is not as large as it was in 99. Back then, we could easily see the suburbs too.
 
-**Commander Ivan:** Many things are different. All this will be washed away in time. Do not put too much weight on it.
+<strong>Commander Ivan:</strong> Many things are different. All this will be washed away in time. Do not put too much weight on it.
 
-**Igor:** But the steppe remains unchanged, and so do her people. The smell of grass and dirt is no different than at the century's end.
+<strong>Igor:</strong> But the steppe remains unchanged, and so do her people. The smell of grass and dirt is no different than at the century's end.
 
-**Commander Ivan:** I still cannot trust you. Krutov is but one stain on the Don. There are many more to be blotted.
+<strong>Commander Ivan:</strong> I still cannot trust you. Krutov is but one stain on the Don. There are many more to be blotted.
 
-**Commander Ivan:** The Golden Famine will strip the steppe bare. Her people will either starve or leave.
+<strong>Commander Ivan:</strong> The Golden Famine will strip the steppe bare. Her people will either starve or leave.
 
-**Commander Ivan:** Most will have to live off their food stores. Some poor folk have none at all.
+<strong>Commander Ivan:</strong> Most will have to live off their food stores. Some poor folk have none at all.
 
-**Igor:** What does the Foundation believe to be the cause?
+<strong>Igor:</strong> What does the Foundation believe to be the cause?
 
-**Commander Ivan:** They haven't investigated. The Foundation is stretched thin. The steppe is not worth their focus.
+<strong>Commander Ivan:</strong> They haven't investigated. The Foundation is stretched thin. The steppe is not worth their focus.
 
-**Commander Ivan:** Hah. Our best hope may be the next "Storm." If it is kind, the Don will wake as she should in the next era.
+<strong>Commander Ivan:</strong> Hah. Our best hope may be the next "Storm." If it is kind, the Don will wake as she should in the next era.
 
-Igor lets Ivan's almost cruel joke pass.
+<em>Igor lets Ivan's almost cruel joke pass.</em>
 
-**Igor:** This heat is the result of an arcane ritual.
+<strong>Igor:</strong> This heat is the result of an arcane ritual.
 
-**Commander Ivan:** A ritual? Bending the weather over the entire lower Don? How can it be done?
+<strong>Commander Ivan:</strong> A ritual? Bending the weather over the entire lower Don? How can it be done?
 
-**Messenger:** Commander!
+<strong>Messenger:</strong> Commander!
 
-The messenger's shout cuts the conversation short.
+<em>The messenger's shout cuts the conversation short.</em>
 
-He runs up to them and bends over, hands on his thighs as he attempts to catch his breath.
+<em>He runs up to them and bends over, hands on his thighs as he attempts to catch his breath.</em>
 
-**Commander Ivan:** Yes?
+<strong>Commander Ivan:</strong> Yes?
 
-The messenger's breathing is unsettled, not from weariness, but from sheer fear.
+<em>The messenger's breathing is unsettled, not from weariness, but from sheer fear.</em>
 
-He turns to the Zeno rebel leader with a curious expression on his face.
+<em>He turns to the Zeno rebel leader with a curious expression on his face.</em>
 
-**Messenger:** Igor ...
+<strong>Messenger:</strong> Igor ...
 
-He mumbles something imperceptible to himself, gradually steadying his breathing.
+<em>He mumbles something imperceptible to himself, gradually steadying his breathing.</em>
 
-And the moment he straightens up, he whips out a pistol.
+<em>And the moment he straightens up, he whips out a pistol.</em>
 
-**Messenger:** This is for Alyosha!
+<strong>Messenger:</strong> This is for Alyosha!
 
-**Igor:** Hrgh!
+<strong>Igor:</strong> Hrgh!
 
-Igor staggers back two steps and drops to one knee.
+<em>Igor staggers back two steps and drops to one knee.</em>
 
-The messenger's trembling hand throws the shot off course, denying the bullet its deadly purpose.
+<em>The messenger's trembling hand throws the shot off course, denying the bullet its deadly purpose.</em>
 
-After a brief moment of shock, the commander lunges forward to seize the messenger's wrist.
+<em>After a brief moment of shock, the commander lunges forward to seize the messenger's wrist.</em>
 
-**Commander Ivan:** Soldier! What do you think you're doing?
+<strong>Commander Ivan:</strong> Soldier! What do you think you're doing?
 
-He forces the messenger's face to the ground. He tastes the dirt of his home with every word he roars.
+<em>He forces the messenger's face to the ground. He tastes the dirt of his home with every word he roars.</em>
 
-**Messenger:** Alyosha, my brother. You killed him!
+<strong>Messenger:</strong> Alyosha, my brother. You killed him!
 
-**Messenger:** You killed him in São Paulo!
+<strong>Messenger:</strong> You killed him in São Paulo!
 
-**Messenger:** Why did you do it? Because he wasn't an arcanist? Because he wouldn't help you cozy up to the Manus scum?
+<strong>Messenger:</strong> Why did you do it? Because he wasn't an arcanist? Because he wouldn't help you cozy up to the Manus scum?
 
-No one answers. Besides his struggling, the night returns to silence.
+<em>No one answers. Besides his struggling, the night returns to silence.</em>
 
-**Commander Ivan:** Your commanders may execute any soldier who sabotages the army's strategic goals as a traitor. This is Zeno law.
+<strong>Commander Ivan:</strong> Your commanders may execute any soldier who sabotages the army's strategic goals as a traitor. This is Zeno law.
 
-**Igor:** ...
+<strong>Igor:</strong> ...
 
-Igor rises slowly and grips the military identification tag hanging against his chest. A dent remains where the bullet struck.
+<em>Igor rises slowly and grips the military identification tag hanging against his chest. A dent remains where the bullet struck.</em>
 
-He is as calm as the silent nights of the Don. He steps forward and kicks the fallen pistol away.
+<em>He is as calm as the silent nights of the Don. He steps forward and kicks the fallen pistol away.</em>
 
-**Igor:** Let him go.
+<strong>Igor:</strong> Let him go.
 
-**Commander Ivan:** This is my army. You have no say here.
+<strong>Commander Ivan:</strong> This is my army. You have no say here.
 
-Not far off, a few warhorses neigh. Torches quickly light up the dark like streetlights.
+<em>Not far off, a few warhorses neigh. Torches quickly light up the dark like streetlights.</em>
 
-**Messenger:** Let go of me!
+<strong>Messenger:</strong> Let go of me!
 
-The messenger struggles free of Ivan's grasp, rolls down the slope, and vanishes into the marching column. One by one, the torches go out.
+<em>The messenger struggles free of Ivan's grasp, rolls down the slope, and vanishes into the marching column. One by one, the torches go out.</em>
 
-**Commander Ivan:** Damn it!
+<strong>Commander Ivan:</strong> Damn it!
 
-The commander fires several shots but hits nothing.
+<em>The commander fires several shots but hits nothing.</em>
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-**Ptolemy:** Father!
+<strong>Ptolemy:</strong> Father!
 
-Igor's ever-loyal son rushes over.
+<em>Igor's ever-loyal son rushes over.</em>
 
-**Ptolemy:** Burakov, don't even think about protecting that bastard.
+<strong>Ptolemy:</strong> Burakov, don't even think about protecting that bastard.
 
-Igor raises a hand and turns to the commander.
+<em>Igor raises a hand and turns to the commander.</em>
 
-**Igor:** I'm letting it go, and so are you.
+<strong>Igor:</strong> I'm letting it go, and so are you.
 
-**Igor:** Many of your cavalry have long served Zeno. They will protect him. Pursuing this will only undermine morale.
+<strong>Igor:</strong> Many of your cavalry have long served Zeno. They will protect him. Pursuing this will only undermine morale.
 
-**Igor:** Nothing matters more than unity in the army. I taught you this.
+<strong>Igor:</strong> Nothing matters more than unity in the army. I taught you this.
 
-**Igor:** Your cavalry must be united—brothers and sisters on the battlefield. This is what they are: a family.
+<strong>Igor:</strong> Your cavalry must be united—brothers and sisters on the battlefield. This is what they are: a family.
 
-After a few deep breaths, Ivan returns his pistol to its holster.
+<em>After a few deep breaths, Ivan returns his pistol to its holster.</em>
 
-**Commander Ivan:** The hatred of those who once trusted you, a bullet to the chest, Krutov's betrayal, a "home" soon to be aflame ...
+<strong>Commander Ivan:</strong> The hatred of those who once trusted you, a bullet to the chest, Krutov's betrayal, a "home" soon to be aflame ...
 
-**Commander Ivan:** Remember what you have wrought, Igor.
+<strong>Commander Ivan:</strong> Remember what you have wrought, Igor.
 
-**Igor:** I can never forget.
+<strong>Igor:</strong> I can never forget.
 
-**Igor:** About the ritual that caused the Golden Famine.
+<strong>Igor:</strong> About the ritual that caused the Golden Famine.
 
-**Igor:** It was Manus Vindictae's doing, composed of multiple rites. Their goal is to expand west. First the Don, then the Dnieper.
+<strong>Igor:</strong> It was Manus Vindictae's doing, composed of multiple rites. Their goal is to expand west. First the Don, then the Dnieper.
 
-**Igor:** Soon, millions of square kilometers of land will grow no crops. All of Europe will face hunger.
+<strong>Igor:</strong> Soon, millions of square kilometers of land will grow no crops. All of Europe will face hunger.
 
-**Commander Ivan:** What sort of ritualist has the power to change the weather over such an area?
+<strong>Commander Ivan:</strong> What sort of ritualist has the power to change the weather over such an area?
 
-**Igor:** Remember, Ivan, our enemy is a resurrected "deity."
+<strong>Igor:</strong> Remember, Ivan, our enemy is a resurrected "deity."
 
-With Ptolemy's support, Igor makes his way down the slope.
+<em>With Ptolemy's support, Igor makes his way down the slope.</em>
 
-**Ritualist:** Keep breathing.
+<strong>Ritualist:</strong> Keep breathing.
 
-The ritualist lifts a censer above her head. Colorful fumes spill from its veins.
+<em>The ritualist lifts a censer above her head. Colorful fumes spill from its veins.</em>
 
-**Captive:** ...
+<strong>Captive:</strong> ...
 
-They creep around the bound captive like a gaseous myriapod.
+<em>They creep around the bound captive like a gaseous myriapod.</em>
 
-**Captive:** Urrghh ...
+<strong>Captive:</strong> Urrghh ...
 
-**Captive:** Ahh—
+<strong>Captive:</strong> Ahh—
 
-**Krutov:** ...
+<strong>Krutov:</strong> ...
 
-Krutov raises an eyebrow of contempt at the horrifying display.
+<em>Krutov raises an eyebrow of contempt at the horrifying display.</em>
 
-**Krutov:** Is he dead?
+<strong>Krutov:</strong> Is he dead?
 
-The ritualist gives the censer a wave. The fumes rush back inside in an instant.
+<em>The ritualist gives the censer a wave. The fumes rush back inside in an instant.</em>
 
-**Ritualist:** I overestimated the human's mental capacity. Next time, I won't make the same mistake.
+<strong>Ritualist:</strong> I overestimated the human's mental capacity. Next time, I won't make the same mistake.
 
-**Krutov:** Why not bring them to the Iceberg? Or do you aim to monopolize the fruits of the experiment?
+<strong>Krutov:</strong> Why not bring them to the Iceberg? Or do you aim to monopolize the fruits of the experiment?
 
-**Ritualist:** Every glorious achievement is Hers.
+<strong>Ritualist:</strong> Every glorious achievement is Hers.
 
-The ritualist's answer is vague. Krutov waves a hand, signaling a soldier to drag the body away.
+<em>The ritualist's answer is vague. Krutov waves a hand, signaling a soldier to drag the body away.</em>
 
-**Krutov:** I have no time for your little experiments. My army departs for Bereggrad in two hours.
+<strong>Krutov:</strong> I have no time for your little experiments. My army departs for Bereggrad in two hours.
 
-**Ritualist:** Bereggrad?
+<strong>Ritualist:</strong> Bereggrad?
 
-The news clearly catches her off guard.
+<em>The news clearly catches her off guard.</em>
 
-**Ritualist:** We will eventually conquer the city—plunder it of its wealth and vitality. But departing now, you say? There were no such orders from the Iceberg.
+<strong>Ritualist:</strong> We will eventually conquer the city—plunder it of its wealth and vitality. But departing now, you say? There were no such orders from the Iceberg.
 
-**Ritualist:** Starvation will be our enemy's end.
+<strong>Ritualist:</strong> Starvation will be our enemy's end.
 
-**Krutov:** She entrusted me an army and the power to deploy them. Now that Igor and Ivan have met, they are sure to head to Bereggrad. I must stop them.
+<strong>Krutov:</strong> She entrusted me an army and the power to deploy them. Now that Igor and Ivan have met, they are sure to head to Bereggrad. I must stop them.
 
-The low growl of engines rolls in. The transport unit responsible for heavy weapons is departing.
+<em>The low growl of engines rolls in. The transport unit responsible for heavy weapons is departing.</em>
 
-**Krutov:** My army is ready. This is my chance to eliminate Igor for good.
+<strong>Krutov:</strong> My army is ready. This is my chance to eliminate Igor for good.
 
-**Krutov:** If you won't give me the "boon," I will take it myself.
+<strong>Krutov:</strong> If you won't give me the "boon," I will take it myself.
 
-**Ritualist:** The loss of one rite will affect the efficacy of many others.
+<strong>Ritualist:</strong> The loss of one rite will affect the efficacy of many others.
 
-**Ritualist:** If the weather cools and winter returns, our attack on the Eastern Front will be jeopardized. Our entire project will be delayed.
+<strong>Ritualist:</strong> If the weather cools and winter returns, our attack on the Eastern Front will be jeopardized. Our entire project will be delayed.
 
-**Ritualist:** Your privilege has its limits, General. You and your followers will accept the trial. It is only a matter of time.
+<strong>Ritualist:</strong> Your privilege has its limits, General. You and your followers will accept the trial. It is only a matter of time.
 
-**Krutov:** Watch your tone, Ritualist. You never asked Igor and his men to wear the mask. You have no right to ask us.
+<strong>Krutov:</strong> Watch your tone, Ritualist. You never asked Igor and his men to wear the mask. You have no right to ask us.
 
-He presses his gun against the ritualist's forehead. But she doesn't flinch. She grins.
+<em>He presses his gun against the ritualist's forehead. But she doesn't flinch. She grins.</em>
 
-**Krutov:** Igor is a weak, indecisive coward who doesn't dare face his true desires. I am greater than he will ever be.
+<strong>Krutov:</strong> Igor is a weak, indecisive coward who doesn't dare face his true desires. I am greater than he will ever be.
 
-**Ritualist:** Do you think a gun to the head will scare me? Death is but a return to Her embrace.
+<strong>Ritualist:</strong> Do you think a gun to the head will scare me? Death is but a return to Her embrace.
 
-**Ritualist:** She will resurrect all arcanists—clarify our deeds. I will die with Her name on my lips.
+<strong>Ritualist:</strong> She will resurrect all arcanists—clarify our deeds. I will die with Her name on my lips.
 
-Krutov lowers his gun.
+<em>Krutov lowers his gun.</em>
 
-**Krutov:** Monsters.
+<strong>Krutov:</strong> Monsters.
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-He looks on as one of Krutov's soldiers drags a fresh corpse from the camp.
+<em>He looks on as one of Krutov's soldiers drags a fresh corpse from the camp.</em>
 
-For the man who is already dead, this moment feels closer to withering.
+<em>For the man who is already dead, this moment feels closer to withering.</em>
 
-**Charon:** How many more will die for this?
+<strong>Charon:</strong> How many more will die for this?
 
-**Manus Soldier:** ...
+<strong>Manus Soldier:</strong> ...
 
-The soldier glances at him. Without a word, he lowers his head and walks away. Charon feels a stronger pressure closing in on him.
+<em>The soldier glances at him. Without a word, he lowers his head and walks away. Charon feels a stronger pressure closing in on him.</em>
 
-**Krutov:** They die because of you, Charon. The decision was yours.
+<strong>Krutov:</strong> They die because of you, Charon. The decision was yours.
 
-Charon turns back.
+<em>Charon turns back.</em>
 
-**Charon:** If joining you will teach you to respect life, then, I will do so.
+<strong>Charon:</strong> If joining you will teach you to respect life, then, I will do so.
 
-**Charon:** But it is unclear what difference my choice will make. These people will still die by your hand, only for another cause.
+<strong>Charon:</strong> But it is unclear what difference my choice will make. These people will still die by your hand, only for another cause.
 
-**Krutov:** I am not so deranged as the Manus. I simply value efficiency.
+<strong>Krutov:</strong> I am not so deranged as the Manus. I simply value efficiency.
 
-**Charon:** If you are not one of them, if you detest their behavior, why do you work for them?
+<strong>Charon:</strong> If you are not one of them, if you detest their behavior, why do you work for them?
 
-**Krutov:** They work for me. These lunatics know nothing of military tactics.
+<strong>Krutov:</strong> They work for me. These lunatics know nothing of military tactics.
 
-**Krutov:** They simply point in a direction and let their entire force loose.
+<strong>Krutov:</strong> They simply point in a direction and let their entire force loose.
 
-Krutov pauses.
+<em>Krutov pauses.</em>
 
-**Krutov:** What similarity could I possibly have with them?
+<strong>Krutov:</strong> What similarity could I possibly have with them?
 
-**Charon:** You both start wars, bringing destruction and bloodshed wherever you walk.
+<strong>Charon:</strong> You both start wars, bringing destruction and bloodshed wherever you walk.
 
-**Krutov:** \*scoff\* Our purposes are different.
+<strong>Krutov:</strong> \*scoff\* Our purposes are different.
 
-**Charon:** It doesn't seem so different to me.
+<strong>Charon:</strong> It doesn't seem so different to me.
 
-**Krutov:** A pity you have to go. It's rare I meet someone worth more than a few words of conversation.
+<strong>Krutov:</strong> A pity you have to go. It's rare I meet someone worth more than a few words of conversation.
 
-Charon fails to grasp the implication behind Krutov's words. He only sees a soldier approaching with a black horse.
+<em>Charon fails to grasp the implication behind Krutov's words. He only sees a soldier approaching with a black horse.</em>
 
-**Charon:** Andreas?
+<strong>Charon:</strong> Andreas?
 
-**Andreas:** Neigh ...
+<strong>Andreas:</strong> Neigh ...
 
-**Charon:** ...?
+<strong>Charon:</strong> ...?
 
-Before he even realizes it, he is bound with rope by the two soldiers behind him.
+<em>Before he even realizes it, he is bound with rope by the two soldiers behind him.</em>
 
-**Charon:** Why do you bind me? The ritualist has already limited my movement.
+<strong>Charon:</strong> Why do you bind me? The ritualist has already limited my movement.
 
-**Krutov:** I have other plans for you.
+<strong>Krutov:</strong> I have other plans for you.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Comrades may be united in loyalty or by other means—hatred will do.
-
-> **Title card：** White Night
-
-Under the cover of night, the Zeno Cavalry Corps resumes its march toward Bereggrad.
-
-The Gryphon Legion holds position by the main road to the city. Both armies remain on high alert.
-
-Alone on the fields comes the slow crunch of two pairs of heavy boots.
-
-**Igor**：It must have taken some convincing, especially with Sternova. She's rarely easy to sway.
-
-**Commander Ivan**：I swore it would bring peace to the Don. Sabina objected, of course. "Once a traitor, always a traitor." Her exact words.
-
-**Igor**：She's right.
-
-Igor pulls back his sleeve. A circle of neatly inscribed symbols glows faintly on his scarred arm.
-
-**Igor**：The arcane incantation customized by Zeno for every arcanist commander, preventing the misuse of arcane skills.
-
-**Igor**：Never thought I'd see it again.
-
-**Commander Ivan**：Your arcane skill can vanish an army in an instant. I must take precautions.
-
-**Igor**：Ever cautious. Good. Though, I'm surprised you still remember how to write it.
-
-**Commander Ivan**：I knew a day would come when I'd need it. I never thought it would be for this.
-
-The commander has no desire to pursue the topic. He looks away.
-
-**Commander Ivan**：Keep your promise. The Hawks are circling. They will devour me and Somme if given the chance.
-
-**Igor**：I know the Foundation wants no conflict between the cavalry and me, and the Timekeeper must have promised to vouch for you. Her words will not go unheard.
-
-**Igor**：Were it not for the Timekeeper's mission in Bereggrad, they would have ordered you to leave the Don immediately. No two-week buffer.
-
-**Commander Ivan**：How did you learn this?
-
-**Igor**：I do not need interception to know what the Joint Committee thinks, provided their membership remains unchanged.
-
-**Igor**：You're a Cossack, so they sent you here to recruit new riders. For the same reason, they do not want you stationed here in your hometown.
-
-**Commander Ivan**：...
-
-**Commander Ivan**：Don't speak like you know me, Igor. You and I are no longer brothers.
-
-**Commander Ivan**：Demotion, imprisonment—no matter what they hang upon me, I will do what I must to defend my home.
-
-Igor's eyes follow the river upstream to Bereggrad's low rooftops gleaming beneath the starry sky.
-
-**Igor**：We were born and raised on this land. We both bade farewell to our families that day, leaving Bereggrad and the steppe for the cold walls of Zeno.
-
-**Igor**：On a fine day, you can make out the church spire from here.
-
-**Igor**：The city is not as large as it was in 99. Back then, we could easily see the suburbs too.
-
-**Commander Ivan**：Many things are different. All this will be washed away in time. Do not put too much weight on it.
-
-**Igor**：But the steppe remains unchanged, and so do her people. The smell of grass and dirt is no different than at the century's end.
-
-**Commander Ivan**：I still cannot trust you. Krutov is but one stain on the Don. There are many more to be blotted.
-
-**Commander Ivan**：The Golden Famine will strip the steppe bare. Her people will either starve or leave.
-
-**Commander Ivan**：Most will have to live off their food stores. Some poor folk have none at all.
-
-**Igor**：What does the Foundation believe to be the cause?
-
-**Commander Ivan**：They haven't investigated. The Foundation is stretched thin. The steppe is not worth their focus.
-
-**Commander Ivan**：Hah. Our best hope may be the next "Storm." If it is kind, the Don will wake as she should in the next era.
-
-Igor lets Ivan's almost cruel joke pass.
-
-**Igor**：This heat is the result of an arcane ritual.
-
-**Commander Ivan**：A ritual? Bending the weather over the entire lower Don? How can it be done?
-
-**Messenger**：Commander!
-
-The messenger's shout cuts the conversation short.
-
-He runs up to them and bends over, hands on his thighs as he attempts to catch his breath.
-
-**Commander Ivan**：Yes?
-
-The messenger's breathing is unsettled, not from weariness, but from sheer fear.
-
-He turns to the Zeno rebel leader with a curious expression on his face.
-
-**Messenger**：Igor ...
-
-He mumbles something imperceptible to himself, gradually steadying his breathing.
-
-And the moment he straightens up, he whips out a pistol.
-
-**Messenger**：This is for Alyosha!
-
-**Igor**：Hrgh!
-
-Igor staggers back two steps and drops to one knee.
-
-The messenger's trembling hand throws the shot off course, denying the bullet its deadly purpose.
-
-After a brief moment of shock, the commander lunges forward to seize the messenger's wrist.
-
-**Commander Ivan**：Soldier! What do you think you're doing?
-
-He forces the messenger's face to the ground. He tastes the dirt of his home with every word he roars.
-
-**Messenger**：Alyosha, my brother. You killed him!
-
-**Messenger**：You killed him in São Paulo!
-
-**Messenger**：Why did you do it? Because he wasn't an arcanist? Because he wouldn't help you cozy up to the Manus scum?
-
-No one answers. Besides his struggling, the night returns to silence.
-
-**Commander Ivan**：Your commanders may execute any soldier who sabotages the army's strategic goals as a traitor. This is Zeno law.
-
-**Igor**：...
-
-Igor rises slowly and grips the military identification tag hanging against his chest. A dent remains where the bullet struck.
-
-He is as calm as the silent nights of the Don. He steps forward and kicks the fallen pistol away.
-
-**Igor**：Let him go.
-
-**Commander Ivan**：This is my army. You have no say here.
-
-Not far off, a few warhorses neigh. Torches quickly light up the dark like streetlights.
-
-**Messenger**：Let go of me!
-
-The messenger struggles free of Ivan's grasp, rolls down the slope, and vanishes into the marching column. One by one, the torches go out.
-
-**Commander Ivan**：Damn it!
-
-The commander fires several shots but hits nothing.
-
-**Commander Ivan**：...
-
-**Ptolemy**：Father!
-
-Igor's ever-loyal son rushes over.
-
-**Ptolemy**：Burakov, don't even think about protecting that bastard.
-
-Igor raises a hand and turns to the commander.
-
-**Igor**：I'm letting it go, and so are you.
-
-**Igor**：Many of your cavalry have long served Zeno. They will protect him. Pursuing this will only undermine morale.
-
-**Igor**：Nothing matters more than unity in the army. I taught you this.
-
-**Igor**：Your cavalry must be united—brothers and sisters on the battlefield. This is what they are: a family.
-
-After a few deep breaths, Ivan returns his pistol to its holster.
-
-**Commander Ivan**：The hatred of those who once trusted you, a bullet to the chest, Krutov's betrayal, a "home" soon to be aflame ...
-
-**Commander Ivan**：Remember what you have wrought, Igor.
-
-**Igor**：I can never forget.
-
-**Igor**：About the ritual that caused the Golden Famine.
-
-**Igor**：It was Manus Vindictae's doing, composed of multiple rites. Their goal is to expand west. First the Don, then the Dnieper.
-
-**Igor**：Soon, millions of square kilometers of land will grow no crops. All of Europe will face hunger.
-
-**Commander Ivan**：What sort of ritualist has the power to change the weather over such an area?
-
-**Igor**：Remember, Ivan, our enemy is a resurrected "deity."
-
-With Ptolemy's support, Igor makes his way down the slope.
-
-**Ritualist**：Keep breathing.
-
-The ritualist lifts a censer above her head. Colorful fumes spill from its veins.
-
-**Captive**：...
-
-They creep around the bound captive like a gaseous myriapod.
-
-**Captive**：Urrghh ...
-
-**Captive**：Ahh—
-
-**Krutov**：...
-
-Krutov raises an eyebrow of contempt at the horrifying display.
-
-**Krutov**：Is he dead?
-
-The ritualist gives the censer a wave. The fumes rush back inside in an instant.
-
-**Ritualist**：I overestimated the human's mental capacity. Next time, I won't make the same mistake.
-
-**Krutov**：Why not bring them to the Iceberg? Or do you aim to monopolize the fruits of the experiment?
-
-**Ritualist**：Every glorious achievement is Hers.
-
-The ritualist's answer is vague. Krutov waves a hand, signaling a soldier to drag the body away.
-
-**Krutov**：I have no time for your little experiments. My army departs for Bereggrad in two hours.
-
-**Ritualist**：Bereggrad?
-
-The news clearly catches her off guard.
-
-**Ritualist**：We will eventually conquer the city—plunder it of its wealth and vitality. But departing now, you say? There were no such orders from the Iceberg.
-
-**Ritualist**：Starvation will be our enemy's end.
-
-**Krutov**：She entrusted me an army and the power to deploy them. Now that Igor and Ivan have met, they are sure to head to Bereggrad. I must stop them.
-
-The low growl of engines rolls in. The transport unit responsible for heavy weapons is departing.
-
-**Krutov**：My army is ready. This is my chance to eliminate Igor for good.
-
-**Krutov**：If you won't give me the "boon," I will take it myself.
-
-**Ritualist**：The loss of one rite will affect the efficacy of many others.
-
-**Ritualist**：If the weather cools and winter returns, our attack on the Eastern Front will be jeopardized. Our entire project will be delayed.
-
-**Ritualist**：Your privilege has its limits, General. You and your followers will accept the trial. It is only a matter of time.
-
-**Krutov**：Watch your tone, Ritualist. You never asked Igor and his men to wear the mask. You have no right to ask us.
-
-He presses his gun against the ritualist's forehead. But she doesn't flinch. She grins.
-
-**Krutov**：Igor is a weak, indecisive coward who doesn't dare face his true desires. I am greater than he will ever be.
-
-**Ritualist**：Do you think a gun to the head will scare me? Death is but a return to Her embrace.
-
-**Ritualist**：She will resurrect all arcanists—clarify our deeds. I will die with Her name on my lips.
-
-Krutov lowers his gun.
-
-**Krutov**：Monsters.
-
-**Charon**：...
-
-He looks on as one of Krutov's soldiers drags a fresh corpse from the camp.
-
-For the man who is already dead, this moment feels closer to withering.
-
-**Charon**：How many more will die for this?
-
-**Manus Soldier**：...
-
-The soldier glances at him. Without a word, he lowers his head and walks away. Charon feels a stronger pressure closing in on him.
-
-**Krutov**：They die because of you, Charon. The decision was yours.
-
-Charon turns back.
-
-**Charon**：If joining you will teach you to respect life, then, I will do so.
-
-**Charon**：But it is unclear what difference my choice will make. These people will still die by your hand, only for another cause.
-
-**Krutov**：I am not so deranged as the Manus. I simply value efficiency.
-
-**Charon**：If you are not one of them, if you detest their behavior, why do you work for them?
-
-**Krutov**：They work for me. These lunatics know nothing of military tactics.
-
-**Krutov**：They simply point in a direction and let their entire force loose.
-
-Krutov pauses.
-
-**Krutov**：What similarity could I possibly have with them?
-
-**Charon**：You both start wars, bringing destruction and bloodshed wherever you walk.
-
-**Krutov**：*scoff* Our purposes are different.
-
-**Charon**：It doesn't seem so different to me.
-
-**Krutov**：A pity you have to go. It's rare I meet someone worth more than a few words of conversation.
-
-Charon fails to grasp the implication behind Krutov's words. He only sees a soldier approaching with a black horse.
-
-**Charon**：Andreas?
-
-**Andreas**：Neigh ...
-
-**Charon**：...?
-
-Before he even realizes it, he is bound with rope by the two soldiers behind him.
-
-**Charon**：Why do you bind me? The ritualist has already limited my movement.
-
-**Krutov**：I have other plans for you.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
 <a id="episode-11210"></a>
 ## 11210 · Legacy of the Era
 
-> A worm frozen in resin, its body encased for hundreds of millions of years. Is it the prisoner within this silent amber or a creation of eternity?
+> A worm frozen in resin, its body encased for hundreds of millions of years.Is it the prisoner within this silent amber or a creation of eternity?
 
 <!-- reader-body:start -->
 Street, Bereggrad
 
-Bereggrad receives the thundering hooves of the cavalry in dead silence. It's as if the city has been deserted.
+<em>Bereggrad receives the thundering hooves of the cavalry in dead silence. It's as if the city has been deserted.</em>
 
-Yet the soldiers sense the stares—frightened, alert, resentful—peering through every rusted doorway, every shattered stained-glass window. They settle on the weary warhorses, on dust-stained uniforms, and on the black barrels of their guns.
+<em>Yet the soldiers sense the stares—frightened, alert, resentful—peering through every rusted doorway, every shattered stained-glass window. They settle on the weary warhorses, on dust-stained uniforms, and on the black barrels of their guns.</em>
 
-**Sternova:** What are they so scared of? The cavalry's here to protect them.
+<strong>Sternova:</strong> What are they so scared of? The cavalry's here to protect them.
 
-**Commander Ivan:** After all the chaos—letters from the front, soaring prices, bandits, Bereggrad is worn thin, even afraid of its own shadow.
+<strong>Commander Ivan:</strong> After all the chaos—letters from the front, soaring prices, bandits, Bereggrad is worn thin, even afraid of its own shadow.
 
-**Sternova:** \*sigh\* Just like the people of Tamarovka.
+<strong>Sternova:</strong> \*sigh\* Just like the people of Tamarovka.
 
-The commander looks up at the shuttered windows around him, then turns to the shadows hiding in the alleys.
+<em>The commander looks up at the shuttered windows around him, then turns to the shadows hiding in the alleys.</em>
 
-**Igor:** You didn't keep the cavalry's orders confidential?
+<strong>Igor:</strong> You didn't keep the cavalry's orders confidential?
 
-Igor walks beside him. From time to time, he presses against his ribs, where the sting of the gunshot still echoes.
+<em>Igor walks beside him. From time to time, he presses against his ribs, where the sting of the gunshot still echoes.</em>
 
-**Commander Ivan:** Word always gets out.
+<strong>Commander Ivan:</strong> Word always gets out.
 
-**Igor:** Then the citizens must know that you will soon withdraw from the Don. With no one left to protect them, they have lost all faith.
+<strong>Igor:</strong> Then the citizens must know that you will soon withdraw from the Don. With no one left to protect them, they have lost all faith.
 
-**Igor:** They do not know why the cavalry comes. I'm certain their minds are filled with the worst possibilities.
+<strong>Igor:</strong> They do not know why the cavalry comes. I'm certain their minds are filled with the worst possibilities.
 
-**Igor:** They think you will plunder the city, no doubt. That's most of what they have faced since this began.
+<strong>Igor:</strong> They think you will plunder the city, no doubt. That's most of what they have faced since this began.
 
-**Commander Ivan:** I see. I'll find a man of standing. Fyodor Petrovich, perhaps. And convince him we bear no ill.
+<strong>Commander Ivan:</strong> I see. I'll find a man of standing. Fyodor Petrovich, perhaps. And convince him we bear no ill.
 
-**Igor:** People don't understand what they cannot see with their own eyes, and you cannot tell them about the Foundation or Zeno.
+<strong>Igor:</strong> People don't understand what they cannot see with their own eyes, and you cannot tell them about the Foundation or Zeno.
 
-In the darkness, several citizens lurk with weapons in their hands. Not one of them escapes Igor's eyes.
+<em>In the darkness, several citizens lurk with weapons in their hands. Not one of them escapes Igor's eyes.</em>
 
-**Igor:** They have already formed a militia, preparing for the worst. All we can do is remain discreet and avoid adding fuel to the fire.
+<strong>Igor:</strong> They have already formed a militia, preparing for the worst. All we can do is remain discreet and avoid adding fuel to the fire.
 
-**Commander Ivan:** We must end this quickly. Deal with Krutov. Captured or killed, it doesn't matter. Destroy their ritual, and return the steppe to what she once was.
+<strong>Commander Ivan:</strong> We must end this quickly. Deal with Krutov. Captured or killed, it doesn't matter. Destroy their ritual, and return the steppe to what she once was.
 
-**Igor:** And aid the Timekeeper in her mission.
+<strong>Igor:</strong> And aid the Timekeeper in her mission.
 
-**Commander Ivan:** One week, Igor. That was your word. Do not forget it.
+<strong>Commander Ivan:</strong> One week, Igor. That was your word. Do not forget it.
 
-**Igor:** I suggest we entrust the ritual issue to Lilya's flight unit.
+<strong>Igor:</strong> I suggest we entrust the ritual issue to Lilya's flight unit.
 
-**Igor:** They have the element of surprise. An aerial strike will give the Manus little time to react.
+<strong>Igor:</strong> They have the element of surprise. An aerial strike will give the Manus little time to react.
 
-**Commander Ivan:** Already done. The coordinates you gave are with Lieutenant Lilya. She's working on an air raid plan as we speak.
+<strong>Commander Ivan:</strong> Already done. The coordinates you gave are with Lieutenant Lilya. She's working on an air raid plan as we speak.
 
-**Igor:** I will leave Bereggrad to you. The Timekeeper waits for me at the church.
+<strong>Igor:</strong> I will leave Bereggrad to you. The Timekeeper waits for me at the church.
 
-**Commander Ivan:** What she seeks is in a church?
+<strong>Commander Ivan:</strong> What she seeks is in a church?
 
-Lilya brings her broom to a stop outside a church.
+<em>Lilya brings her broom to a stop outside a church.</em>
 
-This church is unremarkable among the many others in Bereggrad—medium-sized and without a distinctive dome. Only its position sets it apart. It stands on higher ground, giving it a clear overlook of the golden plains.
+<em>This church is unremarkable among the many others in Bereggrad—medium-sized and without a distinctive dome. Only its position sets it apart. It stands on higher ground, giving it a clear overlook of the golden plains.</em>
 
-**Lilya:** What kind of church is this? Place is abandoned.
+<strong>Lilya:</strong> What kind of church is this? Place is abandoned.
 
-**Lilya:** Captain, I don't know what you're looking for here, but you got to take care of yourself, especially ...
+<strong>Lilya:</strong> Captain, I don't know what you're looking for here, but you got to take care of yourself, especially ...
 
-As she glances over, she spots Igor approaching from afar.
+<em>As she glances over, she spots Igor approaching from afar.</em>
 
-**Vertin:** I will, Lilya. Have a good flight.
+<strong>Vertin:</strong> I will, Lilya. Have a good flight.
 
-**Lilya:** Never had a bad one.
+<strong>Lilya:</strong> Never had a bad one.
 
-**Lilya:** Though smashing into the vice president's office would make it a little better than the rest.
+<strong>Lilya:</strong> Though smashing into the vice president's office would make it a little better than the rest.
 
-It's a farewell in Lilya's own style. But she doesn't leave. Instead, she fixes her gaze on Igor.
+<em>It's a farewell in Lilya's own style. But she doesn't leave. Instead, she fixes her gaze on Igor.</em>
 
-**Igor:** Lieutenant Lilya, my interests do not conflict with the Timekeeper's. The coordinates I provided are correct. We're on the same side.
+<strong>Igor:</strong> Lieutenant Lilya, my interests do not conflict with the Timekeeper's. The coordinates I provided are correct. We're on the same side.
 
-**Lilya:** I am not worried. If you dare to lie about this, you're not leaving the city alive.
+<strong>Lilya:</strong> I am not worried. If you dare to lie about this, you're not leaving the city alive.
 
-Lilya steps forward, directly squaring up with the rebel leader.
+<em>Lilya steps forward, directly squaring up with the rebel leader.</em>
 
-**Lilya:** But no matter what you do, now or in the future, I'll never forget what you did in São Paulo.
+<strong>Lilya:</strong> But no matter what you do, now or in the future, I'll never forget what you did in São Paulo.
 
-**Lilya:** I'll live through this war, and I hope you do too, so I can walk you to the judgment seat myself and see you punished for everything you've done.
+<strong>Lilya:</strong> I'll live through this war, and I hope you do too, so I can walk you to the judgment seat myself and see you punished for everything you've done.
 
-She meets his eyes head-on, like an eagle locking onto its prey.
+<em>She meets his eyes head-on, like an eagle locking onto its prey.</em>
 
-**Lilya:** And if the court doesn't sentence you to death, I will.
+<strong>Lilya:</strong> And if the court doesn't sentence you to death, I will.
 
-Meeting Lilya's eyes, Igor understands that this isn't a threat but a declaration.
+<em>Meeting Lilya's eyes, Igor understands that this isn't a threat but a declaration.</em>
 
-He doesn't confront her, but he doesn't avoid her gaze either.
+<em>He doesn't confront her, but he doesn't avoid her gaze either.</em>
 
-**Igor:** Lieutenant, I know what I've done. I see the faces of those I sacrificed more clearly than anyone.
+<strong>Igor:</strong> Lieutenant, I know what I've done. I see the faces of those I sacrificed more clearly than anyone.
 
-A suffocating stillness settles across his face.
+<em>A suffocating stillness settles across his face.</em>
 
-**Igor:** I look forward to my judgment day.
+<strong>Igor:</strong> I look forward to my judgment day.
 
-**Lilya:** So do I.
+<strong>Lilya:</strong> So do I.
 
-Lilya mounts her broom and takes off. Igor watches as she rises into the sky and rejoins her squad.
+<em>Lilya mounts her broom and takes off. Igor watches as she rises into the sky and rejoins her squad.</em>
 
-He lowers his head.
+<em>He lowers his head.</em>
 
-**Igor:** Let's go, Timekeeper. What you search for is underneath the church.
+<strong>Igor:</strong> Let's go, Timekeeper. What you search for is underneath the church.
 
-**Vertin:** Underneath?
+<strong>Vertin:</strong> Underneath?
 
-**Igor:** As eras change, so do landmarks. There was a time the Amber Room was buried beneath a market, even.
+<strong>Igor:</strong> As eras change, so do landmarks. There was a time the Amber Room was buried beneath a market, even.
 
-**Igor:** The church's cellar is deep, near the periphery of the Amber Room. Ptolemy led the digging of a simple tunnel between them.
+<strong>Igor:</strong> The church's cellar is deep, near the periphery of the Amber Room. Ptolemy led the digging of a simple tunnel between them.
 
-Just as they are about to set off, Sonetto lets out her anxious hesitation.
+<em>Just as they are about to set off, Sonetto lets out her anxious hesitation.</em>
 
-**Sonetto:** Timekeeper, are you sure you want to go down there alone?
+<strong>Sonetto:</strong> Timekeeper, are you sure you want to go down there alone?
 
-**Vertin:** It's alright, Sonetto. Only Igor and I are allowed in the Amber Room. That was the deal.
+<strong>Vertin:</strong> It's alright, Sonetto. Only Igor and I are allowed in the Amber Room. That was the deal.
 
-**Vertin:** You and Marsha can just wait for me here.
+<strong>Vertin:</strong> You and Marsha can just wait for me here.
 
-The road down is not long, but the darkness of the suffocating earth devours any sense of time.
+<em>The road down is not long, but the darkness of the suffocating earth devours any sense of time.</em>
 
-**Igor:** ...
+<strong>Igor:</strong> ...
 
-Guided by the lingering scent of gunpowder from Ptolemy's excavation, they move toward a faint point of light in the distance.
+<em>Guided by the lingering scent of gunpowder from Ptolemy's excavation, they move toward a faint point of light in the distance.</em>
 
-**Vertin:** What's that light ahead?
+<strong>Vertin:</strong> What's that light ahead?
 
-**Igor:** The lighting system my men built before.
+<strong>Igor:</strong> The lighting system my men built before.
 
-**Vertin:** Before? When they dug the tunnel?
+<strong>Vertin:</strong> Before? When they dug the tunnel?
 
-**Igor:** Earlier than that.
+<strong>Igor:</strong> Earlier than that.
 
-The light grows brighter, revealing an unexpectedly complex structure as they pass through the entryway.
+<em>The light grows brighter, revealing an unexpectedly complex structure as they pass through the entryway.</em>
 
-**Vertin:** ...!!
+<strong>Vertin:</strong> ...!!
 
 Metro Station, Bereggrad
 
-It appears to be a vast subway station or some grand theatrical stage.
+<em>It appears to be a vast subway station or some grand theatrical stage.</em>
 
-Whether or not an ode has ever been sung here, this is clearly not something that could have been built in this era.
+<em>Whether or not an ode has ever been sung here, this is clearly not something that could have been built in this era.</em>
 
-**Vertin:** A metro station. Looks like Cold War period. What's it doing here?
+<strong>Vertin:</strong> A metro station. Looks like Cold War period. What's it doing here?
 
-**Igor:** It's because of the Amber Room. The range of its "Storm" immunity expanded, covering this station.
+<strong>Igor:</strong> It's because of the Amber Room. The range of its "Storm" immunity expanded, covering this station.
 
-**Vertin:** The immunity range expanded. So this isn't the center of the Amber Room?
+<strong>Vertin:</strong> The immunity range expanded. So this isn't the center of the Amber Room?
 
-**Igor:** Of course not. There was a metro station here when the Foundation and Zeno built the laboratory.
+<strong>Igor:</strong> Of course not. There was a metro station here when the Foundation and Zeno built the laboratory.
 
-**Vertin:** A laboratory built in collaboration between the Foundation and Zeno?
+<strong>Vertin:</strong> A laboratory built in collaboration between the Foundation and Zeno?
 
-**Igor:** There is still some distance to the Amber Room. Let's talk on the way. Much remains to explain.
+<strong>Igor:</strong> There is still some distance to the Amber Room. Let's talk on the way. Much remains to explain.
 
-Now they've entered the subway station. The aged Zeno traitor finally seems to shed the veiled wording in his speech.
+<em>Now they've entered the subway station. The aged Zeno traitor finally seems to shed the veiled wording in his speech.</em>
 
-**Igor:** The Foundation and Zeno have worked on many projects together of many security levels. I am now free to talk of them.
+<strong>Igor:</strong> The Foundation and Zeno have worked on many projects together of many security levels. I am now free to talk of them.
 
-**Igor:** After the second "Storm," several Zeno generals and Committee members requested my military support for a research project on the "Storm."
+<strong>Igor:</strong> After the second "Storm," several Zeno generals and Committee members requested my military support for a research project on the "Storm."
 
-**Igor:** At first, I thought it was similar to the Changeling project. Shady, perhaps, but not too harmful.
+<strong>Igor:</strong> At first, I thought it was similar to the Changeling project. Shady, perhaps, but not too harmful.
 
-**Vertin:** That project still caused harm to tourists at the Green Lake Campsite and the surrounding residents.
+<strong>Vertin:</strong> That project still caused harm to tourists at the Green Lake Campsite and the surrounding residents.
 
-**Igor:** This is nothing compared to what the Amber Room did.
+<strong>Igor:</strong> This is nothing compared to what the Amber Room did.
 
-**Igor:** After I joined the project, my orders were to station on the outskirts of Bereggrad and build a military zone to protect the underground site.
+<strong>Igor:</strong> After I joined the project, my orders were to station on the outskirts of Bereggrad and build a military zone to protect the underground site.
 
-**Igor:** At the same time, the Foundation asked for a thorough review of all soldiers who served Zeno after the first "Storm" but did not appear in any 1999 records at headquarters.
+<strong>Igor:</strong> At the same time, the Foundation asked for a thorough review of all soldiers who served Zeno after the first "Storm" but did not appear in any 1999 records at headquarters.
 
-**Vertin:** Were they not registered?
+<strong>Vertin:</strong> Were they not registered?
 
-**Igor:** No. Their records were flawless in each branch across the world. But compared to headquarters' records from 1999, anomalies were found.
+<strong>Igor:</strong> No. Their records were flawless in each branch across the world. But compared to headquarters' records from 1999, anomalies were found.
 
-**Igor:** Some had similar resumes and ranks but different photos from those filed in headquarters, as if their identities were stolen or replaced.
+<strong>Igor:</strong> Some had similar resumes and ranks but different photos from those filed in headquarters, as if their identities were stolen or replaced.
 
-**Igor:** Zeno also encountered people whose faces matched the archive but whose names were different, with no connection to Zeno at all.
+<strong>Igor:</strong> Zeno also encountered people whose faces matched the archive but whose names were different, with no connection to Zeno at all.
 
-**Igor:** Sound familiar, Timekeeper?
+<strong>Igor:</strong> Sound familiar, Timekeeper?
 
-**Vertin:** Yes, Mr. Duncan in São Paulo. His appearance matched an acquaintance of mine, a man I saw dissolve in the "Storm."
+<strong>Vertin:</strong> Yes, Mr. Duncan in São Paulo. His appearance matched an acquaintance of mine, a man I saw dissolve in the "Storm."
 
-**Igor:** I was tasked with locating these abnormalities and bringing them to the Amber Room. For what purpose, I did not know.
+<strong>Igor:</strong> I was tasked with locating these abnormalities and bringing them to the Amber Room. For what purpose, I did not know.
 
-**Igor:** The guard there confided to me that people looked different after leaving, as if no longer themselves.
+<strong>Igor:</strong> The guard there confided to me that people looked different after leaving, as if no longer themselves.
 
-**Vertin:** Did you ever consider finding out what was going on?
+<strong>Vertin:</strong> Did you ever consider finding out what was going on?
 
-**Igor:** No. Back then, my faith was firm. I wholeheartedly believed in the Foundation's vision of peace and honored my duty. That is to say, I followed orders.
+<strong>Igor:</strong> No. Back then, my faith was firm. I wholeheartedly believed in the Foundation's vision of peace and honored my duty. That is to say, I followed orders.
 
-**Igor:** That led to my deepest regret. After the sixth "Storm," they brought in Urd.
+<strong>Igor:</strong> That led to my deepest regret. After the sixth "Storm," they brought in Urd.
 
-**Vertin:** ...?
+<strong>Vertin:</strong> ...?
 
-**Vertin:** The Foundation found Urd that long ago?
+<strong>Vertin:</strong> The Foundation found Urd that long ago?
 
-**Igor:** Specifically, those leading the Amber Room Project did. By order of the Pax House, all information on the project was sealed.
+<strong>Igor:</strong> Specifically, those leading the Amber Room Project did. By order of the Pax House, all information on the project was sealed.
 
-**Igor:** The two subsequent "Storms" came suddenly. During that time, something happened to Urd, something different.
+<strong>Igor:</strong> The two subsequent "Storms" came suddenly. During that time, something happened to Urd, something different.
 
-**Igor:** During one "Storm," she escaped, but the secrecy of the project left us without manpower to find her.
+<strong>Igor:</strong> During one "Storm," she escaped, but the secrecy of the project left us without manpower to find her.
 
-**Igor:** This is what led to her multiple disappearances in the following "Storms."
+<strong>Igor:</strong> This is what led to her multiple disappearances in the following "Storms."
 
-**Vertin:** She could've stayed in the safe zone, couldn't she?
+<strong>Vertin:</strong> She could've stayed in the safe zone, couldn't she?
 
-**Igor:** Indeed. From my view, the Foundation only searched for her to cover for their mistakes.
+<strong>Igor:</strong> Indeed. From my view, the Foundation only searched for her to cover for their mistakes.
 
-**Igor:** I remember well the last time I saw Urd. It was on a vast land, dangerous, barren, much like the Don steppe.
+<strong>Igor:</strong> I remember well the last time I saw Urd. It was on a vast land, dangerous, barren, much like the Don steppe.
 
-**Vertin:** In Antarctica?
+<strong>Vertin:</strong> In Antarctica?
 
-**Igor:** That was Doctor Dores. I talk of Urd.
+<strong>Igor:</strong> That was Doctor Dores. I talk of Urd.
 
-**Igor:** When I saw her in São Paulo, I knew her at once. Both by her appearance and by her unique calm bravery.
+<strong>Igor:</strong> When I saw her in São Paulo, I knew her at once. Both by her appearance and by her unique calm bravery.
 
-**Igor:** But Doctor Dores was not the woman I knew in 1999. She was lost. A soul trying to reclaim memory and identity.
+<strong>Igor:</strong> But Doctor Dores was not the woman I knew in 1999. She was lost. A soul trying to reclaim memory and identity.
 
-**Vertin:** In other words, the last time you saw the Urd you knew was before the first "Storm."
+<strong>Vertin:</strong> In other words, the last time you saw the Urd you knew was before the first "Storm."
 
-**Igor:** Correct. In 1999, the year the first "Storm" rose rain from the earth. This is the second event I want to tell you about.
+<strong>Igor:</strong> Correct. In 1999, the year the first "Storm" rose rain from the earth. This is the second event I want to tell you about.
 
-**Igor:** At that time, our army stood ready in Kazakhstan for a war none had ever seen before.
+<strong>Igor:</strong> At that time, our army stood ready in Kazakhstan for a war none had ever seen before.
 
-**Igor:** Ms. Urd, the army is combat ready.
+<strong>Igor:</strong> Ms. Urd, the army is combat ready.
 
-**Urd:** Thank you for letting me know, Admiral. At the moment they start the ritual, they'll be their most vulnerable. I need to be close to its center at that time.
+<strong>Urd:</strong> Thank you for letting me know, Admiral. At the moment they start the ritual, they'll be their most vulnerable. I need to be close to its center at that time.
 
-**Igor:** Understood. You know what you're doing. I believe in you.
+<strong>Igor:</strong> Understood. You know what you're doing. I believe in you.
 
-**Igor:** Their defenses are weak. There's no need to worry, Ms. Urd. Everything will go smoothly.
+<strong>Igor:</strong> Their defenses are weak. There's no need to worry, Ms. Urd. Everything will go smoothly.
 
-**Urd:** I'm not worried about myself. I'm worried about her.
+<strong>Urd:</strong> I'm not worried about myself. I'm worried about her.
 
-**Igor:** You mean your daughter?
+<strong>Igor:</strong> You mean your daughter?
 
-**Urd:** Yes. She's still too young to understand all this.
+<strong>Urd:</strong> Yes. She's still too young to understand all this.
 
-**Igor:** The SPDM will take good care of her.
+<strong>Igor:</strong> The SPDM will take good care of her.
 
-**Urd:** The Foundation made the same promise. I suppose it's the only way.
+<strong>Urd:</strong> The Foundation made the same promise. I suppose it's the only way.
 
-**Vertin:** Manus Vindictae held its first space-time ritual on December 31st, 1999.
+<strong>Vertin:</strong> Manus Vindictae held its first space-time ritual on December 31st, 1999.
 
-**Igor:** If they had succeeded, that ritual would have brought time back to the Blank Era. Antarctica was their second attempt.
+<strong>Igor:</strong> If they had succeeded, that ritual would have brought time back to the Blank Era. Antarctica was their second attempt.
 
-**Igor:** The results were much the same. The "Flood" summoned by the ritual was incomplete and turned into the first "Storm."
+<strong>Igor:</strong> The results were much the same. The "Flood" summoned by the ritual was incomplete and turned into the first "Storm."
 
-Footsteps echo through the long-sealed subway station, drawing them ever closer to the heart of the secret.
+<em>Footsteps echo through the long-sealed subway station, drawing them ever closer to the heart of the secret.</em>
 
-**Igor:** I promised Urd the operation would go smoothly, but I lied. Neither Zeno nor the Foundation had any idea how powerful the Manus's defensive ritual was.
+<strong>Igor:</strong> I promised Urd the operation would go smoothly, but I lied. Neither Zeno nor the Foundation had any idea how powerful the Manus's defensive ritual was.
 
-**Igor:** The situation was desperate. We had only one order: advance, regardless of the casualties.
+<strong>Igor:</strong> The situation was desperate. We had only one order: advance, regardless of the casualties.
 
-**Igor:** When the "Storm" rose, it swallowed the details of the war. Yet the weight of it haunts me still—the grief of sending my soldiers to die.
+<strong>Igor:</strong> When the "Storm" rose, it swallowed the details of the war. Yet the weight of it haunts me still—the grief of sending my soldiers to die.
 
-**Igor:** Like the flame of a candle, they were extinguished in an instant.
+<strong>Igor:</strong> Like the flame of a candle, they were extinguished in an instant.
 
-**Igor:** If it weren't for the "Storm" blurring my memories, I would've left Zeno and the Foundation far sooner.
+<strong>Igor:</strong> If it weren't for the "Storm" blurring my memories, I would've left Zeno and the Foundation far sooner.
 
-The subway station ends, and ahead of them lies a broader space, where white light and air pour in.
+<em>The subway station ends, and ahead of them lies a broader space, where white light and air pour in.</em>
 
-**Vertin:** Then, what ultimately led to your betrayal?
+<strong>Vertin:</strong> Then, what ultimately led to your betrayal?
 
-Igor halts and turns toward an obscure door at the corner of the hall.
+<em>Igor halts and turns toward an obscure door at the corner of the hall.</em>
 
-**Igor:** We've arrived.
+<strong>Igor:</strong> We've arrived.
 
-It's carved from the same smooth marble as the surrounding wall, its outline only perceptible on close inspection. Unobtrusive, unremarkable even, but ever so mysterious.
+<em>It's carved from the same smooth marble as the surrounding wall, its outline only perceptible on close inspection. Unobtrusive, unremarkable even, but ever so mysterious.</em>
 
-**Igor:** It was the Amber Room Project. It showed me the Pax House's arrogance.
+<strong>Igor:</strong> It was the Amber Room Project. It showed me the Pax House's arrogance.
 
-**Igor:** By now, I don't know which shows less respect for life, the Foundation or Manus Vindictae.
+<strong>Igor:</strong> By now, I don't know which shows less respect for life, the Foundation or Manus Vindictae.
 
-**Igor:** I once thought that we fought and sacrificed for a firm conviction, to bring a bright and peaceful future.
+<strong>Igor:</strong> I once thought that we fought and sacrificed for a firm conviction, to bring a bright and peaceful future.
 
-**Igor:** But I can fool myself no longer. The Pax House may aim to build a peaceful future for both humans and arcanists, but their means are no longer justifiable.
+<strong>Igor:</strong> But I can fool myself no longer. The Pax House may aim to build a peaceful future for both humans and arcanists, but their means are no longer justifiable.
 
-**Igor:** And, with Arcana as She is, this is a war for gods. How can we stand—let alone claim victory—as mere mortals?
+<strong>Igor:</strong> And, with Arcana as She is, this is a war for gods. How can we stand—let alone claim victory—as mere mortals?
 
-**Igor:** How I wish to have a god on my side, Timekeeper.
+<strong>Igor:</strong> How I wish to have a god on my side, Timekeeper.
 
-There is an almost pleading note in his voice.
+<em>There is an almost pleading note in his voice.</em>
 
-**Igor:** What lies in the Amber Room, I cannot fully say. Data fragments, Ms. Urd's words, whatever it is, she wants you to have it.
+<strong>Igor:</strong> What lies in the Amber Room, I cannot fully say. Data fragments, Ms. Urd's words, whatever it is, she wants you to have it.
 
-**Igor:** Destiny has seen it survive several "Storms," waiting for this hour, for you.
+<strong>Igor:</strong> Destiny has seen it survive several "Storms," waiting for this hour, for you.
 
-**Igor:** This is a door only you and Ms. Urd may open. Go. Walk through it.
+<strong>Igor:</strong> This is a door only you and Ms. Urd may open. Go. Walk through it.
 
-**Vertin:** I'm still not sure if you're telling the truth, but thank you for bringing me here, Igor.
+<strong>Vertin:</strong> I'm still not sure if you're telling the truth, but thank you for bringing me here, Igor.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A worm frozen in resin, its body encased for hundreds of millions of years.<br>Is it the prisoner within this silent amber or a creation of eternity?
-
-> **Title card：** Legacy of the Era
-
-> **Title card：** Street, Bereggrad
-
-Bereggrad receives the thundering hooves of the cavalry in dead silence. It's as if the city has been deserted.
-
-Yet the soldiers sense the stares—frightened, alert, resentful—peering through every rusted doorway, every shattered stained-glass window. They settle on the weary warhorses, on dust-stained uniforms, and on the black barrels of their guns.
-
-**Sternova**：What are they so scared of? The cavalry's here to protect them.
-
-**Commander Ivan**：After all the chaos—letters from the front, soaring prices, bandits, Bereggrad is worn thin, even afraid of its own shadow.
-
-**Sternova**：*sigh* Just like the people of Tamarovka.
-
-The commander looks up at the shuttered windows around him, then turns to the shadows hiding in the alleys.
-
-**Igor**：You didn't keep the cavalry's orders confidential?
-
-Igor walks beside him. From time to time, he presses against his ribs, where the sting of the gunshot still echoes.
-
-**Commander Ivan**：Word always gets out.
-
-**Igor**：Then the citizens must know that you will soon withdraw from the Don. With no one left to protect them, they have lost all faith.
-
-**Igor**：They do not know why the cavalry comes. I'm certain their minds are filled with the worst possibilities.
-
-**Igor**：They think you will plunder the city, no doubt. That's most of what they have faced since this began.
-
-**Commander Ivan**：I see. I'll find a man of standing. Fyodor Petrovich, perhaps. And convince him we bear no ill.
-
-**Igor**：People don't understand what they cannot see with their own eyes, and you cannot tell them about the Foundation or Zeno.
-
-In the darkness, several citizens lurk with weapons in their hands. Not one of them escapes Igor's eyes.
-
-**Igor**：They have already formed a militia, preparing for the worst. All we can do is remain discreet and avoid adding fuel to the fire.
-
-**Commander Ivan**：We must end this quickly. Deal with Krutov. Captured or killed, it doesn't matter. Destroy their ritual, and return the steppe to what she once was.
-
-**Igor**：And aid the Timekeeper in her mission.
-
-**Commander Ivan**：One week, Igor. That was your word. Do not forget it.
-
-**Igor**：I suggest we entrust the ritual issue to Lilya's flight unit.
-
-**Igor**：They have the element of surprise. An aerial strike will give the Manus little time to react.
-
-**Commander Ivan**：Already done. The coordinates you gave are with Lieutenant Lilya. She's working on an air raid plan as we speak.
-
-**Igor**：I will leave Bereggrad to you. The Timekeeper waits for me at the church.
-
-**Commander Ivan**：What she seeks is in a church?
-
-Lilya brings her broom to a stop outside a church.
-
-This church is unremarkable among the many others in Bereggrad—medium-sized and without a distinctive dome. Only its position sets it apart. It stands on higher ground, giving it a clear overlook of the golden plains.
-
-**Lilya**：What kind of church is this? Place is abandoned.
-
-**Lilya**：Captain, I don't know what you're looking for here, but you got to take care of yourself, especially ...
-
-As she glances over, she spots Igor approaching from afar.
-
-**Vertin**：I will, Lilya. Have a good flight.
-
-**Lilya**：Never had a bad one.
-
-**Lilya**：Though smashing into the vice president's office would make it a little better than the rest.
-
-It's a farewell in Lilya's own style. But she doesn't leave. Instead, she fixes her gaze on Igor.
-
-**Igor**：Lieutenant Lilya, my interests do not conflict with the Timekeeper's. The coordinates I provided are correct. We're on the same side.
-
-**Lilya**：I am not worried. If you dare to lie about this, you're not leaving the city alive.
-
-Lilya steps forward, directly squaring up with the rebel leader.
-
-**Lilya**：But no matter what you do, now or in the future, I'll never forget what you did in São Paulo.
-
-**Lilya**：I'll live through this war, and I hope you do too, so I can walk you to the judgment seat myself and see you punished for everything you've done.
-
-She meets his eyes head-on, like an eagle locking onto its prey.
-
-**Lilya**：And if the court doesn't sentence you to death, I will.
-
-Meeting Lilya's eyes, Igor understands that this isn't a threat but a declaration.
-
-He doesn't confront her, but he doesn't avoid her gaze either.
-
-**Igor**：Lieutenant, I know what I've done. I see the faces of those I sacrificed more clearly than anyone.
-
-A suffocating stillness settles across his face.
-
-**Igor**：I look forward to my judgment day.
-
-**Lilya**：So do I.
-
-Lilya mounts her broom and takes off. Igor watches as she rises into the sky and rejoins her squad.
-
-He lowers his head.
-
-**Igor**：Let's go, Timekeeper. What you search for is underneath the church.
-
-**Vertin**：Underneath?
-
-**Igor**：As eras change, so do landmarks. There was a time the Amber Room was buried beneath a market, even.
-
-**Igor**：The church's cellar is deep, near the periphery of the Amber Room. Ptolemy led the digging of a simple tunnel between them.
-
-Just as they are about to set off, Sonetto lets out her anxious hesitation.
-
-**Sonetto**：Timekeeper, are you sure you want to go down there alone?
-
-**Vertin**：It's alright, Sonetto. Only Igor and I are allowed in the Amber Room. That was the deal.
-
-**Vertin**：You and Marsha can just wait for me here.
-
-The road down is not long, but the darkness of the suffocating earth devours any sense of time.
-
-**Igor**：...
-
-Guided by the lingering scent of gunpowder from Ptolemy's excavation, they move toward a faint point of light in the distance.
-
-**Vertin**：What's that light ahead?
-
-**Igor**：The lighting system my men built before.
-
-**Vertin**：Before? When they dug the tunnel?
-
-**Igor**：Earlier than that.
-
-The light grows brighter, revealing an unexpectedly complex structure as they pass through the entryway.
-
-**Vertin**：...!!
-
-> **Title card：** Metro Station, Bereggrad
-
-It appears to be a vast subway station or some grand theatrical stage.
-
-Whether or not an ode has ever been sung here, this is clearly not something that could have been built in this era.
-
-**Vertin**：A metro station. Looks like Cold War period. What's it doing here?
-
-**Igor**：It's because of the Amber Room. The range of its "Storm" immunity expanded, covering this station.
-
-**Vertin**：The immunity range expanded. So this isn't the center of the Amber Room?
-
-**Igor**：Of course not. There was a metro station here when the Foundation and Zeno built the laboratory.
-
-**Vertin**：A laboratory built in collaboration between the Foundation and Zeno?
-
-**Igor**：There is still some distance to the Amber Room. Let's talk on the way. Much remains to explain.
-
-Now they've entered the subway station. The aged Zeno traitor finally seems to shed the veiled wording in his speech.
-
-**Igor**：The Foundation and Zeno have worked on many projects together of many security levels. I am now free to talk of them.
-
-**Igor**：After the second "Storm," several Zeno generals and Committee members requested my military support for a research project on the "Storm."
-
-**Igor**：At first, I thought it was similar to the Changeling project. Shady, perhaps, but not too harmful.
-
-**Vertin**：That project still caused harm to tourists at the Green Lake Campsite and the surrounding residents.
-
-**Igor**：This is nothing compared to what the Amber Room did.
-
-**Igor**：After I joined the project, my orders were to station on the outskirts of Bereggrad and build a military zone to protect the underground site.
-
-**Igor**：At the same time, the Foundation asked for a thorough review of all soldiers who served Zeno after the first "Storm" but did not appear in any 1999 records at headquarters.
-
-**Vertin**：Were they not registered?
-
-**Igor**：No. Their records were flawless in each branch across the world. But compared to headquarters' records from 1999, anomalies were found.
-
-**Igor**：Some had similar resumes and ranks but different photos from those filed in headquarters, as if their identities were stolen or replaced.
-
-**Igor**：Zeno also encountered people whose faces matched the archive but whose names were different, with no connection to Zeno at all.
-
-**Igor**：Sound familiar, Timekeeper?
-
-**Vertin**：Yes, Mr. Duncan in São Paulo. His appearance matched an acquaintance of mine, a man I saw dissolve in the "Storm."
-
-**Igor**：I was tasked with locating these abnormalities and bringing them to the Amber Room. For what purpose, I did not know.
-
-**Igor**：The guard there confided to me that people looked different after leaving, as if no longer themselves.
-
-**Vertin**：Did you ever consider finding out what was going on?
-
-**Igor**：No. Back then, my faith was firm. I wholeheartedly believed in the Foundation's vision of peace and honored my duty. That is to say, I followed orders.
-
-**Igor**：That led to my deepest regret. After the sixth "Storm," they brought in Urd.
-
-**Vertin**：...?
-
-**Vertin**：The Foundation found Urd that long ago?
-
-**Igor**：Specifically, those leading the Amber Room Project did. By order of the Pax House, all information on the project was sealed.
-
-**Igor**：The two subsequent "Storms" came suddenly. During that time, something happened to Urd, something different.
-
-**Igor**：During one "Storm," she escaped, but the secrecy of the project left us without manpower to find her.
-
-**Igor**：This is what led to her multiple disappearances in the following "Storms."
-
-**Vertin**：She could've stayed in the safe zone, couldn't she?
-
-**Igor**：Indeed. From my view, the Foundation only searched for her to cover for their mistakes.
-
-**Igor**：I remember well the last time I saw Urd. It was on a vast land, dangerous, barren, much like the Don steppe.
-
-**Vertin**：In Antarctica?
-
-**Igor**：That was Doctor Dores. I talk of Urd.
-
-**Igor**：When I saw her in São Paulo, I knew her at once. Both by her appearance and by her unique calm bravery.
-
-**Igor**：But Doctor Dores was not the woman I knew in 1999. She was lost. A soul trying to reclaim memory and identity.
-
-**Vertin**：In other words, the last time you saw the Urd you knew was before the first "Storm."
-
-**Igor**：Correct. In 1999, the year the first "Storm" rose rain from the earth. This is the second event I want to tell you about.
-
-**Igor**：At that time, our army stood ready in Kazakhstan for a war none had ever seen before.
-
-**Igor**：Ms. Urd, the army is combat ready.
-
-**Urd**：Thank you for letting me know, Admiral. At the moment they start the ritual, they'll be their most vulnerable. I need to be close to its center at that time.
-
-**Igor**：Understood. You know what you're doing. I believe in you.
-
-**Igor**：Their defenses are weak. There's no need to worry, Ms. Urd. Everything will go smoothly.
-
-**Urd**：I'm not worried about myself. I'm worried about her.
-
-**Igor**：You mean your daughter?
-
-**Urd**：Yes. She's still too young to understand all this.
-
-**Igor**：The SPDM will take good care of her.
-
-**Urd**：The Foundation made the same promise. I suppose it's the only way.
-
-**Vertin**：Manus Vindictae held its first space-time ritual on December 31st, 1999.
-
-**Igor**：If they had succeeded, that ritual would have brought time back to the Blank Era. Antarctica was their second attempt.
-
-**Igor**：The results were much the same. The "Flood" summoned by the ritual was incomplete and turned into the first "Storm."
-
-Footsteps echo through the long-sealed subway station, drawing them ever closer to the heart of the secret.
-
-**Igor**：I promised Urd the operation would go smoothly, but I lied. Neither Zeno nor the Foundation had any idea how powerful the Manus's defensive ritual was.
-
-**Igor**：The situation was desperate. We had only one order: advance, regardless of the casualties.
-
-**Igor**：When the "Storm" rose, it swallowed the details of the war. Yet the weight of it haunts me still—the grief of sending my soldiers to die.
-
-**Igor**：Like the flame of a candle, they were extinguished in an instant.
-
-**Igor**：If it weren't for the "Storm" blurring my memories, I would've left Zeno and the Foundation far sooner.
-
-The subway station ends, and ahead of them lies a broader space, where white light and air pour in.
-
-**Vertin**：Then, what ultimately led to your betrayal?
-
-Igor halts and turns toward an obscure door at the corner of the hall.
-
-**Igor**：We've arrived.
-
-It's carved from the same smooth marble as the surrounding wall, its outline only perceptible on close inspection. Unobtrusive, unremarkable even, but ever so mysterious.
-
-**Igor**：It was the Amber Room Project. It showed me the Pax House's arrogance.
-
-**Igor**：By now, I don't know which shows less respect for life, the Foundation or Manus Vindictae.
-
-**Igor**：I once thought that we fought and sacrificed for a firm conviction, to bring a bright and peaceful future.
-
-**Igor**：But I can fool myself no longer. The Pax House may aim to build a peaceful future for both humans and arcanists, but their means are no longer justifiable.
-
-**Igor**：And, with Arcana as She is, this is a war for gods. How can we stand—let alone claim victory—as mere mortals?
-
-**Igor**：How I wish to have a god on my side, Timekeeper.
-
-There is an almost pleading note in his voice.
-
-**Igor**：What lies in the Amber Room, I cannot fully say. Data fragments, Ms. Urd's words, whatever it is, she wants you to have it.
-
-**Igor**：Destiny has seen it survive several "Storms," waiting for this hour, for you.
-
-**Igor**：This is a door only you and Ms. Urd may open. Go. Walk through it.
-
-**Vertin**：I'm still not sure if you're telling the truth, but thank you for bringing me here, Igor.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Where Does the Skylark Rest
 
@@ -6316,8 +3465,6 @@ There is an almost pleading note in his voice.
 
 END OF DIALOGUE
 
-
-
 ---
 
 <a id="episode-11211"></a>
@@ -6326,95 +3473,95 @@ END OF DIALOGUE
 > An ancient proclamation arrives at a foreign city's gate, clad in blood and dust.
 
 <!-- reader-body:start -->
-**Laboratory Technician:** How are you feeling, Ms. Urd?
+<strong>Laboratory Technician:</strong> How are you feeling, Ms. Urd?
 
-**Urd?:** Just as I have the many other times I've sat on this chair. And must you insist on calling me by my pen name?
+<strong>Urd?:</strong> Just as I have the many other times I've sat on this chair. And must you insist on calling me by my pen name?
 
-**Laboratory Technician:** Urd is your real name. If you want to find the true you, you need to accept it.
+<strong>Laboratory Technician:</strong> Urd is your real name. If you want to find the true you, you need to accept it.
 
-**Urd?:** But I'm just a journalist, an occasional writer on hippies. Urd is simply a pseudonym for my submissions to a certain magazine.
+<strong>Urd?:</strong> But I'm just a journalist, an occasional writer on hippies. Urd is simply a pseudonym for my submissions to a certain magazine.
 
-**Urd?:** I still don't understand the purpose of this experiment. Your claims of "world peace" sound no different from many of my interviewees on the street.
+<strong>Urd?:</strong> I still don't understand the purpose of this experiment. Your claims of "world peace" sound no different from many of my interviewees on the street.
 
-**Laboratory Technician:** She's ready.
+<strong>Laboratory Technician:</strong> She's ready.
 
-**Laboratory Technician:** Vessel ensoulment test number 13, begin.
+<strong>Laboratory Technician:</strong> Vessel ensoulment test number 13, begin.
 
-**Urd:** Vertin?
+<strong>Urd:</strong> Vertin?
 
-**Vertin:** Mum?
+<strong>Vertin:</strong> Mum?
 
-**Urd:** It really is you, my child.
+<strong>Urd:</strong> It really is you, my child.
 
-**Urd:** It's been so, so very long. You're slighter than I'd imagined, but how wonderful it is to see how you've grown.
+<strong>Urd:</strong> It's been so, so very long. You're slighter than I'd imagined, but how wonderful it is to see how you've grown.
 
-**Vertin:** Why are you here? This isn't reality. I can feel it. Where are you really? Where can I find you?
+<strong>Vertin:</strong> Why are you here? This isn't reality. I can feel it. Where are you really? Where can I find you?
 
-**Urd:** Don't cry, my child.
+<strong>Urd:</strong> Don't cry, my child.
 
-**Urd:** This is but a moment from the past. I can only tell you what has already happened.
+<strong>Urd:</strong> This is but a moment from the past. I can only tell you what has already happened.
 
-**???:** Was the ensoulment successful?
+<strong>???:</strong> Was the ensoulment successful?
 
-**Laboratory Technician:** Not quite, but it's the closest we've ever gotten. Amazing, all previous subjects couldn't bear the side effects of the experiment, only Urd—
+<strong>Laboratory Technician:</strong> Not quite, but it's the closest we've ever gotten. Amazing, all previous subjects couldn't bear the side effects of the experiment, only Urd—
 
-**???:** State the conclusion.
+<strong>???:</strong> State the conclusion.
 
-**Laboratory Technician:** Yes, sir. Urd's true personality may have briefly returned during the 13th test.
+<strong>Laboratory Technician:</strong> Yes, sir. Urd's true personality may have briefly returned during the 13th test.
 
-**Laboratory Technician:** We know this because of the disappearance of the Amber Room. That is to say, for a few seconds, the Room became unobservable. All feedback signals were cut off.
+<strong>Laboratory Technician:</strong> We know this because of the disappearance of the Amber Room. That is to say, for a few seconds, the Room became unobservable. All feedback signals were cut off.
 
-**Laboratory Technician:** My assumption is that the Amber Room traveled into the future during that time.
+<strong>Laboratory Technician:</strong> My assumption is that the Amber Room traveled into the future during that time.
 
-**???:** The future? Why? For what?
+<strong>???:</strong> The future? Why? For what?
 
-...
+<em>...</em>
 
-**???:** Only time will tell.
+<strong>???:</strong> Only time will tell.
 
-...
+<em>...</em>
 
-**???:** Timekeeper.
+<strong>???:</strong> Timekeeper.
 
-**???:** Timekeeper?
+<strong>???:</strong> Timekeeper?
 
-**Vertin:** Er ...
+<strong>Vertin:</strong> Er ...
 
-**???:** Timekeeper! Are you awake?
+<strong>???:</strong> Timekeeper! Are you awake?
 
-Whether it's the ground beneath her or herself that is shaking, she can't tell. With the clamor of noises around her, it's as though she's just been thrown into a hurricane.
+<em>Whether it's the ground beneath her or herself that is shaking, she can't tell. With the clamor of noises around her, it's as though she's just been thrown into a hurricane.</em>
 
-**Marsha:** Sonetto, is the Timekeeper alright?
+<strong>Marsha:</strong> Sonetto, is the Timekeeper alright?
 
-**Sonetto:** She's awake!
+<strong>Sonetto:</strong> She's awake!
 
-**Vertin:** Sonetto, Marsha?
+<strong>Vertin:</strong> Sonetto, Marsha?
 
-Her mind still lingers in another time while her eyes struggle to grasp where she truly is.
+<em>Her mind still lingers in another time while her eyes struggle to grasp where she truly is.</em>
 
-**Vertin:** What's happening? Is Bereggrad ...
+<strong>Vertin:</strong> What's happening? Is Bereggrad ...
 
-**Sonetto:** Krutov launched a surprise attack on Bereggrad an hour ago. Some bandits have broken into the city under the cover of their air force.
+<strong>Sonetto:</strong> Krutov launched a surprise attack on Bereggrad an hour ago. Some bandits have broken into the city under the cover of their air force.
 
-**Sonetto:** The cavalry and the militia have formed a defense. Igor went to contact his people for reinforcements. We need to get you to safety as soon as possible.
+<strong>Sonetto:</strong> The cavalry and the militia have formed a defense. Igor went to contact his people for reinforcements. We need to get you to safety as soon as possible.
 
-**Vertin:** How long was I down there? 15 minutes, right?
+<strong>Vertin:</strong> How long was I down there? 15 minutes, right?
 
-**Sonetto:** 15 minutes? Timekeeper, you ... you've been gone for almost 12 hours. I just brought you back above ground.
+<strong>Sonetto:</strong> 15 minutes? Timekeeper, you ... you've been gone for almost 12 hours. I just brought you back above ground.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Marsha:** Timekeeper, sorry for asking so soon, but are you able to move?
+<strong>Marsha:</strong> Timekeeper, sorry for asking so soon, but are you able to move?
 
-**Vertin:** Yes, I'm fine. Just give me one more minute.
+<strong>Vertin:</strong> Yes, I'm fine. Just give me one more minute.
 
-**Marsha:** Alright. Here's the situation: Krutov's vanguard has occupied part of the outskirts.
+<strong>Marsha:</strong> Alright. Here's the situation: Krutov's vanguard has occupied part of the outskirts.
 
-**Marsha:** Though this church is currently within the safe zone, it won't be for long. We need to retreat a few streets back.
+<strong>Marsha:</strong> Though this church is currently within the safe zone, it won't be for long. We need to retreat a few streets back.
 
-**Marsha:** Ten minutes ago, a small force cut off our retreat. I'll attempt to break through a route connecting us to the militia's stronghold.
+<strong>Marsha:</strong> Ten minutes ago, a small force cut off our retreat. I'll attempt to break through a route connecting us to the militia's stronghold.
 
-**Marsha:** Wait for my signal, Timekeeper.
+<strong>Marsha:</strong> Wait for my signal, Timekeeper.
 
 ***
 
@@ -6422,425 +3569,172 @@ COMBAT:
 
 ***
 
-Please be careful, Ms. Marsha!
+<em>Please be careful, Ms. Marsha!</em>
 
-Don't worry, Sonetto, I can handle these enemies myself. Just take care of the Timekeeper.
-
-***
-
-Eyes up, dusters! Your Flying Witches have arrived!
+<em>Don't worry, Sonetto, I can handle these enemies myself. Just take care of the Timekeeper.</em>
 
 ***
 
-Tsk, we can't get close with this firepower pinning us down—hey, down there, go do something about it!
-
-They've turned their machine guns to fire at ... the flying witches!
-
-I need to do something quick to neutralize the enemy's machine guns.
+<em>Eyes up, dusters! Your Flying Witches have arrived!</em>
 
 ***
 
-**Marsha:** ...!!
+<em>Tsk, we can't get close with this firepower pinning us down—hey, down there, go do something about it!</em>
 
-The knight's trench club proves an effective weapon in the cramped alleys of the city. It isn't long before Marsha has cleared a path.
+<em>They've turned their machine guns to fire at ... the flying witches!</em>
 
-**Marsha:** Timekeeper! Sonetto! This way, quick!
+<em>I need to do something quick to neutralize the enemy's machine guns.</em>
 
-**Sonetto:** Timekeeper, please hold onto me.
+***
 
-**Vertin:** Alright.
+<strong>Marsha:</strong> ...!!
 
-Even with half her weight on her, Sonetto manages to cross the open danger of the main street with astonishing speed.
+<em>The knight's trench club proves an effective weapon in the cramped alleys of the city. It isn't long before Marsha has cleared a path.</em>
 
-**Marsha:** At the other end of this alley is the area under our control. The Cavalry Corps will escort you out of the city to a safe place.
+<strong>Marsha:</strong> Timekeeper! Sonetto! This way, quick!
 
-**Sonetto:** Aren't you leaving with us, Ms. Marsha?
+<strong>Sonetto:</strong> Timekeeper, please hold onto me.
 
-**Marsha:** I'll take you to the commander. But after that, I'll stay in Bereggrad until the enemy is repelled.
+<strong>Vertin:</strong> Alright.
 
-The wreckage of a warplane shot down just moments ago by Igor's anti-aircraft guns lies lodged in the dome of a church.
+<em>Even with half her weight on her, Sonetto manages to cross the open danger of the main street with astonishing speed.</em>
 
-Before that, several shells had been launched into the militia camp, hospitals, churches, and residences, setting the hard-kept peace ablaze.
+<strong>Marsha:</strong> At the other end of this alley is the area under our control. The Cavalry Corps will escort you out of the city to a safe place.
 
-**Merel:** Friendlies! It's friendlies! They're back!
+<strong>Sonetto:</strong> Aren't you leaving with us, Ms. Marsha?
 
-Merel lowers her binoculars and calls for the militia guarding the street fortifications to clear a path, allowing the three young women to fall back into the rear formation.
+<strong>Marsha:</strong> I'll take you to the commander. But after that, I'll stay in Bereggrad until the enemy is repelled.
 
-The commander strides forward at the sound of her voice.
+<em>The wreckage of a warplane shot down just moments ago by Igor's anti-aircraft guns lies lodged in the dome of a church.</em>
 
-**Commander Ivan:** Are you alright, Timekeeper? You don't seem well.
+<em>Before that, several shells had been launched into the militia camp, hospitals, churches, and residences, setting the hard-kept peace ablaze.</em>
 
-**Vertin:** It's okay. I'm not hurt. Just a bit dizzy.
+<strong>Merel:</strong> Friendlies! It's friendlies! They're back!
 
-**Sonetto:** The Timekeeper hasn't eaten anything for over 12 hours. Her blood sugar might be the problem. I'll take her to have some food.
+<em>Merel lowers her binoculars and calls for the militia guarding the street fortifications to clear a path, allowing the three young women to fall back into the rear formation.</em>
 
-**Commander Ivan:** I see. When you finish, take her to the sich outside of the city.
+<em>The commander strides forward at the sound of her voice.</em>
 
-**Commander Ivan:** This fight will not end soon. The city is no place to linger.
+<strong>Commander Ivan:</strong> Are you alright, Timekeeper? You don't seem well.
 
-**Sonetto:** Yes, Commander. I'll take her away as soon as possible.
+<strong>Vertin:</strong> It's okay. I'm not hurt. Just a bit dizzy.
 
-**Commander Ivan:** Make it so.
+<strong>Sonetto:</strong> The Timekeeper hasn't eaten anything for over 12 hours. Her blood sugar might be the problem. I'll take her to have some food.
 
-The commander nods and turns to the knight waiting nearby. Merel is standing at her side, unnoticed until now.
+<strong>Commander Ivan:</strong> I see. When you finish, take her to the sich outside of the city.
 
-**Commander Ivan:** And you. You swore to stay in Bereggrad.
+<strong>Commander Ivan:</strong> This fight will not end soon. The city is no place to linger.
 
-**Marsha:** Yes, sir. I can join the militia rescue team. Many medical staff in the city cannot defend themselves.
+<strong>Sonetto:</strong> Yes, Commander. I'll take her away as soon as possible.
 
-**Commander Ivan:** Good. Medics of the Cavalry Corps and Gryphon Legion will stay as well. You'll aid each other.
+<strong>Commander Ivan:</strong> Make it so.
 
-**Marsha:** Of course.
+<em>The commander nods and turns to the knight waiting nearby. Merel is standing at her side, unnoticed until now.</em>
 
-**Merel:** I-I'm coming with you, Marsha.
+<strong>Commander Ivan:</strong> And you. You swore to stay in Bereggrad.
 
-**Marsha:** Fine, but do as I say.
+<strong>Marsha:</strong> Yes, sir. I can join the militia rescue team. Many medical staff in the city cannot defend themselves.
 
-**Merel:** Okay.
+<strong>Commander Ivan:</strong> Good. Medics of the Cavalry Corps and Gryphon Legion will stay as well. You'll aid each other.
 
-The commander looks around for Igor. The two leaders agreed to stay in the city.
+<strong>Marsha:</strong> Of course.
 
-Igor is standing nearby, still holding a telescope, his gaze fixed on the city gate.
+<strong>Merel:</strong> I-I'm coming with you, Marsha.
 
-He doesn't move for a long time.
+<strong>Marsha:</strong> Fine, but do as I say.
 
-**Commander Ivan:** What do you see?
+<strong>Merel:</strong> Okay.
 
-Beyond the gate lies only the vast golden plain.
+<em>The commander looks around for Igor. The two leaders agreed to stay in the city.</em>
 
-**Igor:** I know Krutov. If this is his declaration of war, he will not stop at bombs and bombers.
+<em>Igor is standing nearby, still holding a telescope, his gaze fixed on the city gate.</em>
 
-**Commander Ivan:** What? You mean ...
+<em>He doesn't move for a long time.</em>
 
-**Igor:** It's coming.
+<strong>Commander Ivan:</strong> What do you see?
 
-The grass bows low as black galloping hooves carve a path straight to the city.
+<em>Beyond the gate lies only the vast golden plain.</em>
 
-A cloth-covered rider bounces limply on the horse's back. He carries a blood-smeared javelin, like a Roman priest riding toward Carthage.
+<strong>Igor:</strong> I know Krutov. If this is his declaration of war, he will not stop at bombs and bombers.
 
-**Igor:** A messenger bearing a declaration of war. Hm. A classic move.
+<strong>Commander Ivan:</strong> What? You mean ...
 
-**Commander Ivan:** A pity the man doesn't know how to ride.
+<strong>Igor:</strong> It's coming.
 
-The messenger does not grip the reins. He jostles and sways, like an ominous banner battered too strongly by the wind. But the black horse only gallops faster, pummeling straight for the gate.
+<em>The grass bows low as black galloping hooves carve a path straight to the city.</em>
 
-**Marsha:** That's ...
+<em>A cloth-covered rider bounces limply on the horse's back. He carries a blood-smeared javelin, like a Roman priest riding toward Carthage.</em>
 
-By the time the messenger arrives, the cavalry have already formed ranks, guns trained on him.
+<strong>Igor:</strong> A messenger bearing a declaration of war. Hm. A classic move.
 
-But the messenger reads no declaration of war, nor does he throw the bloodstained javelin.
+<strong>Commander Ivan:</strong> A pity the man doesn't know how to ride.
 
-He only slides from the horse and crashes to the ground, his shattered form laid bare. The horse rears and lets out a mournful whinny.
+<em>The messenger does not grip the reins. He jostles and sways, like an ominous banner battered too strongly by the wind. But the black horse only gallops faster, pummeling straight for the gate.</em>
 
-**Merel:** Charon? Andreas?!
+<strong>Marsha:</strong> That's ...
 
-**Marsha:** I-Is that really—
+<em>By the time the messenger arrives, the cavalry have already formed ranks, guns trained on him.</em>
 
-They finally realize who it is. They rush to the gate, charging through the ring of cavalrymen.
+<em>But the messenger reads no declaration of war, nor does he throw the bloodstained javelin.</em>
 
-**Merel:** ...!
+<em>He only slides from the horse and crashes to the ground, his shattered form laid bare. The horse rears and lets out a mournful whinny.</em>
 
-The instant Merel lays eyes on Charon, she crumples to the ground, her arms wrapped tightly around her head.
+<strong>Merel:</strong> Charon? Andreas?!
 
-**Merel:** No. Don't—!
+<strong>Marsha:</strong> I-Is that really—
 
-The cavalry barely manages to hold formation as the warhorses shy back, champing and stamping their feet. They, too, can smell the stench of "death."
+<em>They finally realize who it is. They rush to the gate, charging through the ring of cavalrymen.</em>
 
-**Marsha:** Something isn't right. Don't get close, understood? Don't look at him! Merel, come to me!
+<strong>Merel:</strong> ...!
 
-She lunges to Merel's side and drags her behind cover, blocking her view of Charon.
+<em>The instant Merel lays eyes on Charon, she crumples to the ground, her arms wrapped tightly around her head.</em>
 
-The cavalrymen scatter as wave after wave of nauseating howling washes over them.
+<strong>Merel:</strong> No. Don't—!
 
-The guards at the city gate have no choice but to fall back. Entry to Bereggrad lies wide open, filled with nothing but the stench of "death."
+<em>The cavalry barely manages to hold formation as the warhorses shy back, champing and stamping their feet. They, too, can smell the stench of "death."</em>
 
-**Marsha:** \*deep breath\* Someone needs to take Charon to an enclosed space.
+<strong>Marsha:</strong> Something isn't right. Don't get close, understood? Don't look at him! Merel, come to me!
 
-**Marsha:** I suppose I'll have to give it a try.
+<em>She lunges to Merel's side and drags her behind cover, blocking her view of Charon.</em>
 
-Just as she has done countless times before, Marsha draws a deep breath and stills her emotions, paying no heed to what may happen when she finally releases whatever fear she is soon to face.
+<em>The cavalrymen scatter as wave after wave of nauseating howling washes over them.</em>
 
-She gives Merel a gentle pat on the shoulder and steps out from behind the shelter. She walks toward the abyss of "death," looking directly at Charon's fallen body.
+<em>The guards at the city gate have no choice but to fall back. Entry to Bereggrad lies wide open, filled with nothing but the stench of "death."</em>
 
-The fear in her amygdala is severed, just as promised.
+<strong>Marsha:</strong> \*deep breath\* Someone needs to take Charon to an enclosed space.
 
-**Marsha:** It's working.
+<strong>Marsha:</strong> I suppose I'll have to give it a try.
 
-**Marsha:** Charon, oh my, what have they done to you?
+<em>Just as she has done countless times before, Marsha draws a deep breath and stills her emotions, paying no heed to what may happen when she finally releases whatever fear she is soon to face.</em>
 
-What lies before her is barely recognizable. It isn't a body. It's a shattered, indescribable shell.
+<em>She gives Merel a gentle pat on the shoulder and steps out from behind the shelter. She walks toward the abyss of "death," looking directly at Charon's fallen body.</em>
 
-It is only by virtue of the blood-soaked ropes that he has managed to maintain any semblance of a human form.
+<em>The fear in her amygdala is severed, just as promised.</em>
 
-With his coverings gone, and freed from the constraints of a complete form, "death" seeps out from beneath Charon's clothes.
+<strong>Marsha:</strong> It's working.
 
-The soil beneath him visibly darkens, the air around it swallowed in a heavy fog. Krutov has brought a declaration of death to Bereggrad.
+<strong>Marsha:</strong> Charon, oh my, what have they done to you?
 
-**Charon:** ...
+<em>What lies before her is barely recognizable. It isn't a body. It's a shattered, indescribable shell.</em>
 
-**Marsha:** Yes, Charon? What is it?
+<em>It is only by virtue of the blood-soaked ropes that he has managed to maintain any semblance of a human form.</em>
 
-Marsha leans in close in an attempt to catch whatever sound his ruined body is still able to give voice to.
+<em>With his coverings gone, and freed from the constraints of a complete form, "death" seeps out from beneath Charon's clothes.</em>
 
-**Charon:** A message from Krutov.
+<em>The soil beneath him visibly darkens, the air around it swallowed in a heavy fog. Krutov has brought a declaration of death to Bereggrad.</em>
 
-**Charon:** He swears to destroy Bereggrad, unless ...
+<strong>Charon:</strong> ...
 
-**Charon:** You hand over Igor.
+<strong>Marsha:</strong> Yes, Charon? What is it?
+
+<em>Marsha leans in close in an attempt to catch whatever sound his ruined body is still able to give voice to.</em>
+
+<strong>Charon:</strong> A message from Krutov.
+
+<strong>Charon:</strong> He swears to destroy Bereggrad, unless ...
+
+<strong>Charon:</strong> You hand over Igor.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** An ancient proclamation arrives at a foreign city's gate, clad in blood and dust.
-
-### Segment 1 · `script 101216`
-
-> **Title card：** The Defender's Oath
-
-**Laboratory Technician**：How are you feeling, Ms. Urd?
-
-**Urd?**：Just as I have the many other times I've sat on this chair. And must you insist on calling me by my pen name?
-
-**Laboratory Technician**：Urd is your real name. If you want to find the true you, you need to accept it.
-
-**Urd?**：But I'm just a journalist, an occasional writer on hippies. Urd is simply a pseudonym for my submissions to a certain magazine.
-
-**Urd?**：I still don't understand the purpose of this experiment. Your claims of "world peace" sound no different from many of my interviewees on the street.
-
-**Laboratory Technician**：She's ready.
-
-**Laboratory Technician**：Vessel ensoulment test number 13, begin.
-
-**Urd**：Vertin?
-
-**Vertin**：Mum?
-
-**Urd**：It really is you, my child.
-
-**Urd**：It's been so, so very long. You're slighter than I'd imagined, but how wonderful it is to see how you've grown.
-
-**Vertin**：Why are you here? This isn't reality. I can feel it. Where are you really? Where can I find you?
-
-**Urd**：Don't cry, my child.
-
-**Urd**：This is but a moment from the past. I can only tell you what has already happened.
-
-**???**：Was the ensoulment successful?
-
-**Laboratory Technician**：Not quite, but it's the closest we've ever gotten. Amazing, all previous subjects couldn't bear the side effects of the experiment, only Urd—
-
-**???**：State the conclusion.
-
-**Laboratory Technician**：Yes, sir. Urd's true personality may have briefly returned during the 13th test.
-
-**Laboratory Technician**：We know this because of the disappearance of the Amber Room. That is to say, for a few seconds, the Room became unobservable. All feedback signals were cut off.
-
-**Laboratory Technician**：My assumption is that the Amber Room traveled into the future during that time.
-
-**???**：The future? Why? For what?
-
-...
-
-**???**：Only time will tell.
-
-...
-
-**???**：Timekeeper.
-
-**???**：Timekeeper?
-
-**Vertin**：Er ...
-
-**???**：Timekeeper! Are you awake?
-
-Whether it's the ground beneath her or herself that is shaking, she can't tell. With the clamor of noises around her, it's as though she's just been thrown into a hurricane.
-
-**Marsha**：Sonetto, is the Timekeeper alright?
-
-**Sonetto**：She's awake!
-
-**Vertin**：Sonetto, Marsha?
-
-Her mind still lingers in another time while her eyes struggle to grasp where she truly is.
-
-**Vertin**：What's happening? Is Bereggrad ...
-
-**Sonetto**：Krutov launched a surprise attack on Bereggrad an hour ago. Some bandits have broken into the city under the cover of their air force.
-
-**Sonetto**：The cavalry and the militia have formed a defense. Igor went to contact his people for reinforcements. We need to get you to safety as soon as possible.
-
-**Vertin**：How long was I down there? 15 minutes, right?
-
-**Sonetto**：15 minutes? Timekeeper, you ... you've been gone for almost 12 hours. I just brought you back above ground.
-
-**Vertin**：...
-
-**Marsha**：Timekeeper, sorry for asking so soon, but are you able to move?
-
-**Vertin**：Yes, I'm fine. Just give me one more minute.
-
-**Marsha**：Alright. Here's the situation: Krutov's vanguard has occupied part of the outskirts.
-
-**Marsha**：Though this church is currently within the safe zone, it won't be for long. We need to retreat a few streets back.
-
-**Marsha**：Ten minutes ago, a small force cut off our retreat. I'll attempt to break through a route connecting us to the militia's stronghold.
-
-**Marsha**：Wait for my signal, Timekeeper.
-
-### Segment 2 · `script 101217`
-
-**Marsha**：...!!
-
-The knight's trench club proves an effective weapon in the cramped alleys of the city. It isn't long before Marsha has cleared a path.
-
-**Marsha**：Timekeeper! Sonetto! This way, quick!
-
-**Sonetto**：Timekeeper, please hold onto me.
-
-**Vertin**：Alright.
-
-Even with half her weight on her, Sonetto manages to cross the open danger of the main street with astonishing speed.
-
-**Marsha**：At the other end of this alley is the area under our control. The Cavalry Corps will escort you out of the city to a safe place.
-
-**Sonetto**：Aren't you leaving with us, Ms. Marsha?
-
-**Marsha**：I'll take you to the commander. But after that, I'll stay in Bereggrad until the enemy is repelled.
-
-The wreckage of a warplane shot down just moments ago by Igor's anti-aircraft guns lies lodged in the dome of a church.
-
-Before that, several shells had been launched into the militia camp, hospitals, churches, and residences, setting the hard-kept peace ablaze.
-
-**Merel**：Friendlies! It's friendlies! They're back!
-
-Merel lowers her binoculars and calls for the militia guarding the street fortifications to clear a path, allowing the three young women to fall back into the rear formation.
-
-The commander strides forward at the sound of her voice.
-
-**Commander Ivan**：Are you alright, Timekeeper? You don't seem well.
-
-**Vertin**：It's okay. I'm not hurt. Just a bit dizzy.
-
-**Sonetto**：The Timekeeper hasn't eaten anything for over 12 hours. Her blood sugar might be the problem. I'll take her to have some food.
-
-**Commander Ivan**：I see. When you finish, take her to the sich outside of the city.
-
-**Commander Ivan**：This fight will not end soon. The city is no place to linger.
-
-**Sonetto**：Yes, Commander. I'll take her away as soon as possible.
-
-**Commander Ivan**：Make it so.
-
-The commander nods and turns to the knight waiting nearby. Merel is standing at her side, unnoticed until now.
-
-**Commander Ivan**：And you. You swore to stay in Bereggrad.
-
-**Marsha**：Yes, sir. I can join the militia rescue team. Many medical staff in the city cannot defend themselves.
-
-**Commander Ivan**：Good. Medics of the Cavalry Corps and Gryphon Legion will stay as well. You'll aid each other.
-
-**Marsha**：Of course.
-
-**Merel**：I-I'm coming with you, Marsha.
-
-**Marsha**：Fine, but do as I say.
-
-**Merel**：Okay.
-
-The commander looks around for Igor. The two leaders agreed to stay in the city.
-
-Igor is standing nearby, still holding a telescope, his gaze fixed on the city gate.
-
-He doesn't move for a long time.
-
-**Commander Ivan**：What do you see?
-
-Beyond the gate lies only the vast golden plain.
-
-**Igor**：I know Krutov. If this is his declaration of war, he will not stop at bombs and bombers.
-
-**Commander Ivan**：What? You mean ...
-
-**Igor**：It's coming.
-
-The grass bows low as black galloping hooves carve a path straight to the city.
-
-A cloth-covered rider bounces limply on the horse's back. He carries a blood-smeared javelin, like a Roman priest riding toward Carthage.
-
-**Igor**：A messenger bearing a declaration of war. Hm. A classic move.
-
-**Commander Ivan**：A pity the man doesn't know how to ride.
-
-The messenger does not grip the reins. He jostles and sways, like an ominous banner battered too strongly by the wind. But the black horse only gallops faster, pummeling straight for the gate.
-
-**Marsha**：That's ...
-
-By the time the messenger arrives, the cavalry have already formed ranks, guns trained on him.
-
-But the messenger reads no declaration of war, nor does he throw the bloodstained javelin.
-
-He only slides from the horse and crashes to the ground, his shattered form laid bare. The horse rears and lets out a mournful whinny.
-
-**Merel**：Charon? Andreas?!
-
-**Marsha**：I-Is that really—
-
-They finally realize who it is. They rush to the gate, charging through the ring of cavalrymen.
-
-**Merel**：...!
-
-The instant Merel lays eyes on Charon, she crumples to the ground, her arms wrapped tightly around her head.
-
-**Merel**：No. Don't—!
-
-The cavalry barely manages to hold formation as the warhorses shy back, champing and stamping their feet. They, too, can smell the stench of "death."
-
-**Marsha**：Something isn't right. Don't get close, understood? Don't look at him! Merel, come to me!
-
-She lunges to Merel's side and drags her behind cover, blocking her view of Charon.
-
-The cavalrymen scatter as wave after wave of nauseating howling washes over them.
-
-The guards at the city gate have no choice but to fall back. Entry to Bereggrad lies wide open, filled with nothing but the stench of "death."
-
-**Marsha**：*deep breath* Someone needs to take Charon to an enclosed space.
-
-**Marsha**：I suppose I'll have to give it a try.
-
-Just as she has done countless times before, Marsha draws a deep breath and stills her emotions, paying no heed to what may happen when she finally releases whatever fear she is soon to face.
-
-She gives Merel a gentle pat on the shoulder and steps out from behind the shelter. She walks toward the abyss of "death," looking directly at Charon's fallen body.
-
-The fear in her amygdala is severed, just as promised.
-
-**Marsha**：It's working.
-
-**Marsha**：Charon, oh my, what have they done to you?
-
-What lies before her is barely recognizable. It isn't a body. It's a shattered, indescribable shell.
-
-It is only by virtue of the blood-soaked ropes that he has managed to maintain any semblance of a human form.
-
-With his coverings gone, and freed from the constraints of a complete form, "death" seeps out from beneath Charon's clothes.
-
-The soil beneath him visibly darkens, the air around it swallowed in a heavy fog. Krutov has brought a declaration of death to Bereggrad.
-
-**Charon**：...
-
-**Marsha**：Yes, Charon? What is it?
-
-Marsha leans in close in an attempt to catch whatever sound his ruined body is still able to give voice to.
-
-**Charon**：A message from Krutov.
-
-**Charon**：He swears to destroy Bereggrad, unless ...
-
-**Charon**：You hand over Igor.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Soothing Rest
 
@@ -6896,9 +3790,35 @@ Soothing Rest
 
 The Lost Diary of a Captive
 
-\[An old diary with black, viscous stains smeared across its cover. The corners are torn and dog-eared. It seems the owner abandoned it recently.\] **November 11** Every night since my capture, I've heard terrifying, fragmented whispers coming from outside ... and screams—not just one or two people, but many, shrieking and wailing in pain. I can also smell something burning and rotting. Damn it, are those Manus dogs burning corpses? Or performing some twisted ritual? ... **November XX** I've lost track of the date. Time and life hold no meaning in this godforsaken place. I once saved lives as a doctor ... now, they've used my medical instruments to brutally murder Boyaryshkin, Artyom, and Malyekhov right in front of me. I don't care anymore. If they're going to come for me eventually, they might as well hurry and end it now. ... **November XX** I don't know how to write this. I actually survived that nightmare—which feels like a curse in itself. We were herded onto an empty clearing where a koldunya in black robes was chanting a song. I could barely make out the words: "... Inculcator of Arcanum, let me manifest decay anew." She pulled away the shroud covering the corpse. As the black mist dissipated, a broken body lay before us. She handed me my old scalpel: "Dissect it." I looked down at the remains exposed to the air. Male, early twenties. Mottled, wrinkled skin. Ribs collapsed and fractured. I didn't know what I was doing—fear made me forget everything I once believed. Standing beside her, I raised the blade and started cutting. The scraping of bone was monotonous, but I freed that soul from its mortal prison. When I lowered the knife, I realized we were surrounded by a black fog reeking of death. All the other captives had died, their faces twisted in agony. The koldunya seized my filthy hand and laughed: "Thank you, Charon! You helped me unravel death and command it, master Death, and aid its power!" ... **November XX** Boyaryshkin, Artyom, Malyekhov—they came for me! I didn't mean to! I'm sorry, I'm sorry, I'm sorry ... \[The remaining text is obscured by black, viscous stains.\]
+<em>\[An old diary with black, viscous stains smeared across its cover. The corners are torn and dog-eared. It seems the owner abandoned it recently.\]</em>
 
+<strong>November 11</strong>
 
+Every night since my capture, I've heard terrifying, fragmented whispers coming from outside ... and screams—not just one or two people, but many, shrieking and wailing in pain. I can also smell something burning and rotting. Damn it, are those Manus dogs burning corpses? Or performing some twisted ritual?
+
+...
+
+<strong>November XX</strong>
+
+I've lost track of the date. Time and life hold no meaning in this godforsaken place. I once saved lives as a doctor ... now, they've used my medical instruments to brutally murder Boyaryshkin, Artyom, and Malyekhov right in front of me. I don't care anymore. If they're going to come for me eventually, they might as well hurry and end it now.
+
+...
+
+<strong>November XX</strong>
+
+I don't know how to write this. I actually survived that nightmare—which feels like a curse in itself. We were herded onto an empty clearing where a koldunya in black robes was chanting a song. I could barely make out the words: "... Inculcator of Arcanum, let me manifest decay anew." She pulled away the shroud covering the corpse. As the black mist dissipated, a broken body lay before us.
+
+She handed me my old scalpel: "Dissect it." I looked down at the remains exposed to the air. Male, early twenties. Mottled, wrinkled skin. Ribs collapsed and fractured. I didn't know what I was doing—fear made me forget everything I once believed. Standing beside her, I raised the blade and started cutting. The scraping of bone was monotonous, but I freed that soul from its mortal prison.
+
+When I lowered the knife, I realized we were surrounded by a black fog reeking of death. All the other captives had died, their faces twisted in agony. The koldunya seized my filthy hand and laughed: "Thank you, Charon! You helped me unravel death and command it, master Death, and aid its power!"
+
+...
+
+<strong>November XX</strong>
+
+Boyaryshkin, Artyom, Malyekhov—they came for me! I didn't mean to! I'm sorry, I'm sorry, I'm sorry ...
+
+<em>\[The remaining text is obscured by black, viscous stains.\]</em>
 
 ---
 
@@ -6910,388 +3830,190 @@ The Lost Diary of a Captive
 <!-- reader-body:start -->
 Militia Base, Bereggrad
 
-He does not feel pain as the living do, but it has left its mark all the same. He must have endured unimaginable torment.
+<em>He does not feel pain as the living do, but it has left its mark all the same. He must have endured unimaginable torment.</em>
 
-**Marsha:** His bodily structure is too fractured to store his arcane energy. The leakage is worsening his condition.
+<strong>Marsha:</strong> His bodily structure is too fractured to store his arcane energy. The leakage is worsening his condition.
 
-Charon's body is held together in an unnatural way. Like a man crushed a thousand times, his fragments no longer fit together as they should.
+<em>Charon's body is held together in an unnatural way. Like a man crushed a thousand times, his fragments no longer fit together as they should.</em>
 
-**Marsha:** How could the Manus do such a thing?
+<strong>Marsha:</strong> How could the Manus do such a thing?
 
-**Merel:** Why? He's got nothing to do with any of this.
+<strong>Merel:</strong> Why? He's got nothing to do with any of this.
 
-Merel stands with her back to Charon, her shoulders hunched and trembling.
+<em>Merel stands with her back to Charon, her shoulders hunched and trembling.</em>
 
-**Merel:** I should've gone with you, Charon.
+<strong>Merel:</strong> I should've gone with you, Charon.
 
-Charon now lies on a stretcher. Silent and contained, like a black wall behind them.
+<em>Charon now lies on a stretcher. Silent and contained, like a black wall behind them.</em>
 
-Merel finally saw Charon's arcane skill for the first time. Vast and hollow, like death itself.
+<em>Merel finally saw Charon's arcane skill for the first time. Vast and hollow, like death itself.</em>
 
-**Merel:** No ...
+<strong>Merel:</strong> No ...
 
-**Marsha:** Merel. Merel?
+<strong>Marsha:</strong> Merel. Merel?
 
-**Merel:** Marsha, \*sniffle\* I ...
+<strong>Merel:</strong> Marsha, \*sniffle\* I ...
 
-She instinctively turns to her, but Marsha grips her shoulders firmly, holding her back in place.
+<em>She instinctively turns to her, but Marsha grips her shoulders firmly, holding her back in place.</em>
 
-**Marsha:** Don't turn around. I think Charon wants to tell you something.
+<strong>Marsha:</strong> Don't turn around. I think Charon wants to tell you something.
 
-**Merel:** What? What is it, Charon?
+<strong>Merel:</strong> What? What is it, Charon?
 
-**Charon:** Merel ...
+<strong>Charon:</strong> Merel ...
 
-**Merel:** \*sob\* Charon, I'm sorry! It's all my fault!
+<strong>Merel:</strong> \*sob\* Charon, I'm sorry! It's all my fault!
 
-With a single word, Merel's words come rushing like a river breaking its banks.
+<em>With a single word, Merel's words come rushing like a river breaking its banks.</em>
 
-**Merel:** You protected me, walked with me all this way, hid me, kept me safe, and ... and after all that, after everything you've done for me, I left you there all alone!
+<strong>Merel:</strong> You protected me, walked with me all this way, hid me, kept me safe, and ... and after all that, after everything you've done for me, I left you there all alone!
 
-**Merel:** If only I weren't such a weakling, if only I were brave like the others, I could've taken you with me, saved you for once.
+<strong>Merel:</strong> If only I weren't such a weakling, if only I were brave like the others, I could've taken you with me, saved you for once.
 
-**Merel:** But ... but ...
+<strong>Merel:</strong> But ... but ...
 
-**Merel:** It's all my fault. I'm useless. I should never have left you behind. If it weren't for me, you could've ... you could've ...
+<strong>Merel:</strong> It's all my fault. I'm useless. I should never have left you behind. If it weren't for me, you could've ... you could've ...
 
-**Merel:** \*whimper\*
+<strong>Merel:</strong> \*whimper\*
 
-The words choke in her throat before they can be spoken.
+<em>The words choke in her throat before they can be spoken.</em>
 
-**Charon:** No, Merel ...
+<strong>Charon:</strong> No, Merel ...
 
-Charon finds a chance to piece together his broken speech.
+<em>Charon finds a chance to piece together his broken speech.</em>
 
-**Charon:** You promised to run away when danger came.
+<strong>Charon:</strong> You promised to run away when danger came.
 
-**Charon:** Why do you remain here? Go. Find a safe place.
+<strong>Charon:</strong> Why do you remain here? Go. Find a safe place.
 
-**Merel:** No. I can't. I can't run away anymore. I shouldn't.
+<strong>Merel:</strong> No. I can't. I can't run away anymore. I shouldn't.
 
-**Merel:** I should never have run in the first place.
+<strong>Merel:</strong> I should never have run in the first place.
 
-**Merel:** If I'd just gone back to the squad, if I hadn't asked to go with you, if ...
+<strong>Merel:</strong> If I'd just gone back to the squad, if I hadn't asked to go with you, if ...
 
-**Merel:** \*whimper\*
+<strong>Merel:</strong> \*whimper\*
 
-Merel is too overwhelmed to speak.
+<em>Merel is too overwhelmed to speak.</em>
 
-A pair of hands gently wipes the tears from her face.
+<em>A pair of hands gently wipes the tears from her face.</em>
 
-**Marsha:** Hush now. How are you supposed to help me fix Charon up if you keep crying like this?
+<strong>Marsha:</strong> Hush now. How are you supposed to help me fix Charon up if you keep crying like this?
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-**Marsha:** Don't forget what we need to do.
+<strong>Marsha:</strong> Don't forget what we need to do.
 
-**Marsha:** Charon will be fine. As long as we can restore the vessel of his consciousness, he'll recover.
+<strong>Marsha:</strong> Charon will be fine. As long as we can restore the vessel of his consciousness, he'll recover.
 
-**Marsha:** I'm the only one who can look at him right now, and I need a reliable assistant. Only the two of us can help him. Do you understand?
+<strong>Marsha:</strong> I'm the only one who can look at him right now, and I need a reliable assistant. Only the two of us can help him. Do you understand?
 
-**Merel:** Yes. \*sniff\* Right. I understand.
+<strong>Merel:</strong> Yes. \*sniff\* Right. I understand.
 
-**Marsha:** Then take a moment and wipe your tears.
+<strong>Marsha:</strong> Then take a moment and wipe your tears.
 
-**Marsha:** It won't be an easy task, but it'll soon be over.
+<strong>Marsha:</strong> It won't be an easy task, but it'll soon be over.
 
-**Marsha:** Just follow my instructions and give me what I need when I ask for it. Can you do that, Merel?
+<strong>Marsha:</strong> Just follow my instructions and give me what I need when I ask for it. Can you do that, Merel?
 
-A boy steps onto a fallen stone pillar, the wreckage of the warplane in the church behind him.
+<em>A boy steps onto a fallen stone pillar, the wreckage of the warplane in the church behind him.</em>
 
-It's been shot down, yet it still seems to posture in defiance—a grim reminder of how fragile this city is.
+<em>It's been shot down, yet it still seems to posture in defiance—a grim reminder of how fragile this city is.</em>
 
-**Citizen Representative:** We will not be victims!
+<strong>Citizen Representative:</strong> We will not be victims!
 
-**Citizens:** We will not be victims!
+<strong>Citizens:</strong> We will not be victims!
 
-One by one, people gather around Fyodor Petrovich, quickly forming a tight circle.
+<em>One by one, people gather around Fyodor Petrovich, quickly forming a tight circle.</em>
 
-**Citizen Representative:** Save Bereggrad! Hand over Igor!
+<strong>Citizen Representative:</strong> Save Bereggrad! Hand over Igor!
 
-**Citizens:** Hand over Igor!
+<strong>Citizens:</strong> Hand over Igor!
 
-More and more voices join the chanting.
+<em>More and more voices join the chanting.</em>
 
-The rest of the residents linger at a distance. Some whisper behind covered mouths. Others lift anxious eyes to the sky, searching for bombs that may yet fall.
+<em>The rest of the residents linger at a distance. Some whisper behind covered mouths. Others lift anxious eyes to the sky, searching for bombs that may yet fall.</em>
 
-The chanting crowd clambers over the street barricades, only to be halted by gun barrels before the fortifications of the city defense headquarters.
+<em>The chanting crowd clambers over the street barricades, only to be halted by gun barrels before the fortifications of the city defense headquarters.</em>
 
-**Sergey:** Stop! Don't go any further!
+<strong>Sergey:</strong> Stop! Don't go any further!
 
-**Citizen Representative:** Stand aside, kid. I need to talk to your commander.
+<strong>Citizen Representative:</strong> Stand aside, kid. I need to talk to your commander.
 
-**Sergey:** You can tell me. I'll pass it on.
+<strong>Sergey:</strong> You can tell me. I'll pass it on.
 
-Sergey feels a shove from the side.
+<em>Sergey feels a shove from the side.</em>
 
-**Militiaman:** Hey, I know this man. Let me talk to him.
+<strong>Militiaman:</strong> Hey, I know this man. Let me talk to him.
 
-The Bereggrad militiaman climbs onto the fortifications, standing taller.
+<em>The Bereggrad militiaman climbs onto the fortifications, standing taller.</em>
 
-**Militiaman:** Fyodor, take your people and turn back! Or are you here just to cause trouble?
+<strong>Militiaman:</strong> Fyodor, take your people and turn back! Or are you here just to cause trouble?
 
-**Citizen Representative:** Still standing strong with the cavalry, are we, Dima? Don't you know how many have sided with us?
+<strong>Citizen Representative:</strong> Still standing strong with the cavalry, are we, Dima? Don't you know how many have sided with us?
 
-**Militiaman:** Them? Pah, just little sheep following any dog that barks at them!
+<strong>Militiaman:</strong> Them? Pah, just little sheep following any dog that barks at them!
 
-**Citizen Representative:** You idiots! All we have to do is hand over that Igor, and Krutov will leave us be! The choice is obvious!
+<strong>Citizen Representative:</strong> You idiots! All we have to do is hand over that Igor, and Krutov will leave us be! The choice is obvious!
 
-**Sergey:** You're the idiot! They're bandits! You can't trust a word they say!
+<strong>Sergey:</strong> You're the idiot! They're bandits! You can't trust a word they say!
 
-**Citizen Representative:** And this Igor? Who is he?
+<strong>Citizen Representative:</strong> And this Igor? Who is he?
 
-**Citizen Representative:** No one here has ever even heard of him. It's no skin off our back to hand him over. You cavalry said you wanted to protect the city. Now is your chance!
+<strong>Citizen Representative:</strong> No one here has ever even heard of him. It's no skin off our back to hand him over. You cavalry said you wanted to protect the city. Now is your chance!
 
-**Citizen Representative:** If Krutov has some personal issue with Igor, then I say they solve it themselves on the steppe!
+<strong>Citizen Representative:</strong> If Krutov has some personal issue with Igor, then I say they solve it themselves on the steppe!
 
-**Sergey:** You don't know what you're talking about. The drink's pickled your brain. Just look at your nose.
+<strong>Sergey:</strong> You don't know what you're talking about. The drink's pickled your brain. Just look at your nose.
 
-**Sergey:** You've got no say here anyway. So shut it and go home.
+<strong>Sergey:</strong> You've got no say here anyway. So shut it and go home.
 
-A cacophony of boos erupts from the crowd.
+<em>A cacophony of boos erupts from the crowd.</em>
 
-**Militiaman:** Or you can use your enthusiasm to fight off the bandits and get our market back.
+<strong>Militiaman:</strong> Or you can use your enthusiasm to fight off the bandits and get our market back.
 
-The commander turns from the window.
+<em>The commander turns from the window.</em>
 
-**Commander Ivan:** Tell the first battalion's commander to evacuate the citizens trapped outside. Just a few sharp soldiers. Don't worsen the situation.
+<strong>Commander Ivan:</strong> Tell the first battalion's commander to evacuate the citizens trapped outside. Just a few sharp soldiers. Don't worsen the situation.
 
-**Commander Ivan:** Be careful. No misfires. Fyodor won't dare start a real fight. He'd sooner roll in his wealth than die.
+<strong>Commander Ivan:</strong> Be careful. No misfires. Fyodor won't dare start a real fight. He'd sooner roll in his wealth than die.
 
-**Sternova:** Yes, Commander.
+<strong>Sternova:</strong> Yes, Commander.
 
-Sternova leaves at the order.
+<em>Sternova leaves at the order.</em>
 
-**Commander Ivan:** You taught Krutov well, Igor.
+<strong>Commander Ivan:</strong> You taught Krutov well, Igor.
 
-**Commander Ivan:** He has driven a wedge between us. Old-fashioned, but effective. He knows we need both the militia and the citizens to hold Bereggrad.
+<strong>Commander Ivan:</strong> He has driven a wedge between us. Old-fashioned, but effective. He knows we need both the militia and the citizens to hold Bereggrad.
 
-**Commander Ivan:** One whispered deal, and half turn against us.
+<strong>Commander Ivan:</strong> One whispered deal, and half turn against us.
 
-**Igor:** He will do anything to bring me a humiliating death.
+<strong>Igor:</strong> He will do anything to bring me a humiliating death.
 
-**Commander Ivan:** Why? I never warmed to him, true, but I had no inkling his hatred ran so deep.
+<strong>Commander Ivan:</strong> Why? I never warmed to him, true, but I had no inkling his hatred ran so deep.
 
-Igor falls silent, as if fishing his thoughts from the depths of a dark pond.
+<em>Igor falls silent, as if fishing his thoughts from the depths of a dark pond.</em>
 
-**Igor:** Like me, there was no turning back for him after São Paulo. He can only continue down the path he has laid.
+<strong>Igor:</strong> Like me, there was no turning back for him after São Paulo. He can only continue down the path he has laid.
 
-**Igor:** Since the deal with Manus Vindictae, he has resented me. He claims I shorted him for his sacrifice.
+<strong>Igor:</strong> Since the deal with Manus Vindictae, he has resented me. He claims I shorted him for his sacrifice.
 
-**Igor:** He also believes our break from the Manus was a grave mistake. He wishes to wrest more power from them.
+<strong>Igor:</strong> He also believes our break from the Manus was a grave mistake. He wishes to wrest more power from them.
 
-**Igor:** But I never promised him power; I promised him a chance at survival. Still, he calls the "boon" a sacred thing that will grant him the power of a god.
+<strong>Igor:</strong> But I never promised him power; I promised him a chance at survival. Still, he calls the "boon" a sacred thing that will grant him the power of a god.
 
-**Igor:** Krutov took my choice as weakness. Now, he is obsessed with proving that his path is the right one.
+<strong>Igor:</strong> Krutov took my choice as weakness. Now, he is obsessed with proving that his path is the right one.
 
-**Igor:** He wants to kill me, to take the "boon," to prove his worth to the Manus.
+<strong>Igor:</strong> He wants to kill me, to take the "boon," to prove his worth to the Manus.
 
-**Igor:** We can take advantage of this.
+<strong>Igor:</strong> We can take advantage of this.
 
-Outside, arguments between the cavalrymen and citizens rise and fall along the street.
+<em>Outside, arguments between the cavalrymen and citizens rise and fall along the street.</em>
 
-**Igor:** One thing is certain: this decisive battle will not be inside the city. We cannot stay here long.
+<strong>Igor:</strong> One thing is certain: this decisive battle will not be inside the city. We cannot stay here long.
 
-**Igor:** Let us leave together, Ivan. We will discuss our strategy on the way to camp.
+<strong>Igor:</strong> Let us leave together, Ivan. We will discuss our strategy on the way to camp.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Reforge scythe and plow into sword's edge. Let iron learn to leave its sheath. Let our enemy know the taste of hunger.
-
-> **Title card：** Life and Fate
-
-> **Title card：** Militia Base, Bereggrad
-
-He does not feel pain as the living do, but it has left its mark all the same. He must have endured unimaginable torment.
-
-**Marsha**：His bodily structure is too fractured to store his arcane energy. The leakage is worsening his condition.
-
-Charon's body is held together in an unnatural way. Like a man crushed a thousand times, his fragments no longer fit together as they should.
-
-**Marsha**：How could the Manus do such a thing?
-
-**Merel**：Why? He's got nothing to do with any of this.
-
-Merel stands with her back to Charon, her shoulders hunched and trembling.
-
-**Merel**：I should've gone with you, Charon.
-
-Charon now lies on a stretcher. Silent and contained, like a black wall behind them.
-
-Merel finally saw Charon's arcane skill for the first time. Vast and hollow, like death itself.
-
-**Merel**：No ...
-
-**Marsha**：Merel. Merel?
-
-**Merel**：Marsha, *sniffle* I ...
-
-She instinctively turns to her, but Marsha grips her shoulders firmly, holding her back in place.
-
-**Marsha**：Don't turn around. I think Charon wants to tell you something.
-
-**Merel**：What? What is it, Charon?
-
-**Charon**：Merel ...
-
-**Merel**：*sob* Charon, I'm sorry! It's all my fault!
-
-With a single word, Merel's words come rushing like a river breaking its banks.
-
-**Merel**：You protected me, walked with me all this way, hid me, kept me safe, and ... and after all that, after everything you've done for me, I left you there all alone!
-
-**Merel**：If only I weren't such a weakling, if only I were brave like the others, I could've taken you with me, saved you for once.
-
-**Merel**：But ... but ...
-
-**Merel**：It's all my fault. I'm useless. I should never have left you behind. If it weren't for me, you could've ... you could've ...
-
-**Merel**：*whimper*
-
-The words choke in her throat before they can be spoken.
-
-**Charon**：No, Merel ...
-
-Charon finds a chance to piece together his broken speech.
-
-**Charon**：You promised to run away when danger came.
-
-**Charon**：Why do you remain here? Go. Find a safe place.
-
-**Merel**：No. I can't. I can't run away anymore. I shouldn't.
-
-**Merel**：I should never have run in the first place.
-
-**Merel**：If I'd just gone back to the squad, if I hadn't asked to go with you, if ...
-
-**Merel**：*whimper*
-
-Merel is too overwhelmed to speak.
-
-A pair of hands gently wipes the tears from her face.
-
-**Marsha**：Hush now. How are you supposed to help me fix Charon up if you keep crying like this?
-
-**Merel**：...
-
-**Marsha**：Don't forget what we need to do.
-
-**Marsha**：Charon will be fine. As long as we can restore the vessel of his consciousness, he'll recover.
-
-**Marsha**：I'm the only one who can look at him right now, and I need a reliable assistant. Only the two of us can help him. Do you understand?
-
-**Merel**：Yes. *sniff* Right. I understand.
-
-**Marsha**：Then take a moment and wipe your tears.
-
-**Marsha**：It won't be an easy task, but it'll soon be over.
-
-**Marsha**：Just follow my instructions and give me what I need when I ask for it. Can you do that, Merel?
-
-A boy steps onto a fallen stone pillar, the wreckage of the warplane in the church behind him.
-
-It's been shot down, yet it still seems to posture in defiance—a grim reminder of how fragile this city is.
-
-**Citizen Representative**：We will not be victims!
-
-**Citizens**：We will not be victims!
-
-One by one, people gather around Fyodor Petrovich, quickly forming a tight circle.
-
-**Citizen Representative**：Save Bereggrad! Hand over Igor!
-
-**Citizens**：Hand over Igor!
-
-More and more voices join the chanting.
-
-The rest of the residents linger at a distance. Some whisper behind covered mouths. Others lift anxious eyes to the sky, searching for bombs that may yet fall.
-
-The chanting crowd clambers over the street barricades, only to be halted by gun barrels before the fortifications of the city defense headquarters.
-
-**Sergey**：Stop! Don't go any further!
-
-**Citizen Representative**：Stand aside, kid. I need to talk to your commander.
-
-**Sergey**：You can tell me. I'll pass it on.
-
-Sergey feels a shove from the side.
-
-**Militiaman**：Hey, I know this man. Let me talk to him.
-
-The Bereggrad militiaman climbs onto the fortifications, standing taller.
-
-**Militiaman**：Fyodor, take your people and turn back! Or are you here just to cause trouble?
-
-**Citizen Representative**：Still standing strong with the cavalry, are we, Dima? Don't you know how many have sided with us?
-
-**Militiaman**：Them? Pah, just little sheep following any dog that barks at them!
-
-**Citizen Representative**：You idiots! All we have to do is hand over that Igor, and Krutov will leave us be! The choice is obvious!
-
-**Sergey**：You're the idiot! They're bandits! You can't trust a word they say!
-
-**Citizen Representative**：And this Igor? Who is he?
-
-**Citizen Representative**：No one here has ever even heard of him. It's no skin off our back to hand him over. You cavalry said you wanted to protect the city. Now is your chance!
-
-**Citizen Representative**：If Krutov has some personal issue with Igor, then I say they solve it themselves on the steppe!
-
-**Sergey**：You don't know what you're talking about. The drink's pickled your brain. Just look at your nose.
-
-**Sergey**：You've got no say here anyway. So shut it and go home.
-
-A cacophony of boos erupts from the crowd.
-
-**Militiaman**：Or you can use your enthusiasm to fight off the bandits and get our market back.
-
-The commander turns from the window.
-
-**Commander Ivan**：Tell the first battalion's commander to evacuate the citizens trapped outside. Just a few sharp soldiers. Don't worsen the situation.
-
-**Commander Ivan**：Be careful. No misfires. Fyodor won't dare start a real fight. He'd sooner roll in his wealth than die.
-
-**Sternova**：Yes, Commander.
-
-Sternova leaves at the order.
-
-**Commander Ivan**：You taught Krutov well, Igor.
-
-**Commander Ivan**：He has driven a wedge between us. Old-fashioned, but effective. He knows we need both the militia and the citizens to hold Bereggrad.
-
-**Commander Ivan**：One whispered deal, and half turn against us.
-
-**Igor**：He will do anything to bring me a humiliating death.
-
-**Commander Ivan**：Why? I never warmed to him, true, but I had no inkling his hatred ran so deep.
-
-Igor falls silent, as if fishing his thoughts from the depths of a dark pond.
-
-**Igor**：Like me, there was no turning back for him after São Paulo. He can only continue down the path he has laid.
-
-**Igor**：Since the deal with Manus Vindictae, he has resented me. He claims I shorted him for his sacrifice.
-
-**Igor**：He also believes our break from the Manus was a grave mistake. He wishes to wrest more power from them.
-
-**Igor**：But I never promised him power; I promised him a chance at survival. Still, he calls the "boon" a sacred thing that will grant him the power of a god.
-
-**Igor**：Krutov took my choice as weakness. Now, he is obsessed with proving that his path is the right one.
-
-**Igor**：He wants to kill me, to take the "boon," to prove his worth to the Manus.
-
-**Igor**：We can take advantage of this.
-
-Outside, arguments between the cavalrymen and citizens rise and fall along the street.
-
-**Igor**：One thing is certain: this decisive battle will not be inside the city. We cannot stay here long.
-
-**Igor**：Let us leave together, Ivan. We will discuss our strategy on the way to camp.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -7301,238 +4023,234 @@ Outside, arguments between the cavalrymen and citizens rise and fall along the s
 > Mounting their horses and clenching the reins, young men bid farewell and head to war—a story as old as time.
 
 <!-- reader-body:start -->
-> **Title card：** Farewell Letter
+<strong>Sternova:</strong> So, you're saying you devised this plan with Igor?
 
-**Sternova:** So, you're saying you devised this plan with Igor?
+<em>Sternova stands opposite the commander, the map table between them. Agitated, she shifts the markers representing the military forces back and forth.</em>
 
-Sternova stands opposite the commander, the map table between them. Agitated, she shifts the markers representing the military forces back and forth.
+<em>The commander glances up at her. Her words are minimal, but her stance is made clear.</em>
 
-The commander glances up at her. Her words are minimal, but her stance is made clear.
+<strong>Commander Ivan:</strong> Put the gryphon down, Sabina. We're all in the same boat now.
 
-**Commander Ivan:** Put the gryphon down, Sabina. We're all in the same boat now.
+<em>Sternova raises a hand and sweeps the wooden gryphon to the edge of the table.</em>
 
-Sternova raises a hand and sweeps the wooden gryphon to the edge of the table.
+<strong>Sternova:</strong> I'm not questioning your orders, but I will state for the record that leaving our back wide open to Igor is too risky.
 
-**Sternova:** I'm not questioning your orders, but I will state for the record that leaving our back wide open to Igor is too risky.
+<strong>Sternova:</strong> After dark, the cavalry will advance upstream with minimal gear to launch a surprise attack, cutting off Krutov's supply lines.
 
-**Sternova:** After dark, the cavalry will advance upstream with minimal gear to launch a surprise attack, cutting off Krutov's supply lines.
+<strong>Sternova:</strong> It makes sense. Our riders know the terrain like the back of their hand; this will allow us to capitalize on our superior mobility.
 
-**Sternova:** It makes sense. Our riders know the terrain like the back of their hand; this will allow us to capitalize on our superior mobility.
+<strong>Sternova:</strong> But we would be leaving the right bank, the forest, the sich, and even Bereggrad exposed.
 
-**Sternova:** But we would be leaving the right bank, the forest, the sich, and even Bereggrad exposed.
+<strong>Sternova:</strong> We're throwing ourselves into the old lion's mouth and praying he won't bite!
 
-**Sternova:** We're throwing ourselves into the old lion's mouth and praying he won't bite!
+<strong>Commander Ivan:</strong> You're right. We'd be exposed. But a coalition without trust wins nothing.
 
-**Commander Ivan:** You're right. We'd be exposed. But a coalition without trust wins nothing.
+<strong>Commander Ivan:</strong> You've seen Krutov and his army. Neither the Cavalry Corps nor the militia can meet his air power or artillery.
 
-**Commander Ivan:** You've seen Krutov and his army. Neither the Cavalry Corps nor the militia can meet his air power or artillery.
+<strong>Commander Ivan:</strong> Bereggrad would be rubble if not for Igor's anti-air guns.
 
-**Commander Ivan:** Bereggrad would be rubble if not for Igor's anti-air guns.
+<strong>Sternova:</strong> ...
 
-**Sternova:** ...
+<em>Her thoughts drift to the poorhouse, its dome half-destroyed in a bomb dropped during their withdrawal from Bereggrad.</em>
 
-Her thoughts drift to the poorhouse, its dome half-destroyed in a bomb dropped during their withdrawal from Bereggrad.
+<strong>Commander Ivan:</strong> The Gryphon Legion is well-equipped, but they're thin on numbers and supplies. They will hold cities and forests best.
 
-**Commander Ivan:** The Gryphon Legion is well-equipped, but they're thin on numbers and supplies. They will hold cities and forests best.
+<strong>Commander Ivan:</strong> Let them guard the city. Our riders will flank the enemy by night. Both Igor and I agree on this.
 
-**Commander Ivan:** Let them guard the city. Our riders will flank the enemy by night. Both Igor and I agree on this.
+<strong>Sternova:</strong> But ...
 
-**Sternova:** But ...
+<em>She knows the commander has reasons, yet the smoke of South America still hangs heavy in her memory, casting an inescapable shadow over this coalition.</em>
 
-She knows the commander has reasons, yet the smoke of South America still hangs heavy in her memory, casting an inescapable shadow over this coalition.
+<strong>Commander Ivan:</strong> I hear your concerns, Sabina.
 
-**Commander Ivan:** I hear your concerns, Sabina.
+<em>He picks up the wooden gryphon and sets it down on the sich.</em>
 
-He picks up the wooden gryphon and sets it down on the sich.
+<strong>Commander Ivan:</strong> When the operation begins, Igor will come to our sich. All his communication will be monitored.
 
-**Commander Ivan:** When the operation begins, Igor will come to our sich. All his communication will be monitored.
+<strong>Sternova:</strong> How? I doubt our operators can tap his lines so effectively.
 
-**Sternova:** How? I doubt our operators can tap his lines so effectively.
+<strong>Commander Ivan:</strong> There will be no such need. On our return from the city, I asked Igor to use only our lines for the operation.
 
-**Commander Ivan:** There will be no such need. On our return from the city, I asked Igor to use only our lines for the operation.
+<strong>Commander Ivan:</strong> He agreed.
 
-**Commander Ivan:** He agreed.
+<strong>Sternova:</strong> ...
 
-**Sternova:** ...
+<em>Sternova nods hesitantly.</em>
 
-Sternova nods hesitantly.
+<strong>Sternova:</strong> I see. Still, I'll be keeping an eye on him.
 
-**Sternova:** I see. Still, I'll be keeping an eye on him.
+<strong>Igor:</strong> Your scrutiny is welcome, Colonel Sternova.
 
-**Igor:** Your scrutiny is welcome, Colonel Sternova.
+<em>The rebel leader enters the tent, his presence tightening the already frayed nerves of the chief of staff.</em>
 
-The rebel leader enters the tent, his presence tightening the already frayed nerves of the chief of staff.
+<em>Under Sternova's piercing gaze, he places a document on the table.</em>
 
-Under Sternova's piercing gaze, he places a document on the table.
+<strong>Sternova:</strong> What's this?
 
-**Sternova:** What's this?
+<strong>Igor:</strong> All the information I have on Krutov: his background, academic record, military experience, psychological profile, and a registered list of his arcane skills.
 
-**Igor:** All the information I have on Krutov: his background, academic record, military experience, psychological profile, and a registered list of his arcane skills.
+<em>The information comes like rain upon a desert. Such clear proof of good faith silences Sternova's worries. She silently agrees to allow the collaboration to continue.</em>
 
-The information comes like rain upon a desert. Such clear proof of good faith silences Sternova's worries. She silently agrees to allow the collaboration to continue.
+<strong>Commander Ivan:</strong> Thank you. We know little of Krutov. I'll be sure to read this before we begin.
 
-**Commander Ivan:** Thank you. We know little of Krutov. I'll be sure to read this before we begin.
+<em>Under the high noon sun, blurred shadows fall across the canvas wall of the tent.</em>
 
-Under the high noon sun, blurred shadows fall across the canvas wall of the tent.
+<strong>Sternova:</strong> Hm? Who's that gathering outside?
 
-**Sternova:** Hm? Who's that gathering outside?
+<strong>Igor:</strong> I saw some officers discussing something in camp. It may be them.
 
-**Igor:** I saw some officers discussing something in camp. It may be them.
+<strong>Commander Ivan:</strong> Let us hear what they have to say, Sabina.
 
-**Commander Ivan:** Let us hear what they have to say, Sabina.
+<strong>Sternova:</strong> This is ...
 
-**Sternova:** This is ...
+<em>Just as Igor predicted, there is a group of officers standing outside the tent.</em>
 
-Just as Igor predicted, there is a group of officers standing outside the tent.
+<em>Their hands rest along the seams of their trousers, their faces each wearing a complicated, cautious expression.</em>
 
-Their hands rest along the seams of their trousers, their faces each wearing a complicated, cautious expression.
+<strong>Commander Ivan:</strong> Why are you out here jabbering when you should be making preparations?
 
-**Commander Ivan:** Why are you out here jabbering when you should be making preparations?
+<em>The leader of the 5th Regiment takes a small step forward and delivers a textbook salute.</em>
 
-The leader of the 5th Regiment takes a small step forward and delivers a textbook salute.
+<strong>"Goat":</strong> Commander, I am here to make a request of you. On behalf of the men, sir.
 
-**"Goat":** Commander, I am here to make a request of you. On behalf of the men, sir.
+<strong>Commander Ivan:</strong> I'm listening.
 
-**Commander Ivan:** I'm listening.
+<em>He draws a deep breath. The goatee upon his chin trembles slightly.</em>
 
-He draws a deep breath. The goatee upon his chin trembles slightly.
+<strong>"Goat":</strong> As you know, many of our comrades have homes nearby—families. We formally request a half-day's leave to visit them.
 
-**"Goat":** As you know, many of our comrades have homes nearby—families. We formally request a half-day's leave to visit them.
+<strong>"Goat":</strong> I swear to you, sir. Not a single rider will shirk their duties. We are Cossacks, true, ready to shed blood on the battlefield.
 
-**"Goat":** I swear to you, sir. Not a single rider will shirk their duties. We are Cossacks, true, ready to shed blood on the battlefield.
+<strong>"Goat":</strong> We were born soldiers of the steppe, just as our fathers were, and theirs before them.
 
-**"Goat":** We were born soldiers of the steppe, just as our fathers were, and theirs before them.
+<strong>"Goat":</strong> We know that not all of us will live to see the rising of the sun tomorrow. So, if we have a chance to see our loved ones ...
 
-**"Goat":** We know that not all of us will live to see the rising of the sun tomorrow. So, if we have a chance to see our loved ones ...
+<em>He clenches his teeth. Facing the commander, the speech he prepared seems to have slipped from his mind.</em>
 
-He clenches his teeth. Facing the commander, the speech he prepared seems to have slipped from his mind.
+<em>So he simply remains silent. After all, the most important request has already been made.</em>
 
-So he simply remains silent. After all, the most important request has already been made.
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** ...
+<em>The commander clasps his hands behind his back, his gaze sweeping over the rows of Cossack military caps.</em>
 
-The commander clasps his hands behind his back, his gaze sweeping over the rows of Cossack military caps.
+<em>The soldiers follow his eyes. No one dares break the silence.</em>
 
-The soldiers follow his eyes. No one dares break the silence.
+<em>Then, he waves a hand.</em>
 
-Then, he waves a hand.
+<strong>Commander Ivan:</strong> A half-day. No more. Go see your families.
 
-**Commander Ivan:** A half-day. No more. Go see your families.
+<em>A bittersweet cheer erupts from the soldiers.</em>
 
-A bittersweet cheer erupts from the soldiers.
+<em>The feeling spreads quickly throughout the camp, the other soldiers soon learning of the commander's answer from the rising fervor.</em>
 
-The feeling spreads quickly throughout the camp, the other soldiers soon learning of the commander's answer from the rising fervor.
+<strong>Sternova:</strong> Anyone who fails to return to the sich before nightfall will be branded as a deserter. Do I make myself clear?
 
-**Sternova:** Anyone who fails to return to the sich before nightfall will be branded as a deserter. Do I make myself clear?
+<em>The cavalrymen disperse to the tune of "Yes, sir" and "Thank you, sir." The commander lets out a long sigh and meets Sternova's eyes.</em>
 
-The cavalrymen disperse to the tune of "Yes, sir" and "Thank you, sir." The commander lets out a long sigh and meets Sternova's eyes.
+<strong>Sternova:</strong> Will you be paying a visit to Tamarovka?
 
-**Sternova:** Will you be paying a visit to Tamarovka?
+<strong>Commander Ivan:</strong> No.
 
-**Commander Ivan:** No.
+<em>He shakes his head.</em>
 
-He shakes his head.
+<strong>Commander Ivan:</strong> There is much to prepare. Come. Let us return to it.
 
-**Commander Ivan:** There is much to prepare. Come. Let us return to it.
+<em>The commander sets a pile of blank letter paper on the table and pushes it toward Sternova.</em>
 
-The commander sets a pile of blank letter paper on the table and pushes it toward Sternova.
+<strong>Commander Ivan:</strong> Pass these papers to any soldier not going home. Tell them to write a letter if they wish.
 
-**Commander Ivan:** Pass these papers to any soldier not going home. Tell them to write a letter if they wish.
+<em>Sternova's gaze darkens. She glances at the commander, to Igor, and back again.</em>
 
-Sternova's gaze darkens. She glances at the commander, to Igor, and back again.
+<em>Then, at last, she nods. She gathers the paper, turns, and leaves the makeshift meeting room.</em>
 
-Then, at last, she nods. She gathers the paper, turns, and leaves the makeshift meeting room.
+<strong>Igor:</strong> Not the wisest choice—sending them home just before a major operation. Their families will plead for them to stay.
 
-**Igor:** Not the wisest choice—sending them home just before a major operation. Their families will plead for them to stay.
+<strong>Commander Ivan:</strong> But they will return. All of them. You share their blood, Igor, you should know this.
 
-**Commander Ivan:** But they will return. All of them. You share their blood, Igor, you should know this.
+<strong>Commander Ivan:</strong> And a Cossack will do anything to protect their home and family. The embrace of those they fight to protect will only sharpen their resolve.
 
-**Commander Ivan:** And a Cossack will do anything to protect their home and family. The embrace of those they fight to protect will only sharpen their resolve.
+<em>The commander pours himself and his temporary ally a cup of dark tea spiced with pepper.</em>
 
-The commander pours himself and his temporary ally a cup of dark tea spiced with pepper.
+<strong>Igor:</strong> Maybe you think you know them, but they know little of you and even less about what Zeno expects of them.
 
-**Igor:** Maybe you think you know them, but they know little of you and even less about what Zeno expects of them.
+<strong>Igor:</strong> They will be sent to other battlefields, away from their homes. Their homesickness will be a liability.
 
-**Igor:** They will be sent to other battlefields, away from their homes. Their homesickness will be a liability.
+<strong>Commander Ivan:</strong> They knew what service meant when they enlisted. Though, I cannot say if they are truly ready to leave their homeland behind.
 
-**Commander Ivan:** They knew what service meant when they enlisted. Though, I cannot say if they are truly ready to leave their homeland behind.
+<strong>Igor:</strong> Homeland ... Every war is fought on someone's home, yet its name is used to forge the young into unbreakable soldiers. It seems you still understand this.
 
-**Igor:** Homeland ... Every war is fought on someone's home, yet its name is used to forge the young into unbreakable soldiers. It seems you still understand this.
+<strong>Igor:</strong> But tell me, Ivan, why don't you go to Tamarovka? The roads should still be safe.
 
-**Igor:** But tell me, Ivan, why don't you go to Tamarovka? The roads should still be safe.
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** ...
+<em>Ivan lifts his cup and takes a sip.</em>
 
-Ivan lifts his cup and takes a sip.
+<strong>Igor:</strong> Or is it that the Don of this era is no home to you? Are you afraid to tell your soldiers the truth?
 
-**Igor:** Or is it that the Don of this era is no home to you? Are you afraid to tell your soldiers the truth?
+<em>The commander adjusts the collar of his uniform, searching for a way to change the subject.</em>
 
-The commander adjusts the collar of his uniform, searching for a way to change the subject.
+<strong>Commander Ivan:</strong> Ha. I don't answer to you anymore, Igor. In fact, you're one of mine now. You should join them.
 
-**Commander Ivan:** Ha. I don't answer to you anymore, Igor. In fact, you're one of mine now. You should join them.
+<strong>Igor:</strong> Join them? What do you mean?
 
-**Igor:** Join them? What do you mean?
+<strong>Commander Ivan:</strong> Write a letter to your loved ones.
 
-**Commander Ivan:** Write a letter to your loved ones.
+<em>The unexpected proposal renders Igor silent.</em>
 
-The unexpected proposal renders Igor silent.
+<strong>Commander Ivan:</strong> Krutov bears a grudge against you. It is clear. If we fail, he will show you no mercy.
 
-**Commander Ivan:** Krutov bears a grudge against you. It is clear. If we fail, he will show you no mercy.
+<strong>Commander Ivan:</strong> So, anyone to bid farewell to? Or is this era truly just a fleeting wind to you?
 
-**Commander Ivan:** So, anyone to bid farewell to? Or is this era truly just a fleeting wind to you?
+<em>Igor drinks the hot tea in one gulp. He rises and pulls on his coat.</em>
 
-Igor drinks the hot tea in one gulp. He rises and pulls on his coat.
+<strong>Igor:</strong> I'll leave you to your work.
 
-**Igor:** I'll leave you to your work.
+<strong>Commander Ivan:</strong> After this battle, Igor, I hope never to see you again.
 
-**Commander Ivan:** After this battle, Igor, I hope never to see you again.
+<em>Taking a few sheets of letter paper from the commander's desk, Igor steps out of the tent.</em>
 
-Taking a few sheets of letter paper from the commander's desk, Igor steps out of the tent.
+<em>The commander remains standing, as if waiting for something to arrive. Soon, the radio linked to headquarters chirps its alarming tone as expected.</em>
 
-The commander remains standing, as if waiting for something to arrive. Soon, the radio linked to headquarters chirps its alarming tone as expected.
+<strong>Zeno Command Liaison Officer:</strong> Vice Admiral Burakov, is the Timekeeper safe?
 
-**Zeno Command Liaison Officer:** Vice Admiral Burakov, is the Timekeeper safe?
+<strong>Commander Ivan:</strong> Yes. She says her mission in Bereggrad is mostly complete.
 
-**Commander Ivan:** Yes. She says her mission in Bereggrad is mostly complete.
+<strong>Zeno Command Liaison Officer:</strong> Good. We'll relay this to the Foundation Committee.
 
-**Zeno Command Liaison Officer:** Good. We'll relay this to the Foundation Committee.
+<strong>Zeno Command Liaison Officer:</strong> With that settled, your orders are to pull the Cavalry Corps from the region, effective immediately.
 
-**Zeno Command Liaison Officer:** With that settled, your orders are to pull the Cavalry Corps from the region, effective immediately.
+<strong>Commander Ivan:</strong> Immediately? We were given two weeks to secure Bereggrad.
 
-**Commander Ivan:** Immediately? We were given two weeks to secure Bereggrad.
+<strong>Commander Ivan:</strong> A warlord and his bandits, aided by Manus Vindictae, have been running rampant on the Don. We are working to neutralize this threat before redeployment.
 
-**Commander Ivan:** A warlord and his bandits, aided by Manus Vindictae, have been running rampant on the Don. We are working to neutralize this threat before redeployment.
+<strong>Zeno Command Liaison Officer:</strong> Manus Vindictae's forces are concentrated on the Western Front. Our manpower is already stretched too thin. We can't afford to hold the Don River, not while there are more important strategic goals.
 
-**Zeno Command Liaison Officer:** Manus Vindictae's forces are concentrated on the Western Front. Our manpower is already stretched too thin. We can't afford to hold the Don River, not while there are more important strategic goals.
+<strong>Zeno Command Liaison Officer:</strong> The decision is set. No two weeks.
 
-**Zeno Command Liaison Officer:** The decision is set. No two weeks.
+<strong>Commander Ivan:</strong> Five days, that's all I ask. We will resolve the threat here and ride to Hungary without delay.
 
-**Commander Ivan:** Five days, that's all I ask. We will resolve the threat here and ride to Hungary without delay.
+<strong>Zeno Command Liaison Officer:</strong> And how do you plan to "resolve the threat"? With Igor's rebels?
 
-**Zeno Command Liaison Officer:** And how do you plan to "resolve the threat"? With Igor's rebels?
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** ...
+<strong>Zeno Command Liaison Officer:</strong> Did you really think you could hide your coalition with Igor and his traitors? Irinei only turned a blind eye for the Timekeeper's sake.
 
-**Zeno Command Liaison Officer:** Did you really think you could hide your coalition with Igor and his traitors? Irinei only turned a blind eye for the Timekeeper's sake.
+<strong>Zeno Command Liaison Officer:</strong> But the Timekeeper has finished her work, and you are still collaborating with them.
 
-**Zeno Command Liaison Officer:** But the Timekeeper has finished her work, and you are still collaborating with them.
+<strong>Zeno Command Liaison Officer:</strong> Are you prepared to face the Committee if they demand an explanation?
 
-**Zeno Command Liaison Officer:** Are you prepared to face the Committee if they demand an explanation?
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** ...
+<strong>Zeno Command Liaison Officer:</strong> Vice Admiral Burakov, do you read me?
 
-**Zeno Command Liaison Officer:** Vice Admiral Burakov, do you read me?
+<strong>Zeno Command Liaison Officer:</strong> Ivan Ivanovich, you understand what I'm saying, don't you?
 
-**Zeno Command Liaison Officer:** Ivan Ivanovich, you understand what I'm saying, don't you?
+<strong>Zeno Command Liaison Officer:</strong> You'll obey orders, or you'll face the consequences, Ivan!
 
-**Zeno Command Liaison Officer:** You'll obey orders, or you'll face the consequences, Ivan!
+<strong>Commander Ivan:</strong> To protect our home and kin. That is why I stand with Igor's rebels.
 
-**Commander Ivan:** To protect our home and kin. That is why I stand with Igor's rebels.
-
-**Commander Ivan:** That will be my only answer to the tribunal.
+<strong>Commander Ivan:</strong> That will be my only answer to the tribunal.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Mounting Procedure and Posture
 
@@ -7544,9 +4262,39 @@ The commander remains standing, as if waiting for something to arrive. Soon, the
 
 Colonel Sternova's Operation Order Brief
 
-**Operation Order Brief** \[In accordance with Zeno Military Security Protocol, this brief has been encrypted.\] **Operation Orders: #Operation Frozen Horseshoe - Ω. "Spear" Light Cavalry Division 0500** **1. Mission** You are ordered to form a rapid strike team with the "Shashka" and "Shield" units, hereby designated "Ω". Strike Team "Ω" will coordinate with "Horse Hunter" forces and the "Old Citizen" unit to establish an "Ω Formation" battlefront. Advance upstream along the golden bank of the "Undercurrent" waterway to launch a surprise assault. Your core objective is to restrict enemy deployment space at all costs. **2. Enemy Intel** Our forces and "Horse Hunter" forces suffered infiltration attacks in "Southern Town." We have confirmed the enemy's new attack target. Enemy "Black Locust" forces are massing on the golden bank of the "Undercurrent" waterway. They are expected to cross in full strength and launch a general offensive against "Southern Town." According to reliable intelligence, enemy "Black Locust" forces are expected to mass for attack within the next 24 hours. However, the exact strength of the troops committed to the dark bank of the "Undercurrent" waterway remains unknown. **3. Execution** Rapidly ford the "Undercurrent" waterway. Before enemy forces complete assembly, execute a flanking maneuver from the narrow wing. Ambush and eliminate all encountered enemy units. Penetrate enemy rear positions and sever supply lines. All combat units must reach the Old Tree riverside sector and assemble before the autumn harvest. **4. Coordination** "Horse Hunter" forces and the "Old Citizen" unit have been integrated into the "Southern Town" defense network and will conduct diversionary attacks from the dark bank. "Long Tail" forces will provide supporting fire and clean-up. Following the extension of the offensive, your unit must immediately engage the enemy and coordinate with friendly forces for encirclement. If you encounter an enemy counterattack, you may request air support. Due to logistical constraints, the "Scout Shortsword" camp will assist in securing abandoned horses and equipment recovered during operations. **5. Command and Signals** Maintain "Status Quo" until next classified order is received.
+<strong>Operation Order Brief</strong>
 
+<em>\[In accordance with Zeno Military Security Protocol, this brief has been encrypted.\]</em>
 
+<strong>Operation Orders: #Operation Frozen Horseshoe - Ω. <em>"Spear"</em> Light Cavalry Division 0500</strong>
+
+<strong>1. Mission</strong>
+
+You are ordered to form a rapid strike team with the <em>"Shashka"</em> and <em>"Shield"</em> units, hereby designated <em>"Ω"</em>.
+
+Strike Team <em>"Ω"</em> will coordinate with <em>"Horse Hunter"</em> forces and the <em>"Old Citizen"</em> unit to establish an <em>"Ω Formation"</em> battlefront. Advance upstream along the golden bank of the <em>"Undercurrent"</em> waterway to launch a surprise assault. Your core objective is to restrict enemy deployment space at all costs.
+
+<strong>2. Enemy Intel</strong>
+
+Our forces and <em>"Horse Hunter"</em> forces suffered infiltration attacks in <em>"Southern Town."</em> We have confirmed the enemy's new attack target. Enemy <em>"Black Locust"</em> forces are massing on the golden bank of the <em>"Undercurrent"</em> waterway. They are expected to cross in full strength and launch a general offensive against <em>"Southern Town."</em>
+
+According to reliable intelligence, enemy <em>"Black Locust"</em> forces are expected to mass for attack within the next 24 hours. However, the exact strength of the troops committed to the dark bank of the <em>"Undercurrent"</em> waterway remains unknown.
+
+<strong>3. Execution</strong>
+
+Rapidly ford the <em>"Undercurrent"</em> waterway. Before enemy forces complete assembly, execute a flanking maneuver from the narrow wing. Ambush and eliminate all encountered enemy units. Penetrate enemy rear positions and sever supply lines. All combat units must reach the Old Tree riverside sector and assemble before the autumn harvest.
+
+<strong>4. Coordination</strong>
+
+<em>"Horse Hunter"</em> forces and the <em>"Old Citizen"</em> unit have been integrated into the <em>"Southern Town"</em> defense network and will conduct diversionary attacks from the dark bank. <em>"Long Tail"</em> forces will provide supporting fire and clean-up.
+
+Following the extension of the offensive, your unit must immediately engage the enemy and coordinate with friendly forces for encirclement. If you encounter an enemy counterattack, you may request air support.
+
+Due to logistical constraints, the <em>"Scout Shortsword"</em> camp will assist in securing abandoned horses and equipment recovered during operations.
+
+<strong>5. Command and Signals</strong>
+
+Maintain <em>"Status Quo"</em> until next classified order is received.
 
 ---
 
@@ -7556,235 +4304,230 @@ Colonel Sternova's Operation Order Brief
 > The fires of war burn ever nearer. Children of the Don, it's time to unite!
 
 <!-- reader-body:start -->
-> **Title card：** The Night Before War
+<em>Sonetto steps outside, looking out over the endless grassland and to the sky beyond. The afternoon wind rushes from across the steppe, carrying an unseasonable dryness.</em>
 
-Sonetto steps outside, looking out over the endless grassland and to the sky beyond. The afternoon wind rushes from across the steppe, carrying an unseasonable dryness.
+<em>It gently rustles through her hair. The weariness from her relentless schedule, the weight of the coming war, and the tension she bears from her responsibilities are, for a brief moment, faintly eased.</em>
 
-It gently rustles through her hair. The weariness from her relentless schedule, the weight of the coming war, and the tension she bears from her responsibilities are, for a brief moment, faintly eased.
+<strong>Igor:</strong> Greetings, Ms. Sonetto.
 
-**Igor:** Greetings, Ms. Sonetto.
+<strong>Sonetto:</strong> Mr. Igor.
 
-**Sonetto:** Mr. Igor.
+<em>Their greeting is awkward, yet it doesn't stop the tough old admiral from leaning against a tree not far away. He gently closes his eyes, as if listening for something.</em>
 
-Their greeting is awkward, yet it doesn't stop the tough old admiral from leaning against a tree not far away. He gently closes his eyes, as if listening for something.
+<em>How long has he been standing there? Sonetto swallows the question before it reaches her lips.</em>
 
-How long has he been standing there? Sonetto swallows the question before it reaches her lips.
+<strong>Sonetto:</strong> What are you doing out here?
 
-**Sonetto:** What are you doing out here?
+<strong>Igor:</strong> There's a sound as the wind brushes over the grasslands. I find it eases my mind.
 
-**Igor:** There's a sound as the wind brushes over the grasslands. I find it eases my mind.
+<em>Sonetto focuses in on the same sound. After a moment, she resumes her questions.</em>
 
-Sonetto focuses in on the same sound. After a moment, she resumes her questions.
+<strong>Sonetto:</strong> You're here for the Timekeeper, is that right?
 
-**Sonetto:** You're here for the Timekeeper, is that right?
+<strong>Igor:</strong> Is she still resting? What she saw in the Amber Room must have impacted her greatly.
 
-**Igor:** Is she still resting? What she saw in the Amber Room must have impacted her greatly.
+<em>Aware of the old man's special status, Sonetto tightens her grip on the wand hidden behind her back.</em>
 
-Aware of the old man's special status, Sonetto tightens her grip on the wand hidden behind her back.
+<strong>Igor:</strong> I only want to have a word with her. Nothing more.
 
-**Igor:** I only want to have a word with her. Nothing more.
+<strong>Igor:</strong> We're on the same side.
 
-**Igor:** We're on the same side.
+<em>Footsteps crunch through the dirt behind them.</em>
 
-Footsteps crunch through the dirt behind them.
+<strong>Vertin:</strong> For the time being, yes, until Krutov is defeated.
 
-**Vertin:** For the time being, yes, until Krutov is defeated.
+<strong>Igor:</strong> I owe you an apology, leaving you in the Amber Room for so long. My troops needed their leader when Krutov attacked.
 
-**Igor:** I owe you an apology, leaving you in the Amber Room for so long. My troops needed their leader when Krutov attacked.
+<strong>Vertin:</strong> Think nothing of it. I was prepared for the risks. Besides, Sonetto and Marsha were there to help me.
 
-**Vertin:** Think nothing of it. I was prepared for the risks. Besides, Sonetto and Marsha were there to help me.
+<strong>Igor:</strong> What did you see there, in the Room?
 
-**Igor:** What did you see there, in the Room?
+<em>An overt question.</em>
 
-An overt question.
-
-A fear older than memory floods her vision. After a few deep breaths, reason slowly returns.
+<em>A fear older than memory floods her vision. After a few deep breaths, reason slowly returns.</em>
 
 > **Choice 1：** Urd
 
-**Vertin:** I believe it was Urd. She seemed unsure of that herself. There were others there trying to convince her of her own identity.
+<strong>Vertin:</strong> I believe it was Urd. She seemed unsure of that herself. There were others there trying to convince her of her own identity.
 
-**Vertin:** She was being put through some kind of disturbing experiment, and for a brief moment, she caught sight of me. She walked towards me, then vanished.
+<strong>Vertin:</strong> She was being put through some kind of disturbing experiment, and for a brief moment, she caught sight of me. She walked towards me, then vanished.
 
 > **Choice 2：** An experiment
 
-**Vertin:** I felt like I'd been put into some kind of experiment. But it wasn't me. It was Urd.
+<strong>Vertin:</strong> I felt like I'd been put into some kind of experiment. But it wasn't me. It was Urd.
 
-**Vertin:** They ran the experiment over and over, each time Urd suffering immense pain. It all seemed designed to transform her into someone else.
+<strong>Vertin:</strong> They ran the experiment over and over, each time Urd suffering immense pain. It all seemed designed to transform her into someone else.
 
 > **Choice 3：** A white room
 
-**Vertin:** I saw a pure white room, a kind of white I've never seen before. And Urd ... She was sat in a chair at the center of it.
+<strong>Vertin:</strong> I saw a pure white room, a kind of white I've never seen before. And Urd ... She was sat in a chair at the center of it.
 
-**Vertin:** She was struggling, as if she were in pain. I wanted to help, but I couldn't reach her.
+<strong>Vertin:</strong> She was struggling, as if she were in pain. I wanted to help, but I couldn't reach her.
 
-**Vertin:** I saw other things, too, but they were blurry and fragmented.
+<strong>Vertin:</strong> I saw other things, too, but they were blurry and fragmented.
 
-**Igor:** The video clips? Then they didn't take their devices with them when they evacuated after all.
+<strong>Igor:</strong> The video clips? Then they didn't take their devices with them when they evacuated after all.
 
-**Vertin:** No, whatever I saw wasn't footage.
+<strong>Vertin:</strong> No, whatever I saw wasn't footage.
 
-**Vertin:** I have to enter the Amber Room once more to make sense of what I saw.
+<strong>Vertin:</strong> I have to enter the Amber Room once more to make sense of what I saw.
 
-Igor falls silent for a moment, then shakes his head.
+<em>Igor falls silent for a moment, then shakes his head.</em>
 
-**Igor:** I advise against it. There are still skirmishes being fought in the city. No one can guarantee the church will stay safe for long.
+<strong>Igor:</strong> I advise against it. There are still skirmishes being fought in the city. No one can guarantee the church will stay safe for long.
 
-**Igor:** The Cavalry Corps is preparing for a surprise assault tonight. Lieutenant Lilya is in the field trying to locate and destroy the Manus's rites. Your assistant will be your only protection.
+<strong>Igor:</strong> The Cavalry Corps is preparing for a surprise assault tonight. Lieutenant Lilya is in the field trying to locate and destroy the Manus's rites. Your assistant will be your only protection.
 
-**Igor:** You're too important, Timekeeper. If your presence in Bereggrad were exposed, the Manus will throw everything they have into capturing you.
+<strong>Igor:</strong> You're too important, Timekeeper. If your presence in Bereggrad were exposed, the Manus will throw everything they have into capturing you.
 
-**Igor:** I cannot afford to let anything jeopardize our battle plan. You must stay hidden from the enemy until it is safe.
+<strong>Igor:</strong> I cannot afford to let anything jeopardize our battle plan. You must stay hidden from the enemy until it is safe.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Igor:** Ms. Sonetto, I don't question your capability and devotion, but Bereggrad is a potential battlefield. It's too dangerous.
+<strong>Igor:</strong> Ms. Sonetto, I don't question your capability and devotion, but Bereggrad is a potential battlefield. It's too dangerous.
 
-**Vertin:** Good point. I'll be sure to return to the Amber Room only after you've defeated Krutov.
+<strong>Vertin:</strong> Good point. I'll be sure to return to the Amber Room only after you've defeated Krutov.
 
-**Igor:** It will be done soon.
+<strong>Igor:</strong> It will be done soon.
 
-**Vertin:** A soldier came to me earlier today. He seemed to think a Foundation member would have a higher chance of surviving the battle and asked me to deliver a letter to his brother on the Western Front.
+<strong>Vertin:</strong> A soldier came to me earlier today. He seemed to think a Foundation member would have a higher chance of surviving the battle and asked me to deliver a letter to his brother on the Western Front.
 
-**Vertin:** What about you, Mr. Igor? Did you write anything?
+<strong>Vertin:</strong> What about you, Mr. Igor? Did you write anything?
 
-Igor lets out a sigh so faint it almost goes unnoticed. Clearly he is trying to conceal something.
+<em>Igor lets out a sigh so faint it almost goes unnoticed. Clearly he is trying to conceal something.</em>
 
-**Vertin:** I know someone who would be deeply upset were you to die here. She intends to end your life with her own hands.
+<strong>Vertin:</strong> I know someone who would be deeply upset were you to die here. She intends to end your life with her own hands.
 
-Igor rubs his temples and gives a helpless smile.
+<em>Igor rubs his temples and gives a helpless smile.</em>
 
-**Igor:** Lopera. Does the Foundation still keep her?
+<strong>Igor:</strong> Lopera. Does the Foundation still keep her?
 
-**Vertin:** You could say that. She isn't allowed to return to her position as a soldier yet, not until Zeno's review is finished.
+<strong>Vertin:</strong> You could say that. She isn't allowed to return to her position as a soldier yet, not until Zeno's review is finished.
 
-Igor nods, signaling he wants to hear more.
+<em>Igor nods, signaling he wants to hear more.</em>
 
-**Vertin:** She's made somewhat of a life for herself at the Foundation. Made friends and got into some trouble.
+<strong>Vertin:</strong> She's made somewhat of a life for herself at the Foundation. Made friends and got into some trouble.
 
-**Vertin:** They've assigned her an instructor to work on her dice game obsession.
+<strong>Vertin:</strong> They've assigned her an instructor to work on her dice game obsession.
 
-**Igor:** Pera, so typical of her.
+<strong>Igor:</strong> Pera, so typical of her.
 
-**Vertin:** There's something I'd like to know, too.
+<strong>Vertin:</strong> There's something I'd like to know, too.
 
-**Igor:** Ask away.
+<strong>Igor:</strong> Ask away.
 
-**Vertin:** Commander Ivan invited me to his home in Tamarovka for a lunch. A lady hosted us.
+<strong>Vertin:</strong> Commander Ivan invited me to his home in Tamarovka for a lunch. A lady hosted us.
 
-**Vertin:** He introduced her as his "mother," but something seemed off.
+<strong>Vertin:</strong> He introduced her as his "mother," but something seemed off.
 
-**Igor:** She is indeed Ivan's mother.
+<strong>Igor:</strong> She is indeed Ivan's mother.
 
-**Vertin:** Then, did Commander Ivan request shelter for her from the "Storm"?
+<strong>Vertin:</strong> Then, did Commander Ivan request shelter for her from the "Storm"?
 
-**Igor:** Yes, a request made not long after their reunion.
+<strong>Igor:</strong> Yes, a request made not long after their reunion.
 
-Igor folds his arms across his chest, frowning.
+<em>Igor folds his arms across his chest, frowning.</em>
 
-**Igor:** Not even the most capable diviners could have predicted the advent of the "Storm." As you suspected, Ivan's mother, like most at that time, was reversed during the first "Storm."
+<strong>Igor:</strong> Not even the most capable diviners could have predicted the advent of the "Storm." As you suspected, Ivan's mother, like most at that time, was reversed during the first "Storm."
 
-**Igor:** Some time after that, Ivan rediscovered her. He told me that he knew it was her from the wrinkles on her face and her tender smile.
+<strong>Igor:</strong> Some time after that, Ivan rediscovered her. He told me that he knew it was her from the wrinkles on her face and her tender smile.
 
-**Igor:** He was certain that, by some miracle, his mother had survived the "Storm" and returned to him.
+<strong>Igor:</strong> He was certain that, by some miracle, his mother had survived the "Storm" and returned to him.
 
-**Igor:** An improbable scenario, don't you think, Timekeeper?
+<strong>Igor:</strong> An improbable scenario, don't you think, Timekeeper?
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-A familiar coincidence.
+<em>A familiar coincidence.</em>
 
-**Vertin:** One day, I'll uncover the truth about the "Storm," for everyone's sake, for my mother.
+<strong>Vertin:</strong> One day, I'll uncover the truth about the "Storm," for everyone's sake, for my mother.
 
-Igor doesn't answer. Instead, he fixes his gaze on the rolling waves of grass.
+<em>Igor doesn't answer. Instead, he fixes his gaze on the rolling waves of grass.</em>
 
-Night falls over the steppe.
+<em>Night falls over the steppe.</em>
 
-Amid the chaos of pounding hooves and shouting voices, Sternova lifts the tent flap.
+<em>Amid the chaos of pounding hooves and shouting voices, Sternova lifts the tent flap.</em>
 
-**Sonetto:** Colonel Sternova, is the Corps prepared to ride out soon?
+<strong>Sonetto:</strong> Colonel Sternova, is the Corps prepared to ride out soon?
 
-**Sternova:** Yes. Our forces are assembled. We're ready to go.
+<strong>Sternova:</strong> Yes. Our forces are assembled. We're ready to go.
 
-**Sternova:** As for the Gryphons, three of their air defense squads have been stationed in Bereggrad, while the rest are heading to Vysokogorye, the mountain north of the city.
+<strong>Sternova:</strong> As for the Gryphons, three of their air defense squads have been stationed in Bereggrad, while the rest are heading to Vysokogorye, the mountain north of the city.
 
-**Vertin:** Is Igor marching with his army?
+<strong>Vertin:</strong> Is Igor marching with his army?
 
-**Sternova:** No, both Igor and Commander Ivan will stay at the command post in the sich.
+<strong>Sternova:</strong> No, both Igor and Commander Ivan will stay at the command post in the sich.
 
-**Sternova:** I'm here to check on you at Lieutenant Lilya's request. She said you're good at slipping away and making people worry.
+<strong>Sternova:</strong> I'm here to check on you at Lieutenant Lilya's request. She said you're good at slipping away and making people worry.
 
-Sonetto suppresses a laugh before deftly steering the conversation elsewhere.
+<em>Sonetto suppresses a laugh before deftly steering the conversation elsewhere.</em>
 
-**Sonetto:** Three squads. That's all the city has for air defense?
+<strong>Sonetto:</strong> Three squads. That's all the city has for air defense?
 
-**Sternova:** That and the militia. With our reduced numbers and the danger of street battles, we have to rely on the support of armed citizens.
+<strong>Sternova:</strong> That and the militia. With our reduced numbers and the danger of street battles, we have to rely on the support of armed citizens.
 
-Outside the tent, the agitation has only continued to build. The commander's orders ring out, half-lost in the swelling noise.
+<em>Outside the tent, the agitation has only continued to build. The commander's orders ring out, half-lost in the swelling noise.</em>
 
-**Sternova:** Timekeeper, for your own sake, I suggest you leave the Don. Or at least make sure you bunker down someplace safe.
+<strong>Sternova:</strong> Timekeeper, for your own sake, I suggest you leave the Don. Or at least make sure you bunker down someplace safe.
 
-**Sternova:** I'll take my leave of you now. Commander Ivan is about to rally the troops.
+<strong>Sternova:</strong> I'll take my leave of you now. Commander Ivan is about to rally the troops.
 
-Beneath the night's sky, a hushed yet fervent atmosphere settles in. The soldiers' fighting spirits render them restless.
+<em>Beneath the night's sky, a hushed yet fervent atmosphere settles in. The soldiers' fighting spirits render them restless.</em>
 
-**Zeno Cavalryman I:** To think I get to fight a real war! God! My hands won't stop shaking!
+<strong>Zeno Cavalryman I:</strong> To think I get to fight a real war! God! My hands won't stop shaking!
 
-**Zeno Cavalryman II:** Keep your head on straight, you idiot, or you'll get yourself killed. There's nothing romantic about war!
+<strong>Zeno Cavalryman II:</strong> Keep your head on straight, you idiot, or you'll get yourself killed. There's nothing romantic about war!
 
-**Zeno Cavalryman II:** I've fought alongside many soldiers like you. Dreaming of glory, victory, and the praise of our people when we returned home.
+<strong>Zeno Cavalryman II:</strong> I've fought alongside many soldiers like you. Dreaming of glory, victory, and the praise of our people when we returned home.
 
-**Zeno Cavalryman II:** But I returned alone. The rest died on some godforsaken battlefield, along with their dreams of glory. I visited their graves before I left. Hope their spirits are with me.
+<strong>Zeno Cavalryman II:</strong> But I returned alone. The rest died on some godforsaken battlefield, along with their dreams of glory. I visited their graves before I left. Hope their spirits are with me.
 
-**Zeno Cavalryman I:** I-I went home too, to see my girl.
+<strong>Zeno Cavalryman I:</strong> I-I went home too, to see my girl.
 
-**Zeno Cavalryman II:** You didn't promise you were going to marry her after we win the war, did you?
+<strong>Zeno Cavalryman II:</strong> You didn't promise you were going to marry her after we win the war, did you?
 
-**Zeno Cavalryman I:** No, I ... I didn't say anything at all. I just looked into those beautiful eyes of hers. She understood the rest.
+<strong>Zeno Cavalryman I:</strong> No, I ... I didn't say anything at all. I just looked into those beautiful eyes of hers. She understood the rest.
 
-**Zeno Cavalryman I:** We knew it could be the last time we'd see each other.
+<strong>Zeno Cavalryman I:</strong> We knew it could be the last time we'd see each other.
 
-**Zeno Cavalryman II:** Alright, that's enough, lover boy. Commander Ivan's about to give his speech.
+<strong>Zeno Cavalryman II:</strong> Alright, that's enough, lover boy. Commander Ivan's about to give his speech.
 
-**Commander Ivan:** Attention all troops! Call the roll!
+<strong>Commander Ivan:</strong> Attention all troops! Call the roll!
 
-Strong, unified voices rise from the formations, joined by the thunder of horses stamping the ground.
+<em>Strong, unified voices rise from the formations, joined by the thunder of horses stamping the ground.</em>
 
-**Sternova:** All soldiers have returned to their posts, sir. I knew there were no cowards in the Corps.
+<strong>Sternova:</strong> All soldiers have returned to their posts, sir. I knew there were no cowards in the Corps.
 
-**Commander Ivan:** I expected nothing less.
+<strong>Commander Ivan:</strong> I expected nothing less.
 
-**Commander Ivan:** Listen, riders! You've seen the ruin Krutov and his bandits have wrought.
+<strong>Commander Ivan:</strong> Listen, riders! You've seen the ruin Krutov and his bandits have wrought.
 
-**Commander Ivan:** You've seen those black-hearted cowards burn Cossack homes and kill our kin.
+<strong>Commander Ivan:</strong> You've seen those black-hearted cowards burn Cossack homes and kill our kin.
 
-**Zeno Cavalryman I:** I'm going to cut off that clown's head and hang it in my backyard!
+<strong>Zeno Cavalryman I:</strong> I'm going to cut off that clown's head and hang it in my backyard!
 
-The young voice sparks a burst of laughter. Then fists and shouts of approval are thrown into the air.
+<em>The young voice sparks a burst of laughter. Then fists and shouts of approval are thrown into the air.</em>
 
-**Commander Ivan:** You've seen them rob and trample our land, our people, and our dignity!
+<strong>Commander Ivan:</strong> You've seen them rob and trample our land, our people, and our dignity!
 
-**Commander Ivan:** You've heard them laugh as they slaughtered our people and our children wept!
+<strong>Commander Ivan:</strong> You've heard them laugh as they slaughtered our people and our children wept!
 
-**Commander Ivan:** But today their villainy ends. Why, my brothers and sisters?
+<strong>Commander Ivan:</strong> But today their villainy ends. Why, my brothers and sisters?
 
-**Commander Ivan:** Because we—the Cavalry Corps, riders of the steppe, children of the Don—will stop them in their tracks!
+<strong>Commander Ivan:</strong> Because we—the Cavalry Corps, riders of the steppe, children of the Don—will stop them in their tracks!
 
-**Commander Ivan:** We will grind them to dust and ride home victorious! For the steppe! For the Don! For Cossack children yet unborn!
+<strong>Commander Ivan:</strong> We will grind them to dust and ride home victorious! For the steppe! For the Don! For Cossack children yet unborn!
 
-**Commander Ivan:** Today, we destroy the enemy and reclaim our home! Forward!
+<strong>Commander Ivan:</strong> Today, we destroy the enemy and reclaim our home! Forward!
 
-**Soldiers:** Ura!
+<strong>Soldiers:</strong> Ura!
 
-This land, the great mother of the Cossacks, trembles beneath the vigor of her sons and daughters.
+<em>This land, the great mother of the Cossacks, trembles beneath the vigor of her sons and daughters.</em>
 
-At the commander's order, the cavalry formations make their march, the scouts at the front lifting their torches high.
+<em>At the commander's order, the cavalry formations make their march, the scouts at the front lifting their torches high.</em>
 
-The flames of glory burn bright, setting the curtain of history ablaze.
+<em>The flames of glory burn bright, setting the curtain of history ablaze.</em>
 <!-- reader-body:end -->
-
-
-
 
 ---
 
@@ -7794,453 +4537,224 @@ The flames of glory burn bright, setting the curtain of history ablaze.
 > Feel the moment. Feel your feelings. That's what matters most.
 
 <!-- reader-body:start -->
-The militia camp is full of makeshift beds, sheltering the many civilians injured in the warlord's raid. The wails of pain echo in every corner.
+<em>The militia camp is full of makeshift beds, sheltering the many civilians injured in the warlord's raid. The wails of pain echo in every corner.</em>
 
-Still, they've managed to set aside one private room.
+<em>Still, they've managed to set aside one private room.</em>
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-Merel rises from her chair for the thirty-third time, pacing around the only bed in the room to check on the patient again.
+<em>Merel rises from her chair for the thirty-third time, pacing around the only bed in the room to check on the patient again.</em>
 
-The patient no longer oozes "death," yet she still can't bring herself to fully look at him.
+<em>The patient no longer oozes "death," yet she still can't bring herself to fully look at him.</em>
 
-Her gaze drifts aimlessly, toward the single basement window, the grain of the wooden chair.
+<em>Her gaze drifts aimlessly, toward the single basement window, the grain of the wooden chair.</em>
 
-A smudge of chocolate at the edge of the cloth catches her eye.
+<em>A smudge of chocolate at the edge of the cloth catches her eye.</em>
 
-This Awakened has an unnaturally low body temperature, so low that even in Bereggrad's long autumn, a piece of chocolate wouldn't melt.
+<em>This Awakened has an unnaturally low body temperature, so low that even in Bereggrad's long autumn, a piece of chocolate wouldn't melt.</em>
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-Could someone have used fire? Can fire even hurt Charon? Had her friend been turned over flames like a roast pig?
+<em>Could someone have used fire? Can fire even hurt Charon? Had her friend been turned over flames like a roast pig?</em>
 
-**Charon:** Merel?
+<strong>Charon:</strong> Merel?
 
-Merel feels guilty for the association, but in her franticness, her thoughts keep jumping around.
+<em>Merel feels guilty for the association, but in her franticness, her thoughts keep jumping around.</em>
 
-A shiver runs through her, as if her own hand had struck the match to the kindling.
+<em>A shiver runs through her, as if her own hand had struck the match to the kindling.</em>
 
-**Charon:** Merel?
+<strong>Charon:</strong> Merel?
 
-**Merel:** Ah, oh!
+<strong>Merel:</strong> Ah, oh!
 
-**Merel:** Charon, you're awake!
+<strong>Merel:</strong> Charon, you're awake!
 
-She turns her face, quickly wiping away a tear, then hurries to Charon's side to help him sit up.
+<em>She turns her face, quickly wiping away a tear, then hurries to Charon's side to help him sit up.</em>
 
-**Merel:** H-How are you feeling? Are you thirsty? Are you in pain? I'll go get the painkillers.
+<strong>Merel:</strong> H-How are you feeling? Are you thirsty? Are you in pain? I'll go get the painkillers.
 
-Charon shakes his head slowly.
+<em>Charon shakes his head slowly.</em>
 
-He has no need for water, and the medicine in the ampoule makes no difference to him. Besides, the body beneath his bandages has almost healed.
+<em>He has no need for water, and the medicine in the ampoule makes no difference to him. Besides, the body beneath his bandages has almost healed.</em>
 
-**Merel:** Oh, right, Marsha cut your cloak when she was patching you up. Here, I found a new one for you. Do you like it?
+<strong>Merel:</strong> Oh, right, Marsha cut your cloak when she was patching you up. Here, I found a new one for you. Do you like it?
 
-Merel is desperate to do something, anything, for him.
+<em>Merel is desperate to do something, anything, for him.</em>
 
-**Charon:** That won't be needed, Merel.
+<strong>Charon:</strong> That won't be needed, Merel.
 
-**Charon:** You owe nothing.
+<strong>Charon:</strong> You owe nothing.
 
-The cloth covering the "death" beneath shifts as if a breeze has just disturbed the air in the sealed room, muffling Charon's next words.
+<em>The cloth covering the "death" beneath shifts as if a breeze has just disturbed the air in the sealed room, muffling Charon's next words.</em>
 
-**Merel:** No. I owe you a lot. What I did was wrong.
+<strong>Merel:</strong> No. I owe you a lot. What I did was wrong.
 
-Her "no" is both a denial of him and herself.
+<em>Her "no" is both a denial of him and herself.</em>
 
-**Merel:** I'm an arcanist trained by the SPDM and the vigils. I even fought a little in Antarctica. I can fight, I can. But I didn't.
+<strong>Merel:</strong> I'm an arcanist trained by the SPDM and the vigils. I even fought a little in Antarctica. I can fight, I can. But I didn't.
 
-**Merel:** We could've escaped together, if I hadn't run away.
+<strong>Merel:</strong> We could've escaped together, if I hadn't run away.
 
-A horrifying thought grips her.
+<em>A horrifying thought grips her.</em>
 
-**Merel:** I should never have forced you to take me with you in the first place.
+<strong>Merel:</strong> I should never have forced you to take me with you in the first place.
 
-**Merel:** If I hadn't been so desperate to run off from the "XII," you'd still be tending flowers in the graveyard back in Montpaix, instead of ...
+<strong>Merel:</strong> If I hadn't been so desperate to run off from the "XII," you'd still be tending flowers in the graveyard back in Montpaix, instead of ...
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-**Charon:** Death's call had grown heavy in the East. The path forward was clear.
+<strong>Charon:</strong> Death's call had grown heavy in the East. The path forward was clear.
 
-**Charon:** So long as Krutov's atrocities grew unchecked. This was inevitable.
+<strong>Charon:</strong> So long as Krutov's atrocities grew unchecked. This was inevitable.
 
-He tries to comfort her, but she is like a cracked cup, no longer able to contain her emotions.
+<em>He tries to comfort her, but she is like a cracked cup, no longer able to contain her emotions.</em>
 
-**Merel:** I-I'll go get Andreas. I'm sure he's missed you a lot.
+<strong>Merel:</strong> I-I'll go get Andreas. I'm sure he's missed you a lot.
 
-Perhaps escape is one way to heal wounds.
+<em>Perhaps escape is one way to heal wounds.</em>
 
-Charon doesn't stop her.
+<em>Charon doesn't stop her.</em>
 
-The streets of Bereggrad are barricaded with quilts, leftover firewood, and by the people who have refused to leave the city.
+<em>The streets of Bereggrad are barricaded with quilts, leftover firewood, and by the people who have refused to leave the city.</em>
 
-Women speak in low, anxious voices about what will come of this unusually warm autumn and about family who are now far away.
+<em>Women speak in low, anxious voices about what will come of this unusually warm autumn and about family who are now far away.</em>
 
-**Merel:** Hmm. I'm pretty sure the stable's around here.
+<strong>Merel:</strong> Hmm. I'm pretty sure the stable's around here.
 
-**Galina:** Young lady. Young lady.
+<strong>Galina:</strong> Young lady. Young lady.
 
-The tender sound of an old voice draws Merel's attention. She turns to find an elderly lady sitting in the shade beside the road.
+<em>The tender sound of an old voice draws Merel's attention. She turns to find an elderly lady sitting in the shade beside the road.</em>
 
-**Merel:** Um, are you talking to me?
+<strong>Merel:</strong> Um, are you talking to me?
 
-**Galina:** Yes, young lady. You were in Tamarovka, yes? Sergey said you were the "fish" he and his friends caught from the river.
+<strong>Galina:</strong> Yes, young lady. You were in Tamarovka, yes? Sergey said you were the "fish" he and his friends caught from the river.
 
-**Merel:** Heh. If it weren't for them, I probably would've wound up in the stomach of some big fish.
+<strong>Merel:</strong> Heh. If it weren't for them, I probably would've wound up in the stomach of some big fish.
 
-**Merel:** Speaking of which, the soldiers have left already, right?
+<strong>Merel:</strong> Speaking of which, the soldiers have left already, right?
 
-**Galina:** Ah, so you don't know either.
+<strong>Galina:</strong> Ah, so you don't know either.
 
-The lady's face falls.
+<em>The lady's face falls.</em>
 
-**Galina:** I saw you with those Foundation people. I thought you'd have some news from the inside.
+<strong>Galina:</strong> I saw you with those Foundation people. I thought you'd have some news from the inside.
 
-**Galina:** \*sigh\* Ivan sent his men to bring me to Bereggrad. He told me it would be safer there under the protection of the militia and the Foundation. He promised to take me to Zeno headquarters once he's back.
+<strong>Galina:</strong> \*sigh\* Ivan sent his men to bring me to Bereggrad. He told me it would be safer there under the protection of the militia and the Foundation. He promised to take me to Zeno headquarters once he's back.
 
-**Merel:** Ivan? Wait, you don't mean Ivan Ivanovich, do you? You're his mother?
+<strong>Merel:</strong> Ivan? Wait, you don't mean Ivan Ivanovich, do you? You're his mother?
 
-**Galina:** I am, dear. Though a child doesn't tell his mother everything, I'm sure he has his reasons. I've grown quite used to it.
+<strong>Galina:</strong> I am, dear. Though a child doesn't tell his mother everything, I'm sure he has his reasons. I've grown quite used to it.
 
-**Galina:** But, every time he suggests taking me to headquarters, I feel sad for the friends I made in the village and the red carnations in my little garden that soon they'll all vanish.
+<strong>Galina:</strong> But, every time he suggests taking me to headquarters, I feel sad for the friends I made in the village and the red carnations in my little garden that soon they'll all vanish.
 
-The old lady's sorrowful words make something inside Merel give way.
+<em>The old lady's sorrowful words make something inside Merel give way.</em>
 
-**Galina:** Young lady, tell me, are we heading into another era?
+<strong>Galina:</strong> Young lady, tell me, are we heading into another era?
 
-**Merel:** ...!
+<strong>Merel:</strong> ...!
 
-Merel nervously clutches the belt at her waist. She tilts her head, avoiding Ms. Galina's watery eyes.
+<em>Merel nervously clutches the belt at her waist. She tilts her head, avoiding Ms. Galina's watery eyes.</em>
 
-**Merel:** I'm sorry. I don't know what you're talking about.
+<strong>Merel:</strong> I'm sorry. I don't know what you're talking about.
 
-**Galina:** No, no, I should apologize, young lady, not you. I shouldn't be saying such things.
+<strong>Galina:</strong> No, no, I should apologize, young lady, not you. I shouldn't be saying such things.
 
-The old lady gently takes Merel's shaking hands in her own.
+<em>The old lady gently takes Merel's shaking hands in her own.</em>
 
-**Galina:** I'm just an old woman. Sometimes I don't even know what I'm saying myself.
+<strong>Galina:</strong> I'm just an old woman. Sometimes I don't even know what I'm saying myself.
 
-**Galina:** Come now. Lift your chin and smile, young lady.
+<strong>Galina:</strong> Come now. Lift your chin and smile, young lady.
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-**Merel:** Do you think there's still meaning in this kind of life?
+<strong>Merel:</strong> Do you think there's still meaning in this kind of life?
 
-**Merel:** It's like I'm trying to catch something, but no matter how hard I try to hold onto it, everything I do, every friendship I make, will just be blown away, like dust.
+<strong>Merel:</strong> It's like I'm trying to catch something, but no matter how hard I try to hold onto it, everything I do, every friendship I make, will just be blown away, like dust.
 
-**Galina:** Well ...
+<strong>Galina:</strong> Well ...
 
-Ms. Galina gives the kind of nod only someone with many years behind them can give and guides Merel to sit beside her.
+<em>Ms. Galina gives the kind of nod only someone with many years behind them can give and guides Merel to sit beside her.</em>
 
-**Galina:** I was in a coffeehouse in Khreshchatyk, Kyiv, watching the Salyut 6 space station launch.
+<strong>Galina:</strong> I was in a coffeehouse in Khreshchatyk, Kyiv, watching the Salyut 6 space station launch.
 
-**Galina:** There was a marching band outside rehearsing Праздничная увертюра—the Festive Overture. As the piece moved into the exposition, I saw Ivan push aside the drum major and run straight toward me.
+<strong>Galina:</strong> There was a marching band outside rehearsing Праздничная увертюра—the Festive Overture. As the piece moved into the exposition, I saw Ivan push aside the drum major and run straight toward me.
 
-**Galina:** God! He barged into that coffeehouse so fast that he nearly shattered the door.
+<strong>Galina:</strong> God! He barged into that coffeehouse so fast that he nearly shattered the door.
 
-**Galina:** And the first word from his mouth was "Mama!"
+<strong>Galina:</strong> And the first word from his mouth was "Mama!"
 
-Ms. Galina breaks into a soft laugh.
+<em>Ms. Galina breaks into a soft laugh.</em>
 
-**Merel:** So, did you believe him? That he was your son?
+<strong>Merel:</strong> So, did you believe him? That he was your son?
 
-Her smile grows, and deeper lines appear at the corners of her eyes.
+<em>Her smile grows, and deeper lines appear at the corners of her eyes.</em>
 
-**Galina:** Did I believe him? I called the police three times.
+<strong>Galina:</strong> Did I believe him? I called the police three times.
 
-**Galina:** The first time, I told them I was being harassed. The second time, that he was a scammer.
+<strong>Galina:</strong> The first time, I told them I was being harassed. The second time, that he was a scammer.
 
-**Merel:** What about the third time?
+<strong>Merel:</strong> What about the third time?
 
-**Galina:** The third time, I told them Ivan was a lunatic who claimed to be a time-traveler and should be committed to a sanitarium.
+<strong>Galina:</strong> The third time, I told them Ivan was a lunatic who claimed to be a time-traveler and should be committed to a sanitarium.
 
-**Galina:** But, every time, he was quickly bailed out by Zeno or the Foundation.
+<strong>Galina:</strong> But, every time, he was quickly bailed out by Zeno or the Foundation.
 
-**Galina:** He'd loiter around my building, holding a rusty tin box he claimed held "legacy items" I left behind. The nerve of that boy! I was still alive and well!
+<strong>Galina:</strong> He'd loiter around my building, holding a rusty tin box he claimed held "legacy items" I left behind. The nerve of that boy! I was still alive and well!
 
-**Merel:** What was in it? Did you see?
+<strong>Merel:</strong> What was in it? Did you see?
 
-**Galina:** Half a homemade cookie and a photo of the two of us. A photo so clear that it couldn't possibly have been produced in my time.
+<strong>Galina:</strong> Half a homemade cookie and a photo of the two of us. A photo so clear that it couldn't possibly have been produced in my time.
 
-**Galina:** He spent months following me to all sorts of places around Kyiv.
+<strong>Galina:</strong> He spent months following me to all sorts of places around Kyiv.
 
-**Galina:** One day, outside my building, he told me how I planted red carnations on the windowsill at his childhood home, but none ever bloomed.
+<strong>Galina:</strong> One day, outside my building, he told me how I planted red carnations on the windowsill at his childhood home, but none ever bloomed.
 
-**Galina:** At the tailor's, he said that whenever a button fell off his clothes, he'd send it home for me to mend, and I would sew two buttons with irises on them.
+<strong>Galina:</strong> At the tailor's, he said that whenever a button fell off his clothes, he'd send it home for me to mend, and I would sew two buttons with irises on them.
 
-She speaks slowly, the story she tells gradually becoming her own. Her eyes are filled with wordless emotion.
+<em>She speaks slowly, the story she tells gradually becoming her own. Her eyes are filled with wordless emotion.</em>
 
-**Galina:** I didn't share those memories, but over time, I grew attached to them all the same. Now, when I think of them, there's a bittersweet pricking in my bones.
+<strong>Galina:</strong> I didn't share those memories, but over time, I grew attached to them all the same. Now, when I think of them, there's a bittersweet pricking in my bones.
 
-She leans down, gathers a handful of dust from the ground, and lets it fall into Merel's open palm.
+<em>She leans down, gathers a handful of dust from the ground, and lets it fall into Merel's open palm.</em>
 
-**Galina:** You see, young lady. The wind does blow away the dust.
+<strong>Galina:</strong> You see, young lady. The wind does blow away the dust.
 
-She helps Merel spread her fingers.
+<em>She helps Merel spread her fingers.</em>
 
-**Galina:** But focus. Do you feel anything?
+<strong>Galina:</strong> But focus. Do you feel anything?
 
-**Merel:** I feel it slipping away, leaving me behind, as if it's destined to happen.
+<strong>Merel:</strong> I feel it slipping away, leaving me behind, as if it's destined to happen.
 
-**Galina:** Exactly, you felt it.
+<strong>Galina:</strong> Exactly, you felt it.
 
-**Galina:** The excitement as the rocket soared into the sky, the surge of inspiration from the trumpet's cry in the Festive Overture, the heartbreaking ache in my chest as Ivan spoke to me of his mother ...
+<strong>Galina:</strong> The excitement as the rocket soared into the sky, the surge of inspiration from the trumpet's cry in the Festive Overture, the heartbreaking ache in my chest as Ivan spoke to me of his mother ...
 
-**Galina:** These fleeting moments ... I felt them and imprinted them deep into my heart.
+<strong>Galina:</strong> These fleeting moments ... I felt them and imprinted them deep into my heart.
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-**Merel:** So then, the meaning of all this isn't in what we leave behind, but in what we feel as we go through it?
+<strong>Merel:</strong> So then, the meaning of all this isn't in what we leave behind, but in what we feel as we go through it?
 
-**Galina:** A spark lives for its light and warmth, not for the ashes it will leave behind. Don't you agree?
+<strong>Galina:</strong> A spark lives for its light and warmth, not for the ashes it will leave behind. Don't you agree?
 
-**Galina:** What's your name, child?
+<strong>Galina:</strong> What's your name, child?
 
-**Merel:** Merel. Merel Van der Veer.
+<strong>Merel:</strong> Merel. Merel Van der Veer.
 
-**Galina:** My dear Merel, every one of us is destined to return to dust, so why not feel as deeply as we can while we have the chance? Feel every one of our memories, bitter and sweet.
+<strong>Galina:</strong> My dear Merel, every one of us is destined to return to dust, so why not feel as deeply as we can while we have the chance? Feel every one of our memories, bitter and sweet.
 
-**Galina:** Savor and cherish each sparkling moment, even if the "Storm" washes you away one day. Because, even if you no longer feel them, someone like my Ivan will.
+<strong>Galina:</strong> Savor and cherish each sparkling moment, even if the "Storm" washes you away one day. Because, even if you no longer feel them, someone like my Ivan will.
 
-She stands.
+<em>She stands.</em>
 
-**Merel:** Where are you going?
+<strong>Merel:</strong> Where are you going?
 
-**Galina:** To see what help I can offer, and to create more memories of this time before it's gone.
+<strong>Galina:</strong> To see what help I can offer, and to create more memories of this time before it's gone.
 
-Merel watches her disappear behind a barricade. She moves with the strength of someone half her age.
+<em>Merel watches her disappear behind a barricade. She moves with the strength of someone half her age.</em>
 
-And she looks down at the dust still trapped between her fingers.
+<em>And she looks down at the dust still trapped between her fingers.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Feel the moment. Feel your feelings. That's what matters most.
-
-> **Title card：** Dust Between Fingers
-
-The militia camp is full of makeshift beds, sheltering the many civilians injured in the warlord's raid. The wails of pain echo in every corner.
-
-Still, they've managed to set aside one private room.
-
-**Merel**：...
-
-Merel rises from her chair for the thirty-third time, pacing around the only bed in the room to check on the patient again.
-
-The patient no longer oozes "death," yet she still can't bring herself to fully look at him.
-
-Her gaze drifts aimlessly, toward the single basement window, the grain of the wooden chair.
-
-A smudge of chocolate at the edge of the cloth catches her eye.
-
-This Awakened has an unnaturally low body temperature, so low that even in Bereggrad's long autumn, a piece of chocolate wouldn't melt.
-
-**Merel**：...
-
-Could someone have used fire? Can fire even hurt Charon? Had her friend been turned over flames like a roast pig?
-
-**Charon**：Merel?
-
-Merel feels guilty for the association, but in her franticness, her thoughts keep jumping around.
-
-A shiver runs through her, as if her own hand had struck the match to the kindling.
-
-**Charon**：Merel?
-
-**Merel**：Ah, oh!
-
-**Merel**：Charon, you're awake!
-
-She turns her face, quickly wiping away a tear, then hurries to Charon's side to help him sit up.
-
-**Merel**：H-How are you feeling? Are you thirsty? Are you in pain? I'll go get the painkillers.
-
-Charon shakes his head slowly.
-
-He has no need for water, and the medicine in the ampoule makes no difference to him. Besides, the body beneath his bandages has almost healed.
-
-**Merel**：Oh, right, Marsha cut your cloak when she was patching you up. Here, I found a new one for you. Do you like it?
-
-Merel is desperate to do something, anything, for him.
-
-**Charon**：That won't be needed, Merel.
-
-**Charon**：You owe nothing.
-
-The cloth covering the "death" beneath shifts as if a breeze has just disturbed the air in the sealed room, muffling Charon's next words.
-
-**Merel**：No. I owe you a lot. What I did was wrong.
-
-Her "no" is both a denial of him and herself.
-
-**Merel**：I'm an arcanist trained by the SPDM and the vigils. I even fought a little in Antarctica. I can fight, I can. But I didn't.
-
-**Merel**：We could've escaped together, if I hadn't run away.
-
-A horrifying thought grips her.
-
-**Merel**：I should never have forced you to take me with you in the first place.
-
-**Merel**：If I hadn't been so desperate to run off from the "XII," you'd still be tending flowers in the graveyard back in Montpaix, instead of ...
-
-**Charon**：...
-
-**Charon**：Death's call had grown heavy in the East. The path forward was clear.
-
-**Charon**：So long as Krutov's atrocities grew unchecked. This was inevitable.
-
-He tries to comfort her, but she is like a cracked cup, no longer able to contain her emotions.
-
-**Merel**：I-I'll go get Andreas. I'm sure he's missed you a lot.
-
-Perhaps escape is one way to heal wounds.
-
-Charon doesn't stop her.
-
-The streets of Bereggrad are barricaded with quilts, leftover firewood, and by the people who have refused to leave the city.
-
-Women speak in low, anxious voices about what will come of this unusually warm autumn and about family who are now far away.
-
-**Merel**：Hmm. I'm pretty sure the stable's around here.
-
-**Galina**：Young lady. Young lady.
-
-The tender sound of an old voice draws Merel's attention. She turns to find an elderly lady sitting in the shade beside the road.
-
-**Merel**：Um, are you talking to me?
-
-**Galina**：Yes, young lady. You were in Tamarovka, yes? Sergey said you were the "fish" he and his friends caught from the river.
-
-**Merel**：Heh. If it weren't for them, I probably would've wound up in the stomach of some big fish.
-
-**Merel**：Speaking of which, the soldiers have left already, right?
-
-**Galina**：Ah, so you don't know either.
-
-The lady's face falls.
-
-**Galina**：I saw you with those Foundation people. I thought you'd have some news from the inside.
-
-**Galina**：*sigh* Ivan sent his men to bring me to Bereggrad. He told me it would be safer there under the protection of the militia and the Foundation. He promised to take me to Zeno headquarters once he's back.
-
-**Merel**：Ivan? Wait, you don't mean Ivan Ivanovich, do you? You're his mother?
-
-**Galina**：I am, dear. Though a child doesn't tell his mother everything, I'm sure he has his reasons. I've grown quite used to it.
-
-**Galina**：But, every time he suggests taking me to headquarters, I feel sad for the friends I made in the village and the red carnations in my little garden that soon they'll all vanish.
-
-The old lady's sorrowful words make something inside Merel give way.
-
-**Galina**：Young lady, tell me, are we heading into another era?
-
-**Merel**：...!
-
-Merel nervously clutches the belt at her waist. She tilts her head, avoiding Ms. Galina's watery eyes.
-
-**Merel**：I'm sorry. I don't know what you're talking about.
-
-**Galina**：No, no, I should apologize, young lady, not you. I shouldn't be saying such things.
-
-The old lady gently takes Merel's shaking hands in her own.
-
-**Galina**：I'm just an old woman. Sometimes I don't even know what I'm saying myself.
-
-**Galina**：Come now. Lift your chin and smile, young lady.
-
-**Merel**：...
-
-**Merel**：Do you think there's still meaning in this kind of life?
-
-**Merel**：It's like I'm trying to catch something, but no matter how hard I try to hold onto it, everything I do, every friendship I make, will just be blown away, like dust.
-
-**Galina**：Well ...
-
-Ms. Galina gives the kind of nod only someone with many years behind them can give and guides Merel to sit beside her.
-
-**Galina**：I was in a coffeehouse in Khreshchatyk, Kyiv, watching the Salyut 6 space station launch.
-
-**Galina**：There was a marching band outside rehearsing Праздничная увертюра—the Festive Overture. As the piece moved into the exposition, I saw Ivan push aside the drum major and run straight toward me.
-
-**Galina**：God! He barged into that coffeehouse so fast that he nearly shattered the door.
-
-**Galina**：And the first word from his mouth was "Mama!"
-
-Ms. Galina breaks into a soft laugh.
-
-**Merel**：So, did you believe him? That he was your son?
-
-Her smile grows, and deeper lines appear at the corners of her eyes.
-
-**Galina**：Did I believe him? I called the police three times.
-
-**Galina**：The first time, I told them I was being harassed. The second time, that he was a scammer.
-
-**Merel**：What about the third time?
-
-**Galina**：The third time, I told them Ivan was a lunatic who claimed to be a time-traveler and should be committed to a sanitarium.
-
-**Galina**：But, every time, he was quickly bailed out by Zeno or the Foundation.
-
-**Galina**：He'd loiter around my building, holding a rusty tin box he claimed held "legacy items" I left behind. The nerve of that boy! I was still alive and well!
-
-**Merel**：What was in it? Did you see?
-
-**Galina**：Half a homemade cookie and a photo of the two of us. A photo so clear that it couldn't possibly have been produced in my time.
-
-**Galina**：He spent months following me to all sorts of places around Kyiv.
-
-**Galina**：One day, outside my building, he told me how I planted red carnations on the windowsill at his childhood home, but none ever bloomed.
-
-**Galina**：At the tailor's, he said that whenever a button fell off his clothes, he'd send it home for me to mend, and I would sew two buttons with irises on them.
-
-She speaks slowly, the story she tells gradually becoming her own. Her eyes are filled with wordless emotion.
-
-**Galina**：I didn't share those memories, but over time, I grew attached to them all the same. Now, when I think of them, there's a bittersweet pricking in my bones.
-
-She leans down, gathers a handful of dust from the ground, and lets it fall into Merel's open palm.
-
-**Galina**：You see, young lady. The wind does blow away the dust.
-
-She helps Merel spread her fingers.
-
-**Galina**：But focus. Do you feel anything?
-
-**Merel**：I feel it slipping away, leaving me behind, as if it's destined to happen.
-
-**Galina**：Exactly, you felt it.
-
-**Galina**：The excitement as the rocket soared into the sky, the surge of inspiration from the trumpet's cry in the Festive Overture, the heartbreaking ache in my chest as Ivan spoke to me of his mother ...
-
-**Galina**：These fleeting moments ... I felt them and imprinted them deep into my heart.
-
-**Merel**：...
-
-**Merel**：So then, the meaning of all this isn't in what we leave behind, but in what we feel as we go through it?
-
-**Galina**：A spark lives for its light and warmth, not for the ashes it will leave behind. Don't you agree?
-
-**Galina**：What's your name, child?
-
-**Merel**：Merel. Merel Van der Veer.
-
-**Galina**：My dear Merel, every one of us is destined to return to dust, so why not feel as deeply as we can while we have the chance? Feel every one of our memories, bitter and sweet.
-
-**Galina**：Savor and cherish each sparkling moment, even if the "Storm" washes you away one day. Because, even if you no longer feel them, someone like my Ivan will.
-
-She stands.
-
-**Merel**：Where are you going?
-
-**Galina**：To see what help I can offer, and to create more memories of this time before it's gone.
-
-Merel watches her disappear behind a barricade. She moves with the strength of someone half her age.
-
-And she looks down at the dust still trapped between her fingers.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · To Be Filed
 
@@ -8252,9 +4766,23 @@ And she looks down at the dust still trapped between her fingers.
 
 A Disciplinary Decision Draft
 
-**Disciplinary Action for Vice Admiral Ivan Ivanovich Burakov's Violation of Military Regulations (Draft)** Ivan Ivanovich Burakov, holding the rank of Vice Admiral, currently serves as the commander of Zeno Arms Academy Cavalry Corps. He led forces in Operation Abadan, Operation Baikonur Cosmodrome, and others during the "Storm" war, earning numerous commendations for distinguished service. (Reply: Be clear on merits and demerits. List everything!) However, following the third "Storm," Vice Admiral Burakov deserted his post while on active duty and subsequently, on multiple occasions without authorization from superior command or consent from the individual, brought a human teacher Ms. Galina (Reply: Redact the name.) into Zeno Headquarters in Geneva. This conduct raised serious concerns among relevant human authorities, damaged the Cavalry Corps' reputation, and severely undermined peaceful relations between arcanists and humans. (Reply: Unnecessary.) Regarding Vice Admiral Ivan Ivanovich Burakov's unauthorized conduct in bringing a human into Zeno Arms Academy, following investigation by the oversight team and verification by the Military Discipline Department, the Zeno Arms Academy High Command has determined his actions constitute severe violations of the Latest Supplementary to Zeno Arms Academy Military Regulations (Draft). In light of Vice Admiral Burakov's repeated dereliction of duty and severe disruption of human life, having consecutively received three informal warnings, three formal warnings, and three severe warnings, Zeno High Command has decided to impose cumulative penalties sentence him to suspension without pay for twelve months. (Reply: Who authorized this? Are you desk officers going to command troops in the field?) The oversight team will dispatch personnel to supervise Vice Admiral Burakov's division to ensure compliance with this sentence. (Reply: Unnecessary. He follows orders.) Regarding Vice Admiral Burakov's violation of military regulations, all commanders and soldiers are urged to take this as a warning, strengthen their sense of duty, and strictly uphold Zeno military discipline. Zeno Arms Academy Office Signature: (Reply: I read it. Too much padding! Redraft for signature.) XX XX, XXXX
+<strong>Disciplinary Action for Vice Admiral Ivan Ivanovich Burakov's Violation of Military Regulations (Draft)</strong>
 
+Ivan Ivanovich Burakov, holding the rank of Vice Admiral, currently serves as the commander of Zeno Arms Academy Cavalry Corps. He led forces in Operation Abadan, Operation Baikonur Cosmodrome, and others during the "Storm" war, earning numerous commendations for distinguished service. <em>(Reply: Be clear on merits and demerits. List everything!)</em>
 
+However, following the third "Storm," Vice Admiral Burakov deserted his post while on active duty and subsequently, on multiple occasions without authorization from superior command or consent from the individual, brought a human teacher <del>Ms. Galina</del> <em>(Reply: Redact the name.)</em> into Zeno Headquarters in Geneva. <del>This conduct raised serious concerns among relevant human authorities, damaged the Cavalry Corps' reputation, and severely undermined peaceful relations between arcanists and humans.</del> <em>(Reply: Unnecessary.)</em>
+
+Regarding Vice Admiral Ivan Ivanovich Burakov's unauthorized conduct in bringing a human into Zeno Arms Academy, following investigation by the oversight team and verification by the Military Discipline Department, the Zeno Arms Academy High Command has determined his actions constitute <del>severe</del> violations of the <em>Latest Supplementary to Zeno Arms Academy Military Regulations (Draft)</em>.
+
+In light of Vice Admiral Burakov's repeated dereliction of duty and severe disruption of human life, having consecutively received three informal warnings, three formal warnings, and three severe warnings, Zeno High Command has decided to <del>impose cumulative penalties</del> sentence him to suspension without pay <del>for twelve months</del>. <em>(Reply: Who authorized this? Are you desk officers going to command troops in the field?)</em> <del>The oversight team will dispatch personnel to supervise Vice Admiral Burakov's division to ensure compliance with this sentence.</del> <em>(Reply: Unnecessary. He follows orders.)</em>
+
+Regarding Vice Admiral Burakov's violation of military regulations, all commanders and soldiers are urged to take this as a warning, strengthen their sense of duty, and strictly uphold Zeno military discipline.
+
+Zeno Arms Academy Office
+
+Signature: <em>(Reply: I read it. Too much padding! Redraft for signature.)</em>
+
+XX XX, XXXX
 
 ---
 
@@ -8264,119 +4792,119 @@ A Disciplinary Decision Draft
 > She understood what the word means.
 
 <!-- reader-body:start -->
-**Militiaman:** You seem to know a thing or two about training horses. Impressive.
+<strong>Militiaman:</strong> You seem to know a thing or two about training horses. Impressive.
 
-**Militiaman:** Kids these days don't appreciate riding like they used to, complaining that the stables stink. Ungrateful brats! Forgotten the foundation of Cossack life, if you ask me.
+<strong>Militiaman:</strong> Kids these days don't appreciate riding like they used to, complaining that the stables stink. Ungrateful brats! Forgotten the foundation of Cossack life, if you ask me.
 
-Merel brushes her companion absentmindedly.
+<em>Merel brushes her companion absentmindedly.</em>
 
-**Merel:** Oh, it's got nothing to do with me. He's been a good boy since I met him in—
+<strong>Merel:</strong> Oh, it's got nothing to do with me. He's been a good boy since I met him in—
 
-**Andreas:** \*neigh\*
+<strong>Andreas:</strong> \*neigh\*
 
-Andreas lowers his head, breathing warm, wet air against her neck.
+<em>Andreas lowers his head, breathing warm, wet air against her neck.</em>
 
-**Merel:** Hey! Watch it, Andreas!
+<strong>Merel:</strong> Hey! Watch it, Andreas!
 
-Merel scrambles to wipe the damp spot with the back of her hand. The young militiaman laughs.
+<em>Merel scrambles to wipe the damp spot with the back of her hand. The young militiaman laughs.</em>
 
-**Militiaman:** Hah. Look at him. He's your horse all right. Shame. Thought I'd get to see him shine on the battlefield.
+<strong>Militiaman:</strong> Hah. Look at him. He's your horse all right. Shame. Thought I'd get to see him shine on the battlefield.
 
-He pats Andreas on the neck and hands the reins to Merel.
+<em>He pats Andreas on the neck and hands the reins to Merel.</em>
 
-**Militiaman:** Well, take him away then, before I change my mind.
+<strong>Militiaman:</strong> Well, take him away then, before I change my mind.
 
-Merel nods, leading Andreas away with a solemn air.
+<em>Merel nods, leading Andreas away with a solemn air.</em>
 
-**Merel:** Thanks for taking care of him. I'll come clean up the stable for you once the battle's over.
+<strong>Merel:</strong> Thanks for taking care of him. I'll come clean up the stable for you once the battle's over.
 
-**Militiaman:** Sure, if we're both alive by then.
+<strong>Militiaman:</strong> Sure, if we're both alive by then.
 
-The militiaman waves her off.
+<em>The militiaman waves her off.</em>
 
-**Merel:** Alright, see you—
+<strong>Merel:</strong> Alright, see you—
 
-**Merel:** ...!
+<strong>Merel:</strong> ...!
 
-A black uniform crashes into her field of vision.
+<em>A black uniform crashes into her field of vision.</em>
 
-**Militiaman:** You leaving, or what? You know I'm serious about taking Andreas to—
+<strong>Militiaman:</strong> You leaving, or what? You know I'm serious about taking Andreas to—
 
-The militiaman had only meant it as a joke, but the reins are thrust into his hands regardless.
+<em>The militiaman had only meant it as a joke, but the reins are thrust into his hands regardless.</em>
 
-**Merel:** I'll be back in a minute!
+<strong>Merel:</strong> I'll be back in a minute!
 
 Alley, Bereggrad
 
-Merel holds her breath in an attempt to slow her heartbeat. She can't be spotted.
+<em>Merel holds her breath in an attempt to slow her heartbeat. She can't be spotted.</em>
 
-**Merel:** Black uniforms. But how did they manage to sneak past the militia?
+<strong>Merel:</strong> Black uniforms. But how did they manage to sneak past the militia?
 
-One instinct screams at her to run. Another quieter urge pulls her toward the sound. Each step feels like wading through a swamp.
+<em>One instinct screams at her to run. Another quieter urge pulls her toward the sound. Each step feels like wading through a swamp.</em>
 
-**Merel:** This is fine. You're fine. Just a few Manus soldiers. You don't have to follow them. Just go check if there's a breach in the barricades.
+<strong>Merel:</strong> This is fine. You're fine. Just a few Manus soldiers. You don't have to follow them. Just go check if there's a breach in the barricades.
 
-**Merel:** You'll just slip past, easy. No need to fight. And if they spot you, just shapeshift your way out of it.
+<strong>Merel:</strong> You'll just slip past, easy. No need to fight. And if they spot you, just shapeshift your way out of it.
 
-The ground at the end of the alley is tacky, as if soda had spilled and dried there.
+<em>The ground at the end of the alley is tacky, as if soda had spilled and dried there.</em>
 
-Her boots lift with a soft sticky sound with every step, like a mouse tenderly moving its way through an old glue trap.
+<em>Her boots lift with a soft sticky sound with every step, like a mouse tenderly moving its way through an old glue trap.</em>
 
-**???:** What are you doing here?
+<strong>???:</strong> What are you doing here?
 
-**Merel:** ...!
+<strong>Merel:</strong> ...!
 
-She spins toward the voice, and her nose collides with something hard as iron. She scrunches her face.
+<em>She spins toward the voice, and her nose collides with something hard as iron. She scrunches her face.</em>
 
-**Merel:** Ourgh. Anyone ever tell you you're built like a tank, Marsha?
+<strong>Merel:</strong> Ourgh. Anyone ever tell you you're built like a tank, Marsha?
 
-The knight pulls a faded, starched handkerchief from her pocket and presses it to Merel's bleeding nose.
+<em>The knight pulls a faded, starched handkerchief from her pocket and presses it to Merel's bleeding nose.</em>
 
-**Marsha:** Hold still. The bleeding will stop soon.
+<strong>Marsha:</strong> Hold still. The bleeding will stop soon.
 
-**Marsha:** The militiaman at the stable said you went this way in a hurry. What's wrong? Shouldn't you be with Charon?
+<strong>Marsha:</strong> The militiaman at the stable said you went this way in a hurry. What's wrong? Shouldn't you be with Charon?
 
-**Merel:** I was going to tell you Charon was awake again, but something's happened.
+<strong>Merel:</strong> I was going to tell you Charon was awake again, but something's happened.
 
-**Merel:** Manus soldiers—they're here! They were gone in a flash, but I saw them go into that alley with my own eyes!
+<strong>Merel:</strong> Manus soldiers—they're here! They were gone in a flash, but I saw them go into that alley with my own eyes!
 
-**Merel:** That's why I came here, to check if there's something wrong with the fortifications.
+<strong>Merel:</strong> That's why I came here, to check if there's something wrong with the fortifications.
 
-**Marsha:** You're sure it was the Manus, not bandits?
+<strong>Marsha:</strong> You're sure it was the Manus, not bandits?
 
-**Merel:** Absolutely! There's no way I'd mistake those uniforms.
+<strong>Merel:</strong> Absolutely! There's no way I'd mistake those uniforms.
 
-**Marsha:** This is bad. Good thing you didn't do anything reckless. But what you were doing is more than dangerous enough, don't you think?
+<strong>Marsha:</strong> This is bad. Good thing you didn't do anything reckless. But what you were doing is more than dangerous enough, don't you think?
 
-Merel just rubs her nose. Marsha pats her head, then scans the narrow alley Merel pointed out.
+<em>Merel just rubs her nose. Marsha pats her head, then scans the narrow alley Merel pointed out.</em>
 
-**Marsha:** That alley? But the exit has been sealed off. The militia even made sure the windows on the sides were locked tight. It's a dead end.
+<strong>Marsha:</strong> That alley? But the exit has been sealed off. The militia even made sure the windows on the sides were locked tight. It's a dead end.
 
-Crushed moss and lichen lie underfoot—a rarity in the city, but in forgotten corners like this, life will find a way.
+<em>Crushed moss and lichen lie underfoot—a rarity in the city, but in forgotten corners like this, life will find a way.</em>
 
-A scrap of gauze lies in a damp corner.
+<em>A scrap of gauze lies in a damp corner.</em>
 
-**Marsha:** Hmm?
+<strong>Marsha:</strong> Hmm?
 
-**Marsha:** This blue-black liquid ... I think I've seen it seeping from their masks before. And there's blood.
+<strong>Marsha:</strong> This blue-black liquid ... I think I've seen it seeping from their masks before. And there's blood.
 
-**Marsha:** Slightly oxidized, but the loss looks heavy. Some of them must be seriously injured.
+<strong>Marsha:</strong> Slightly oxidized, but the loss looks heavy. Some of them must be seriously injured.
 
-**Marsha:** Hmm, smells like carbolic acid. Unusual for the Manus to use it on wounds. They prefer natural salves.
+<strong>Marsha:</strong> Hmm, smells like carbolic acid. Unusual for the Manus to use it on wounds. They prefer natural salves.
 
-**Marsha:** You can usually only find disinfectants like this in large medical facilities. Wait. They must have been to one recently!
+<strong>Marsha:</strong> You can usually only find disinfectants like this in large medical facilities. Wait. They must have been to one recently!
 
-**Merel:** What? But, how?
+<strong>Merel:</strong> What? But, how?
 
-**Marsha:** They must have used some trick to get in unnoticed, but there's little point in dwelling on it now.
+<strong>Marsha:</strong> They must have used some trick to get in unnoticed, but there's little point in dwelling on it now.
 
-**Marsha:** There are two big medical facilities in this district: the nearest one, Pokrov Children's Hospital, and the Sanatorium two streets down from here.
+<strong>Marsha:</strong> There are two big medical facilities in this district: the nearest one, Pokrov Children's Hospital, and the Sanatorium two streets down from here.
 
-**Marsha:** Merel, I need you to tell the militia and the Gryphons to send men to both locations. The Manus soldiers you saw could be hiding there.
+<strong>Marsha:</strong> Merel, I need you to tell the militia and the Gryphons to send men to both locations. The Manus soldiers you saw could be hiding there.
 
-**Merel:** Understood. What about you?
+<strong>Merel:</strong> Understood. What about you?
 
-**Marsha:** I'll go check on the kids at the children's hospital. I have to make sure they're safe.
+<strong>Marsha:</strong> I'll go check on the kids at the children's hospital. I have to make sure they're safe.
 
 ***
 
@@ -8384,499 +4912,198 @@ COMBAT:
 
 ***
 
-The kids at the children's hospital ... I've got to get to them before the Manus bring them any harm.
+<em>The kids at the children's hospital ... I've got to get to them before the Manus bring them any harm.</em>
 
 ***
 
-Target visually confirmed! Weapons hot! Open fire!
+<em>Target visually confirmed! Weapons hot! Open fire!</em>
 
 ***
 
-We're under heavy fire up here. Requesting support from any available ground forces!
+<em>We're under heavy fire up here. Requesting support from any available ground forces!</em>
 
 ***
 
-Is that a ... Terrafiend?
+<em>Is that a ... Terrafiend?</em>
 
-The knights of my order have suffered heavy losses whenever they've gone against these fiends.
+<em>The knights of my order have suffered heavy losses whenever they've gone against these fiends.</em>
 
-I need to disrupt their channeling status, or they'll become even more dangerous.
+<em>I need to disrupt their channeling status, or they'll become even more dangerous.</em>
 
 ***
 
 Hallway, Children's Hospital
 
-By a shattered window, a nurse shelters a group of children huddled in a corner, their arms in plaster and their heads bandaged.
+<em>By a shattered window, a nurse shelters a group of children huddled in a corner, their arms in plaster and their heads bandaged.</em>
 
-**Nurse:** Why won't you let the children go? You've already taken all the medicine. What more do you want from them?
+<strong>Nurse:</strong> Why won't you let the children go? You've already taken all the medicine. What more do you want from them?
 
-**Manus Officer:** Tsk. Didn't I already explain this to you, human? I'm bringing the newest generation of arcanists back to their rightful home.
+<strong>Manus Officer:</strong> Tsk. Didn't I already explain this to you, human? I'm bringing the newest generation of arcanists back to their rightful home.
 
-**Nurse:** If it's a hostage you want, take me instead!
+<strong>Nurse:</strong> If it's a hostage you want, take me instead!
 
-She spreads her slender arms wide behind her, like an umbrella over the children. Her nose is bruised and her lip is split, but her eyes are steady.
+<em>She spreads her slender arms wide behind her, like an umbrella over the children. Her nose is bruised and her lip is split, but her eyes are steady.</em>
 
-**Manus Officer:** You're not worthy of even that, human filth.
+<strong>Manus Officer:</strong> You're not worthy of even that, human filth.
 
-The officer lifts his gun and smashes it down on her head in an attempt to force her to her knees.
+<em>The officer lifts his gun and smashes it down on her head in an attempt to force her to her knees.</em>
 
-The nurse staggers but stays on her feet.
+<em>The nurse staggers but stays on her feet.</em>
 
-**Nurse:** Then I won't yield to you, and neither will my children!
+<strong>Nurse:</strong> Then I won't yield to you, and neither will my children!
 
-**Nurse:** Soon, the riders will come and crush all you invaders!
+<strong>Nurse:</strong> Soon, the riders will come and crush all you invaders!
 
-The officer signals. A masked soldier moves to grab a child.
+<em>The officer signals. A masked soldier moves to grab a child.</em>
 
-**Nurse:** Don't you dare touch him!
+<strong>Nurse:</strong> Don't you dare touch him!
 
-The nurse throws herself forward, knocking the soldier down.
+<em>The nurse throws herself forward, knocking the soldier down.</em>
 
-She lands blow after blow. Even when her fists are raw and split, even when his mask slips off, she keeps fighting.
+<em>She lands blow after blow. Even when her fists are raw and split, even when his mask slips off, she keeps fighting.</em>
 
-She doesn't see the pistol aimed at the back of her head.
+<em>She doesn't see the pistol aimed at the back of her head.</em>
 
-**Girl:** Nastya!
+<strong>Girl:</strong> Nastya!
 
-The shot and the children's cries echo as one as she falls to the ground in front of them.
+<em>The shot and the children's cries echo as one as she falls to the ground in front of them.</em>
 
-Marsha wipes away the useless sweat and tears from the corners of her eyes, grips her trench club, and presses herself into the shadow of a pillar.
+<em>Marsha wipes away the useless sweat and tears from the corners of her eyes, grips her trench club, and presses herself into the shadow of a pillar.</em>
 
-**Marsha:** Manus Vindictae ... They're really here.
+<strong>Marsha:</strong> Manus Vindictae ... They're really here.
 
-**Marsha:** No signs of children in other rooms, and the adults are all gone. The Manus must have gathered every child they could find in here.
+<strong>Marsha:</strong> No signs of children in other rooms, and the adults are all gone. The Manus must have gathered every child they could find in here.
 
-The soldiers in black spread through the hall, kicking down doors and taking even the smallest of supplies.
+<em>The soldiers in black spread through the hall, kicking down doors and taking even the smallest of supplies.</em>
 
-Only one officer stays, his gun still trained on the group of children as he moves toward Marsha's hiding place.
+<em>Only one officer stays, his gun still trained on the group of children as he moves toward Marsha's hiding place.</em>
 
-**Marsha:** They have been abducting arcanists from the villages, but to think they'd even lay hands on children.
+<strong>Marsha:</strong> They have been abducting arcanists from the villages, but to think they'd even lay hands on children.
 
-**Marsha:** Alright, ten steps away from me.
+<strong>Marsha:</strong> Alright, ten steps away from me.
 
-**Marsha:** Five, four, three ...
+<strong>Marsha:</strong> Five, four, three ...
 
-\*thud\*
+<em>\*thud\*</em>
 
-She lands a heavy, blunt strike cleanly on the Manus officer's skull.
+<em>She lands a heavy, blunt strike cleanly on the Manus officer's skull.</em>
 
-**Boy:** Wh-Who are you?
+<strong>Boy:</strong> Wh-Who are you?
 
-**Marsha:** Don't worry, little ones. I'm a doctor from another hospital. I'll take you to safety. Just stay close to me, and follow my instructions, and we will get through this together, alright?
+<strong>Marsha:</strong> Don't worry, little ones. I'm a doctor from another hospital. I'll take you to safety. Just stay close to me, and follow my instructions, and we will get through this together, alright?
 
-Maybe it's the smell of disinfectant she carries, or that they're accustomed to following a doctor's instructions, the children trust her quickly.
+<em>Maybe it's the smell of disinfectant she carries, or that they're accustomed to following a doctor's instructions, the children trust her quickly.</em>
 
-**Boy:** Alright.
+<strong>Boy:</strong> Alright.
 
-**Manus Soldier:** Hey, it's gotten a little quiet, don't you think? We should go check on the boss.
+<strong>Manus Soldier:</strong> Hey, it's gotten a little quiet, don't you think? We should go check on the boss.
 
-The soldiers halt their search, turning with weapons raised toward their fallen officer.
+<em>The soldiers halt their search, turning with weapons raised toward their fallen officer.</em>
 
-**Marsha:** Come. Get inside!
+<strong>Marsha:</strong> Come. Get inside!
 
-Marsha crouches down and guides the frightened children into a small storeroom behind the stairs. She slips in last, swiftly closing the door as footsteps approach.
+<em>Marsha crouches down and guides the frightened children into a small storeroom behind the stairs. She slips in last, swiftly closing the door as footsteps approach.</em>
 
-**Girl:** Will Nastya be okay?
+<strong>Girl:</strong> Will Nastya be okay?
 
-Marsha has no answer to this question. She takes off her cloak and drapes it over the children's heads.
+<em>Marsha has no answer to this question. She takes off her cloak and drapes it over the children's heads.</em>
 
-**Marsha:** I need you to stay here in this room and be completely quiet no matter what happens. Like a game of hide-and-seek, easy. Can you do that?
+<strong>Marsha:</strong> I need you to stay here in this room and be completely quiet no matter what happens. Like a game of hide-and-seek, easy. Can you do that?
 
-**Girl:** Y-Yes.
+<strong>Girl:</strong> Y-Yes.
 
-She rubs their shoulders through the cloak and slows her breathing to steady her own racing heart.
+<em>She rubs their shoulders through the cloak and slows her breathing to steady her own racing heart.</em>
 
-Her arcane skill smooths her frayed nerves, returning her focus.
+<em>Her arcane skill smooths her frayed nerves, returning her focus.</em>
 
-**Marsha:** Merel will bring help soon, but there's no telling how many Manus are here. The best course of action is to hold this room.
+<strong>Marsha:</strong> Merel will bring help soon, but there's no telling how many Manus are here. The best course of action is to hold this room.
 
-**Manus Soldier:** Are you in there, sir?
+<strong>Manus Soldier:</strong> Are you in there, sir?
 
-**Manus Soldier:** We'd better get going before Zeno and the militia find—huh? Sir? Sir?!
+<strong>Manus Soldier:</strong> We'd better get going before Zeno and the militia find—huh? Sir? Sir?!
 
-In the shadows, the soldier finds his commander on the floor.
+<em>In the shadows, the soldier finds his commander on the floor.</em>
 
-**Manus Soldier:** Damn it! Those little brats knocked him out! They can't have gotten far. Search the room!
+<strong>Manus Soldier:</strong> Damn it! Those little brats knocked him out! They can't have gotten far. Search the room!
 
-It doesn't take long for them to find the sealed door.
+<em>It doesn't take long for them to find the sealed door.</em>
 
-**Manus Soldier:** Door's locked. Call everyone over; we'll smash it open and drag those brats to the ritualist!
+<strong>Manus Soldier:</strong> Door's locked. Call everyone over; we'll smash it open and drag those brats to the ritualist!
 
-**Marsha:** ...!
+<strong>Marsha:</strong> ...!
 
-The door shudders under a heavy blow. The sound of cracking white ash wood splinters among frantic shouts.
+<em>The door shudders under a heavy blow. The sound of cracking white ash wood splinters among frantic shouts.</em>
 
-**Boy:** Ms. Doctor, I ... I ...
+<strong>Boy:</strong> Ms. Doctor, I ... I ...
 
-**Marsha:** Shhh. Keep your voice down. We're playing hide-and-seek, remember? We can't get caught by the baddies.
+<strong>Marsha:</strong> Shhh. Keep your voice down. We're playing hide-and-seek, remember? We can't get caught by the baddies.
 
-**Girl:** B-But I'm scared. And Nastya ...
+<strong>Girl:</strong> B-But I'm scared. And Nastya ...
 
-**Marsha:** Hey, have you ever heard any stories about knights?
+<strong>Marsha:</strong> Hey, have you ever heard any stories about knights?
 
-**Boy:** Well, Papa once told me the story of a legendary Cossack called Ilya.
+<strong>Boy:</strong> Well, Papa once told me the story of a legendary Cossack called Ilya.
 
-**Girl:** My brother brought home a book from Moscow. It had twelve knights in it.
+<strong>Girl:</strong> My brother brought home a book from Moscow. It had twelve knights in it.
 
-**Marsha:** I'm sure both stories are wonderful. But I have a story about knights to share as well, and I bet none of you have ever heard it.
+<strong>Marsha:</strong> I'm sure both stories are wonderful. But I have a story about knights to share as well, and I bet none of you have ever heard it.
 
-**Boy:** What happens in it?
+<strong>Boy:</strong> What happens in it?
 
-**Marsha:** It's a wonderful story too. But you need to promise me you'll stay in this room, and I'll be back soon to tell you all about it. Deal?
+<strong>Marsha:</strong> It's a wonderful story too. But you need to promise me you'll stay in this room, and I'll be back soon to tell you all about it. Deal?
 
-**Boy:** Deal. But where are you going, Ms. Doctor? You'll come back soon, won't you?
+<strong>Boy:</strong> Deal. But where are you going, Ms. Doctor? You'll come back soon, won't you?
 
-**Marsha:** Of course I will! A promise is a promise.
+<strong>Marsha:</strong> Of course I will! A promise is a promise.
 
-**Marsha:** Just be good, every one of you, and wait for me here.
+<strong>Marsha:</strong> Just be good, every one of you, and wait for me here.
 
-Before the next strike comes, she flings the door open and quickly closes it behind her.
+<em>Before the next strike comes, she flings the door open and quickly closes it behind her.</em>
 
-In a secluded monastery perched atop a high, snowy mountain lived a group of mysterious knights.
+<em>In a secluded monastery perched atop a high, snowy mountain lived a group of mysterious knights.</em>
 
-Their swords glittered like gleaming silver when they fought across the frozen fields, their helmets and pauldrons coated in dazzling white frost.
+<em>Their swords glittered like gleaming silver when they fought across the frozen fields, their helmets and pauldrons coated in dazzling white frost.</em>
 
-One winter, the snow fell heavier than ever before, burying every path in the valley beneath a thick white blanket.
+<em>One winter, the snow fell heavier than ever before, burying every path in the valley beneath a thick white blanket.</em>
 
-Amidst the snow, a little girl had lost her way. She wandered all night seeking help and shelter, but all she found was the endless white around her.
+<em>Amidst the snow, a little girl had lost her way. She wandered all night seeking help and shelter, but all she found was the endless white around her.</em>
 
-At sunrise, having used every last ounce of her strength, she collapsed, leaving a small hollow in the snow.
+<em>At sunrise, having used every last ounce of her strength, she collapsed, leaving a small hollow in the snow.</em>
 
-Just before she froze into a little popsicle, a figure appeared, gleaming even brighter than the pale landscape.
+<em>Just before she froze into a little popsicle, a figure appeared, gleaming even brighter than the pale landscape.</em>
 
-**Knight in White:** What's this? A girl?
+<strong>Knight in White:</strong> What's this? A girl?
 
-**Disoriented Girl:** ...
+<strong>Disoriented Girl:</strong> ...
 
-**Knight in White:** O merciful Lord, I thought it only a stray fox.
+<strong>Knight in White:</strong> O merciful Lord, I thought it only a stray fox.
 
-**Knight in White:** It seems my trip to the valley must be delayed. Come, child, lean on my back and hold my hands. I shall take you back to the monastery and get something warm in your belly.
+<strong>Knight in White:</strong> It seems my trip to the valley must be delayed. Come, child, lean on my back and hold my hands. I shall take you back to the monastery and get something warm in your belly.
 
-**Knight in White:** Worry not. I shan't have you die on me.
+<strong>Knight in White:</strong> Worry not. I shan't have you die on me.
 
-Thanks to this kindhearted knight, the girl survived. To her, the monastery, which nursed her back to health, seemed like an impregnable fortress that even dragons dared not approach.
+<em>Thanks to this kindhearted knight, the girl survived. To her, the monastery, which nursed her back to health, seemed like an impregnable fortress that even dragons dared not approach.</em>
 
-After years of training, the little girl grew to become a capable knight, just like her rescuer that winter night.
+<em>After years of training, the little girl grew to become a capable knight, just like her rescuer that winter night.</em>
 
-But then, war ...
+<em>But then, war ...</em>
 
-**Marsha:** War found its way to their once secluded fortress, and she, along with her fellow knights, was called to the battlefield, forced to fight. And after taking one life after another, doubts began to grow in their hearts.
+<strong>Marsha:</strong> War found its way to their once secluded fortress, and she, along with her fellow knights, was called to the battlefield, forced to fight. And after taking one life after another, doubts began to grow in their hearts.
 
-**Marsha:** They were welcomed to the glamorous halls of the royal palace and praised for their skills, their slaughter. But for these noble knights, those words were not praise. No, they were wounds to their dignity and honor.
+<strong>Marsha:</strong> They were welcomed to the glamorous halls of the royal palace and praised for their skills, their slaughter. But for these noble knights, those words were not praise. No, they were wounds to their dignity and honor.
 
-**Marsha:** We were fighters, yes. We raised banners and wielded swords, but we weren't ...
+<strong>Marsha:</strong> We were fighters, yes. We raised banners and wielded swords, but we weren't ...
 
-We were never meant to kill.
+<em>We were never meant to kill.</em>
 
-**Merel:** I hear someone, in that room. Marsha? Is that you?
+<strong>Merel:</strong> I hear someone, in that room. Marsha? Is that you?
 
-**Ptolemy:** We'll know once we blast this damn door down. Come on, men!
+<strong>Ptolemy:</strong> We'll know once we blast this damn door down. Come on, men!
 
-**Militiaman:** Three, two, one, push!
+<strong>Militiaman:</strong> Three, two, one, push!
 
-**Merel:** Oh, oh, God. Marsha, you're hurt. And all these kids ... Hurry, she needs medical help!
+<strong>Merel:</strong> Oh, oh, God. Marsha, you're hurt. And all these kids ... Hurry, she needs medical help!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** She understood what the word means.
-
-### Segment 1 · `script 101222`
-
-> **Title card：** Mercy
-
-**Militiaman**：You seem to know a thing or two about training horses. Impressive.
-
-**Militiaman**：Kids these days don't appreciate riding like they used to, complaining that the stables stink. Ungrateful brats! Forgotten the foundation of Cossack life, if you ask me.
-
-Merel brushes her companion absentmindedly.
-
-**Merel**：Oh, it's got nothing to do with me. He's been a good boy since I met him in—
-
-**Andreas**：*neigh*
-
-Andreas lowers his head, breathing warm, wet air against her neck.
-
-**Merel**：Hey! Watch it, Andreas!
-
-Merel scrambles to wipe the damp spot with the back of her hand. The young militiaman laughs.
-
-**Militiaman**：Hah. Look at him. He's your horse all right. Shame. Thought I'd get to see him shine on the battlefield.
-
-He pats Andreas on the neck and hands the reins to Merel.
-
-**Militiaman**：Well, take him away then, before I change my mind.
-
-Merel nods, leading Andreas away with a solemn air.
-
-**Merel**：Thanks for taking care of him. I'll come clean up the stable for you once the battle's over.
-
-**Militiaman**：Sure, if we're both alive by then.
-
-The militiaman waves her off.
-
-**Merel**：Alright, see you—
-
-**Merel**：...!
-
-A black uniform crashes into her field of vision.
-
-**Militiaman**：You leaving, or what? You know I'm serious about taking Andreas to—
-
-The militiaman had only meant it as a joke, but the reins are thrust into his hands regardless.
-
-**Merel**：I'll be back in a minute!
-
-> **Title card：** Alley, Bereggrad
-
-Merel holds her breath in an attempt to slow her heartbeat. She can't be spotted.
-
-**Merel**：Black uniforms. But how did they manage to sneak past the militia?
-
-One instinct screams at her to run. Another quieter urge pulls her toward the sound. Each step feels like wading through a swamp.
-
-**Merel**：This is fine. You're fine. Just a few Manus soldiers. You don't have to follow them. Just go check if there's a breach in the barricades.
-
-**Merel**：You'll just slip past, easy. No need to fight. And if they spot you, just shapeshift your way out of it.
-
-The ground at the end of the alley is tacky, as if soda had spilled and dried there.
-
-Her boots lift with a soft sticky sound with every step, like a mouse tenderly moving its way through an old glue trap.
-
-**???**：What are you doing here?
-
-**Merel**：...!
-
-She spins toward the voice, and her nose collides with something hard as iron. She scrunches her face.
-
-**Merel**：Ourgh. Anyone ever tell you you're built like a tank, Marsha?
-
-The knight pulls a faded, starched handkerchief from her pocket and presses it to Merel's bleeding nose.
-
-**Marsha**：Hold still. The bleeding will stop soon.
-
-**Marsha**：The militiaman at the stable said you went this way in a hurry. What's wrong? Shouldn't you be with Charon?
-
-**Merel**：I was going to tell you Charon was awake again, but something's happened.
-
-**Merel**：Manus soldiers—they're here! They were gone in a flash, but I saw them go into that alley with my own eyes!
-
-**Merel**：That's why I came here, to check if there's something wrong with the fortifications.
-
-**Marsha**：You're sure it was the Manus, not bandits?
-
-**Merel**：Absolutely! There's no way I'd mistake those uniforms.
-
-**Marsha**：This is bad. Good thing you didn't do anything reckless. But what you were doing is more than dangerous enough, don't you think?
-
-Merel just rubs her nose. Marsha pats her head, then scans the narrow alley Merel pointed out.
-
-**Marsha**：That alley? But the exit has been sealed off. The militia even made sure the windows on the sides were locked tight. It's a dead end.
-
-Crushed moss and lichen lie underfoot—a rarity in the city, but in forgotten corners like this, life will find a way.
-
-A scrap of gauze lies in a damp corner.
-
-**Marsha**：Hmm?
-
-**Marsha**：This blue-black liquid ... I think I've seen it seeping from their masks before. And there's blood.
-
-**Marsha**：Slightly oxidized, but the loss looks heavy. Some of them must be seriously injured.
-
-**Marsha**：Hmm, smells like carbolic acid. Unusual for the Manus to use it on wounds. They prefer natural salves.
-
-**Marsha**：You can usually only find disinfectants like this in large medical facilities. Wait. They must have been to one recently!
-
-**Merel**：What? But, how?
-
-**Marsha**：They must have used some trick to get in unnoticed, but there's little point in dwelling on it now.
-
-**Marsha**：There are two big medical facilities in this district: the nearest one, Pokrov Children's Hospital, and the Sanatorium two streets down from here.
-
-**Marsha**：Merel, I need you to tell the militia and the Gryphons to send men to both locations. The Manus soldiers you saw could be hiding there.
-
-**Merel**：Understood. What about you?
-
-**Marsha**：I'll go check on the kids at the children's hospital. I have to make sure they're safe.
-
-### Segment 2 · `script 101223`
-
-> **Title card：** Hallway, Children's Hospital
-
-By a shattered window, a nurse shelters a group of children huddled in a corner, their arms in plaster and their heads bandaged.
-
-**Nurse**：Why won't you let the children go? You've already taken all the medicine. What more do you want from them?
-
-**Manus Officer**：Tsk. Didn't I already explain this to you, human? I'm bringing the newest generation of arcanists back to their rightful home.
-
-**Nurse**：If it's a hostage you want, take me instead!
-
-She spreads her slender arms wide behind her, like an umbrella over the children. Her nose is bruised and her lip is split, but her eyes are steady.
-
-**Manus Officer**：You're not worthy of even that, human filth.
-
-The officer lifts his gun and smashes it down on her head in an attempt to force her to her knees.
-
-The nurse staggers but stays on her feet.
-
-**Nurse**：Then I won't yield to you, and neither will my children!
-
-**Nurse**：Soon, the riders will come and crush all you invaders!
-
-The officer signals. A masked soldier moves to grab a child.
-
-**Nurse**：Don't you dare touch him!
-
-The nurse throws herself forward, knocking the soldier down.
-
-She lands blow after blow. Even when her fists are raw and split, even when his mask slips off, she keeps fighting.
-
-She doesn't see the pistol aimed at the back of her head.
-
-**Girl**：Nastya!
-
-The shot and the children's cries echo as one as she falls to the ground in front of them.
-
-Marsha wipes away the useless sweat and tears from the corners of her eyes, grips her trench club, and presses herself into the shadow of a pillar.
-
-**Marsha**：Manus Vindictae ... They're really here.
-
-**Marsha**：No signs of children in other rooms, and the adults are all gone. The Manus must have gathered every child they could find in here.
-
-The soldiers in black spread through the hall, kicking down doors and taking even the smallest of supplies.
-
-Only one officer stays, his gun still trained on the group of children as he moves toward Marsha's hiding place.
-
-**Marsha**：They have been abducting arcanists from the villages, but to think they'd even lay hands on children.
-
-**Marsha**：Alright, ten steps away from me.
-
-**Marsha**：Five, four, three ...
-
-*thud*
-
-She lands a heavy, blunt strike cleanly on the Manus officer's skull.
-
-**Boy**：Wh-Who are you?
-
-**Marsha**：Don't worry, little ones. I'm a doctor from another hospital. I'll take you to safety. Just stay close to me, and follow my instructions, and we will get through this together, alright?
-
-Maybe it's the smell of disinfectant she carries, or that they're accustomed to following a doctor's instructions, the children trust her quickly.
-
-**Boy**：Alright.
-
-**Manus Soldier**：Hey, it's gotten a little quiet, don't you think? We should go check on the boss.
-
-The soldiers halt their search, turning with weapons raised toward their fallen officer.
-
-**Marsha**：Come. Get inside!
-
-Marsha crouches down and guides the frightened children into a small storeroom behind the stairs. She slips in last, swiftly closing the door as footsteps approach.
-
-**Girl**：Will Nastya be okay?
-
-Marsha has no answer to this question. She takes off her cloak and drapes it over the children's heads.
-
-**Marsha**：I need you to stay here in this room and be completely quiet no matter what happens. Like a game of hide-and-seek, easy. Can you do that?
-
-**Girl**：Y-Yes.
-
-She rubs their shoulders through the cloak and slows her breathing to steady her own racing heart.
-
-Her arcane skill smooths her frayed nerves, returning her focus.
-
-**Marsha**：Merel will bring help soon, but there's no telling how many Manus are here. The best course of action is to hold this room.
-
-**Manus Soldier**：Are you in there, sir?
-
-**Manus Soldier**：We'd better get going before Zeno and the militia find—huh? Sir? Sir?!
-
-In the shadows, the soldier finds his commander on the floor.
-
-**Manus Soldier**：Damn it! Those little brats knocked him out! They can't have gotten far. Search the room!
-
-It doesn't take long for them to find the sealed door.
-
-**Manus Soldier**：Door's locked. Call everyone over; we'll smash it open and drag those brats to the ritualist!
-
-**Marsha**：...!
-
-The door shudders under a heavy blow. The sound of cracking white ash wood splinters among frantic shouts.
-
-**Boy**：Ms. Doctor, I ... I ...
-
-**Marsha**：Shhh. Keep your voice down. We're playing hide-and-seek, remember? We can't get caught by the baddies.
-
-**Girl**：B-But I'm scared. And Nastya ...
-
-**Marsha**：Hey, have you ever heard any stories about knights?
-
-**Boy**：Well, Papa once told me the story of a legendary Cossack called Ilya.
-
-**Girl**：My brother brought home a book from Moscow. It had twelve knights in it.
-
-**Marsha**：I'm sure both stories are wonderful. But I have a story about knights to share as well, and I bet none of you have ever heard it.
-
-**Boy**：What happens in it?
-
-**Marsha**：It's a wonderful story too. But you need to promise me you'll stay in this room, and I'll be back soon to tell you all about it. Deal?
-
-**Boy**：Deal. But where are you going, Ms. Doctor? You'll come back soon, won't you?
-
-**Marsha**：Of course I will! A promise is a promise.
-
-**Marsha**：Just be good, every one of you, and wait for me here.
-
-Before the next strike comes, she flings the door open and quickly closes it behind her.
-
-**Marsha**：In a secluded monastery perched atop a high, snowy mountain lived a group of mysterious knights.
-
-**Marsha**：Their swords glittered like gleaming silver when they fought across the frozen fields, their helmets and pauldrons coated in dazzling white frost.
-
-One winter, the snow fell heavier than ever before, burying every path in the valley beneath a thick white blanket.
-
-Amidst the snow, a little girl had lost her way. She wandered all night seeking help and shelter, but all she found was the endless white around her.
-
-At sunrise, having used every last ounce of her strength, she collapsed, leaving a small hollow in the snow.
-
-Just before she froze into a little popsicle, a figure appeared, gleaming even brighter than the pale landscape.
-
-**Knight in White**：What's this? A girl?
-
-**Disoriented Girl**：...
-
-**Knight in White**：O merciful Lord, I thought it only a stray fox.
-
-**Knight in White**：It seems my trip to the valley must be delayed. Come, child, lean on my back and hold my hands. I shall take you back to the monastery and get something warm in your belly.
-
-**Knight in White**：Worry not. I shan't have you die on me.
-
-Thanks to this kindhearted knight, the girl survived. To her, the monastery, which nursed her back to health, seemed like an impregnable fortress that even dragons dared not approach.
-
-After years of training, the little girl grew to become a capable knight, just like her rescuer that winter night.
-
-But then, war ...
-
-**Marsha**：War found its way to their once secluded fortress, and she, along with her fellow knights, was called to the battlefield, forced to fight. And after taking one life after another, doubts began to grow in their hearts.
-
-**Marsha**：They were welcomed to the glamorous halls of the royal palace and praised for their skills, their slaughter. But for these noble knights, those words were not praise. No, they were wounds to their dignity and honor.
-
-**Marsha**：We were fighters, yes. We raised banners and wielded swords, but we weren't ...
-
-We were never meant to kill.
-
-**Merel**：I hear someone, in that room. Marsha? Is that you?
-
-**Ptolemy**：We'll know once we blast this damn door down. Come on, men!
-
-**Militiaman**：Three, two, one, push!
-
-**Merel**：Oh, oh, God. Marsha, you're hurt. And all these kids ... Hurry, she needs medical help!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Basic Treatment Protocol
 
@@ -8888,7 +5115,7 @@ We were never meant to kill.
 
 **Merel：** M-Marsha, can you hear me? We need to get her to a hospital now—
 
-**Ptolemy：** We are in a hospital! You—don't just stand there, take the children to safety. The rest of you, find a doctor!
+**Ptolemy：** We <em>are</em> in a hospital! You—don't just stand there, take the children to safety. The rest of you, find a doctor!
 
 **Merel：** She's lost too much blood. I need some bandages ... Damn it! If I'd come along, then—
 
@@ -8916,7 +5143,6 @@ We were never meant to kill.
 
 END OF DIALOGUE
 
-
 ### Trail · Open Channel
 
 - Element：`1121602`
@@ -8927,9 +5153,31 @@ END OF DIALOGUE
 
 A Telegram to Cavalry Corps Headquarters
 
-**Subject: Enemy Nighttime Infiltration and Assault** **Summary: Beginning at dawn today, enemy forces infiltrated our southwestern defensive perimeter through unknown routes, intending to sabotage rear medical infrastructure. Our forces, with support from the Gryphon Legion, successfully contained and repelled the infiltrators.** **Operational Results and Loss Assessment:** —Southern District: The southern district medical supply warehouse was breached. 25 crates of medical supplies, including morphine and bandages were confirmed lost. The 7th Block Militia Company defending the facility suffered heavy casualties: 59 KIA. The facility is non-operational. —Eastern Part of the Western District: Our counterattack succeeded. With support from Cavalry Corps medical personnel, Pokrov Children's Hospital was secured. The following supplies were recovered from enemy forces: Surgical instruments and medications: 33 crates; Children's clothing and bedding (winter): 4 crates; Medical equipment: 3 crates of incubators, 10 crates of steam inhalers and other devices. During defensive and counteroffensive operations, the 3rd Street Militia Company sustained 23 KIA. Hospital medical staff sustained 10 KIA, and the Foundation medical personnel sustained 1 WIA (critical). —Southern Part of the Western District: Enemy assault repelled by Igor's Gryphon Legion and main militia forces. The Sanatorium remains intact. Medical assets and wounded successfully secured. Detailed inventory of recovered supplies is undergoing final verification; will be submitted with a supplementary report. **Current Status:** City defense elevated to maximum alert. All critical facilities have received reinforcements to security. **Request:** Militia forces urgently require resupply of lost medical materials, particularly analgesics and bandages. We respectfully request that Cavalry Corps command provide material assistance and facilitate logistical transport. **Signed:** ████
+<strong>Subject: Enemy Nighttime Infiltration and Assault</strong>
 
+<strong>Summary: Beginning at dawn today, enemy forces infiltrated our southwestern defensive perimeter through unknown routes, intending to sabotage rear medical infrastructure. Our forces, with support from the Gryphon Legion, successfully contained and repelled the infiltrators.</strong>
 
+<strong>Operational Results and Loss Assessment:</strong>
+
+—Southern District: The southern district medical supply warehouse was breached. 25 crates of medical supplies, including morphine and bandages were confirmed lost. The 7th Block Militia Company defending the facility suffered heavy casualties: 59 KIA. The facility is non-operational.
+
+—Eastern Part of the Western District: Our counterattack succeeded. With support from Cavalry Corps medical personnel, Pokrov Children's Hospital was secured. The following supplies were recovered from enemy forces:
+
+Surgical instruments and medications: 33 crates;
+
+Children's clothing and bedding (winter): 4 crates;
+
+Medical equipment: 3 crates of incubators, 10 crates of steam inhalers and other devices.
+
+During defensive and counteroffensive operations, the 3rd Street Militia Company sustained 23 KIA. Hospital medical staff sustained 10 KIA, and the Foundation medical personnel sustained 1 WIA (critical).
+
+—Southern Part of the Western District: Enemy assault repelled by Igor's Gryphon Legion and main militia forces. The Sanatorium remains intact. Medical assets and wounded successfully secured. Detailed inventory of recovered supplies is undergoing final verification; will be submitted with a supplementary report.
+
+<strong>Current Status:</strong> City defense elevated to maximum alert. All critical facilities have received reinforcements to security.
+
+<strong>Request:</strong> Militia forces urgently require resupply of lost medical materials, particularly analgesics and bandages. We respectfully request that Cavalry Corps command provide material assistance and facilitate logistical transport.
+
+<strong>Signed:</strong> ████
 
 ---
 
@@ -8939,191 +5187,191 @@ A Telegram to Cavalry Corps Headquarters
 > These horseshoes aren't yet rusty, lads!
 
 <!-- reader-body:start -->
-**Zeno Cavalryman I:** The enemy's turned tail! Let's ride them down, Sergey!
+<strong>Zeno Cavalryman I:</strong> The enemy's turned tail! Let's ride them down, Sergey!
 
-From horseback, the rider has a clear view. Upstream to the northeast, a few black figures are fleeing.
+<em>From horseback, the rider has a clear view. Upstream to the northeast, a few black figures are fleeing.</em>
 
-**Sergey:** Th-They're running? Are you sure?
+<strong>Sergey:</strong> Th-They're running? Are you sure?
 
-Sergey pushes through the grass and stands on his tiptoes, straining to see where his comrade is pointing.
+<em>Sergey pushes through the grass and stands on his tiptoes, straining to see where his comrade is pointing.</em>
 
-**Zeno Cavalryman I:** Course I am! The moment those cowards saw us coming, they scattered like scared little rabbits! Left their heavy guns and supplies right where they stood!
+<strong>Zeno Cavalryman I:</strong> Course I am! The moment those cowards saw us coming, they scattered like scared little rabbits! Left their heavy guns and supplies right where they stood!
 
-**Zeno Cavalryman I:** Wait, where the hell's your horse gone?
+<strong>Zeno Cavalryman I:</strong> Wait, where the hell's your horse gone?
 
-Sergey flushes red.
+<em>Sergey flushes red.</em>
 
-**Sergey:** I-I'm not sure. All I know is something flew right at my forehead, and before I could think, I'd swung my shashka at it.
+<strong>Sergey:</strong> I-I'm not sure. All I know is something flew right at my forehead, and before I could think, I'd swung my shashka at it.
 
-**Sergey:** I don't even know what I hit. Next thing I knew, I was on the ground.
+<strong>Sergey:</strong> I don't even know what I hit. Next thing I knew, I was on the ground.
 
-**Zeno Cavalryman I:** That's one way to end your first charge, Sergey.
+<strong>Zeno Cavalryman I:</strong> That's one way to end your first charge, Sergey.
 
-**Zeno Cavalryman I:** And to think you were whining about not getting to charge in first. Well, looks like you'll be waiting a while longer, haha.
+<strong>Zeno Cavalryman I:</strong> And to think you were whining about not getting to charge in first. Well, looks like you'll be waiting a while longer, haha.
 
-**Sergey:** Hey, wait. Take me up on your horse. I'm not missing out on our victory.
+<strong>Sergey:</strong> Hey, wait. Take me up on your horse. I'm not missing out on our victory.
 
-He presses his way through the tall grass, finally reaching his friend's horse.
+<em>He presses his way through the tall grass, finally reaching his friend's horse.</em>
 
-**"Goat":** Stop right there, all of you!
+<strong>"Goat":</strong> Stop right there, all of you!
 
-**Sergey:** ...!
+<strong>Sergey:</strong> ...!
 
-A rider on a tall horse cuts off the chase. The old Cossack sits straight, his goatee trembling as he speaks.
+<em>A rider on a tall horse cuts off the chase. The old Cossack sits straight, his goatee trembling as he speaks.</em>
 
-**"Goat":** Sasha, Sergey, all of you, stop your pursuit!
+<strong>"Goat":</strong> Sasha, Sergey, all of you, stop your pursuit!
 
-**Zeno Cavalryman I:** But they're on foot. We can still catch them if we go now.
+<strong>Zeno Cavalryman I:</strong> But they're on foot. We can still catch them if we go now.
 
-**"Goat":** This order comes from the commander himself, so do as I say, or I'll haul your disobedient asses straight to his feet!
+<strong>"Goat":</strong> This order comes from the commander himself, so do as I say, or I'll haul your disobedient asses straight to his feet!
 
-**Zeno Cavalryman I:** Fine, fine! But, why? You've fought all kinds of battles, Yuri. What do you think?
+<strong>Zeno Cavalryman I:</strong> Fine, fine! But, why? You've fought all kinds of battles, Yuri. What do you think?
 
-**"Goat":** The main force probably hasn't caught up with us. We would be exposed to a counterattack if we move too far ahead.
+<strong>"Goat":</strong> The main force probably hasn't caught up with us. We would be exposed to a counterattack if we move too far ahead.
 
-**Zeno Cavalryman I:** But what about the stuff they left behind? Are we just going to ignore it?
+<strong>Zeno Cavalryman I:</strong> But what about the stuff they left behind? Are we just going to ignore it?
 
-**"Goat":** For now. It is not like the ravens will swoop down and snatch them up.
+<strong>"Goat":</strong> For now. It is not like the ravens will swoop down and snatch them up.
 
-**Zeno Cavalryman I:** Then, shouldn't we just grab their weapons first and then wait?
+<strong>Zeno Cavalryman I:</strong> Then, shouldn't we just grab their weapons first and then wait?
 
-**"Goat":** We have been fighting for hours. Head back to camp. Catch a breath and a bite to eat while you can, for you and your horse.
+<strong>"Goat":</strong> We have been fighting for hours. Head back to camp. Catch a breath and a bite to eat while you can, for you and your horse.
 
-**"Goat":** They will rotate another unit in later, after the scouts confirm whether the front is secure. Let them have the bother of retrieving the enemy's supplies.
+<strong>"Goat":</strong> They will rotate another unit in later, after the scouts confirm whether the front is secure. Let them have the bother of retrieving the enemy's supplies.
 
-**Sergey:** What? But we found them fir—
+<strong>Sergey:</strong> What? But we found them fir—
 
-**"Goat":** And you think that means they belong to you, huh? Are you a Cossack or a bandit?
+<strong>"Goat":</strong> And you think that means they belong to you, huh? Are you a Cossack or a bandit?
 
-Sergey freezes.
+<em>Sergey freezes.</em>
 
-**Sergey:** I-I'm no bandit.
+<strong>Sergey:</strong> I-I'm no bandit.
 
-**"Goat":** Then stop thinking like one. Leave the supplies for now. We must return to camp.
+<strong>"Goat":</strong> Then stop thinking like one. Leave the supplies for now. We must return to camp.
 
-**Sergey:** But my horse is gone. I need to find him first.
+<strong>Sergey:</strong> But my horse is gone. I need to find him first.
 
-**"Goat":** Stop your whining now, sonny. I spied your horse wandering off toward camp.
+<strong>"Goat":</strong> Stop your whining now, sonny. I spied your horse wandering off toward camp.
 
-**Sergey:** What? He ran back without me?
+<strong>Sergey:</strong> What? He ran back without me?
 
 Campsite, Riverside
 
-The men and horses rest. They sit and lean against one another, looking weary.
+<em>The men and horses rest. They sit and lean against one another, looking weary.</em>
 
-**"Goat":** Here, drink this, or use it to clean your wounds.
+<strong>"Goat":</strong> Here, drink this, or use it to clean your wounds.
 
-The old Cossack moves among the riders with several canteens in hand. He makes his way to a grassy slope.
+<em>The old Cossack moves among the riders with several canteens in hand. He makes his way to a grassy slope.</em>
 
-**Sergey:** Hey, watch your step, Uncle Yuri. You nearly stepped on my foot.
+<strong>Sergey:</strong> Hey, watch your step, Uncle Yuri. You nearly stepped on my foot.
 
-Sergey rolls over on the ground. The old man offers him a canteen.
+<em>Sergey rolls over on the ground. The old man offers him a canteen.</em>
 
-**"Goat":** Here's yours, sonny. Cleaned it three times myself. Drink up and be grateful.
+<strong>"Goat":</strong> Here's yours, sonny. Cleaned it three times myself. Drink up and be grateful.
 
-Sergey reaches for it and winces.
+<em>Sergey reaches for it and winces.</em>
 
-**Sergey:** Agh! \*gasp\* I didn't feel anything after I fell off my horse, but now ...
+<strong>Sergey:</strong> Agh! \*gasp\* I didn't feel anything after I fell off my horse, but now ...
 
-The old cavalryman's goatee twitches. He takes a seat on the grass beside Sergey.
+<em>The old cavalryman's goatee twitches. He takes a seat on the grass beside Sergey.</em>
 
-**"Goat":** Your first taste of battle. How does it settle with you?
+<strong>"Goat":</strong> Your first taste of battle. How does it settle with you?
 
-His voice is gentle now, not as sharp or scolding as it was on the battlefield.
+<em>His voice is gentle now, not as sharp or scolding as it was on the battlefield.</em>
 
-**Sergey:** Well, it's not what I imagined.
+<strong>Sergey:</strong> Well, it's not what I imagined.
 
-Having seen war for the first time, Sergey's naive excitement has faded.
+<em>Having seen war for the first time, Sergey's naive excitement has faded.</em>
 
-**Sergey:** Everything's different when it's real. Couldn't hold my gun steady. Just fired at everything that moved until my ammo was spent. I'm not even sure I hit anything.
+<strong>Sergey:</strong> Everything's different when it's real. Couldn't hold my gun steady. Just fired at everything that moved until my ammo was spent. I'm not even sure I hit anything.
 
-**"Goat":** And your shashka, Sergey?
+<strong>"Goat":</strong> And your shashka, Sergey?
 
-**Sergey:** Yeah, I got a few with it. I thought it would be simple, like cutting a knife through bacon. But I can still feel it—how the blade shook when I struck their ribs, the sound as I pulled it out of their chests.
+<strong>Sergey:</strong> Yeah, I got a few with it. I thought it would be simple, like cutting a knife through bacon. But I can still feel it—how the blade shook when I struck their ribs, the sound as I pulled it out of their chests.
 
-Amid the snores of his countrymen, Sergey keeps his voice low.
+<em>Amid the snores of his countrymen, Sergey keeps his voice low.</em>
 
-**Sergey:** I think I'm going to hell after I die, Uncle Yuri.
+<strong>Sergey:</strong> I think I'm going to hell after I die, Uncle Yuri.
 
-The old Cossack tosses the nearly empty canteen into Sergey's lap.
+<em>The old Cossack tosses the nearly empty canteen into Sergey's lap.</em>
 
-**Sergey:** Oy!
+<strong>Sergey:</strong> Oy!
 
-**Sergey:** What did you do that for? I'm drenched.
+<strong>Sergey:</strong> What did you do that for? I'm drenched.
 
-**"Goat":** Heh! To rinse your thoughts. You're a koldun, remember? You were not allowed into their so-called "heaven" in the first place.
+<strong>"Goat":</strong> Heh! To rinse your thoughts. You're a koldun, remember? You were not allowed into their so-called "heaven" in the first place.
 
-**"Goat":** What would "heaven" look like to you, anyway?
+<strong>"Goat":</strong> What would "heaven" look like to you, anyway?
 
-**Sergey:** Hmm. It'd be a place where smoked sturgeon hangs in rows from the beams, and the air's thick with the smell of my auntie's chicken-and-mushroom pies.
+<strong>Sergey:</strong> Hmm. It'd be a place where smoked sturgeon hangs in rows from the beams, and the air's thick with the smell of my auntie's chicken-and-mushroom pies.
 
-**Sergey:** Every night, the beautiful Madam Astakhova would sing. My friends and I used to sneak down to the village square just to catch a glimpse of her.
+<strong>Sergey:</strong> Every night, the beautiful Madam Astakhova would sing. My friends and I used to sneak down to the village square just to catch a glimpse of her.
 
-**Sergey:** And our horses would roam free on a lush green steppe, and a river would run through its heart—a river that never floods and never runs dry.
+<strong>Sergey:</strong> And our horses would roam free on a lush green steppe, and a river would run through its heart—a river that never floods and never runs dry.
 
-**Sergey:** Oh, isn't that ...?
+<strong>Sergey:</strong> Oh, isn't that ...?
 
-He suddenly recognizes what "heaven" he's describing.
+<em>He suddenly recognizes what "heaven" he's describing.</em>
 
-**"Goat":** Yes, the Don steppe. Our eternal homeland. Where we were born, and where we will always belong.
+<strong>"Goat":</strong> Yes, the Don steppe. Our eternal homeland. Where we were born, and where we will always belong.
 
-**"Goat":** So sharpen your shashka and ready your rifle, faithful guardian of heaven. Only we will, only we can, protect it.
+<strong>"Goat":</strong> So sharpen your shashka and ready your rifle, faithful guardian of heaven. Only we will, only we can, protect it.
 
-A firm clap on the shoulder brings him back from his thoughts.
+<em>A firm clap on the shoulder brings him back from his thoughts.</em>
 
-**"Goat":** Go for a walk. Practice your aim. And be sure to refill everyone's canteens on your way back.
+<strong>"Goat":</strong> Go for a walk. Practice your aim. And be sure to refill everyone's canteens on your way back.
 
-**Sergey:** O-Okay.
+<strong>Sergey:</strong> O-Okay.
 
-Mumbling, Sergey takes the canteen and jogs toward the river.
+<em>Mumbling, Sergey takes the canteen and jogs toward the river.</em>
 
-**Sergey:** Hmm, how can I become a sharpshooter like Uncle Yuri?
+<strong>Sergey:</strong> Hmm, how can I become a sharpshooter like Uncle Yuri?
 
-Sergey lifts his rifle and tilts his head to aim.
+<em>Sergey lifts his rifle and tilts his head to aim.</em>
 
-A moment later, he lowers it, frustrated.
+<em>A moment later, he lowers it, frustrated.</em>
 
-**Sergey:** Something's wrong with my stance. If I hold the gun like this, the horse will throw me off again.
+<strong>Sergey:</strong> Something's wrong with my stance. If I hold the gun like this, the horse will throw me off again.
 
-**Sergey:** How does the colonel do it? She won the Zeno Horseback Shooting Contest three times in a row.
+<strong>Sergey:</strong> How does the colonel do it? She won the Zeno Horseback Shooting Contest three times in a row.
 
-He tries again and closes one eye, picturing himself a star on the steppe.
+<em>He tries again and closes one eye, picturing himself a star on the steppe.</em>
 
-**Sergey:** Sit up straight, Sergey. Relax your buttocks. Stay steady.
+<strong>Sergey:</strong> Sit up straight, Sergey. Relax your buttocks. Stay steady.
 
-**Sergey:** Yeah, that's it! I think I've got it now!
+<strong>Sergey:</strong> Yeah, that's it! I think I've got it now!
 
-A few ants crawl across his sights.
+<em>A few ants crawl across his sights.</em>
 
-**Sergey:** Hmm?
+<strong>Sergey:</strong> Hmm?
 
-He rubs his eyes.
+<em>He rubs his eyes.</em>
 
-They're not ants. They're people.
+<em>They're not ants. They're people.</em>
 
-**Sergey:** Damn! It's Krutov's men!
+<strong>Sergey:</strong> Damn! It's Krutov's men!
 
-**Sergey:** Enemies! Enemies atta—ugh!
+<strong>Sergey:</strong> Enemies! Enemies atta—ugh!
 
-Sergey's tongue sticks fast in his mouth.
+<em>Sergey's tongue sticks fast in his mouth.</em>
 
-**Ritualist:** Hmph. Look what we've found. A koldun.
+<strong>Ritualist:</strong> Hmph. Look what we've found. A koldun.
 
-**Ritualist:** Those arrogant Zeno fools. How could they assign a gifted arcanist like you to such trivial chores? And so young. Can you even use that thing properly?
+<strong>Ritualist:</strong> Those arrogant Zeno fools. How could they assign a gifted arcanist like you to such trivial chores? And so young. Can you even use that thing properly?
 
-**Sergey:** Urh. Urgh!
+<strong>Sergey:</strong> Urh. Urgh!
 
-Sergey answers the ritualist's taunt with action.
+<em>Sergey answers the ritualist's taunt with action.</em>
 
-Without aiming, he swings his rifle toward the night's sky—
+<em>Without aiming, he swings his rifle toward the night's sky—</em>
 
-\*bang\*
+<em>\*bang\*</em>
 
-The resting cavalrymen jump to their feet, their whistles cutting through the darkness as they press their thumbs and forefingers to their lips.
+<em>The resting cavalrymen jump to their feet, their whistles cutting through the darkness as they press their thumbs and forefingers to their lips.</em>
 
-**Ritualist:** Curse you!
+<strong>Ritualist:</strong> Curse you!
 
-**Ritualist:** Children of the Great Mother of Resurrection, show your devotion to Her grand vision and the imminent brilliant Blank Era!
+<strong>Ritualist:</strong> Children of the Great Mother of Resurrection, show your devotion to Her grand vision and the imminent brilliant Blank Era!
 
 ***
 
@@ -9131,87 +5379,87 @@ COMBAT:
 
 ***
 
-Open fire!
+<em>Open fire!</em>
 
 ***
 
-Requesting support from any available ground forces!
+<em>Requesting support from any available ground forces!</em>
 
 ***
 
-Gunsmoke filters the light as dawn breaks.
+<em>Gunsmoke filters the light as dawn breaks.</em>
 
-At every five versts, the maximum relay distance for cavalry field radios, the steppe is torn by gunfire and the cries of men and horses.
+<em>At every five versts, the maximum relay distance for cavalry field radios, the steppe is torn by gunfire and the cries of men and horses.</em>
 
-**Krutov:** Thought you'd outflank me from the left bank and cut off my supply line? Ha! Ivan Ivanovich, I almost thought better of you.
+<strong>Krutov:</strong> Thought you'd outflank me from the left bank and cut off my supply line? Ha! Ivan Ivanovich, I almost thought better of you.
 
-**Krutov:** Even in this era, cavalry have outlived their use.
+<strong>Krutov:</strong> Even in this era, cavalry have outlived their use.
 
-Not far off, a Manus ritualist counts the night's catch, murmuring steadily to herself.
+<em>Not far off, a Manus ritualist counts the night's catch, murmuring steadily to herself.</em>
 
-**Ritualist:** Eleven, twelve, thirteen arcanists in total. But the unit we sent into the city has gone silent. Already dead, likely.
+<strong>Ritualist:</strong> Eleven, twelve, thirteen arcanists in total. But the unit we sent into the city has gone silent. Already dead, likely.
 
-The ritualist seems pleased. She nods and curls a finger.
+<em>The ritualist seems pleased. She nods and curls a finger.</em>
 
-**Sergey:** Urgh!
+<strong>Sergey:</strong> Urgh!
 
-An invisible chain seems to clamp around his neck. Sergey and twelve other captive arcanists are wrenched forward.
+<em>An invisible chain seems to clamp around his neck. Sergey and twelve other captive arcanists are wrenched forward.</em>
 
-A deep cold starts to creep up Sergey's legs.
+<em>A deep cold starts to creep up Sergey's legs.</em>
 
-**Sergey:** Huh?
+<strong>Sergey:</strong> Huh?
 
-He looks down. The earth has frozen hard from a chill conjured from thin air. It has glued his boots in place.
+<em>He looks down. The earth has frozen hard from a chill conjured from thin air. It has glued his boots in place.</em>
 
-**Ritualist:** What's the meaning of this, Krutov?
+<strong>Ritualist:</strong> What's the meaning of this, Krutov?
 
-Krutov straightens his cuff, looking annoyed.
+<em>Krutov straightens his cuff, looking annoyed.</em>
 
-**Krutov:** You sent Manus soldiers into Bereggrad without my consent. This is far from the cooperation I was expecting.
+<strong>Krutov:</strong> You sent Manus soldiers into Bereggrad without my consent. This is far from the cooperation I was expecting.
 
-**Ritualist:** To be absolutely clear, General, Manus Vindictae's soldiers are not under your command.
+<strong>Ritualist:</strong> To be absolutely clear, General, Manus Vindictae's soldiers are not under your command.
 
-**Ritualist:** You insisted on diverting your main force to attack Igor, seriously disrupting our efforts in the region. Do you call that cooperation?
+<strong>Ritualist:</strong> You insisted on diverting your main force to attack Igor, seriously disrupting our efforts in the region. Do you call that cooperation?
 
-**Ritualist:** Those atrocious Flying Witches are flitting around destroying our rites as we speak. And I won't even speak of the arcanists we could've recruited if it weren't for the battles you sparked.
+<strong>Ritualist:</strong> Those atrocious Flying Witches are flitting around destroying our rites as we speak. And I won't even speak of the arcanists we could've recruited if it weren't for the battles you sparked.
 
-**Krutov:** Hmph, soon, my army will reach the Cavalry Corps's sich. Igor will be forced out of his hole, his pathetic life will end, and his so-called "Legion" will crumble.
+<strong>Krutov:</strong> Hmph, soon, my army will reach the Cavalry Corps's sich. Igor will be forced out of his hole, his pathetic life will end, and his so-called "Legion" will crumble.
 
-**Krutov:** As for the rest of them, they're beneath concern. The Don will soon be under my control; after that, you can do whatever you want here.
+<strong>Krutov:</strong> As for the rest of them, they're beneath concern. The Don will soon be under my control; after that, you can do whatever you want here.
 
-**Krutov:** Of course, our victory could be brought about even sooner with that "gateway." Just open it and teleport my men directly into the sich.
+<strong>Krutov:</strong> Of course, our victory could be brought about even sooner with that "gateway." Just open it and teleport my men directly into the sich.
 
-**Ritualist:** Hmph. It cannot be done until you pass the mask trial and earn the right to enter it.
+<strong>Ritualist:</strong> Hmph. It cannot be done until you pass the mask trial and earn the right to enter it.
 
-**Krutov:** Ah. These masks—a convenient excuse to undermine me. If you refuse to scratch my back, don't expect me to scratch yours.
+<strong>Krutov:</strong> Ah. These masks—a convenient excuse to undermine me. If you refuse to scratch my back, don't expect me to scratch yours.
 
-**Krutov:** My army will achieve victory, with or without your cheap tricks.
+<strong>Krutov:</strong> My army will achieve victory, with or without your cheap tricks.
 
-**Ritualist:** Pray, do as you please, General. Now, would you allow me to return these arcanists to Her embrace?
+<strong>Ritualist:</strong> Pray, do as you please, General. Now, would you allow me to return these arcanists to Her embrace?
 
-Krutov sniffs and waves a hand. The frozen ground holding the prisoners begins to thaw.
+<em>Krutov sniffs and waves a hand. The frozen ground holding the prisoners begins to thaw.</em>
 
-**Krutov:** Deal with the injured humans while you're at it. They're no use to me.
+<strong>Krutov:</strong> Deal with the injured humans while you're at it. They're no use to me.
 
-**Ritualist:** My pleasure.
+<strong>Ritualist:</strong> My pleasure.
 
-The ritualist pulls a bottle of smelling salts from her sleeve.
+<em>The ritualist pulls a bottle of smelling salts from her sleeve.</em>
 
-**Ritualist:** Blow till thou brust thy wind!
+<strong>Ritualist:</strong> Blow till thou brust thy wind!
 
-Bitter powder scatters on the wind, swirling and twisting among the captives.
+<em>Bitter powder scatters on the wind, swirling and twisting among the captives.</em>
 
-**"Goat":** ...
+<strong>"Goat":</strong> ...
 
-Blood boils in their veins, their eyes, hearts, and minds tuning in to a strange rhythm.
+<em>Blood boils in their veins, their eyes, hearts, and minds tuning in to a strange rhythm.</em>
 
-Sergey's thoughts have never been so clear. A wild excitement grabs him by the neck, willing him to turn toward his captured commander.
+<em>Sergey's thoughts have never been so clear. A wild excitement grabs him by the neck, willing him to turn toward his captured commander.</em>
 
-**Sergey:** Argh!
+<strong>Sergey:</strong> Argh!
 
-The ritualist's arcane skill strangles the scream in Sergey's throat. His face contorts, his eyes bulging red as if possessed by some beast.
+<em>The ritualist's arcane skill strangles the scream in Sergey's throat. His face contorts, his eyes bulging red as if possessed by some beast.</em>
 
-In the red haze, his friends, his family, even his "heaven" all fall away.
+<em>In the red haze, his friends, his family, even his "heaven" all fall away.</em>
 <!-- reader-body:end -->
 
 ### Trail · Knowledge Without Borders
@@ -9224,9 +5472,43 @@ In the red haze, his friends, his family, even his "heaven" all fall away.
 
 Picrasma Tree Extract and Its Preparation Method
 
-**Project Title: Picrasma Tree Extract and Its Preparation Method** **Abstract** ... **Technical Field** This project concerns the Picrasma Tree extract "Picrasmine" and its preparation method. **Background** Picrasma is a deciduous medicinal tree, found in both wild and cultivated settings. Its roots and fruits possess medicinal value, with the primary active extract being a fat-soluble resin. The primary pharmacological agent in Picrasma is Picrasmine, which activates cell populations throughout arcanists' brains and bodies and has shown no observed dependency effects. The Laplace Scientific Computing Center Medical Technology Division has included it in the pharmacopeia. ... Experimental findings indicate that standardized Picrasma extract—Picrasmine—exhibits toxicity to tissue cells in both the brain and body of individuals with less than one-quarter arcane lineage. This toxic response may correlate with specific metabolic dysfunctions in such populations. Single high-dose administration or prolonged intake of Picrasmine carries a significant risk of severe cardiac failure. Consequently, this project's findings must not be applied to general potion development and are strictly prohibited for use in pharmaceuticals intended for humans or mixed-blood humans. **Technical Content** To achieve the project's technical objectives, primary extraction procedures are outlined below. A process flow diagram is attached. ① Material sorting; ② Washing; ③ Drying; ④ Grinding; ⑤ Primary purification; ⑥ Filtration; ⑦ Concentration; ⑧ Drying and grinding; ⑨ Secondary purification; ⑩ Concentration and pulverization of secondary extract. **Diagram Description** The attached diagram illustrates the process flow for this project. (diagram) **Implementation** Case Examples: ... Notice: The preparation method and procedures outlined in this project must strictly comply with regulations issued by the Pax Security Council and must not be applied to pharmaceutical development for humans or mixed-blood humans.
+<strong>Project Title: Picrasma Tree Extract and Its Preparation Method</strong>
 
+<strong>Abstract</strong>
 
+...
+
+<strong>Technical Field</strong>
+
+This project concerns the Picrasma Tree extract "Picrasmine" and its preparation method.
+
+<strong>Background</strong>
+
+Picrasma is a deciduous medicinal tree, found in both wild and cultivated settings. Its roots and fruits possess medicinal value, with the primary active extract being a fat-soluble resin. The primary pharmacological agent in Picrasma is Picrasmine, which activates cell populations throughout arcanists' brains and bodies and has shown no observed dependency effects. The Laplace Scientific Computing Center Medical Technology Division has included it in the pharmacopeia.
+
+...
+
+Experimental findings indicate that standardized Picrasma extract—Picrasmine—exhibits toxicity to tissue cells in both the brain and body of individuals with less than one-quarter arcane lineage. This toxic response may correlate with specific metabolic dysfunctions in such populations. Single high-dose administration or prolonged intake of Picrasmine carries a significant risk of severe cardiac failure. Consequently, this project's findings must not be applied to general potion development and are strictly prohibited for use in pharmaceuticals intended for humans or mixed-blood humans.
+
+<strong>Technical Content</strong>
+
+To achieve the project's technical objectives, primary extraction procedures are outlined below. A process flow diagram is attached.
+
+① Material sorting; ② Washing; ③ Drying; ④ Grinding; ⑤ Primary purification; ⑥ Filtration; ⑦ Concentration; ⑧ Drying and grinding; ⑨ Secondary purification; ⑩ Concentration and pulverization of secondary extract.
+
+<strong>Diagram Description</strong>
+
+The attached diagram illustrates the process flow for this project. (diagram)
+
+<strong>Implementation</strong>
+
+Case Examples:
+
+...
+
+Notice:
+
+The preparation method and procedures outlined in this project must strictly comply with regulations issued by the Pax Security Council and must not be applied to pharmaceutical development for humans or mixed-blood humans.
 
 ---
 
@@ -9236,53 +5518,53 @@ Picrasma Tree Extract and Its Preparation Method
 > The warhorse is bridled, waiting for the coming tempest.
 
 <!-- reader-body:start -->
-The flight unit makes a slow descent as they circle above the plains.
+<em>The flight unit makes a slow descent as they circle above the plains.</em>
 
-**Lilya:** Hmm.
+<strong>Lilya:</strong> Hmm.
 
-Their temporary captain remains lost in silent thought.
+<em>Their temporary captain remains lost in silent thought.</em>
 
-**Alpha Two:** There was nothing at the coordinates Igor sent us. Do you think he lied to us, Lieutenant?
+<strong>Alpha Two:</strong> There was nothing at the coordinates Igor sent us. Do you think he lied to us, Lieutenant?
 
-**Alpha Two:** Achoo!
+<strong>Alpha Two:</strong> Achoo!
 
-Those in the air sense the changes in weather before the creatures of the earth do. A sharp wind sends a shiver through their ranks.
+<em>Those in the air sense the changes in weather before the creatures of the earth do. A sharp wind sends a shiver through their ranks.</em>
 
-**Lilya:** The weather's gotten colder every time we destroyed a rite. I don't see why he'd only trick us with the last site.
+<strong>Lilya:</strong> The weather's gotten colder every time we destroyed a rite. I don't see why he'd only trick us with the last site.
 
-**Alpha Two:** Then what's going on? You can't move rites around, can you?
+<strong>Alpha Two:</strong> Then what's going on? You can't move rites around, can you?
 
-**Lilya:** Beats me. How's everyone holding up? If it's too cold, we can fly low until we get on some extra layers.
+<strong>Lilya:</strong> Beats me. How's everyone holding up? If it's too cold, we can fly low until we get on some extra layers.
 
-They'd been waiting for those words. The white-clad Witches immediately lower their altitude.
+<em>They'd been waiting for those words. The white-clad Witches immediately lower their altitude.</em>
 
-**Alpha Two:** \*cough\*
+<strong>Alpha Two:</strong> \*cough\*
 
-Her mouth falls open, her eyes wide as blood gushes from the hole blasted in her neck.
+<em>Her mouth falls open, her eyes wide as blood gushes from the hole blasted in her neck.</em>
 
-Her aircraft spirals out of control, flinging its lifeless pilot from its back.
+<em>Her aircraft spirals out of control, flinging its lifeless pilot from its back.</em>
 
-**Lilya:** Alpha Two!!
+<strong>Lilya:</strong> Alpha Two!!
 
-Lilya plunges into a near-vertical dive, catching the falling Witch before she hits the ground.
+<em>Lilya plunges into a near-vertical dive, catching the falling Witch before she hits the ground.</em>
 
-**Lilya:** Rrrgh!
+<strong>Lilya:</strong> Rrrgh!
 
-**Lilya:** Alpha One and Three, break formation and stay low! Flush out the shooter.
+<strong>Lilya:</strong> Alpha One and Three, break formation and stay low! Flush out the shooter.
 
-**Lilya:** Get a grip, the rest of you! Alpha Four, Five, and Six, pull up and stay out of range of those rats on the ground!
+<strong>Lilya:</strong> Get a grip, the rest of you! Alpha Four, Five, and Six, pull up and stay out of range of those rats on the ground!
 
-**Alpha Four:** Lieutenant!
+<strong>Alpha Four:</strong> Lieutenant!
 
-Alpha Four circles low, igniting the dry riverside reeds and revealing the black-clad forces hidden among them.
+<em>Alpha Four circles low, igniting the dry riverside reeds and revealing the black-clad forces hidden among them.</em>
 
-**Alpha Four:** The Manus are gaining on us!
+<strong>Alpha Four:</strong> The Manus are gaining on us!
 
-Lilya crouches and gently closes her wingmate's eyes.
+<em>Lilya crouches and gently closes her wingmate's eyes.</em>
 
-She grabs Red 38 and stands, the fire of the burning reeds blazing in her eyes.
+<em>She grabs Red 38 and stands, the fire of the burning reeds blazing in her eyes.</em>
 
-**Lilya:** Good. They can watch as I tear them apart piece by piece!
+<strong>Lilya:</strong> Good. They can watch as I tear them apart piece by piece!
 
 ***
 
@@ -9290,290 +5572,116 @@ COMBAT:
 
 ***
 
-She wipes the blood from her cheek.
+<em>She wipes the blood from her cheek.</em>
 
-Warm and red, from a pilot who had just moments ago been scratching her head in bewilderment. A whole life lost, just like that.
+<em>Warm and red, from a pilot who had just moments ago been scratching her head in bewilderment. A whole life lost, just like that.</em>
 
-The Flying Witches descend, landing nearby.
+<em>The Flying Witches descend, landing nearby.</em>
 
-**Alpha Four:** Lieutenant.
+<strong>Alpha Four:</strong> Lieutenant.
 
-A faint light returns to her dull, weary eyes.
+<em>A faint light returns to her dull, weary eyes.</em>
 
-**Lilya:** Take her to Bereggrad along with Alpha Five. We'll bring her home once the battle's over.
+<strong>Lilya:</strong> Take her to Bereggrad along with Alpha Five. We'll bring her home once the battle's over.
 
-**Lilya:** The rest of us will keep looking for the last rite. Mission's clear: the Manus must be stopped.
+<strong>Lilya:</strong> The rest of us will keep looking for the last rite. Mission's clear: the Manus must be stopped.
 
-**Lilya:** I want everyone watching for threats from the ground at all times. We can't let this happen again.
+<strong>Lilya:</strong> I want everyone watching for threats from the ground at all times. We can't let this happen again.
 
-She watches as the team forms up and rises again.
+<em>She watches as the team forms up and rises again.</em>
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-**Lilya:** Goddammit!
+<strong>Lilya:</strong> Goddammit!
 
-Only when they disappear into the clouds does she let out a deep sigh, her back sinking as she buries her face in her hands.
+<em>Only when they disappear into the clouds does she let out a deep sigh, her back sinking as she buries her face in her hands.</em>
 
-**Lilya:** Hey, Captain.
+<strong>Lilya:</strong> Hey, Captain.
 
-**Vertin:** Are you alright, Lilya?
+<strong>Vertin:</strong> Are you alright, Lilya?
 
-**Vertin:** Sonetto and I have been trying to contact you for the past hour.
+<strong>Vertin:</strong> Sonetto and I have been trying to contact you for the past hour.
 
-**Lilya:** \*phew\* Sorry, Manus rats kept me busy.
+<strong>Lilya:</strong> \*phew\* Sorry, Manus rats kept me busy.
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-**Lilya:** About 42 miles southeast of Bereggrad, my squadron was ambushed by the Manus. Alpha Two didn't make it.
+<strong>Lilya:</strong> About 42 miles southeast of Bereggrad, my squadron was ambushed by the Manus. Alpha Two didn't make it.
 
-**Vertin:** My condolences.
+<strong>Vertin:</strong> My condolences.
 
-A heavy grief and anxiety hangs between them, the silence only deepened by the moaning wind outside.
+<em>A heavy grief and anxiety hangs between them, the silence only deepened by the moaning wind outside.</em>
 
-**Vertin:** We've got some bad news of our own.
+<strong>Vertin:</strong> We've got some bad news of our own.
 
-**Vertin:** Around midnight, the command post lost contact with the frontline cavalry.
+<strong>Vertin:</strong> Around midnight, the command post lost contact with the frontline cavalry.
 
-**Vertin:** We haven't heard anything from Bereggrad either.
+<strong>Vertin:</strong> We haven't heard anything from Bereggrad either.
 
-**Commander Ivan:** Scouts reported flares upriver. There may yet be survivors. A flight unit's eyes would tell us for certain.
+<strong>Commander Ivan:</strong> Scouts reported flares upriver. There may yet be survivors. A flight unit's eyes would tell us for certain.
 
-**Lilya:** I'm on it. What about the city?
+<strong>Lilya:</strong> I'm on it. What about the city?
 
-Igor stands up from the sand table.
+<em>Igor stands up from the sand table.</em>
 
-**Igor:** My soldiers are responsible for the city's defense. I will go there myself to assess the situation.
+<strong>Igor:</strong> My soldiers are responsible for the city's defense. I will go there myself to assess the situation.
 
-**Sternova:** You promised to stay in the sich, Igor.
+<strong>Sternova:</strong> You promised to stay in the sich, Igor.
 
-**Igor:** A promise I intended to keep. But as you can see, we're struggling on multiple fronts, and our enemy remains hidden.
+<strong>Igor:</strong> A promise I intended to keep. But as you can see, we're struggling on multiple fronts, and our enemy remains hidden.
 
-**Igor:** We all know this coalition's collapse is imminent. We must act.
+<strong>Igor:</strong> We all know this coalition's collapse is imminent. We must act.
 
-**Sternova:** ...
+<strong>Sternova:</strong> ...
 
-After a beat, the commander speaks.
+<em>After a beat, the commander speaks.</em>
 
-**Commander Ivan:** I'll lend you a horse.
+<strong>Commander Ivan:</strong> I'll lend you a horse.
 
-**Igor:** Appreciated, but I will need more than that.
+<strong>Igor:</strong> Appreciated, but I will need more than that.
 
-**Commander Ivan:** What is it?
+<strong>Commander Ivan:</strong> What is it?
 
-**Igor:** This.
+<strong>Igor:</strong> This.
 
-Igor reveals the arcanum-suppressing runes on his arm.
+<em>Igor reveals the arcanum-suppressing runes on his arm.</em>
 
-**Commander Ivan:** Hmph, always offering a devil's bargain. Another clause in that twisted code of yours?
+<strong>Commander Ivan:</strong> Hmph, always offering a devil's bargain. Another clause in that twisted code of yours?
 
-The static from the communicator fades, leaving the tent in a dreadful silence.
+<em>The static from the communicator fades, leaving the tent in a dreadful silence.</em>
 
-**Commander Ivan:** Not thinking of playing with your fireflies again, are you?
+<strong>Commander Ivan:</strong> Not thinking of playing with your fireflies again, are you?
 
-**Commander Ivan:** Bereggrad is unlike "that battlefield." Tens of thousands have stayed in the city. Raining fire from above will do us no good.
+<strong>Commander Ivan:</strong> Bereggrad is unlike "that battlefield." Tens of thousands have stayed in the city. Raining fire from above will do us no good.
 
-**Igor:** Heh. No!
+<strong>Igor:</strong> Heh. No!
 
-He looks down at the jar in his hand. The fireflies inside flicker and flutter.
+<em>He looks down at the jar in his hand. The fireflies inside flicker and flutter.</em>
 
-**Igor:** I will take action only at the right time and place. Our goals remain the same: to win this battle for everyone.
+<strong>Igor:</strong> I will take action only at the right time and place. Our goals remain the same: to win this battle for everyone.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** My horse, Sternova.
+<strong>Commander Ivan:</strong> My horse, Sternova.
 
-**Sternova:** Commander ...
+<strong>Sternova:</strong> Commander ...
 
-She silences herself, furrows her brow, and leaves.
+<em>She silences herself, furrows her brow, and leaves.</em>
 
-The commander turns to Igor with a wry smile and taps the table with his knuckle. Igor places his arm on the spot.
+<em>The commander turns to Igor with a wry smile and taps the table with his knuckle. Igor places his arm on the spot.</em>
 
-With a drawn dagger, Ivan pricks the rune-inscribed skin. The blade glows with arcane energy, flickering like a candle in a draft.
+<em>With a drawn dagger, Ivan pricks the rune-inscribed skin. The blade glows with arcane energy, flickering like a candle in a draft.</em>
 
-**Commander Ivan:** That horse has carried me for years.
+<strong>Commander Ivan:</strong> That horse has carried me for years.
 
-Blood wells up, flowing over taut muscle. But the hand holding the knife feels no pity.
+<em>Blood wells up, flowing over taut muscle. But the hand holding the knife feels no pity.</em>
 
-**Commander Ivan:** Steady. Brave. A loyal companion. Give the command, and he will charge into hell.
+<strong>Commander Ivan:</strong> Steady. Brave. A loyal companion. Give the command, and he will charge into hell.
 
-The cold steel warms with blood as the gentle neighing of warhorses reaches their ears.
+<em>The cold steel warms with blood as the gentle neighing of warhorses reaches their ears.</em>
 
-**Commander Ivan:** But he's not used to the water beyond the steppe. Make sure you bring him home.
+<strong>Commander Ivan:</strong> But he's not used to the water beyond the steppe. Make sure you bring him home.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The warhorse is bridled, waiting for the coming tempest.
-
-### Segment 1 · `script 101226`
-
-> **Title card：** The Pale Horse
-
-The flight unit makes a slow descent as they circle above the plains.
-
-**Lilya**：Hmm.
-
-Their temporary captain remains lost in silent thought.
-
-**Alpha Two**：There was nothing at the coordinates Igor sent us. Do you think he lied to us, Lieutenant?
-
-**Alpha Two**：Achoo!
-
-Those in the air sense the changes in weather before the creatures of the earth do. A sharp wind sends a shiver through their ranks.
-
-**Lilya**：The weather's gotten colder every time we destroyed a rite. I don't see why he'd only trick us with the last site.
-
-**Alpha Two**：Then what's going on? You can't move rites around, can you?
-
-**Lilya**：Beats me. How's everyone holding up? If it's too cold, we can fly low until we get on some extra layers.
-
-They'd been waiting for those words. The white-clad Witches immediately lower their altitude.
-
-**Alpha Two**：*cough*
-
-Her mouth falls open, her eyes wide as blood gushes from the hole blasted in her neck.
-
-Her aircraft spirals out of control, flinging its lifeless pilot from its back.
-
-**Lilya**：Alpha Two!!
-
-Lilya plunges into a near-vertical dive, catching the falling Witch before she hits the ground.
-
-**Lilya**：Rrrgh!
-
-**Lilya**：Alpha One and Three, break formation and stay low! Flush out the shooter.
-
-**Lilya**：Get a grip, the rest of you! Alpha Four, Five, and Six, pull up and stay out of range of those rats on the ground!
-
-**Alpha Four**：Lieutenant!
-
-Alpha Four circles low, igniting the dry riverside reeds and revealing the black-clad forces hidden among them.
-
-**Alpha Four**：The Manus are gaining on us!
-
-Lilya crouches and gently closes her wingmate's eyes.
-
-She grabs Red 38 and stands, the fire of the burning reeds blazing in her eyes.
-
-**Lilya**：Good. They can watch as I tear them apart piece by piece!
-
-### Segment 2 · `script 101227`
-
-She wipes the blood from her cheek.
-
-Warm and red, from a pilot who had just moments ago been scratching her head in bewilderment. A whole life lost, just like that.
-
-The Flying Witches descend, landing nearby.
-
-**Alpha Four**：Lieutenant.
-
-A faint light returns to her dull, weary eyes.
-
-**Lilya**：Take her to Bereggrad along with Alpha Five. We'll bring her home once the battle's over.
-
-**Lilya**：The rest of us will keep looking for the last rite. Mission's clear: the Manus must be stopped.
-
-**Lilya**：I want everyone watching for threats from the ground at all times. We can't let this happen again.
-
-She watches as the team forms up and rises again.
-
-**Lilya**：...
-
-**Lilya**：Goddammit!
-
-Only when they disappear into the clouds does she let out a deep sigh, her back sinking as she buries her face in her hands.
-
-**Lilya**：Hey, Captain.
-
-**Vertin**：Are you alright, Lilya?
-
-**Vertin**：Sonetto and I have been trying to contact you for the past hour.
-
-**Lilya**：*phew* Sorry, Manus rats kept me busy.
-
-**Lilya**：...
-
-**Lilya**：About 42 miles southeast of Bereggrad, my squadron was ambushed by the Manus. Alpha Two didn't make it.
-
-**Vertin**：My condolences.
-
-A heavy grief and anxiety hangs between them, the silence only deepened by the moaning wind outside.
-
-**Vertin**：We've got some bad news of our own.
-
-**Vertin**：Around midnight, the command post lost contact with the frontline cavalry.
-
-**Vertin**：We haven't heard anything from Bereggrad either.
-
-**Commander Ivan**：Scouts reported flares upriver. There may yet be survivors. A flight unit's eyes would tell us for certain.
-
-**Lilya**：I'm on it. What about the city?
-
-Igor stands up from the sand table.
-
-**Igor**：My soldiers are responsible for the city's defense. I will go there myself to assess the situation.
-
-**Sternova**：You promised to stay in the sich, Igor.
-
-**Igor**：A promise I intended to keep. But as you can see, we're struggling on multiple fronts, and our enemy remains hidden.
-
-**Igor**：We all know this coalition's collapse is imminent. We must act.
-
-**Sternova**：...
-
-After a beat, the commander speaks.
-
-**Commander Ivan**：I'll lend you a horse.
-
-**Igor**：Appreciated, but I will need more than that.
-
-**Commander Ivan**：What is it?
-
-**Igor**：This.
-
-Igor reveals the arcanum-suppressing runes on his arm.
-
-**Commander Ivan**：Hmph, always offering a devil's bargain. Another clause in that twisted code of yours?
-
-The static from the communicator fades, leaving the tent in a dreadful silence.
-
-**Commander Ivan**：Not thinking of playing with your fireflies again, are you?
-
-**Commander Ivan**：Bereggrad is unlike "that battlefield." Tens of thousands have stayed in the city. Raining fire from above will do us no good.
-
-**Igor**：Heh. No!
-
-He looks down at the jar in his hand. The fireflies inside flicker and flutter.
-
-**Igor**：I will take action only at the right time and place. Our goals remain the same: to win this battle for everyone.
-
-**Commander Ivan**：...
-
-**Commander Ivan**：My horse, Sternova.
-
-**Sternova**：Commander ...
-
-She silences herself, furrows her brow, and leaves.
-
-The commander turns to Igor with a wry smile and taps the table with his knuckle. Igor places his arm on the spot.
-
-With a drawn dagger, Ivan pricks the rune-inscribed skin. The blade glows with arcane energy, flickering like a candle in a draft.
-
-**Commander Ivan**：That horse has carried me for years.
-
-Blood wells up, flowing over taut muscle. But the hand holding the knife feels no pity.
-
-**Commander Ivan**：Steady. Brave. A loyal companion. Give the command, and he will charge into hell.
-
-The cold steel warms with blood as the gentle neighing of warhorses reaches their ears.
-
-**Commander Ivan**：But he's not used to the water beyond the steppe. Make sure you bring him home.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -9583,167 +5691,162 @@ The cold steel warms with blood as the gentle neighing of warhorses reaches thei
 > An eagle pierces through the thick black clouds of gunsmoke.
 
 <!-- reader-body:start -->
-> **Title card：** Casualty Report
+<em>They all know this aged face. He is the one who brought the gunfire and the one who now guards them.</em>
 
-They all know this aged face. He is the one who brought the gunfire and the one who now guards them.
+<em>The militia allows Igor to pass, even guiding him to where the Gryphons are now quartered.</em>
 
-The militia allows Igor to pass, even guiding him to where the Gryphons are now quartered.
+<strong>Igor:</strong> I'm glad to see you still remember Zeno's teachings, Ptolemy.
 
-**Igor:** I'm glad to see you still remember Zeno's teachings, Ptolemy.
+<strong>Igor:</strong> When facing a bombardment, we move all vulnerable units under—
 
-**Igor:** When facing a bombardment, we move all vulnerable units under—
+<em>Silence. A row of bodies under white sheets.</em>
 
-Silence. A row of bodies under white sheets.
+<em>On each pair of eyes rest two sugar cubes pressing their lids shut. Ptolemy sits behind them, shrouded in a dark shadow.</em>
 
-On each pair of eyes rest two sugar cubes pressing their lids shut. Ptolemy sits behind them, shrouded in a dark shadow.
+<strong>Ptolemy:</strong> Father ...
 
-**Ptolemy:** Father ...
+<strong>Igor:</strong> How did they die?
 
-**Igor:** How did they die?
+<em>His son stares at the ground, unwilling to show his face. Only his trembling hands betray his emotion.</em>
 
-His son stares at the ground, unwilling to show his face. Only his trembling hands betray his emotion.
+<strong>Gryphon Soldier:</strong> Here's a written report. For your review, Admiral.
 
-**Gryphon Soldier:** Here's a written report. For your review, Admiral.
+<em>Igor does not take the bloodied papers.</em>
 
-Igor does not take the bloodied papers.
+<strong>Igor:</strong> I will hear it from him.
 
-**Igor:** I will hear it from him.
+<strong>Igor:</strong> Raise your head, Ptolemy. Tell me your course of action as the commander of the city operation.
 
-**Igor:** Raise your head, Ptolemy. Tell me your course of action as the commander of the city operation.
+<em>He speaks calmly, but it sends a chill through the room.</em>
 
-He speaks calmly, but it sends a chill through the room.
+<strong>Ptolemy:</strong> Y-Yes.
 
-**Ptolemy:** Y-Yes.
+<strong>Ptolemy:</strong> Around sixteen hundred hours yesterday, we coordinated with the militia and Cavalry Corps to eliminate several Manus infantry squads that had infiltrated the city.
 
-**Ptolemy:** Around sixteen hundred hours yesterday, we coordinated with the militia and Cavalry Corps to eliminate several Manus infantry squads that had infiltrated the city.
+<strong>Igor:</strong> You already reported that during our last communication.
 
-**Igor:** You already reported that during our last communication.
+<strong>Igor:</strong> And after the signal was jammed?
 
-**Igor:** And after the signal was jammed?
+<strong>Ptolemy:</strong> I ...
 
-**Ptolemy:** I ...
+<strong>Ptolemy:</strong> I dispatched an ad hoc squad to investigate the source of the signal interference. Five arcanist infantry troopers and two technicians. Yaroslav Levchuk was the squad leader.
 
-**Ptolemy:** I dispatched an ad hoc squad to investigate the source of the signal interference. Five arcanist infantry troopers and two technicians. Yaroslav Levchuk was the squad leader.
+<strong>Igor:</strong> What else did you order them to do?
 
-**Igor:** What else did you order them to do?
+<em>His father has torn away the veil. While shame burns Ptolemy's face, fear freezes his words.</em>
 
-His father has torn away the veil. While shame burns Ptolemy's face, fear freezes his words.
+<strong>Ptolemy:</strong> I-I ordered them to sneak into the forest.
 
-**Ptolemy:** I-I ordered them to sneak into the forest.
+<strong>Ptolemy:</strong> To find traces of Krutov at any cost.
 
-**Ptolemy:** To find traces of Krutov at any cost.
+<strong>Ptolemy:</strong> ...
 
-**Ptolemy:** ...
+<strong>Ptolemy:</strong> And then, six corpses were delivered to the entrance of our base.
 
-**Ptolemy:** And then, six corpses were delivered to the entrance of our base.
+<strong>Igor:</strong> You allowed yourself to be blinded with hatred, Ptolemy. How can I entrust you with the Gryphon Legion if you can't maintain a steady hand?
 
-**Igor:** You allowed yourself to be blinded with hatred, Ptolemy. How can I entrust you with the Gryphon Legion if you can't maintain a steady hand?
+<strong>Ptolemy:</strong> I know, Father. I made a grave mistake. I will accept whatever punishment you see fit.
 
-**Ptolemy:** I know, Father. I made a grave mistake. I will accept whatever punishment you see fit.
+<em>He pauses, the ache in his left eye socket betraying a resentment rarely shown in front of his father.</em>
 
-He pauses, the ache in his left eye socket betraying a resentment rarely shown in front of his father.
+<strong>Ptolemy:</strong> But Krutov ... I saw him! He was right there, hiding in the woods!
 
-**Ptolemy:** But Krutov ... I saw him! He was right there, hiding in the woods!
+<strong>Ptolemy:</strong> I was so close I could see that arrogant sneer of his, hear the incessant classical music playing from his tent!
 
-**Ptolemy:** I was so close I could see that arrogant sneer of his, hear the incessant classical music playing from his tent!
+<strong>Ptolemy:</strong> You know what he did to me, to us!
 
-**Ptolemy:** You know what he did to me, to us!
+<strong>Ptolemy:</strong> Every time I hear that wretched name, my eye aches with unbearable pain.
 
-**Ptolemy:** Every time I hear that wretched name, my eye aches with unbearable pain.
+<em>A strange ceiling. A sharp, throbbing pain. Half the world has gone dark.</em>
 
-A strange ceiling. A sharp, throbbing pain. Half the world has gone dark.
+<strong>Ptolemy:</strong> ...?!
 
-**Ptolemy:** ...?!
+<strong>Ptolemy:</strong> Agh, ah, medic! Medic! I need morphine!
 
-**Ptolemy:** Agh, ah, medic! Medic! I need morphine!
+<strong>Moldir:</strong> They just gave you some, Ptolemy.
 
-**Moldir:** They just gave you some, Ptolemy.
+<strong>Ptolemy:</strong> Moldir, what happened? Did our convoy hit a booby trap?
 
-**Ptolemy:** Moldir, what happened? Did our convoy hit a booby trap?
+<strong>Moldir:</strong> No, not a booby trap.
 
-**Moldir:** No, not a booby trap.
+<strong>Moldir:</strong> Enemies disguised as civilians were lurking by the farms you passed through. No one expected them to be hiding explosive Blazefuse cylinders beneath their clothes.
 
-**Moldir:** Enemies disguised as civilians were lurking by the farms you passed through. No one expected them to be hiding explosive Blazefuse cylinders beneath their clothes.
+<strong>Ptolemy:</strong> Right, right. I remember. My eye ... When will it be healed?
 
-**Ptolemy:** Right, right. I remember. My eye ... When will it be healed?
+<strong>Moldir:</strong> ...
 
-**Moldir:** ...
+<strong>Moldir:</strong> The retina in your left eye took a severe burn in the explosion. I'll see to it that you recover as much as possible. For now, just rest.
 
-**Moldir:** The retina in your left eye took a severe burn in the explosion. I'll see to it that you recover as much as possible. For now, just rest.
+<em>He understands what this means. He'll have to learn to fire from his other shoulder.</em>
 
-He understands what this means. He'll have to learn to fire from his other shoulder.
+<strong>Ptolemy:</strong> Is Captain Krutov alright? We were in the same car.
 
-**Ptolemy:** Is Captain Krutov alright? We were in the same car.
+<strong>Moldir:</strong> He only suffered a mild concussion, thanks to you. I doubt he would have survived if you hadn't pushed him off in time.
 
-**Moldir:** He only suffered a mild concussion, thanks to you. I doubt he would have survived if you hadn't pushed him off in time.
+<strong>Moldir:</strong> You should sleep, brother. I'll ask the medic to increase your dosage.
 
-**Moldir:** You should sleep, brother. I'll ask the medic to increase your dosage.
+<em>Ptolemy grips her arm tightly.</em>
 
-Ptolemy grips her arm tightly.
+<strong>Ptolemy:</strong> Did we win?
 
-**Ptolemy:** Did we win?
+<strong>Moldir:</strong> Of course. Father's strategy was effective as always. We destroyed the enemy command post. We took sector four decisively.
 
-**Moldir:** Of course. Father's strategy was effective as always. We destroyed the enemy command post. We took sector four decisively.
+<strong>Ptolemy:</strong> Good.
 
-**Ptolemy:** Good.
+<strong>Ptolemy:</strong> You need to rest too, Molly. And don't send for the medic. I don't need morphine anymore.
 
-**Ptolemy:** You need to rest too, Molly. And don't send for the medic. I don't need morphine anymore.
+<strong>Ptolemy:</strong> As we left Antarctica, I saw the documents those traitors tried to steal from your bag.
 
-**Ptolemy:** As we left Antarctica, I saw the documents those traitors tried to steal from your bag.
+<strong>Ptolemy:</strong> I learned what Krutov did—staging an assassination on himself, making it look like an enemy ambush—just to pressure the Foundation into approving the use of high-risk arcane weapons!
 
-**Ptolemy:** I learned what Krutov did—staging an assassination on himself, making it look like an enemy ambush—just to pressure the Foundation into approving the use of high-risk arcane weapons!
+<strong>Ptolemy:</strong> Killing me was part of his plan all along! I only survived because the assassin hesitated when I tried to save him!
 
-**Ptolemy:** Killing me was part of his plan all along! I only survived because the assassin hesitated when I tried to save him!
+<strong>Ptolemy:</strong> Father, why did you keep this from me?
 
-**Ptolemy:** Father, why did you keep this from me?
+<strong>Igor:</strong> Anger would only cloud your judgment, as proved with your actions.
 
-**Igor:** Anger would only cloud your judgment, as proved with your actions.
+<strong>Igor:</strong> You will have your revenge, an eye for an eye. I promise you.
 
-**Igor:** You will have your revenge, an eye for an eye. I promise you.
+<strong>Igor:</strong> But now, you must bear responsibility for your mistakes and honor the sacrifice of your brothers.
 
-**Igor:** But now, you must bear responsibility for your mistakes and honor the sacrifice of your brothers.
+<strong>Igor:</strong> They gave up past glory, identity, and every proof of their existence for us, entrusting the future into my hands.
 
-**Igor:** They gave up past glory, identity, and every proof of their existence for us, entrusting the future into my hands.
+<strong>Igor:</strong> Do you not remember what I told you after leaving São Paulo?
 
-**Igor:** Do you not remember what I told you after leaving São Paulo?
+<strong>Igor:</strong> No more meaningless sacrifices. We don't leave anyone behind. You speak with my voice; you should remember this more than anyone.
 
-**Igor:** No more meaningless sacrifices. We don't leave anyone behind. You speak with my voice; you should remember this more than anyone.
+<strong>Ptolemy:</strong> ...
 
-**Ptolemy:** ...
+<strong>Ptolemy:</strong> I will, Father.
 
-**Ptolemy:** I will, Father.
+<em>Ptolemy touches the bandage over his burning eye socket and nods, willing himself to remain steady.</em>
 
-Ptolemy touches the bandage over his burning eye socket and nods, willing himself to remain steady.
+<strong>Igor:</strong> What's that noise? I thought communications were severed after Krutov's assault.
 
-**Igor:** What's that noise? I thought communications were severed after Krutov's assault.
+<strong>Ptolemy:</strong> We managed to reestablish a signal. It's been up nearly half an hour, but the only thing it's picked up is some bizarre enemy frequency.
 
-**Ptolemy:** We managed to reestablish a signal. It's been up nearly half an hour, but the only thing it's picked up is some bizarre enemy frequency.
+<strong>Ptolemy:</strong> The operators think it's some form of interference intended to jam our signals, so they've muted it.
 
-**Ptolemy:** The operators think it's some form of interference intended to jam our signals, so they've muted it.
+<strong>Igor:</strong> You mean this noise is a signal from Krutov's army, from Manus Vindictae?
 
-**Igor:** You mean this noise is a signal from Krutov's army, from Manus Vindictae?
+<strong>Ptolemy:</strong> Well, in theory, yes.
 
-**Ptolemy:** Well, in theory, yes.
+<strong>Igor:</strong> Bring it up and unmute it! Now!
 
-**Igor:** Bring it up and unmute it! Now!
+<strong>Ptolemy:</strong> Yes, sir!
 
-**Ptolemy:** Yes, sir!
+<em>He cuts all the jamming signals at once and turns the volume to its maximum.</em>
 
-He cuts all the jamming signals at once and turns the volume to its maximum.
+<em>The "enemy radio station" crackles to life. Faint gunfire sounds in the background.</em>
 
-The "enemy radio station" crackles to life. Faint gunfire sounds in the background.
+<strong>???:</strong> Falcon Six calling the nest. Falcon Six calling the nest. This is the 45th call. Please respond!
 
-**???:** Falcon Six calling the nest. Falcon Six calling the nest. This is the 45th call. Please respond!
+<strong>???:</strong> Huh? What? Is it connected? Command, do you copy?
 
-**???:** Huh? What? Is it connected? Command, do you copy?
+<strong>Igor:</strong> We read you loud and clear.
 
-**Igor:** We read you loud and clear.
-
-**Igor:** This is your commander. Report your status.
+<strong>Igor:</strong> This is your commander. Report your status.
 <!-- reader-body:end -->
-
-
-
 
 ---
 
@@ -9753,277 +5856,136 @@ The "enemy radio station" crackles to life. Faint gunfire sounds in the backgrou
 > They take to the saddle because this land raised them.
 
 <!-- reader-body:start -->
-**Levchuk:** Good to hear your voice, Admiral!
+<strong>Levchuk:</strong> Good to hear your voice, Admiral!
 
-**Ptolemy:** Is that Levchuk? You're still alive?
+<strong>Ptolemy:</strong> Is that Levchuk? You're still alive?
 
-**Levchuk:** This is urgent. Enemy forces are marching toward the southern bank. Their armored convoy has already reached Tamarovka!
+<strong>Levchuk:</strong> This is urgent. Enemy forces are marching toward the southern bank. Their armored convoy has already reached Tamarovka!
 
-**Levchuk:** There are at least two armored divisions and one infantry division, plus three artillery regiments!
+<strong>Levchuk:</strong> There are at least two armored divisions and one infantry division, plus three artillery regiments!
 
-**Igor:** Roger. Good work.
+<strong>Igor:</strong> Roger. Good work.
 
-The man on the other end collapses to the floor with relief.
+<em>The man on the other end collapses to the floor with relief.</em>
 
-The gunfire in the background sharpens. Igor hopes it's just his mind playing tricks on him.
+<em>The gunfire in the background sharpens. Igor hopes it's just his mind playing tricks on him.</em>
 
-**Igor:** Report your position, Staff Sergeant. A squad will be sent to your rescue immediately.
+<strong>Igor:</strong> Report your position, Staff Sergeant. A squad will be sent to your rescue immediately.
 
-A long silence follows, then a soft laugh.
+<em>A long silence follows, then a soft laugh.</em>
 
-The gunfire grows closer, unmistakably so. Bullets seem to be tearing right past the receiver.
+<em>The gunfire grows closer, unmistakably so. Bullets seem to be tearing right past the receiver.</em>
 
-**Igor:** Have you secured your retreat?
+<strong>Igor:</strong> Have you secured your retreat?
 
-**Levchuk:** ...
+<strong>Levchuk:</strong> ...
 
-**Levchuk:** Commander, I—Staff Sergeant Yaroslav Levchuk—have successfully completed my task.
+<strong>Levchuk:</strong> Commander, I—Staff Sergeant Yaroslav Levchuk—have successfully completed my task.
 
-Ptolemy pushes his way to the speaker.
+<em>Ptolemy pushes his way to the speaker.</em>
 
-**Ptolemy:** What are you saying? Goddammit! Don't you die on me! I'm coming to bring you back right now!
+<strong>Ptolemy:</strong> What are you saying? Goddammit! Don't you die on me! I'm coming to bring you back right now!
 
-**Levchuk:** Stop causing trouble for the admiral, you hear, Ptolemy?
+<strong>Levchuk:</strong> Stop causing trouble for the admiral, you hear, Ptolemy?
 
-Artillery begins to drown out the staff sergeant's voice.
+<em>Artillery begins to drown out the staff sergeant's voice.</em>
 
-**Levchuk:** It has been a true honor serving under you, sir. I have no regrets.
+<strong>Levchuk:</strong> It has been a true honor serving under you, sir. I have no regrets.
 
-\*beep ... beep ... beep ...\*
+<em>\*beep ... beep ... beep ...\*</em>
 
-As the gunfire swells, the signal is cut off.
+<em>As the gunfire swells, the signal is cut off.</em>
 
-Along with the heavy breathing of their comrade.
+<em>Along with the heavy breathing of their comrade.</em>
 
-**Igor:** Reorganize the troops, Ptolemy. All units save the anti-air squads are to evacuate from Bereggrad.
+<strong>Igor:</strong> Reorganize the troops, Ptolemy. All units save the anti-air squads are to evacuate from Bereggrad.
 
-**Ptolemy:** Evacuate Bereggrad? To where? The safehouse?
+<strong>Ptolemy:</strong> Evacuate Bereggrad? To where? The safehouse?
 
-**Igor:** No, to the Cavalry Corps's sich.
+<strong>Igor:</strong> No, to the Cavalry Corps's sich.
 
-**Igor:** We will make Krutov return everything he stole from us.
+<strong>Igor:</strong> We will make Krutov return everything he stole from us.
 
-The Gryphons bring the worst news.
+<em>The Gryphons bring the worst news.</em>
 
-The commander swallows his grief and feeds the casualty list to the coals.
+<em>The commander swallows his grief and feeds the casualty list to the coals.</em>
 
-In the solemn silence of the sich, he has already made his decision.
+<em>In the solemn silence of the sich, he has already made his decision.</em>
 
-**Commander Ivan:** Tamarovka is the keystone of Krutov's plan.
+<strong>Commander Ivan:</strong> Tamarovka is the keystone of Krutov's plan.
 
-**Commander Ivan:** If it falls, Bereggrad will face a formidable arcanist force with armored vehicles. If only we had cut off their supply lines ...
+<strong>Commander Ivan:</strong> If it falls, Bereggrad will face a formidable arcanist force with armored vehicles. If only we had cut off their supply lines ...
 
-**Igor:** The Legion can launch a raid from inside Tamarovka. They won't see it coming.
+<strong>Igor:</strong> The Legion can launch a raid from inside Tamarovka. They won't see it coming.
 
-**Sternova:** Even if your Gryphons could strike the enemy undetected ...
+<strong>Sternova:</strong> Even if your Gryphons could strike the enemy undetected ...
 
-The chief of staff paces the length of the sand table for the third time.
+<em>The chief of staff paces the length of the sand table for the third time.</em>
 
-**Sternova:** They won't hold long if Krutov keeps getting supplies and reinforcements. We have to cut them off, but how?
+<strong>Sternova:</strong> They won't hold long if Krutov keeps getting supplies and reinforcements. We have to cut them off, but how?
 
-**Ptolemy:** I saw plenty of soldiers standing out by their horses. Couldn't they—
+<strong>Ptolemy:</strong> I saw plenty of soldiers standing out by their horses. Couldn't they—
 
-**Sternova:** They're only kids!
+<strong>Sternova:</strong> They're only kids!
 
-Sternova slams her hands on the table, scattering the markers.
+<em>Sternova slams her hands on the table, scattering the markers.</em>
 
-**Sternova:** All the grown men rode out in the first sortie.
+<strong>Sternova:</strong> All the grown men rode out in the first sortie.
 
-**Sternova:** Most of them lied about their age, just trying to get a good meal. Their hands haven't even been toughened by the reins yet. They're boys! Not soldiers.
+<strong>Sternova:</strong> Most of them lied about their age, just trying to get a good meal. Their hands haven't even been toughened by the reins yet. They're boys! Not soldiers.
 
-**Commander Ivan:** Sabina.
+<strong>Commander Ivan:</strong> Sabina.
 
-The commander pats her back and ushers her out of the tent.
+<em>The commander pats her back and ushers her out of the tent.</em>
 
-The boys stand in their oversized uniforms, rifle straps digging into their thin shoulders, shashka scabbards dragging against their soft legs.
+<em>The boys stand in their oversized uniforms, rifle straps digging into their thin shoulders, shashka scabbards dragging against their soft legs.</em>
 
-They stand quietly, their throats working under tight collars.
+<em>They stand quietly, their throats working under tight collars.</em>
 
-Their silence suppresses her anger.
+<em>Their silence suppresses her anger.</em>
 
-**Sternova:** Do you understand what you're facing?
+<strong>Sternova:</strong> Do you understand what you're facing?
 
-**Sternova:** In all likelihood, you'll die on the battlefield. You'll never see home again.
+<strong>Sternova:</strong> In all likelihood, you'll die on the battlefield. You'll never see home again.
 
-**Teen Cavalryman I:** Don't take me for a kid, ma'am! I'm a Cossack, like my brother, sister, and my parents before me!
+<strong>Teen Cavalryman I:</strong> Don't take me for a kid, ma'am! I'm a Cossack, like my brother, sister, and my parents before me!
 
-**Teen Cavalryman II:** Ura! The blood of the Cossacks—of heroes—runs through me!
+<strong>Teen Cavalryman II:</strong> Ura! The blood of the Cossacks—of heroes—runs through me!
 
-**Sternova:** ...
+<strong>Sternova:</strong> ...
 
-**Teen Cavalryman I:** We may be young, but our blood is strong. No Cossack fears the battlefield!
+<strong>Teen Cavalryman I:</strong> We may be young, but our blood is strong. No Cossack fears the battlefield!
 
-**Teen Cavalryman I:** If it means losing a hand, a leg, or even our lives, we'll do anything, make any sacrifice, to protect our homeland!
+<strong>Teen Cavalryman I:</strong> If it means losing a hand, a leg, or even our lives, we'll do anything, make any sacrifice, to protect our homeland!
 
-**Igor:** ...
+<strong>Igor:</strong> ...
 
-Those familiar words strike her deep.
+<em>Those familiar words strike her deep.</em>
 
-**Commander Ivan:** See, Igor?
+<strong>Commander Ivan:</strong> See, Igor?
 
-**Commander Ivan:** These soldiers will drive those masked lunatics from the steppe.
+<strong>Commander Ivan:</strong> These soldiers will drive those masked lunatics from the steppe.
 
-**Commander Ivan:** Her future rests with the young. We old-timers have no right to shape this era.
+<strong>Commander Ivan:</strong> Her future rests with the young. We old-timers have no right to shape this era.
 
-The commander, eyes red, looks over these thin shadows.
+<em>The commander, eyes red, looks over these thin shadows.</em>
 
-**Commander Ivan:** Tell me, great riders of the steppe, will victory be ours today?
+<strong>Commander Ivan:</strong> Tell me, great riders of the steppe, will victory be ours today?
 
-**Teen Cavalryman I:** Victory will be ours!
+<strong>Teen Cavalryman I:</strong> Victory will be ours!
 
-**Teen Cavalryman II:** We'll drive these madmen from our home!
+<strong>Teen Cavalryman II:</strong> We'll drive these madmen from our home!
 
-Unbroken voices rise like the flow of the Don in spring, crashing into every corner of the sich.
+<em>Unbroken voices rise like the flow of the Don in spring, crashing into every corner of the sich.</em>
 
-The commander looks back, meeting the heavy gaze of the rebel leader.
+<em>The commander looks back, meeting the heavy gaze of the rebel leader.</em>
 
-**Commander Ivan:** Igor, this is our last chance.
+<strong>Commander Ivan:</strong> Igor, this is our last chance.
 
-His hands are noticeably quivering.
+<em>His hands are noticeably quivering.</em>
 
-But no one blames him for it.
+<em>But no one blames him for it.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** They take to the saddle because this land raised them.
-
-> **Title card：** The Last Defense
-
-**Levchuk**：Good to hear your voice, Admiral!
-
-**Ptolemy**：Is that Levchuk? You're still alive?
-
-**Levchuk**：This is urgent. Enemy forces are marching toward the southern bank. Their armored convoy has already reached Tamarovka!
-
-**Levchuk**：There are at least two armored divisions and one infantry division, plus three artillery regiments!
-
-**Igor**：Roger. Good work.
-
-The man on the other end collapses to the floor with relief.
-
-The gunfire in the background sharpens. Igor hopes it's just his mind playing tricks on him.
-
-**Igor**：Report your position, Staff Sergeant. A squad will be sent to your rescue immediately.
-
-A long silence follows, then a soft laugh.
-
-The gunfire grows closer, unmistakably so. Bullets seem to be tearing right past the receiver.
-
-**Igor**：Have you secured your retreat?
-
-**Levchuk**：...
-
-**Levchuk**：Commander, I—Staff Sergeant Yaroslav Levchuk—have successfully completed my task.
-
-Ptolemy pushes his way to the speaker.
-
-**Ptolemy**：What are you saying? Goddammit! Don't you die on me! I'm coming to bring you back right now!
-
-**Levchuk**：Stop causing trouble for the admiral, you hear, Ptolemy?
-
-Artillery begins to drown out the staff sergeant's voice.
-
-**Levchuk**：It has been a true honor serving under you, sir. I have no regrets.
-
-*beep ... beep ... beep ...*
-
-As the gunfire swells, the signal is cut off.
-
-Along with the heavy breathing of their comrade.
-
-**Igor**：Reorganize the troops, Ptolemy. All units save the anti-air squads are to evacuate from Bereggrad.
-
-**Ptolemy**：Evacuate Bereggrad? To where? The safehouse?
-
-**Igor**：No, to the Cavalry Corps's sich.
-
-**Igor**：We will make Krutov return everything he stole from us.
-
-The Gryphons bring the worst news.
-
-The commander swallows his grief and feeds the casualty list to the coals.
-
-In the solemn silence of the sich, he has already made his decision.
-
-**Commander Ivan**：Tamarovka is the keystone of Krutov's plan.
-
-**Commander Ivan**：If it falls, Bereggrad will face a formidable arcanist force with armored vehicles. If only we had cut off their supply lines ...
-
-**Igor**：The Legion can launch a raid from inside Tamarovka. They won't see it coming.
-
-**Sternova**：Even if your Gryphons could strike the enemy undetected ...
-
-The chief of staff paces the length of the sand table for the third time.
-
-**Sternova**：They won't hold long if Krutov keeps getting supplies and reinforcements. We have to cut them off, but how?
-
-**Ptolemy**：I saw plenty of soldiers standing out by their horses. Couldn't they—
-
-**Sternova**：They're only kids!
-
-Sternova slams her hands on the table, scattering the markers.
-
-**Sternova**：All the grown men rode out in the first sortie.
-
-**Sternova**：Most of them lied about their age, just trying to get a good meal. Their hands haven't even been toughened by the reins yet. They're boys! Not soldiers.
-
-**Commander Ivan**：Sabina.
-
-The commander pats her back and ushers her out of the tent.
-
-The boys stand in their oversized uniforms, rifle straps digging into their thin shoulders, shashka scabbards dragging against their soft legs.
-
-They stand quietly, their throats working under tight collars.
-
-Their silence suppresses her anger.
-
-**Sternova**：Do you understand what you're facing?
-
-**Sternova**：In all likelihood, you'll die on the battlefield. You'll never see home again.
-
-**Teen Cavalryman I**：Don't take me for a kid, ma'am! I'm a Cossack, like my brother, sister, and my parents before me!
-
-**Teen Cavalryman II**：Ura! The blood of the Cossacks—of heroes—runs through me!
-
-**Sternova**：...
-
-**Teen Cavalryman I**：We may be young, but our blood is strong. No Cossack fears the battlefield!
-
-**Teen Cavalryman I**：If it means losing a hand, a leg, or even our lives, we'll do anything, make any sacrifice, to protect our homeland!
-
-**Igor**：...
-
-Those familiar words strike her deep.
-
-**Commander Ivan**：See, Igor?
-
-**Commander Ivan**：These soldiers will drive those masked lunatics from the steppe.
-
-**Commander Ivan**：Her future rests with the young. We old-timers have no right to shape this era.
-
-The commander, eyes red, looks over these thin shadows.
-
-**Commander Ivan**：Tell me, great riders of the steppe, will victory be ours today?
-
-**Teen Cavalryman I**：Victory will be ours!
-
-**Teen Cavalryman II**：We'll drive these madmen from our home!
-
-Unbroken voices rise like the flow of the Don in spring, crashing into every corner of the sich.
-
-The commander looks back, meeting the heavy gaze of the rebel leader.
-
-**Commander Ivan**：Igor, this is our last chance.
-
-His hands are noticeably quivering.
-
-But no one blames him for it.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · After the Shots
 
@@ -10069,8 +6031,6 @@ But no one blames him for it.
 
 END OF DIALOGUE
 
-
-
 ---
 
 <a id="episode-11221"></a>
@@ -10081,183 +6041,183 @@ END OF DIALOGUE
 <!-- reader-body:start -->
 Battlefield, Tamarovka
 
-Heavy armor rolls into Tamarovka through the river shallows.
+<em>Heavy armor rolls into Tamarovka through the river shallows.</em>
 
-Treads grind the village's stone road to dust. The heat from the machines scorches the old willows by the bridge, the following rush of wind peeling the ash from them.
+<em>Treads grind the village's stone road to dust. The heat from the machines scorches the old willows by the bridge, the following rush of wind peeling the ash from them.</em>
 
-**Sergey:** ...
+<strong>Sergey:</strong> ...
 
-Sergey and the other captive arcanists are being marched to the village by the Manus ritualist.
+<em>Sergey and the other captive arcanists are being marched to the village by the Manus ritualist.</em>
 
-Those who fought now feed the frozen earth. Silence and obedience reign.
+<em>Those who fought now feed the frozen earth. Silence and obedience reign.</em>
 
-**Captive:** Hey. What are you looking around for?
+<strong>Captive:</strong> Hey. What are you looking around for?
 
-As the guns rumble past, an older captive hisses at Sergey.
+<em>As the guns rumble past, an older captive hisses at Sergey.</em>
 
-Despite the ritualist's brandishing of her whip close behind, Sergey strains to look as they pass near his uncle's house.
+<em>Despite the ritualist's brandishing of her whip close behind, Sergey strains to look as they pass near his uncle's house.</em>
 
-**Sergey:** I ... I'm from this village.
+<strong>Sergey:</strong> I ... I'm from this village.
 
-**Captive:** Oh. I'm sorry.
+<strong>Captive:</strong> Oh. I'm sorry.
 
-**Sergey:** Hey!
+<strong>Sergey:</strong> Hey!
 
-**Sergey:** Don't say things like that! I'm sure most of the villagers fled to the city before all this happened.
+<strong>Sergey:</strong> Don't say things like that! I'm sure most of the villagers fled to the city before all this happened.
 
-\*crack\*
+<em>\*crack\*</em>
 
-She lashes at Sergey's back, tearing flesh. Blood runs down the grooves of the whip, coating the inscriptions in a shimmering scarlet glaze.
+<em>She lashes at Sergey's back, tearing flesh. Blood runs down the grooves of the whip, coating the inscriptions in a shimmering scarlet glaze.</em>
 
-**Ritualist:** Keep quiet!
+<strong>Ritualist:</strong> Keep quiet!
 
-The pain renders him silent.
+<em>The pain renders him silent.</em>
 
-The blood-stained runes sever his link to pneuma, sending his arcane mind crashing to the ground and intensifying the pain.
+<em>The blood-stained runes sever his link to pneuma, sending his arcane mind crashing to the ground and intensifying the pain.</em>
 
-The older arcanist supports him. They bend low together, another silent pocket in the procession.
+<em>The older arcanist supports him. They bend low together, another silent pocket in the procession.</em>
 
-Krutov steps out from an armored car, a heavy frown on his face.
+<em>Krutov steps out from an armored car, a heavy frown on his face.</em>
 
-**Krutov:** I need hands to clear the sludge from the riverbank, or it'll slow our advance. Put some of these captured arcanists to work, understand?
+<strong>Krutov:</strong> I need hands to clear the sludge from the riverbank, or it'll slow our advance. Put some of these captured arcanists to work, understand?
 
-**Ritualist:** It would be my pleasure, General, but I'm afraid they'll be of little use. Per your previous command, I have yet to put them through Her Benevolence's trial.
+<strong>Ritualist:</strong> It would be my pleasure, General, but I'm afraid they'll be of little use. Per your previous command, I have yet to put them through Her Benevolence's trial.
 
-She glides her thumb over the whip's ridges, the coagulating blood smearing over the grain. She touches the inscriptions slowly, reverently, as if to confirm the channeling of some sacred affliction.
+<em>She glides her thumb over the whip's ridges, the coagulating blood smearing over the grain. She touches the inscriptions slowly, reverently, as if to confirm the channeling of some sacred affliction.</em>
 
-**Ritualist:** And to avoid complications, I've prayed for Her blessing to ensure their pneuma remains completely dormant.
+<strong>Ritualist:</strong> And to avoid complications, I've prayed for Her blessing to ensure their pneuma remains completely dormant.
 
-**Krutov:** Then, where on earth are you taking them?
+<strong>Krutov:</strong> Then, where on earth are you taking them?
 
-**Ritualist:** Oh, just a small trip to the wilderness to harvest some hawthorn twigs, red carnations, holly leaves, and, if possible, a few devil's finger mushrooms.
+<strong>Ritualist:</strong> Oh, just a small trip to the wilderness to harvest some hawthorn twigs, red carnations, holly leaves, and, if possible, a few devil's finger mushrooms.
 
-**Ritualist:** If you need to hasten the march, I could provide you a shortcut by freezing part of the river.
+<strong>Ritualist:</strong> If you need to hasten the march, I could provide you a shortcut by freezing part of the river.
 
-**Krutov:** You know such a skill?
+<strong>Krutov:</strong> You know such a skill?
 
-**Ritualist:** It's no great feat, really, but it comes at a small price. The soil we stand on will be utterly infertile for three years.
+<strong>Ritualist:</strong> It's no great feat, really, but it comes at a small price. The soil we stand on will be utterly infertile for three years.
 
-**Ritualist:** So? Do you wish to drain the life from this place?
+<strong>Ritualist:</strong> So? Do you wish to drain the life from this place?
 
-**Krutov:** Hmph, as if I'd give a damn about some pitiful village.
+<strong>Krutov:</strong> Hmph, as if I'd give a damn about some pitiful village.
 
-Krutov lifts his chin to signal the ritualist to act.
+<em>Krutov lifts his chin to signal the ritualist to act.</em>
 
-**Krutov:** We've already eliminated most of the Zeno cavalry, but their remnants will likely attempt to regroup and make another attack. We must take the battle to them before they get the chance.
+<strong>Krutov:</strong> We've already eliminated most of the Zeno cavalry, but their remnants will likely attempt to regroup and make another attack. We must take the battle to them before they get the chance.
 
-**Krutov:** Let the river freeze, and we will carve it as Igor's tomb!
+<strong>Krutov:</strong> Let the river freeze, and we will carve it as Igor's tomb!
 
-She smiles a "yes."
+<em>She smiles a "yes."</em>
 
-As the whip is cracked, the air tears with a shriek.
+<em>As the whip is cracked, the air tears with a shriek.</em>
 
-A flight of pointed hats splits the clouds above, their trails streaming like banners.
+<em>A flight of pointed hats splits the clouds above, their trails streaming like banners.</em>
 
-**Lilya:** It's Krutov. I spotted the bastard!
+<strong>Lilya:</strong> It's Krutov. I spotted the bastard!
 
-Lilya dips her broomstick, and the formation tightens into a sharp arrow behind her.
+<em>Lilya dips her broomstick, and the formation tightens into a sharp arrow behind her.</em>
 
-**Lilya:** To me, Alpha team! Target confirmed at three o'clock from the dead tree at the bridge! Weapons hot!
+<strong>Lilya:</strong> To me, Alpha team! Target confirmed at three o'clock from the dead tree at the bridge! Weapons hot!
 
-The Flying Witches lower their goggles and dive like white shooting stars over the battlefield.
+<em>The Flying Witches lower their goggles and dive like white shooting stars over the battlefield.</em>
 
-**Lilya:** Let's blow them to hell!
+<strong>Lilya:</strong> Let's blow them to hell!
 
-Raven-3 Pyrodrake Phlogiston Incendiaries rain down on the Manus forces.
+<em>Raven-3 Pyrodrake Phlogiston Incendiaries rain down on the Manus forces.</em>
 
-**Manus Soldier:** What?
+<strong>Manus Soldier:</strong> What?
 
-After a brief pause, flames pour from the firedragons, crawling into the armored cars through their observation ports.
+<em>After a brief pause, flames pour from the firedragons, crawling into the armored cars through their observation ports.</em>
 
-**Manus Soldier:** Aah! Ahhhh!
+<strong>Manus Soldier:</strong> Aah! Ahhhh!
 
-The black cage is engulfed in seconds.
+<em>The black cage is engulfed in seconds.</em>
 
-The glow illuminates the bloodied faces of the captives. After a stunned moment, they break for the open land like wolves fleeing a burning forest.
+<em>The glow illuminates the bloodied faces of the captives. After a stunned moment, they break for the open land like wolves fleeing a burning forest.</em>
 
-**Manus Officer:** The captives are getting away.
+<strong>Manus Officer:</strong> The captives are getting away.
 
-An officer fires at their backs, the whip gashes illuminated by the flames as they make their desperate bid for freedom.
+<em>An officer fires at their backs, the whip gashes illuminated by the flames as they make their desperate bid for freedom.</em>
 
-Some fall, while others stumble on to the outskirts of the village.
+<em>Some fall, while others stumble on to the outskirts of the village.</em>
 
-**Krutov:** Don't waste your bullets.
+<strong>Krutov:</strong> Don't waste your bullets.
 
-Krutov raises a hand, stopping the masked officer. He looks up at the white specks fading into the clouds.
+<em>Krutov raises a hand, stopping the masked officer. He looks up at the white specks fading into the clouds.</em>
 
-**Krutov:** There are only a few of these flying pests. Call the air units to take them down.
+<strong>Krutov:</strong> There are only a few of these flying pests. Call the air units to take them down.
 
-**Manus Officer:** Where's the rest of your army?
+<strong>Manus Officer:</strong> Where's the rest of your army?
 
-Krutov points toward the hazy outline of the city in the distance.
+<em>Krutov points toward the hazy outline of the city in the distance.</em>
 
-**Krutov:** They're marching on Bereggrad as we speak.
+<strong>Krutov:</strong> They're marching on Bereggrad as we speak.
 
-**Manus Officer:** If you wanna capture Tamarovka, why not concentrate your forces?
+<strong>Manus Officer:</strong> If you wanna capture Tamarovka, why not concentrate your forces?
 
-**Krutov:** Over half the Zeno cavalrymen are gone. When my men storm the city, they will crumble at my feet, and Igor will be mine.
+<strong>Krutov:</strong> Over half the Zeno cavalrymen are gone. When my men storm the city, they will crumble at my feet, and Igor will be mine.
 
-**Manus Officer:** Heh, let's hope everything goes as smoothly as you say. I'll be taking my leave now.
+<strong>Manus Officer:</strong> Heh, let's hope everything goes as smoothly as you say. I'll be taking my leave now.
 
-The officer turns, his foot sinking into soft, false earth. Fireflies rise from the liquid ground.
+<em>The officer turns, his foot sinking into soft, false earth. Fireflies rise from the liquid ground.</em>
 
-**Manus Officer:** What's this?
+<strong>Manus Officer:</strong> What's this?
 
-**Ritualist:** A Baba Yaga ritual! Step away from it!
+<strong>Ritualist:</strong> A Baba Yaga ritual! Step away from it!
 
-**Krutov:** ...!
+<strong>Krutov:</strong> ...!
 
-**Krutov:** You ...
+<strong>Krutov:</strong> You ...
 
-**Igor:** It's been a long time, Krutov.
+<strong>Igor:</strong> It's been a long time, Krutov.
 
-**Krutov:** Charging headfirst, alone, into the wolf's den—your tactical brilliance continues to astound.
+<strong>Krutov:</strong> Charging headfirst, alone, into the wolf's den—your tactical brilliance continues to astound.
 
-**Krutov:** You haven't changed a bit, my friend. Arrogant and ignorant in equal measure.
+<strong>Krutov:</strong> You haven't changed a bit, my friend. Arrogant and ignorant in equal measure.
 
-**Igor:** Alone? Heh, I'm afraid not.
+<strong>Igor:</strong> Alone? Heh, I'm afraid not.
 
-**Igor:** Meet my new allies.
+<strong>Igor:</strong> Meet my new allies.
 
-He and Commander Ivan share a firm nod.
+<em>He and Commander Ivan share a firm nod.</em>
 
-**Commander Ivan:** Move out!
+<strong>Commander Ivan:</strong> Move out!
 
-The boys rear their horses, their shashkas and voices raised high to the sky.
+<em>The boys rear their horses, their shashkas and voices raised high to the sky.</em>
 
-The cavalry splits, charging down the clear paths leading out of the village. Their guns, blades, and hooves shatter the Manus forces.
+<em>The cavalry splits, charging down the clear paths leading out of the village. Their guns, blades, and hooves shatter the Manus forces.</em>
 
-**Krutov:** They're heading to ...
+<strong>Krutov:</strong> They're heading to ...
 
-As a former member of the Sentinel Unit, it takes him only a moment to grasp Igor's tactic.
+<em>As a former member of the Sentinel Unit, it takes him only a moment to grasp Igor's tactic.</em>
 
-**Krutov:** They're going to cut us off! Third company, stop those riders at once!
+<strong>Krutov:</strong> They're going to cut us off! Third company, stop those riders at once!
 
-**Ptolemy:** Gryphons, pin down the Manus infantry!
+<strong>Ptolemy:</strong> Gryphons, pin down the Manus infantry!
 
-**Krutov:** Oh, Lieutenant Ptolemy.
+<strong>Krutov:</strong> Oh, Lieutenant Ptolemy.
 
-Krutov smiles a cruel smile, as if mocking a cub that has overestimated its strength.
+<em>Krutov smiles a cruel smile, as if mocking a cub that has overestimated its strength.</em>
 
-**Krutov:** I hope you're not suffering too much from the pain where your eye should be.
+<strong>Krutov:</strong> I hope you're not suffering too much from the pain where your eye should be.
 
-**Ptolemy:** F\*\*king traitor!!
+<strong>Ptolemy:</strong> F\*\*king traitor!!
 
-A bloody shashka cuts through the air.
+<em>A bloody shashka cuts through the air.</em>
 
-**Igor:** Hold back, Ptolemy. It's not time yet.
+<strong>Igor:</strong> Hold back, Ptolemy. It's not time yet.
 
-**Ptolemy:** Yes, Father.
+<strong>Ptolemy:</strong> Yes, Father.
 
-Ptolemy's surrender widens Krutov's grin. He treads on the pride of his former squadmate with almost gleeful mockery.
+<em>Ptolemy's surrender widens Krutov's grin. He treads on the pride of his former squadmate with almost gleeful mockery.</em>
 
-**Krutov:** Oh, what a pitiful boy. Can't even hold his gun steady without Daddy's help.
+<strong>Krutov:</strong> Oh, what a pitiful boy. Can't even hold his gun steady without Daddy's help.
 
-Another blade stops just three inches from Krutov's chest.
+<em>Another blade stops just three inches from Krutov's chest.</em>
 
-**Igor:** I know you've been dying to kill me, Krutov.
+<strong>Igor:</strong> I know you've been dying to kill me, Krutov.
 
-**Igor:** Now's your chance.
+<strong>Igor:</strong> Now's your chance.
 
 ***
 
@@ -10265,216 +6225,24 @@ COMBAT:
 
 ***
 
-Forming familiars from clay? Your arcane skills have reached a whole new level.
+<em>Forming familiars from clay? Your arcane skills have reached a whole new level.</em>
 
-Mock me while you can, Igor; soon the only sounds you'll make are moans of pain and regret!
+<em>Mock me while you can, Igor; soon the only sounds you'll make are moans of pain and regret!</em>
 
-...
+<em>...</em>
 
 ***
 
-The ground's shifting ... Everyone, stay back!
+<em>The ground's shifting ... Everyone, stay back!</em>
 
-Ugh!
+<em>Ugh!</em>
 
-You've grown weak, Igor. You don't deserve the reverence you once held.
+<em>You've grown weak, Igor. You don't deserve the reverence you once held.</em>
 
-Look, even the land itself turns on you!
+<em>Look, even the land itself turns on you!</em>
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** They once traveled down the same road.
-
-> **Title card：** The Admiral and His Men
-
-> **Title card：** Battlefield, Tamarovka
-
-Heavy armor rolls into Tamarovka through the river shallows.
-
-Treads grind the village's stone road to dust. The heat from the machines scorches the old willows by the bridge, the following rush of wind peeling the ash from them.
-
-**Sergey**：...
-
-Sergey and the other captive arcanists are being marched to the village by the Manus ritualist.
-
-Those who fought now feed the frozen earth. Silence and obedience reign.
-
-**Captive**：Hey. What are you looking around for?
-
-As the guns rumble past, an older captive hisses at Sergey.
-
-Despite the ritualist's brandishing of her whip close behind, Sergey strains to look as they pass near his uncle's house.
-
-**Sergey**：I ... I'm from this village.
-
-**Captive**：Oh. I'm sorry.
-
-**Sergey**：Hey!
-
-**Sergey**：Don't say things like that! I'm sure most of the villagers fled to the city before all this happened.
-
-*crack*
-
-She lashes at Sergey's back, tearing flesh. Blood runs down the grooves of the whip, coating the inscriptions in a shimmering scarlet glaze.
-
-**Ritualist**：Keep quiet!
-
-The pain renders him silent.
-
-The blood-stained runes sever his link to pneuma, sending his arcane mind crashing to the ground and intensifying the pain.
-
-The older arcanist supports him. They bend low together, another silent pocket in the procession.
-
-Krutov steps out from an armored car, a heavy frown on his face.
-
-**Krutov**：I need hands to clear the sludge from the riverbank, or it'll slow our advance. Put some of these captured arcanists to work, understand?
-
-**Ritualist**：It would be my pleasure, General, but I'm afraid they'll be of little use. Per your previous command, I have yet to put them through Her Benevolence's trial.
-
-She glides her thumb over the whip's ridges, the coagulating blood smearing over the grain. She touches the inscriptions slowly, reverently, as if to confirm the channeling of some sacred affliction.
-
-**Ritualist**：And to avoid complications, I've prayed for Her blessing to ensure their pneuma remains completely dormant.
-
-**Krutov**：Then, where on earth are you taking them?
-
-**Ritualist**：Oh, just a small trip to the wilderness to harvest some hawthorn twigs, red carnations, holly leaves, and, if possible, a few devil's finger mushrooms.
-
-**Ritualist**：If you need to hasten the march, I could provide you a shortcut by freezing part of the river.
-
-**Krutov**：You know such a skill?
-
-**Ritualist**：It's no great feat, really, but it comes at a small price. The soil we stand on will be utterly infertile for three years.
-
-**Ritualist**：So? Do you wish to drain the life from this place?
-
-**Krutov**：Hmph, as if I'd give a damn about some pitiful village.
-
-Krutov lifts his chin to signal the ritualist to act.
-
-**Krutov**：We've already eliminated most of the Zeno cavalry, but their remnants will likely attempt to regroup and make another attack. We must take the battle to them before they get the chance.
-
-**Krutov**：Let the river freeze, and we will carve it as Igor's tomb!
-
-She smiles a "yes."
-
-As the whip is cracked, the air tears with a shriek.
-
-A flight of pointed hats splits the clouds above, their trails streaming like banners.
-
-**Lilya**：It's Krutov. I spotted the bastard!
-
-Lilya dips her broomstick, and the formation tightens into a sharp arrow behind her.
-
-**Lilya**：To me, Alpha team! Target confirmed at three o'clock from the dead tree at the bridge! Weapons hot!
-
-The Flying Witches lower their goggles and dive like white shooting stars over the battlefield.
-
-**Lilya**：Let's blow them to hell!
-
-Raven-3 Pyrodrake Phlogiston Incendiaries rain down on the Manus forces.
-
-**Manus Soldier**：What?
-
-After a brief pause, flames pour from the firedragons, crawling into the armored cars through their observation ports.
-
-**Manus Soldier**：Aah! Ahhhh!
-
-The black cage is engulfed in seconds.
-
-The glow illuminates the bloodied faces of the captives. After a stunned moment, they break for the open land like wolves fleeing a burning forest.
-
-**Manus Officer**：The captives are getting away.
-
-An officer fires at their backs, the whip gashes illuminated by the flames as they make their desperate bid for freedom.
-
-Some fall, while others stumble on to the outskirts of the village.
-
-**Krutov**：Don't waste your bullets.
-
-Krutov raises a hand, stopping the masked officer. He looks up at the white specks fading into the clouds.
-
-**Krutov**：There are only a few of these flying pests. Call the air units to take them down.
-
-**Manus Officer**：Where's the rest of your army?
-
-Krutov points toward the hazy outline of the city in the distance.
-
-**Krutov**：They're marching on Bereggrad as we speak.
-
-**Manus Officer**：If you wanna capture Tamarovka, why not concentrate your forces?
-
-**Krutov**：Over half the Zeno cavalrymen are gone. When my men storm the city, they will crumble at my feet, and Igor will be mine.
-
-**Manus Officer**：Heh, let's hope everything goes as smoothly as you say. I'll be taking my leave now.
-
-<speed=2>The officer turns, his foot sinking into soft, false earth. Fireflies rise from the liquid ground.
-
-**Manus Officer**：What's this?
-
-**Ritualist**：A Baba Yaga ritual! Step away from it!
-
-**Krutov**：...!
-
-**Krutov**：You ...
-
-**Igor**：It's been a long time, Krutov.
-
-**Krutov**：Charging headfirst, alone, into the wolf's den—your tactical brilliance continues to astound.
-
-**Krutov**：You haven't changed a bit, my friend. Arrogant and ignorant in equal measure.
-
-**Igor**：Alone? Heh, I'm afraid not.
-
-**Igor**：Meet my new allies.
-
-He and Commander Ivan share a firm nod.
-
-**Commander Ivan**：Move out!
-
-The boys rear their horses, their shashkas and voices raised high to the sky.
-
-The cavalry splits, charging down the clear paths leading out of the village. Their guns, blades, and hooves shatter the Manus forces.
-
-**Krutov**：They're heading to ...
-
-As a former member of the Sentinel Unit, it takes him only a moment to grasp Igor's tactic.
-
-**Krutov**：They're going to cut us off! Third company, stop those riders at once!
-
-**Ptolemy**：Gryphons, pin down the Manus infantry!
-
-**Krutov**：Oh, Lieutenant Ptolemy.
-
-Krutov smiles a cruel smile, as if mocking a cub that has overestimated its strength.
-
-**Krutov**：I hope you're not suffering too much from the pain where your eye should be.
-
-**Ptolemy**：F**king traitor!!
-
-A bloody shashka cuts through the air.
-
-**Igor**：Hold back, Ptolemy. It's not time yet.
-
-**Ptolemy**：Yes, Father.
-
-Ptolemy's surrender widens Krutov's grin. He treads on the pride of his former squadmate with almost gleeful mockery.
-
-**Krutov**：Oh, what a pitiful boy. Can't even hold his gun steady without Daddy's help.
-
-Another blade stops just three inches from Krutov's chest.
-
-**Igor**：I know you've been dying to kill me, Krutov.
-
-**Igor**：Now's your chance.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -10484,129 +6252,129 @@ Another blade stops just three inches from Krutov's chest.
 > The tattered banner still billows in the wind as the first snow falls.
 
 <!-- reader-body:start -->
-The red willow that has watched over the Cossacks for over a century lies fractured.
+<em>The red willow that has watched over the Cossacks for over a century lies fractured.</em>
 
-The ground that should have been firm and warm has turned to a sticky mire, trapping Igor by the legs.
+<em>The ground that should have been firm and warm has turned to a sticky mire, trapping Igor by the legs.</em>
 
-**Igor:** ...
+<strong>Igor:</strong> ...
 
-Blood courses through his already throbbing veins as the power borrowed from Baba Yaga puts an almost unbearable burden on his mixed-blood arcanist body.
+<em>Blood courses through his already throbbing veins as the power borrowed from Baba Yaga puts an almost unbearable burden on his mixed-blood arcanist body.</em>
 
-**Igor:** You've grown stronger.
+<strong>Igor:</strong> You've grown stronger.
 
-Pinned like a hunted beast, he can only watch as the enemy commander approaches.
+<em>Pinned like a hunted beast, he can only watch as the enemy commander approaches.</em>
 
-**Krutov:** Hm. Admiral Igor.
+<strong>Krutov:</strong> Hm. Admiral Igor.
 
-Krutov stops a few paces away.
+<em>Krutov stops a few paces away.</em>
 
-**Krutov:** Still catching your breath from the teleport ritual?
+<strong>Krutov:</strong> Still catching your breath from the teleport ritual?
 
-Igor only glares, his chest heaving. Krutov knows this proud old lion will not plead, not even in his last moments.
+<em>Igor only glares, his chest heaving. Krutov knows this proud old lion will not plead, not even in his last moments.</em>
 
-**Krutov:** Don't worry. I'll soon put you out of your misery.
+<strong>Krutov:</strong> Don't worry. I'll soon put you out of your misery.
 
-**Krutov:** But first, answer me one question.
+<strong>Krutov:</strong> But first, answer me one question.
 
-He cocks his gun, lining it up between Igor's eyes.
+<em>He cocks his gun, lining it up between Igor's eyes.</em>
 
-**Krutov:** Back when we were chained in the Bone Garden, you saved us.
+<strong>Krutov:</strong> Back when we were chained in the Bone Garden, you saved us.
 
-**Krutov:** What deal did you make with Baba Yaga—the old hag of death—to free us from slavery?
+<strong>Krutov:</strong> What deal did you make with Baba Yaga—the old hag of death—to free us from slavery?
 
-**Krutov:** Or rather, what did you trade for those extraordinary powers that even Arcana was willing to bargain for? Powers that don't belong to a mixed-blood like you.
+<strong>Krutov:</strong> Or rather, what did you trade for those extraordinary powers that even Arcana was willing to bargain for? Powers that don't belong to a mixed-blood like you.
 
-**Igor:** Just shoot already.
+<strong>Igor:</strong> Just shoot already.
 
-**Krutov:** Still clinging to your secrets? Seems you too have lost yourself to the witchcraft of death, my old comrade.
+<strong>Krutov:</strong> Still clinging to your secrets? Seems you too have lost yourself to the witchcraft of death, my old comrade.
 
-Scorn and arrogance shadow every inch of Krutov's face.
+<em>Scorn and arrogance shadow every inch of Krutov's face.</em>
 
-**Krutov:** Fine, then take your secrets to the grave.
+<strong>Krutov:</strong> Fine, then take your secrets to the grave.
 
-**Krutov:** Farewell.
+<strong>Krutov:</strong> Farewell.
 
-A flash of sunlight glints in his eyes.
+<em>A flash of sunlight glints in his eyes.</em>
 
-No. That's not sunlight.
+<em>No. That's not sunlight.</em>
 
-**Krutov:** What?
+<strong>Krutov:</strong> What?
 
-He instinctively looks up toward the light.
+<em>He instinctively looks up toward the light.</em>
 
-A Blazefuse cylinder is hurtling through the air, its active solution burning like a tiny sun.
+<em>A Blazefuse cylinder is hurtling through the air, its active solution burning like a tiny sun.</em>
 
-\*bang\*
+<em>\*bang\*</em>
 
-A one-eyed sniper fires, shattering it.
+<em>A one-eyed sniper fires, shattering it.</em>
 
-**Krutov:** Ugh! Ah. Aahhh!
+<strong>Krutov:</strong> Ugh! Ah. Aahhh!
 
-Scalding alchemical fluid splashes over half of Krutov's face, shrieks of pain mingling with the smell of cooking flesh.
+<em>Scalding alchemical fluid splashes over half of Krutov's face, shrieks of pain mingling with the smell of cooking flesh.</em>
 
-**Ptolemy:** Any morphine to ease the pain, Captain?
+<strong>Ptolemy:</strong> Any morphine to ease the pain, Captain?
 
-Freed from Krutov's incantation, the ground begins to harden again. Ptolemy lowers his gun and pulls his father up before his legs are sealed for good.
+<em>Freed from Krutov's incantation, the ground begins to harden again. Ptolemy lowers his gun and pulls his father up before his legs are sealed for good.</em>
 
-They stand side by side.
+<em>They stand side by side.</em>
 
-**Ptolemy:** Thank you, Father.
+<strong>Ptolemy:</strong> Thank you, Father.
 
-**Ptolemy:** Just as you predicted, in his anger, he dropped his guard. But I still think I should've aimed for his heart instead!
+<strong>Ptolemy:</strong> Just as you predicted, in his anger, he dropped his guard. But I still think I should've aimed for his heart instead!
 
-**Igor:** An eye for an eye. That was my promise.
+<strong>Igor:</strong> An eye for an eye. That was my promise.
 
-He glances past Ptolemy's shoulder at the man he once fought beside.
+<em>He glances past Ptolemy's shoulder at the man he once fought beside.</em>
 
-Krutov kneels, his burned face buried in his hand, the charred skin sticking to his cold leather gloves.
+<em>Krutov kneels, his burned face buried in his hand, the charred skin sticking to his cold leather gloves.</em>
 
-**Igor:** No mortal can transcend eternity, Krutov. I already told you this.
+<strong>Igor:</strong> No mortal can transcend eternity, Krutov. I already told you this.
 
-**Igor:** The power Manus Vindictae offers is nothing but a poisoned chalice. Drinking it down will only lead to your doom.
+<strong>Igor:</strong> The power Manus Vindictae offers is nothing but a poisoned chalice. Drinking it down will only lead to your doom.
 
-**Krutov:** No ...
+<strong>Krutov:</strong> No ...
 
-**Krutov:** I'm no weakling like you, Igor! I won't flinch from the pursuit of strength!
+<strong>Krutov:</strong> I'm no weakling like you, Igor! I won't flinch from the pursuit of strength!
 
-His whole body is quivering.
+<em>His whole body is quivering.</em>
 
-**Krutov:** I won't make the same mistake you did!
+<strong>Krutov:</strong> I won't make the same mistake you did!
 
-**Ptolemy:** Wait, what's he holding?
+<strong>Ptolemy:</strong> Wait, what's he holding?
 
-Between his hands and ruined flesh, a familiar dark mask appears.
+<em>Between his hands and ruined flesh, a familiar dark mask appears.</em>
 
-**Krutov:** Forgive my earlier ignorance, Your Holiness. From this moment on, I will eternally praise Your name.
+<strong>Krutov:</strong> Forgive my earlier ignorance, Your Holiness. From this moment on, I will eternally praise Your name.
 
-**Ptolemy:** Goddammit!
+<strong>Ptolemy:</strong> Goddammit!
 
-Ptolemy fires at Krutov, but the bullet hits a wall of ice before it reaches him.
+<em>Ptolemy fires at Krutov, but the bullet hits a wall of ice before it reaches him.</em>
 
-Krutov shakes and murmurs to himself as he undergoes the trial. Ptolemy paces forward, readying himself to tear the mask from him.
+<em>Krutov shakes and murmurs to himself as he undergoes the trial. Ptolemy paces forward, readying himself to tear the mask from him.</em>
 
-**Ptolemy:** I'll smash that mask to pieces!
+<strong>Ptolemy:</strong> I'll smash that mask to pieces!
 
-**Igor:** No, stay back!
+<strong>Igor:</strong> No, stay back!
 
-Igor grabs his shoulder and pulls him back. A sharp wall of ice slices through the air in front of him.
+<em>Igor grabs his shoulder and pulls him back. A sharp wall of ice slices through the air in front of him.</em>
 
-**Krutov:** I hear it. I hear Your wise words! I should've listened to you long ago. I should've seen the truth of this world! Argh!
+<strong>Krutov:</strong> I hear it. I hear Your wise words! I should've listened to you long ago. I should've seen the truth of this world! Argh!
 
-Krutov lowers his hands, the melted flesh of his face drooping like soft wax in sticky amber threads.
+<em>Krutov lowers his hands, the melted flesh of his face drooping like soft wax in sticky amber threads.</em>
 
-**Krutov:** Heh. Heh. Mother of Resurrection.
+<strong>Krutov:</strong> Heh. Heh. Mother of Resurrection.
 
-With the hand-shaped mask cradling his eyes, a whirlwind of chilling air begins to spread from Krutov.
+<em>With the hand-shaped mask cradling his eyes, a whirlwind of chilling air begins to spread from Krutov.</em>
 
-**Igor:** This cold, it's ... I see.
+<strong>Igor:</strong> This cold, it's ... I see.
 
-**Igor:** Krutov has passed the mask trial. That Manus ritualist must be hiding nearby. She's given him the power to contain the entire stolen winter on his own.
+<strong>Igor:</strong> Krutov has passed the mask trial. That Manus ritualist must be hiding nearby. She's given him the power to contain the entire stolen winter on his own.
 
-**Ptolemy:** What? So that's why the Flying Witches couldn't fully stop the ritual. Who'd have thought Krutov was ...
+<strong>Ptolemy:</strong> What? So that's why the Flying Witches couldn't fully stop the ritual. Who'd have thought Krutov was ...
 
-Igor draws his shashka. It trembles in the sudden cold, frost forming in diamonds along its blade.
+<em>Igor draws his shashka. It trembles in the sudden cold, frost forming in diamonds along its blade.</em>
 
-**Igor:** Inform Lieutenant Lilya at once. We've found the final rite.
+<strong>Igor:</strong> Inform Lieutenant Lilya at once. We've found the final rite.
 
 ***
 
@@ -10614,492 +6382,212 @@ COMBAT:
 
 ***
 
-It seems he's developed the traits of a Terrafiend after passing Manus Vindictae's trial.
+<em>It seems he's developed the traits of a Terrafiend after passing Manus Vindictae's trial.</em>
 
-Watch out for his channeling effects.
+<em>Watch out for his channeling effects.</em>
 
-He's a monster now, rotten to the core ... Father, we need support from the Flying Witches!
+<em>He's a monster now, rotten to the core ... Father, we need support from the Flying Witches!</em>
 
-So does the Cavalry Corps. I'm certain Lieutenant Lilya will adapt her support flexibly to the situation.
+<em>So does the Cavalry Corps. I'm certain Lieutenant Lilya will adapt her support flexibly to the situation.</em>
 
-We need to trust our allies if we want to win this fight.
-
-***
-
-\*growl\*
-
-I think his attacks are weakening!
-
-You sure? It feels even colder than before! Did we really end their weather ritual?
-
-A contained winter now broken free—unleashing the formidable power of nature.
-
-Shake off the cold and stay focused! The fight's not over!
+<em>We need to trust our allies if we want to win this fight.</em>
 
 ***
 
-Who should my squadron help during the next attack?
+<em>\*growl\*</em>
 
-Better think carefully ...
+<em>I think his attacks are weakening!</em>
 
-***
+<em>You sure? It feels even colder than before! Did we really end their weather ritual?</em>
 
-\*growl\*
+<em>A contained winter now broken free—unleashing the formidable power of nature.</em>
 
-Bloody witches ...!
-
-***
-
-Help is on the way. Coordinate with them.
+<em>Shake off the cold and stay focused! The fight's not over!</em>
 
 ***
 
-The flying witches are coming to help. Hang on, everyone!
+<em>Who should my squadron help during the next attack?</em>
 
-All troops, break formation! Air support has arrived!
-
-***
-
-Succumb to the cold, weaklings!
+<em>Better think carefully ...</em>
 
 ***
 
-You will be buried here!
+<em>\*growl\*</em>
+
+<em>Bloody witches ...!</em>
 
 ***
 
-We're taking severe casualties! We need immediate aid!
-
-Requesting air support! God ... we need a miracle.
+<em>Help is on the way. Coordinate with them.</em>
 
 ***
 
-Those machine guns are keeping Krutov well covered. They must be taken out as soon as possible.
+<em>The flying witches are coming to help. Hang on, everyone!</em>
 
-Those machine guns are aimed at the Cavalry Corps. We need to do something to keep our allies safe.
+<em>All troops, break formation! Air support has arrived!</em>
 
 ***
 
-Living ice swirls and bites at their wrists, climbing up their arms to their torsos. Only their red-hot gun barrels are able to fight it off.
+<em>Succumb to the cold, weaklings!</em>
 
-**Ptolemy:** Damn it! This bastard won't hold back the winter any longer!
+***
 
-**Ptolemy:** Keep shooting!
+<em>You will be buried here!</em>
 
-Manus soldiers, one after another, throw themselves into the gunfire before they reach the collapsed Krutov. Soon, Krutov is submerged in a black tide of soldiers.
+***
 
-Ptolemy swings open his gun cylinder and empties the spent shells.
+<em>We're taking severe casualties! We need immediate aid!</em>
 
-**Ptolemy:** Damn it! Where'd he run off to?
+<em>Requesting air support! God ... we need a miracle.</em>
 
-**Ptolemy:** Hey, Flying Witch! How'd those Manus scum appear all of a sudden? Did the cavalry all turn tail and run?
+***
 
-**Lilya:** Shut your trap!
+<em>Those machine guns are keeping Krutov well covered. They must be taken out as soon as possible.</em>
 
-A flurry of condensation clouds from her mouth. The thinness of the stinging cold air has pulled her lower.
+<em>Those machine guns are aimed at the Cavalry Corps. We need to do something to keep our allies safe.</em>
 
-Lilya runs a circle around the battlefield, knocking aside some straggling enemies, before landing in a small clearing at its center.
+***
 
-**Lilya:** The cavalry are chasing down whatever's left of Krutov's bandits. As for the Manus, I got no clue how they managed to disappear like that.
+<em>Living ice swirls and bites at their wrists, climbing up their arms to their torsos. Only their red-hot gun barrels are able to fight it off.</em>
 
-**Lilya:** Must've used some kind of teleport ritual. The Alphas are looking for it now.
+<strong>Ptolemy:</strong> Damn it! This bastard won't hold back the winter any longer!
 
-**Ptolemy:** There were a lot of them, so the ritual site must be nearby, probably somewhere in the village.
+<strong>Ptolemy:</strong> Keep shooting!
 
-**Lilya:** If that's the case, the Alphas can't do much—too many buildings. You better have your men do a grid search.
+<em>Manus soldiers, one after another, throw themselves into the gunfire before they reach the collapsed Krutov. Soon, Krutov is submerged in a black tide of soldiers.</em>
 
-**Ptolemy:** How about we carpet-bomb them out?
+<em>Ptolemy swings open his gun cylinder and empties the spent shells.</em>
 
-**Lilya:** What about the villagers, huh? What about your own men? Is your brain frozen?
+<strong>Ptolemy:</strong> Damn it! Where'd he run off to?
 
-**Igor:** A unit will be dispatched to perform a ground search, but they won't be as fast as you, Lieutenant.
+<strong>Ptolemy:</strong> Hey, Flying Witch! How'd those Manus scum appear all of a sudden? Did the cavalry all turn tail and run?
 
-She has no words. After a moment, she clicks her tongue and climbs onto her broom.
+<strong>Lilya:</strong> Shut your trap!
 
-**Lilya:** Based on the direction of their reinforcements, the teleport ritual site must be in the south of the village. Brrrr, freezing my butt off here.
+<em>A flurry of condensation clouds from her mouth. The thinness of the stinging cold air has pulled her lower.</em>
 
-**Lilya:** Mm! Where is the damn thing? A whole army went through it. No way it'd just disappear without a trace.
+<em>Lilya runs a circle around the battlefield, knocking aside some straggling enemies, before landing in a small clearing at its center.</em>
 
-**Lilya:** Damn it!
+<strong>Lilya:</strong> The cavalry are chasing down whatever's left of Krutov's bandits. As for the Manus, I got no clue how they managed to disappear like that.
 
-Lilya squints as a glare from somewhere on the ground almost blinds her. She banks hard, just barely avoiding a roof.
+<strong>Lilya:</strong> Must've used some kind of teleport ritual. The Alphas are looking for it now.
 
-She tries to hide in the clouds, but the glare follows her every turn.
+<strong>Ptolemy:</strong> There were a lot of them, so the ritual site must be nearby, probably somewhere in the village.
 
-**Lilya:** I swear, if I catch the ground-duster who dares dazzle me right now, I'll give him a missile to the face.
+<strong>Lilya:</strong> If that's the case, the Alphas can't do much—too many buildings. You better have your men do a grid search.
 
-**Lilya:** ...
+<strong>Ptolemy:</strong> How about we carpet-bomb them out?
 
-**Lilya:** Missile ... to the face ...
+<strong>Lilya:</strong> What about the villagers, huh? What about your own men? Is your brain frozen?
 
-**Lilya:** And Sergey, if you shine the light off that telescope into my eyes one more time ...
+<strong>Igor:</strong> A unit will be dispatched to perform a ground search, but they won't be as fast as you, Lieutenant.
 
-**Lilya:** The last thing you'll see is a missile to the face. Understood?
+<em>She has no words. After a moment, she clicks her tongue and climbs onto her broom.</em>
 
-**Sergey:** Ahh. Understood, Lieutenant.
+<strong>Lilya:</strong> Based on the direction of their reinforcements, the teleport ritual site must be in the south of the village. Brrrr, freezing my butt off here.
 
-**Lilya:** Sergey?!
+<strong>Lilya:</strong> Mm! Where is the damn thing? A whole army went through it. No way it'd just disappear without a trace.
 
-She pulls down her goggles, drops lower, and searches for the light's source.
+<strong>Lilya:</strong> Damn it!
 
-It's a pair of binoculars, half shattered, looking like a sorry children's kaleidoscope.
+<em>Lilya squints as a glare from somewhere on the ground almost blinds her. She banks hard, just barely avoiding a roof.</em>
 
-They're in the hands of a wounded young rider in Zeno uniform, looking just as tattered.
+<em>She tries to hide in the clouds, but the glare follows her every turn.</em>
 
-**Sergey:** Hey! Lieutenant—!
+<strong>Lilya:</strong> I swear, if I catch the ground-duster who dares dazzle me right now, I'll give him a missile to the face.
 
-He waves as he jumps, lively as a grassland hare, one hand pointed.
+<strong>Lilya:</strong> ...
 
-**Lilya:** What's he pointing at? Uhm, the stable? Why?
+<strong>Lilya:</strong> Missile ... to the face ...
 
-**Lilya:** There something in the stable? Wait! It's got to be Krutov!
+<strong>Lilya:</strong> And Sergey, if you shine the light off that telescope into my eyes one more time ...
 
-She spots a limping Krutov being led into a stable by the ritualist.
+<strong>Lilya:</strong> The last thing you'll see is a missile to the face. Understood?
 
-**Lilya:** I see them, Sergey! Stay back!
+<strong>Sergey:</strong> Ahh. Understood, Lieutenant.
 
-Ice and dust scatter in the explosion.
+<strong>Lilya:</strong> Sergey?!
 
-By the time Lilya lands near the ruined stable, Sergey is already digging through the wreckage like a mole.
+<em>She pulls down her goggles, drops lower, and searches for the light's source.</em>
 
-**Lilya:** Didn't I tell you to stay away? Krutov and that ritualist could still be alive down there.
+<em>It's a pair of binoculars, half shattered, looking like a sorry children's kaleidoscope.</em>
 
-**Sergey:** No. It can't be. How?
+<em>They're in the hands of a wounded young rider in Zeno uniform, looking just as tattered.</em>
 
-Sergey climbs out, brushes himself off, and runs to the lieutenant.
+<strong>Sergey:</strong> Hey! Lieutenant—!
 
-**Sergey:** The place is tiny, but I don't see them, not even a trace.
+<em>He waves as he jumps, lively as a grassland hare, one hand pointed.</em>
 
-**Lilya:** Tsk, they got away again.
+<strong>Lilya:</strong> What's he pointing at? Uhm, the stable? Why?
 
-Lilya kicks a small mushroom at her feet in frustration.
+<strong>Lilya:</strong> There something in the stable? Wait! It's got to be Krutov!
 
-**Lilya:** Probably used multiple short-range teleport rituals. Damn! Hopefully the Alphas find something elsewhere.
+<em>She spots a limping Krutov being led into a stable by the ritualist.</em>
 
-**Lilya:** So, how did you end up here?
+<strong>Lilya:</strong> I see them, Sergey! Stay back!
 
-**Sergey:** We can save that for later, Lieutenant. All that matters now is that I'm alive!
+<em>Ice and dust scatter in the explosion.</em>
 
-**Sergey:** For a moment, I honestly thought that this would be it for me.
+<em>By the time Lilya lands near the ruined stable, Sergey is already digging through the wreckage like a mole.</em>
 
-He almost stumbles over his words to get his next question out.
+<strong>Lilya:</strong> Didn't I tell you to stay away? Krutov and that ritualist could still be alive down there.
 
-**Sergey:** How are things in the city? What's happened to Commander Ivan and the rest of the Corps?
+<strong>Sergey:</strong> No. It can't be. How?
 
-**Sergey:** It looks like the bandits and the Manus are gone. What's going on?
+<em>Sergey climbs out, brushes himself off, and runs to the lieutenant.</em>
 
-**Sergey:** Come on, tell me, did we win?
+<strong>Sergey:</strong> The place is tiny, but I don't see them, not even a trace.
 
-Lilya crosses her arms, not knowing where to begin.
+<strong>Lilya:</strong> Tsk, they got away again.
 
-She takes a long drink from a flask she hasn't opened in a long time.
+<em>Lilya kicks a small mushroom at her feet in frustration.</em>
 
-**Lilya:** \*sigh\*
+<strong>Lilya:</strong> Probably used multiple short-range teleport rituals. Damn! Hopefully the Alphas find something elsewhere.
 
-Winter returns. And with it, the eerie silence of snow.
+<strong>Lilya:</strong> So, how did you end up here?
 
-**Sergey:** ...
+<strong>Sergey:</strong> We can save that for later, Lieutenant. All that matters now is that I'm alive!
 
-A distant sound answers for her.
+<strong>Sergey:</strong> For a moment, I honestly thought that this would be it for me.
 
-Hollered voices, snorting horses, and the stirring of the long grass all echo on the banks of the shimmering Don.
+<em>He almost stumbles over his words to get his next question out.</em>
 
-**Lilya:** They did what they could.
+<strong>Sergey:</strong> How are things in the city? What's happened to Commander Ivan and the rest of the Corps?
 
-Some sins can never be redeemed. Yet, it is not too late to keep them from spreading, from taking root again.
+<strong>Sergey:</strong> It looks like the bandits and the Manus are gone. What's going on?
 
-For one's own sake, and for the sake of home and family.
+<strong>Sergey:</strong> Come on, tell me, did we win?
 
-Bare fists struck steel behemoths; soft flesh warded off fell sorcery.
+<em>Lilya crosses her arms, not knowing where to begin.</em>
 
-Their brittle lives were laid down so that others might be spared.
+<em>She takes a long drink from a flask she hasn't opened in a long time.</em>
 
-And the living lift their eyes as the first snow falls.
+<strong>Lilya:</strong> \*sigh\*
 
-Time finds its rightful course once more. Winter has come.
+<em>Winter returns. And with it, the eerie silence of snow.</em>
 
-**Lilya:** Luckily, we won, for this round, at least.
+<strong>Sergey:</strong> ...
+
+<em>A distant sound answers for her.</em>
+
+<em>Hollered voices, snorting horses, and the stirring of the long grass all echo on the banks of the shimmering Don.</em>
+
+<strong>Lilya:</strong> They did what they could.
+
+<em>Some sins can never be redeemed. Yet, it is not too late to keep them from spreading, from taking root again.</em>
+
+<em>For one's own sake, and for the sake of home and family.</em>
+
+<em>Bare fists struck steel behemoths; soft flesh warded off fell sorcery.</em>
+
+<em>Their brittle lives were laid down so that others might be spared.</em>
+
+<em>And the living lift their eyes as the first snow falls.</em>
+
+<em>Time finds its rightful course once more. Winter has come.</em>
+
+<strong>Lilya:</strong> Luckily, we won, for this round, at least.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The tattered banner still billows in the wind as the first snow falls.
-
-### Segment 1 · `script 101231`
-
-> **Title card：** Elegy for the Don
-
-The red willow that has watched over the Cossacks for over a century lies fractured.
-
-The ground that should have been firm and warm has turned to a sticky mire, trapping Igor by the legs.
-
-**Igor**：...
-
-Blood courses through his already throbbing veins as the power borrowed from Baba Yaga puts an almost unbearable burden on his mixed-blood arcanist body.
-
-**Igor**：You've grown stronger.
-
-Pinned like a hunted beast, he can only watch as the enemy commander approaches.
-
-**Krutov**：Hm. Admiral Igor.
-
-Krutov stops a few paces away.
-
-**Krutov**：Still catching your breath from the teleport ritual?
-
-Igor only glares, his chest heaving. Krutov knows this proud old lion will not plead, not even in his last moments.
-
-**Krutov**：Don't worry. I'll soon put you out of your misery.
-
-**Krutov**：But first, answer me one question.
-
-He cocks his gun, lining it up between Igor's eyes.
-
-**Krutov**：Back when we were chained in the Bone Garden, you saved us.
-
-**Krutov**：What deal did you make with Baba Yaga—the old hag of death—to free us from slavery?
-
-**Krutov**：Or rather, what did you trade for those extraordinary powers that even Arcana was willing to bargain for? Powers that don't belong to a mixed-blood like you.
-
-**Igor**：Just shoot already.
-
-**Krutov**：Still clinging to your secrets? Seems you too have lost yourself to the witchcraft of death, my old comrade.
-
-Scorn and arrogance shadow every inch of Krutov's face.
-
-**Krutov**：Fine, then take your secrets to the grave.
-
-**Krutov**：Farewell.
-
-A flash of sunlight glints in his eyes.
-
-No. That's not sunlight.
-
-**Krutov**：What?
-
-He instinctively looks up toward the light.
-
-A Blazefuse cylinder is hurtling through the air, its active solution burning like a tiny sun.
-
-*bang*
-
-A one-eyed sniper fires, shattering it.
-
-**Krutov**：Ugh! Ah. Aahhh!
-
-Scalding alchemical fluid splashes over half of Krutov's face, shrieks of pain mingling with the smell of cooking flesh.
-
-**Ptolemy**：Any morphine to ease the pain, Captain?
-
-Freed from Krutov's incantation, the ground begins to harden again. Ptolemy lowers his gun and pulls his father up before his legs are sealed for good.
-
-They stand side by side.
-
-**Ptolemy**：Thank you, Father.
-
-**Ptolemy**：Just as you predicted, in his anger, he dropped his guard. But I still think I should've aimed for his heart instead!
-
-**Igor**：An eye for an eye. That was my promise.
-
-He glances past Ptolemy's shoulder at the man he once fought beside.
-
-Krutov kneels, his burned face buried in his hand, the charred skin sticking to his cold leather gloves.
-
-**Igor**：No mortal can transcend eternity, Krutov. I already told you this.
-
-**Igor**：The power Manus Vindictae offers is nothing but a poisoned chalice. Drinking it down will only lead to your doom.
-
-**Krutov**：No ...
-
-**Krutov**：I'm no weakling like you, Igor! I won't flinch from the pursuit of strength!
-
-His whole body is quivering.
-
-**Krutov**：I won't make the same mistake you did!
-
-**Ptolemy**：Wait, what's he holding?
-
-Between his hands and ruined flesh, a familiar dark mask appears.
-
-**Krutov**：Forgive my earlier ignorance, Your Holiness. From this moment on, I will eternally praise Your name.
-
-**Ptolemy**：Goddammit!
-
-Ptolemy fires at Krutov, but the bullet hits a wall of ice before it reaches him.
-
-Krutov shakes and murmurs to himself as he undergoes the trial. Ptolemy paces forward, readying himself to tear the mask from him.
-
-**Ptolemy**：I'll smash that mask to pieces!
-
-**Igor**：No, stay back!
-
-Igor grabs his shoulder and pulls him back. A sharp wall of ice slices through the air in front of him.
-
-**Krutov**：I hear it. I hear Your wise words! I should've listened to you long ago. I should've seen the truth of this world! Argh!
-
-Krutov lowers his hands, the melted flesh of his face drooping like soft wax in sticky amber threads.
-
-**Krutov**：Heh. Heh. Mother of Resurrection.
-
-With the hand-shaped mask cradling his eyes, a whirlwind of chilling air begins to spread from Krutov.
-
-**Igor**：This cold, it's ... I see.
-
-**Igor**：Krutov has passed the mask trial. That Manus ritualist must be hiding nearby. She's given him the power to contain the entire stolen winter on his own.
-
-**Ptolemy**：What? So that's why the Flying Witches couldn't fully stop the ritual. Who'd have thought Krutov was ...
-
-Igor draws his shashka. It trembles in the sudden cold, frost forming in diamonds along its blade.
-
-**Igor**：Inform Lieutenant Lilya at once. We've found the final rite.
-
-### Segment 2 · `script 101232`
-
-Living ice swirls and bites at their wrists, climbing up their arms to their torsos. Only their red-hot gun barrels are able to fight it off.
-
-**Ptolemy**：Damn it! This bastard won't hold back the winter any longer!
-
-**Ptolemy**：Keep shooting!
-
-Manus soldiers, one after another, throw themselves into the gunfire before they reach the collapsed Krutov. Soon, Krutov is submerged in a black tide of soldiers.
-
-Ptolemy swings open his gun cylinder and empties the spent shells.
-
-**Ptolemy**：Damn it! Where'd he run off to?
-
-**Ptolemy**：Hey, Flying Witch! How'd those Manus scum appear all of a sudden? Did the cavalry all turn tail and run?
-
-**Lilya**：Shut your trap!
-
-A flurry of condensation clouds from her mouth. The thinness of the stinging cold air has pulled her lower.
-
-Lilya runs a circle around the battlefield, knocking aside some straggling enemies, before landing in a small clearing at its center.
-
-**Lilya**：The cavalry are chasing down whatever's left of Krutov's bandits. As for the Manus, I got no clue how they managed to disappear like that.
-
-**Lilya**：Must've used some kind of teleport ritual. The Alphas are looking for it now.
-
-**Ptolemy**：There were a lot of them, so the ritual site must be nearby, probably somewhere in the village.
-
-**Lilya**：If that's the case, the Alphas can't do much—too many buildings. You better have your men do a grid search.
-
-**Ptolemy**：How about we carpet-bomb them out?
-
-**Lilya**：What about the villagers, huh? What about your own men? Is your brain frozen?
-
-**Igor**：A unit will be dispatched to perform a ground search, but they won't be as fast as you, Lieutenant.
-
-She has no words. After a moment, she clicks her tongue and climbs onto her broom.
-
-**Lilya**：Based on the direction of their reinforcements, the teleport ritual site must be in the south of the village. Brrrr, freezing my butt off here.
-
-**Lilya**：Mm! Where is the damn thing? A whole army went through it. No way it'd just disappear without a trace.
-
-**Lilya**：Damn it!
-
-Lilya squints as a glare from somewhere on the ground almost blinds her. She banks hard, just barely avoiding a roof.
-
-She tries to hide in the clouds, but the glare follows her every turn.
-
-**Lilya**：I swear, if I catch the ground-duster who dares dazzle me right now, I'll give him a missile to the face.
-
-**Lilya**：...
-
-**Lilya**：Missile ... to the face ...
-
-**Lilya**：And Sergey, if you shine the light off that telescope into my eyes one more time ...
-
-**Lilya**：The last thing you'll see is a missile to the face. Understood?
-
-**Sergey**：Ahh. Understood, Lieutenant.
-
-**Lilya**：Sergey?!
-
-She pulls down her goggles, drops lower, and searches for the light's source.
-
-It's a pair of binoculars, half shattered, looking like a sorry children's kaleidoscope.
-
-They're in the hands of a wounded young rider in Zeno uniform, looking just as tattered.
-
-**Sergey**：Hey! Lieutenant—!
-
-He waves as he jumps, lively as a grassland hare, one hand pointed.
-
-**Lilya**：What's he pointing at? Uhm, the stable? Why?
-
-**Lilya**：There something in the stable? Wait! It's got to be Krutov!
-
-She spots a limping Krutov being led into a stable by the ritualist.
-
-**Lilya**：I see them, Sergey! Stay back!
-
-Ice and dust scatter in the explosion.
-
-By the time Lilya lands near the ruined stable, Sergey is already digging through the wreckage like a mole.
-
-**Lilya**：Didn't I tell you to stay away? Krutov and that ritualist could still be alive down there.
-
-**Sergey**：No. It can't be. How?
-
-Sergey climbs out, brushes himself off, and runs to the lieutenant.
-
-**Sergey**：The place is tiny, but I don't see them, not even a trace.
-
-**Lilya**：Tsk, they got away again.
-
-Lilya kicks a small mushroom at her feet in frustration.
-
-**Lilya**：Probably used multiple short-range teleport rituals. Damn! Hopefully the Alphas find something elsewhere.
-
-**Lilya**：So, how did you end up here?
-
-**Sergey**：We can save that for later, Lieutenant. All that matters now is that I'm alive!
-
-**Sergey**：For a moment, I honestly thought that this would be it for me.
-
-He almost stumbles over his words to get his next question out.
-
-**Sergey**：How are things in the city? What's happened to Commander Ivan and the rest of the Corps?
-
-**Sergey**：It looks like the bandits and the Manus are gone. What's going on?
-
-**Sergey**：Come on, tell me, did we win?
-
-Lilya crosses her arms, not knowing where to begin.
-
-She takes a long drink from a flask she hasn't opened in a long time.
-
-**Lilya**：*sigh*
-
-Winter returns. And with it, the eerie silence of snow.
-
-**Sergey**：...
-
-A distant sound answers for her.
-
-Hollered voices, snorting horses, and the stirring of the long grass all echo on the banks of the shimmering Don.
-
-**Lilya**：They did what they could.
-
-Some sins can never be redeemed. Yet, it is not too late to keep them from spreading, from taking root again.
-
-For one's own sake, and for the sake of home and family.
-
-Bare fists struck steel behemoths; soft flesh warded off fell sorcery.
-
-Their brittle lives were laid down so that others might be spared.
-
-And the living lift their eyes as the first snow falls.
-
-Time finds its rightful course once more. Winter has come.
-
-**Lilya**：Luckily, we won, for this round, at least.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -11111,13 +6599,13 @@ Time finds its rightful course once more. Winter has come.
 <!-- reader-body:start -->
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
-**Marsha:** My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
+<strong>Marsha:</strong> My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
 In the city of Bereggrad, civilians, barely knowing how to handle a gun, gave their all to defend their homes from bandits and Manus Vindictae.
 
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
-**Marsha:** In the city of Bereggrad, civilians, barely knowing how to handle a gun, gave their all to defend their homes from bandits and Manus Vindictae.
+<strong>Marsha:</strong> In the city of Bereggrad, civilians, barely knowing how to handle a gun, gave their all to defend their homes from bandits and Manus Vindictae.
 
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
@@ -11125,7 +6613,7 @@ Their unyielding defense of the city streets bought crucial tactical space for t
 
 In the city of Bereggrad, civilians, barely knowing how to handle a gun, gave their all to defend their homes from bandits and Manus Vindictae.
 
-**Marsha:** Their unyielding defense of the city streets bought crucial tactical space for the Zeno Cavalry Corps and their allies on the field, allowing them to strike the enemy's main force without restraint.
+<strong>Marsha:</strong> Their unyielding defense of the city streets bought crucial tactical space for the Zeno Cavalry Corps and their allies on the field, allowing them to strike the enemy's main force without restraint.
 
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
@@ -11135,7 +6623,7 @@ Some lost their lives, but many more will live because of their sacrifice. I am 
 
 Their unyielding defense of the city streets bought crucial tactical space for the Zeno Cavalry Corps and their allies on the field, allowing them to strike the enemy's main force without restraint.
 
-**Marsha:** Some lost their lives, but many more will live because of their sacrifice. I am certain those names will be remembered on this steppe forever.
+<strong>Marsha:</strong> Some lost their lives, but many more will live because of their sacrifice. I am certain those names will be remembered on this steppe forever.
 
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
@@ -11147,7 +6635,7 @@ As an aside, I ran into Charon here—what are the odds of that? It's a shame I 
 
 Some lost their lives, but many more will live because of their sacrifice. I am certain those names will be remembered on this steppe forever.
 
-**Marsha:** As an aside, I ran into Charon here—what are the odds of that? It's a shame I don't have time to share more stories with you in just one letter.
+<strong>Marsha:</strong> As an aside, I ran into Charon here—what are the odds of that? It's a shame I don't have time to share more stories with you in just one letter.
 
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
 
@@ -11161,345 +6649,166 @@ As an aside, I ran into Charon here—what are the odds of that? It's a shame I 
 
 I hope one day to tell you all about them in person. And don't worry about me, my dear Marianne; I'll soon return to the Foundation headquarters. I look forward to hearing from you.
 
-**Marsha:** I hope one day to tell you all about them in person. And don't worry about me, my dear Marianne: I'll soon return to the Foundation headquarters. I look forward to hearing from you.
+<strong>Marsha:</strong> I hope one day to tell you all about them in person. And don't worry about me, my dear Marianne: I'll soon return to the Foundation headquarters. I look forward to hearing from you.
 
 I hope one day to tell you all about them in person. And don't worry about me, my dear Marianne; I'll soon return to the Foundation headquarters. I look forward to hearing from you.
 
-**Yermolai:** That the only letter you want to send?
+<strong>Yermolai:</strong> That the only letter you want to send?
 
-The knight folds her letter, seals it in an envelope, and presses the Foundation's wax seal on it with solemn care.
+<em>The knight folds her letter, seals it in an envelope, and presses the Foundation's wax seal on it with solemn care.</em>
 
-**Marsha:** I would've written more if I knew you'd be delivering them personally.
+<strong>Marsha:</strong> I would've written more if I knew you'd be delivering them personally.
 
-**Marsha:** If you're returning to the Western Front, please bring this letter to Montpaix. Someone there will pick it up.
+<strong>Marsha:</strong> If you're returning to the Western Front, please bring this letter to Montpaix. Someone there will pick it up.
 
-**Yermolai:** Ah, you mean that Gargoyle girl, right? She's not hanging around Montpaix anymore.
+<strong>Yermolai:</strong> Ah, you mean that Gargoyle girl, right? She's not hanging around Montpaix anymore.
 
-**Marsha:** Huh? Do you know where she went?
+<strong>Marsha:</strong> Huh? Do you know where she went?
 
-**Yermolai:** Can't say that I do, but I have run into her a few times since.
+<strong>Yermolai:</strong> Can't say that I do, but I have run into her a few times since.
 
-Hound looks as though a chill has just run up his spine.
+<em>Hound looks as though a chill has just run up his spine.</em>
 
-**Yermolai:** First time was in Luxembourg. I was out looking for something when she decided to press the muzzle of her gun against the back of my head.
+<strong>Yermolai:</strong> First time was in Luxembourg. I was out looking for something when she decided to press the muzzle of her gun against the back of my head.
 
-**Yermolai:** I thought she was still holding a grudge over what happened at Hill 299. I wouldn't blame her. After all, Creius owes her a hell of a lot more than a little thanks.
+<strong>Yermolai:</strong> I thought she was still holding a grudge over what happened at Hill 299. I wouldn't blame her. After all, Creius owes her a hell of a lot more than a little thanks.
 
-**Yermolai:** But turns out she just wanted to have a chat with a member of the "XII."
+<strong>Yermolai:</strong> But turns out she just wanted to have a chat with a member of the "XII."
 
-**Marsha:** What did you talk about?
+<strong>Marsha:</strong> What did you talk about?
 
-**Yermolai:** Something about setting rules. Said she doesn't mind helping out when her objectives overlap with ours.
+<strong>Yermolai:</strong> Something about setting rules. Said she doesn't mind helping out when her objectives overlap with ours.
 
-**Yermolai:** On the condition that we share with her each and every piece of information we have. Must've been serious, right? Doesn't seem like the kind of person who appreciates a joke.
+<strong>Yermolai:</strong> On the condition that we share with her each and every piece of information we have. Must've been serious, right? Doesn't seem like the kind of person who appreciates a joke.
 
-**Marsha:** Maybe just your jokes.
+<strong>Marsha:</strong> Maybe just your jokes.
 
-**Yermolai:** Ha, could be. Anyway, I don't know her exact whereabouts, but finding her again shouldn't be too hard. I'm sure she wouldn't wanna miss your letter.
+<strong>Yermolai:</strong> Ha, could be. Anyway, I don't know her exact whereabouts, but finding her again shouldn't be too hard. I'm sure she wouldn't wanna miss your letter.
 
-**Marsha:** Thanks. So, why were you sent here?
+<strong>Marsha:</strong> Thanks. So, why were you sent here?
 
-**Yermolai:** Creius wanted me to do some "mopping up." Lucky me, always stuck with the chores.
+<strong>Yermolai:</strong> Creius wanted me to do some "mopping up." Lucky me, always stuck with the chores.
 
-**Yermolai:** Watching to see if the Zeno corps here shows any "unusual political tendencies" after the battle. Making sure they've cut contact with Igor. Oh, and Blackbird!
+<strong>Yermolai:</strong> Watching to see if the Zeno corps here shows any "unusual political tendencies" after the battle. Making sure they've cut contact with Igor. Oh, and Blackbird!
 
-He pulls a document from his coat and hands it to Marsha. After a pause, she carefully opens it.
+<em>He pulls a document from his coat and hands it to Marsha. After a pause, she carefully opens it.</em>
 
-**Marsha:** "Merel, head to the Don River region immediately. Cover your tracks and investigate the Golden Famine there. Creius. November ... 10th"?
+<strong>Marsha:</strong> "Merel, head to the Don River region immediately. Cover your tracks and investigate the Golden Famine there. Creius. November ... 10th"?
 
-**Marsha:** That was before Merel's desertion. Then, she didn't run away after all?
+<strong>Marsha:</strong> That was before Merel's desertion. Then, she didn't run away after all?
 
-**Yermolai:** Nah, the date's fake. Creius wrote up this "secret order" right in front of me after your report.
+<strong>Yermolai:</strong> Nah, the date's fake. Creius wrote up this "secret order" right in front of me after your report.
 
-**Yermolai:** The seal on the signature hadn't even dried when I set out.
+<strong>Yermolai:</strong> The seal on the signature hadn't even dried when I set out.
 
-A little paperwork filed after the fact. Should be harmless.
+<em>A little paperwork filed after the fact. Should be harmless.</em>
 
-**Marsha:** I see. Are you sure you should've told me this?
+<strong>Marsha:</strong> I see. Are you sure you should've told me this?
 
-Yermolai's face darkens unexpectedly.
+<em>Yermolai's face darkens unexpectedly.</em>
 
-**Yermolai:** We're on the same team.
+<strong>Yermolai:</strong> We're on the same team.
 
-**Yermolai:** If we can't trust each other, we'll all end up in the ditch when s\*\*t hits the fan. Know what I mean?
+<strong>Yermolai:</strong> If we can't trust each other, we'll all end up in the ditch when s\*\*t hits the fan. Know what I mean?
 
-**Marsha:** You make a good point. Merel's still resting. Should I call for her now?
+<strong>Marsha:</strong> You make a good point. Merel's still resting. Should I call for her now?
 
-**Merel:** I-I'm here.
+<strong>Merel:</strong> I-I'm here.
 
-The deserter, spared for now by this "secret order," peeks out from behind Marsha with a sheepish look on her face.
+<em>The deserter, spared for now by this "secret order," peeks out from behind Marsha with a sheepish look on her face.</em>
 
-Yermolai tilts his chin at her.
+<em>Yermolai tilts his chin at her.</em>
 
-**Yermolai:** Your days of fluttering under a babysitter's wings have come to an end, Blackbird. You may be off the Foundation's hook, but I'm afraid some form of internal punishment within the squad is inevitable.
+<strong>Yermolai:</strong> Your days of fluttering under a babysitter's wings have come to an end, Blackbird. You may be off the Foundation's hook, but I'm afraid some form of internal punishment within the squad is inevitable.
 
-**Merel:** Internal punishment?
+<strong>Merel:</strong> Internal punishment?
 
-Hearing this, Merel takes a slow step back.
+<em>Hearing this, Merel takes a slow step back.</em>
 
-**Yermolai:** Don't think you can get away again.
+<strong>Yermolai:</strong> Don't think you can get away again.
 
-Like catching a rabbit, the man pulls Merel out from behind the knight.
+<em>Like catching a rabbit, the man pulls Merel out from behind the knight.</em>
 
-**Merel:** Naah!
+<strong>Merel:</strong> Naah!
 
-**Marsha:** Hey, go easy on her!
+<strong>Marsha:</strong> Hey, go easy on her!
 
-**Yermolai:** I'll be keeping tabs on her from now on, Marsha. Even got a tracking serum. Creius's order.
+<strong>Yermolai:</strong> I'll be keeping tabs on her from now on, Marsha. Even got a tracking serum. Creius's order.
 
-**Marsha:** Tracking serum?
+<strong>Marsha:</strong> Tracking serum?
 
-**Yermolai:** Yeah, goof-juice invented by some eggheads. Still in development, actually. Our little runaway will make the perfect lab rat.
+<strong>Yermolai:</strong> Yeah, goof-juice invented by some eggheads. Still in development, actually. Our little runaway will make the perfect lab rat.
 
-**Merel:** I won't run again. Trust me. I swear!
+<strong>Merel:</strong> I won't run again. Trust me. I swear!
 
-**Yermolai:** Keep that voice down. You trying to tell the entire world you're a deserter? Or you looking for a taste of Dumbitter Potion?
+<strong>Yermolai:</strong> Keep that voice down. You trying to tell the entire world you're a deserter? Or you looking for a taste of Dumbitter Potion?
 
-**Merel:** N-No.
+<strong>Merel:</strong> N-No.
 
-She bites her lip.
+<em>She bites her lip.</em>
 
-Marsha gives her a light pat on the shoulder.
+<em>Marsha gives her a light pat on the shoulder.</em>
 
-**Marsha:** Relax. I'll be traveling back with you.
+<strong>Marsha:</strong> Relax. I'll be traveling back with you.
 
-**Andreas:** \*neigh\*
+<strong>Andreas:</strong> \*neigh\*
 
-**Merel:** Huh?
+<strong>Merel:</strong> Huh?
 
-A black warhorse trots over from down the street, his old friend beside him.
+<em>A black warhorse trots over from down the street, his old friend beside him.</em>
 
-**Charon:** It is good that you've returned to your friends, Merel. May your journey ahead be a safe one.
+<strong>Charon:</strong> It is good that you've returned to your friends, Merel. May your journey ahead be a safe one.
 
-**Charon:** And thank you, Marsha. Tending to this broken body must have taken a great toll on you. I am sorry for any pain it caused.
+<strong>Charon:</strong> And thank you, Marsha. Tending to this broken body must have taken a great toll on you. I am sorry for any pain it caused.
 
-**Marsha:** Please, don't think of it that way, Charon. I can handle my arcane skills. I'm just relieved that you're back on your feet.
+<strong>Marsha:</strong> Please, don't think of it that way, Charon. I can handle my arcane skills. I'm just relieved that you're back on your feet.
 
-**Yermolai:** Gotta say, I was surprised to hear you'd made it out this way, gravedigger. Paravyan told me it was you who covered Merel's tracks.
+<strong>Yermolai:</strong> Gotta say, I was surprised to hear you'd made it out this way, gravedigger. Paravyan told me it was you who covered Merel's tracks.
 
-**Merel:** W-Wait! Leave Charon out of this! I asked, I mean, I forced him to help me!
+<strong>Merel:</strong> W-Wait! Leave Charon out of this! I asked, I mean, I forced him to help me!
 
-**Yermolai:** What's got you so worked up? All you did was follow Creius's orders and cover your tracks, right?
+<strong>Yermolai:</strong> What's got you so worked up? All you did was follow Creius's orders and cover your tracks, right?
 
-**Merel:** Umm, yeah, no, wait, did I?
+<strong>Merel:</strong> Umm, yeah, no, wait, did I?
 
-**Yermolai:** Yeah, you did, and keep that in mind if anyone asks.
+<strong>Yermolai:</strong> Yeah, you did, and keep that in mind if anyone asks.
 
-**Merel:** O-Okay.
+<strong>Merel:</strong> O-Okay.
 
-Charon, struggling to follow the conversation among the "XII" Squad, gives up trying.
+<em>Charon, struggling to follow the conversation among the "XII" Squad, gives up trying.</em>
 
-**Charon:** Life must flee death. It is our most basic instinct. Death is impartial, unstoppable. No creature should be punished for running from its shadow.
+<strong>Charon:</strong> Life must flee death. It is our most basic instinct. Death is impartial, unstoppable. No creature should be punished for running from its shadow.
 
-**Yermolai:** Sure, sure. Don't worry. I'll make sure our friend here stays safe and sound.
+<strong>Yermolai:</strong> Sure, sure. Don't worry. I'll make sure our friend here stays safe and sound.
 
-**Charon:** A small hope in this gray world. Now, there is more work to be done.
+<strong>Charon:</strong> A small hope in this gray world. Now, there is more work to be done.
 
-**Marsha:** You're leaving again, Charon?
+<strong>Marsha:</strong> You're leaving again, Charon?
 
-**Merel:** Why don't you join us at the—
+<strong>Merel:</strong> Why don't you join us at the—
 
-"Foundation" catches in her throat.
+<em>"Foundation" catches in her throat.</em>
 
-**Merel:** N-Never mind.
+<strong>Merel:</strong> N-Never mind.
 
-**Merel:** I hope I see you again, Charon, though maybe not on another battlefield. I'd be happy to never see another corpse in my life.
+<strong>Merel:</strong> I hope I see you again, Charon, though maybe not on another battlefield. I'd be happy to never see another corpse in my life.
 
-**Merel:** I'll miss you too, Andreas.
+<strong>Merel:</strong> I'll miss you too, Andreas.
 
-Merel stands on tiptoes, wrapping her arms around Andreas's neck, and presses her cheek to his rough mane.
+<em>Merel stands on tiptoes, wrapping her arms around Andreas's neck, and presses her cheek to his rough mane.</em>
 
-**Merel:** Goodbye, friends! I've made so many happy memories with you, well, aside from the drowning.
+<strong>Merel:</strong> Goodbye, friends! I've made so many happy memories with you, well, aside from the drowning.
 
-**Merel:** I'll miss you from the bottom of my heart!
+<strong>Merel:</strong> I'll miss you from the bottom of my heart!
 
-**Andreas:** Neigh ...
+<strong>Andreas:</strong> Neigh ...
 
-**Charon:** May our reunion come in a more peaceful time.
+<strong>Charon:</strong> May our reunion come in a more peaceful time.
 
-Leading Andreas by the reins, Charon makes his way out of the city.
+<em>Leading Andreas by the reins, Charon makes his way out of the city.</em>
 
-They disappear into the winter grassland, returning to the long, hard road they must walk.
+<em>They disappear into the winter grassland, returning to the long, hard road they must walk.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The hammer of history strikes the anvil, yet the marks it makes will soon be smoothed away.
-
-> **Title card：** The Long Road Ahead
-
-**Marsha**：My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
-
-**Marsha**：In the city of Bereggrad, civilians, barely knowing how to handle a gun, gave their all to defend their homes from bandits and Manus Vindictae.
-
-**Marsha**：Their unyielding defense of the city streets bought crucial tactical space for the Zeno Cavalry Corps and their allies on the field, allowing them to strike the enemy's main force without restraint.
-
-**Marsha**：Some lost their lives, but many more will live because of their sacrifice. I am certain those names will be remembered on this steppe forever.
-
-**Marsha**：As an aside, I ran into Charon here—what are the odds of that? It's a shame I don't have time to share more stories with you in just one letter.
-
-**Marsha**：I hope one day to tell you all about them in person. And don't worry about me, my dear Marianne: I'll soon return to the Foundation headquarters. I look forward to hearing from you.
-
-**Yermolai**：That the only letter you want to send?
-
-The knight folds her letter, seals it in an envelope, and presses the Foundation's wax seal on it with solemn care.
-
-**Marsha**：I would've written more if I knew you'd be delivering them personally.
-
-**Marsha**：If you're returning to the Western Front, please bring this letter to Montpaix. Someone there will pick it up.
-
-**Yermolai**：Ah, you mean that Gargoyle girl, right? She's not hanging around Montpaix anymore.
-
-**Marsha**：Huh? Do you know where she went?
-
-**Yermolai**：Can't say that I do, but I have run into her a few times since.
-
-Hound looks as though a chill has just run up his spine.
-
-**Yermolai**：First time was in Luxembourg. I was out looking for something when she decided to press the muzzle of her gun against the back of my head.
-
-**Yermolai**：I thought she was still holding a grudge over what happened at Hill 299. I wouldn't blame her. After all, Creius owes her a hell of a lot more than a little thanks.
-
-**Yermolai**：But turns out she just wanted to have a chat with a member of the "XII."
-
-**Marsha**：What did you talk about?
-
-**Yermolai**：Something about setting rules. Said she doesn't mind helping out when her objectives overlap with ours.
-
-**Yermolai**：On the condition that we share with her each and every piece of information we have. Must've been serious, right? Doesn't seem like the kind of person who appreciates a joke.
-
-**Marsha**：Maybe just your jokes.
-
-**Yermolai**：Ha, could be. Anyway, I don't know her exact whereabouts, but finding her again shouldn't be too hard. I'm sure she wouldn't wanna miss your letter.
-
-**Marsha**：Thanks. So, why were you sent here?
-
-**Yermolai**：Creius wanted me to do some "mopping up." Lucky me, always stuck with the chores.
-
-**Yermolai**：Watching to see if the Zeno corps here shows any "unusual political tendencies" after the battle. Making sure they've cut contact with Igor. Oh, and Blackbird!
-
-He pulls a document from his coat and hands it to Marsha. After a pause, she carefully opens it.
-
-**Marsha**："Merel, head to the Don River region immediately. Cover your tracks and investigate the Golden Famine there. Creius. November ... 10th"?
-
-**Marsha**：That was before Merel's desertion. Then, she didn't run away after all?
-
-**Yermolai**：Nah, the date's fake. Creius wrote up this "secret order" right in front of me after your report.
-
-**Yermolai**：The seal on the signature hadn't even dried when I set out.
-
-A little paperwork filed after the fact. Should be harmless.
-
-**Marsha**：I see. Are you sure you should've told me this?
-
-Yermolai's face darkens unexpectedly.
-
-**Yermolai**：We're on the same team.
-
-**Yermolai**：If we can't trust each other, we'll all end up in the ditch when s**t hits the fan. Know what I mean?
-
-**Marsha**：You make a good point. Merel's still resting. Should I call for her now?
-
-**Merel**：I-I'm here.
-
-The deserter, spared for now by this "secret order," peeks out from behind Marsha with a sheepish look on her face.
-
-Yermolai tilts his chin at her.
-
-**Yermolai**：Your days of fluttering under a babysitter's wings have come to an end, Blackbird. You may be off the Foundation's hook, but I'm afraid some form of internal punishment within the squad is inevitable.
-
-**Merel**：Internal punishment?
-
-Hearing this, Merel takes a slow step back.
-
-**Yermolai**：Don't think you can get away again.
-
-Like catching a rabbit, the man pulls Merel out from behind the knight.
-
-**Merel**：Naah!
-
-**Marsha**：Hey, go easy on her!
-
-**Yermolai**：I'll be keeping tabs on her from now on, Marsha. Even got a tracking serum. Creius's order.
-
-**Marsha**：Tracking serum?
-
-**Yermolai**：Yeah, goof-juice invented by some eggheads. Still in development, actually. Our little runaway will make the perfect lab rat.
-
-**Merel**：I won't run again. Trust me. I swear!
-
-**Yermolai**：Keep that voice down. You trying to tell the entire world you're a deserter? Or you looking for a taste of Dumbitter Potion?
-
-**Merel**：N-No.
-
-She bites her lip.
-
-Marsha gives her a light pat on the shoulder.
-
-**Marsha**：Relax. I'll be traveling back with you.
-
-**Andreas**：*neigh*
-
-**Merel**：Huh?
-
-A black warhorse trots over from down the street, his old friend beside him.
-
-**Charon**：It is good that you've returned to your friends, Merel. May your journey ahead be a safe one.
-
-**Charon**：And thank you, Marsha. Tending to this broken body must have taken a great toll on you. I am sorry for any pain it caused.
-
-**Marsha**：Please, don't think of it that way, Charon. I can handle my arcane skills. I'm just relieved that you're back on your feet.
-
-**Yermolai**：Gotta say, I was surprised to hear you'd made it out this way, gravedigger. Paravyan told me it was you who covered Merel's tracks.
-
-**Merel**：W-Wait! Leave Charon out of this! I asked, I mean, I forced him to help me!
-
-**Yermolai**：What's got you so worked up? All you did was follow Creius's orders and cover your tracks, right?
-
-**Merel**：Umm, yeah, no, wait, did I?
-
-**Yermolai**：Yeah, you did, and keep that in mind if anyone asks.
-
-**Merel**：O-Okay.
-
-Charon, struggling to follow the conversation among the "XII" Squad, gives up trying.
-
-**Charon**：Life must flee death. It is our most basic instinct. Death is impartial, unstoppable. No creature should be punished for running from its shadow.
-
-**Yermolai**：Sure, sure. Don't worry. I'll make sure our friend here stays safe and sound.
-
-**Charon**：A small hope in this gray world. Now, there is more work to be done.
-
-**Marsha**：You're leaving again, Charon?
-
-**Merel**：Why don't you join us at the—
-
-"Foundation" catches in her throat.
-
-**Merel**：N-Never mind.
-
-**Merel**：I hope I see you again, Charon, though maybe not on another battlefield. I'd be happy to never see another corpse in my life.
-
-**Merel**：I'll miss you too, Andreas.
-
-Merel stands on tiptoes, wrapping her arms around Andreas's neck, and presses her cheek to his rough mane.
-
-**Merel**：Goodbye, friends! I've made so many happy memories with you, well, aside from the drowning.
-
-**Merel**：I'll miss you from the bottom of my heart!
-
-**Andreas**：Neigh ...
-
-**Charon**：May our reunion come in a more peaceful time.
-
-Leading Andreas by the reins, Charon makes his way out of the city.
-
-They disappear into the winter grassland, returning to the long, hard road they must walk.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Administrative Complaint
 
@@ -11511,7 +6820,7 @@ They disappear into the winter grassland, returning to the long, hard road they 
 
 **Merel：** Yermolai, wait ... About that tracking serum thing—you were joking, right?
 
-**Yermolai：** Hey, Merel. You're two hours later than yesterday. Maybe it's you who should be using a tracking serum on me, eh?
+**Yermolai：** Hey, Merel. You're two hours later than yesterday. Maybe it's you who should be using a tracking serum on <em>me</em>, eh?
 
 **Merel：** I get it. There's no such thing as a tracking serum, is there?
 
@@ -11543,8 +6852,6 @@ They disappear into the winter grassland, returning to the long, hard road they 
 
 END OF DIALOGUE
 
-
-
 ---
 
 <a id="episode-11224"></a>
@@ -11553,218 +6860,214 @@ END OF DIALOGUE
 > After the dust settles, he makes the decision.
 
 <!-- reader-body:start -->
-> **Title card：** The Day of Departure
+<em>The streets of Bereggrad are packed. The people hug and laugh, and the soldiers drink and sing to their hard-won victory.</em>
 
-The streets of Bereggrad are packed. The people hug and laugh, and the soldiers drink and sing to their hard-won victory.
+<em>But deep below the church, in a room from another age, there is nothing but silence.</em>
 
-But deep below the church, in a room from another age, there is nothing but silence.
+<strong>Vertin:</strong> ...
 
-**Vertin:** ...
+<em>The white marble chair is smooth and cold. The touch of a fingertip sends a distant call across time and space.</em>
 
-The white marble chair is smooth and cold. The touch of a fingertip sends a distant call across time and space.
+<strong>Vertin:</strong> Is it really you?
 
-**Vertin:** Is it really you?
+<strong>Vertin:</strong> Ah!
 
-**Vertin:** Ah!
+<em>She sits, and a pain prickles through her skin, a pain that is not her own.</em>
 
-She sits, and a pain prickles through her skin, a pain that is not her own.
+<strong>Vertin:</strong> What have you been through?
 
-**Vertin:** What have you been through?
+<strong>Vertin:</strong> Where are you?
 
-**Vertin:** Where are you?
+<em>Shh. We should let her get some rest.</em>
 
-Shh. We should let her get some rest.
+<strong>Vertin:</strong> ...
 
-**Vertin:** ...
+<em>Vertin.</em>
 
-Vertin.
+<strong>Vertin:</strong> Who are you?
 
-**Vertin:** Who are you?
+<em>We all walk our own paths, seeking our own answers.</em>
 
-We all walk our own paths, seeking our own answers.
+<em>But our paths will surely cross again.</em>
 
-But our paths will surely cross again.
+<strong>???:</strong> Timekeeper?
 
-**???:** Timekeeper?
+<strong>Vertin:</strong> ...
 
-**Vertin:** ...
+<em>She gets to her feet, tearing her from those memories and thrusting her back into the real world.</em>
 
-She gets to her feet, tearing her from those memories and thrusting her back into the real world.
+<em>The footsteps that follow carry a note of caution.</em>
 
-The footsteps that follow carry a note of caution.
+<strong>Igor:</strong> This room had always been locked to me, but now ... Tch. It is blindingly white.
 
-**Igor:** This room had always been locked to me, but now ... Tch. It is blindingly white.
+<strong>Vertin:</strong> Mr. Igor.
 
-**Vertin:** Mr. Igor.
+<strong>Igor:</strong> I wouldn't sit in that chair. Not unless you know it to be necessary.
 
-**Igor:** I wouldn't sit in that chair. Not unless you know it to be necessary.
+<strong>Vertin:</strong> Urd sat here. I wanted to try it myself.
 
-**Vertin:** Urd sat here. I wanted to try it myself.
+<strong>Igor:</strong> Find anything useful?
 
-**Igor:** Find anything useful?
+<strong>Vertin:</strong> Some documents on the experiment. The person who told me about this room might be interested.
 
-**Vertin:** Some documents on the experiment. The person who told me about this room might be interested.
+<strong>Vertin:</strong> But if you mean to ask about Urd specifically, I haven't learned anything more than I did on my first visit.
 
-**Vertin:** But if you mean to ask about Urd specifically, I haven't learned anything more than I did on my first visit.
+<strong>Vertin:</strong> You were there. What do you know about the experiments in this room? What did they want from her?
 
-**Vertin:** You were there. What do you know about the experiments in this room? What did they want from her?
+<em>Her usually reasoned words come quickly, driven by her hunger for answers.</em>
 
-Her usually reasoned words come quickly, driven by her hunger for answers.
+<strong>Vertin:</strong> What did you do to her?
 
-**Vertin:** What did you do to her?
+<strong>Igor:</strong> The things the Pax House did to Urd ... I'm sure you've pieced it together somehow.
 
-**Igor:** The things the Pax House did to Urd ... I'm sure you've pieced it together somehow.
+<strong>Igor:</strong> After the second "Storm," the Foundation led an effort to build an emergency response system.
 
-**Igor:** After the second "Storm," the Foundation led an effort to build an emergency response system.
+<strong>Igor:</strong> But after Manus Vindictae reared their head and in the wake of the vanishing of two eras, we realized no system could stop the "Storm."
 
-**Igor:** But after Manus Vindictae reared their head and in the wake of the vanishing of two eras, we realized no system could stop the "Storm."
+<strong>Igor:</strong> We needed Urd.
 
-**Igor:** We needed Urd.
+<strong>Vertin:</strong> And you tracked her down, only to find she'd become someone else, an investigative journalist, a humanitarian doctor, anything but the identity you were hoping for.
 
-**Vertin:** And you tracked her down, only to find she'd become someone else, an investigative journalist, a humanitarian doctor, anything but the identity you were hoping for.
+<strong>Vertin:</strong> You tried every method to force that version of her, a blind woman you had no need of, into becoming Urd again, the one from 1999.
 
-**Vertin:** You tried every method to force that version of her, a blind woman you had no need of, into becoming Urd again, the one from 1999.
+<strong>Igor:</strong> We, or the Pax House, believed that ...
 
-**Igor:** We, or the Pax House, believed that ...
+<strong>Igor:</strong> No matter the nature of the "Storm," whether Manus Vindictae forged new psyches from the realm of souls or twisted the entire material world to warp memories on a universal scale ...
 
-**Igor:** No matter the nature of the "Storm," whether Manus Vindictae forged new psyches from the realm of souls or twisted the entire material world to warp memories on a universal scale ...
+<strong>Igor:</strong> The key to every question about the "Storm" was tied up in Urd, the original Urd. The Loop Laboratory and the vessel ensoulment experiments conducted here were dedicated to finding that key.
 
-**Igor:** The key to every question about the "Storm" was tied up in Urd, the original Urd. The Loop Laboratory and the vessel ensoulment experiments conducted here were dedicated to finding that key.
+<strong>Vertin:</strong> Was that your goal to find her and end all this?
 
-**Vertin:** Was that your goal to find her and end all this?
+<strong>Igor:</strong> ...
 
-**Igor:** ...
+<em>The old admiral closes his eyes, either to recall or avoid.</em>
 
-The old admiral closes his eyes, either to recall or avoid.
+<strong>Vertin:</strong> Igor, do you also want to return to the era before the "Storm"?
 
-**Vertin:** Igor, do you also want to return to the era before the "Storm"?
+<em>No reply comes. Igor moves to a corner as if searching for something.</em>
 
-No reply comes. Igor moves to a corner as if searching for something.
+<strong>Igor:</strong> Just as I suspected, they didn't have time to evacuate with these materials.
 
-**Igor:** Just as I suspected, they didn't have time to evacuate with these materials.
+<em>From a pile of disks, he lifts a white book as thick as a dictionary.</em>
 
-From a pile of disks, he lifts a white book as thick as a dictionary.
+<strong>Igor:</strong> Take it.
 
-**Igor:** Take it.
+<strong>Vertin:</strong> It's heavy.
 
-**Vertin:** It's heavy.
+<em>Its surface is as cold and hard as marble.</em>
 
-Its surface is as cold and hard as marble.
+<strong>Igor:</strong> The weight of 43 souls combined.
 
-**Igor:** The weight of 43 souls combined.
+<strong>Vertin:</strong> ...
 
-**Vertin:** ...
+<strong>Igor:</strong> The souls of those whose identities were "displaced" after the "Storm." I abducted them from all around the world—a way to regain my footing among the ranks.
 
-**Igor:** The souls of those whose identities were "displaced" after the "Storm." I abducted them from all around the world—a way to regain my footing among the ranks.
+<strong>Igor:</strong> I placed my trust, my hope even, in the Foundation, believing that these experiments would one day bring back the people I loved.
 
-**Igor:** I placed my trust, my hope even, in the Foundation, believing that these experiments would one day bring back the people I loved.
+<strong>Vertin:</strong> But you chose to walk away.
 
-**Vertin:** But you chose to walk away.
+<strong>Igor:</strong> 43. Each soul left behind a husk. I buried every one of them.
 
-**Igor:** 43. Each soul left behind a husk. I buried every one of them.
+<strong>Igor:</strong> I've buried so many people since the "Storm." I've lost count. I stopped counting.
 
-**Igor:** I've buried so many people since the "Storm." I've lost count. I stopped counting.
+<em>He takes the black cube from his coat and murmurs an incantation. It floats above his palm.</em>
 
-He takes the black cube from his coat and murmurs an incantation. It floats above his palm.
+<strong>Igor:</strong> Arcana's body was annihilated, but Her presence endures.
 
-**Igor:** Arcana's body was annihilated, but Her presence endures.
+<strong>Igor:</strong> Even with my modest lineage, I feel Her presence everywhere, at all times.
 
-**Igor:** Even with my modest lineage, I feel Her presence everywhere, at all times.
+<strong>Igor:</strong> She bestowed on me a "boon" that let my army cross the "Storm." It worked, as She promised.
 
-**Igor:** She bestowed on me a "boon" that let my army cross the "Storm." It worked, as She promised.
+<strong>Igor:</strong> But after leaving Antarctica, the barrier that "boon" created could shelter only one person. I did still use it as a beacon to find a new sanctuary, but it cost us dearly in time and effort.
 
-**Igor:** But after leaving Antarctica, the barrier that "boon" created could shelter only one person. I did still use it as a beacon to find a new sanctuary, but it cost us dearly in time and effort.
+<strong>Igor:</strong> Meanwhile, Krutov seized the opportunity to wreak havoc along the Don.
 
-**Igor:** Meanwhile, Krutov seized the opportunity to wreak havoc along the Don.
+<em>A bitter smile colors Igor's face, and he stops channeling arcane energy into the "boon."</em>
 
-A bitter smile colors Igor's face, and he stops channeling arcane energy into the "boon."
+<strong>Igor:</strong> This is Arcana's mockery of me—the mixed-blood arcanist who dared mimic Noah.
 
-**Igor:** This is Arcana's mockery of me—the mixed-blood arcanist who dared mimic Noah.
+<strong>Vertin:</strong> But you managed to build your own ark, didn't you?
 
-**Vertin:** But you managed to build your own ark, didn't you?
+<em>He gives a dry laugh that is neither a yes nor a no.</em>
 
-He gives a dry laugh that is neither a yes nor a no.
+<em>Then he sets the "boon" down on the white book.</em>
 
-Then he sets the "boon" down on the white book.
+<em>When she reaches out to it, the ever-present threads pull taut, then fade into the air.</em>
 
-When she reaches out to it, the ever-present threads pull taut, then fade into the air.
+<strong>Vertin:</strong> ...?
 
-**Vertin:** ...?
+<strong>Igor:</strong> You are the true savior destined to lead us from the flood. Take it.
 
-**Igor:** You are the true savior destined to lead us from the flood. Take it.
+<strong>Igor:</strong> Back to our deal, Timekeeper. I brought you to this laboratory as promised and told you secrets the Foundation would rather keep hidden.
 
-**Igor:** Back to our deal, Timekeeper. I brought you to this laboratory as promised and told you secrets the Foundation would rather keep hidden.
+<strong>Igor:</strong> Along with this "boon," I believe I have done enough to earn your favor.
 
-**Igor:** Along with this "boon," I believe I have done enough to earn your favor.
+<strong>Vertin:</strong> What is it that you want?
 
-**Vertin:** What is it that you want?
+<strong>Igor:</strong> Only that you consider me a partner in the future, so that we may help each other when the need arises.
 
-**Igor:** Only that you consider me a partner in the future, so that we may help each other when the need arises.
+<strong>Vertin:</strong> I'm still the Timekeeper of the St. Pavlov Foundation. You're betting your life and freedom on nothing more than my favor.
 
-**Vertin:** I'm still the Timekeeper of the St. Pavlov Foundation. You're betting your life and freedom on nothing more than my favor.
+<strong>Igor:</strong> Not my first gamble. I have confidence. You and I share the same enemy in Arcana.
 
-**Igor:** Not my first gamble. I have confidence. You and I share the same enemy in Arcana.
+<strong>Vertin:</strong> ...
 
-**Vertin:** ...
+<strong>Igor:</strong> There's another matter. Krutov has passed the mask trial. He is more dangerous than ever before.
 
-**Igor:** There's another matter. Krutov has passed the mask trial. He is more dangerous than ever before.
+<strong>Igor:</strong> We defeated him at Tamarovka, but there was no sign of his body.
 
-**Igor:** We defeated him at Tamarovka, but there was no sign of his body.
+<strong>Vertin:</strong> So you're suggesting ...
 
-**Vertin:** So you're suggesting ...
+<strong>Igor:</strong> Manus Vindictae lacks leaders with modern military training. I suspect Krutov will become key to their future conflicts with the Foundation.
 
-**Igor:** Manus Vindictae lacks leaders with modern military training. I suspect Krutov will become key to their future conflicts with the Foundation.
+<em>Having left the Timekeeper to her devices, Igor slips past the street celebrations and leaves Bereggrad.</em>
 
-Having left the Timekeeper to her devices, Igor slips past the street celebrations and leaves Bereggrad.
+<strong>Moldir:</strong> Father.
 
-**Moldir:** Father.
+<strong>Igor:</strong> As you said, Moldir, the Timekeeper is unlike most of her colleagues.
 
-**Igor:** As you said, Moldir, the Timekeeper is unlike most of her colleagues.
+<em>A soft laugh comes through the communicator. The events at the South Pole are still fresh in her mind.</em>
 
-A soft laugh comes through the communicator. The events at the South Pole are still fresh in her mind.
+<strong>Moldir:</strong> She is a truly extraordinary young woman. Based on my collaboration with her team in Antarctica, I'm sure she has prospects beyond the Foundation.
 
-**Moldir:** She is a truly extraordinary young woman. Based on my collaboration with her team in Antarctica, I'm sure she has prospects beyond the Foundation.
+<strong>Moldir:</strong> I hope your meeting brought something of value.
 
-**Moldir:** I hope your meeting brought something of value.
+<strong>Igor:</strong> It did, to my surprise.
 
-**Igor:** It did, to my surprise.
+<strong>Igor:</strong> Recall all personnel on the field to the sanctuary. We need to accelerate recruitment and redeployment.
 
-**Igor:** Recall all personnel on the field to the sanctuary. We need to accelerate recruitment and redeployment.
+<em>Moldir is temporarily rendered silent by the abruptness of this order.</em>
 
-Moldir is temporarily rendered silent by the abruptness of this order.
+<strong>Moldir:</strong> Yes, Father.
 
-**Moldir:** Yes, Father.
+<strong>Igor:</strong> Let the residents of any nearby villages join us if they wish. We need all the strength we can muster.
 
-**Igor:** Let the residents of any nearby villages join us if they wish. We need all the strength we can muster.
+<strong>Moldir:</strong> All of them?
 
-**Moldir:** All of them?
+<strong>Igor:</strong> Civilian or soldier, human or arcanist—take them all in.
 
-**Igor:** Civilian or soldier, human or arcanist—take them all in.
+<em>The admiral answers with unwavering conviction.</em>
 
-The admiral answers with unwavering conviction.
+<strong>Igor:</strong> And keep an eye on Ptolemy until I return.
 
-**Igor:** And keep an eye on Ptolemy until I return.
+<strong>Igor:</strong> And should I not return, command of the Gryphon Legion will be transferred to you.
 
-**Igor:** And should I not return, command of the Gryphon Legion will be transferred to you.
+<strong>Moldir:</strong> Father?
 
-**Moldir:** Father?
+<em>Igor, standing on the bank of the Don, gives the old city one last glance and ends the call.</em>
 
-Igor, standing on the bank of the Don, gives the old city one last glance and ends the call.
+<strong>???:</strong> What's the rush, old man?
 
-**???:** What's the rush, old man?
+<em>A gun muzzle presses to the back of Igor's head.</em>
 
-A gun muzzle presses to the back of Igor's head.
+<strong>Igor:</strong> I've been expecting you, Lieutenant Lilya.
 
-**Igor:** I've been expecting you, Lieutenant Lilya.
+<strong>Lilya:</strong> So you recognize that Ptolemy is a good-for-nothing bastard, then? At least you're a better father than you are a soldier.
 
-**Lilya:** So you recognize that Ptolemy is a good-for-nothing bastard, then? At least you're a better father than you are a soldier.
+<strong>Lilya:</strong> But being a half-decent father won't save you from the crimes you've committed or the lives you've taken.
 
-**Lilya:** But being a half-decent father won't save you from the crimes you've committed or the lives you've taken.
-
-**Lilya:** I said it before, I'll say it again: I will personally escort you to the judgment seat.
+<strong>Lilya:</strong> I said it before, I'll say it again: I will personally escort you to the judgment seat.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Invasion
 
@@ -11804,7 +7107,6 @@ Invasion
 
 ???: What happened has happened. Those bloody footprints can never truly be erased.
 
-
 ---
 
 <a id="episode-11225"></a>
@@ -11813,578 +7115,286 @@ Invasion
 > Another bullet bearing another name falls into a tumbling brass bag.
 
 <!-- reader-body:start -->
-**Zeno Cavalryman I:** Raise your glass to the Zeno Cavalry Corps!
+<strong>Zeno Cavalryman I:</strong> Raise your glass to the Zeno Cavalry Corps!
 
-**Sternova:** To the Corps! To the Flying Witches! And to Bereggrad!
+<strong>Sternova:</strong> To the Corps! To the Flying Witches! And to Bereggrad!
 
-Oak mugs meet in a toast, golden liquor overflowing at their rims.
+<em>Oak mugs meet in a toast, golden liquor overflowing at their rims.</em>
 
-**Alpha Four:** To everyone!
+<strong>Alpha Four:</strong> To everyone!
 
-**Zeno Cavalryman II:** Hmm, this is nothing like the samogon we brew in the village.
+<strong>Zeno Cavalryman II:</strong> Hmm, this is nothing like the samogon we brew in the village.
 
-**Alpha Four:** Too fiery for you?
+<strong>Alpha Four:</strong> Too fiery for you?
 
-**Zeno Cavalryman II:** Not fiery enough!
+<strong>Zeno Cavalryman II:</strong> Not fiery enough!
 
-He drains his mug and lets out a hearty laugh.
+<em>He drains his mug and lets out a hearty laugh.</em>
 
-**Zeno Cavalryman II:** Hit me!
+<strong>Zeno Cavalryman II:</strong> Hit me!
 
-Lilya sits with the celebrants, cheeks flushed, but her eyes still sharp on the sich gates outside the tent.
+<em>Lilya sits with the celebrants, cheeks flushed, but her eyes still sharp on the sich gates outside the tent.</em>
 
-When she sees the Gryphon soldiers leaving in twos and threes, she spits, picks up her broom, and strides out.
+<em>When she sees the Gryphon soldiers leaving in twos and threes, she spits, picks up her broom, and strides out.</em>
 
-**Alpha Four:** Where are you going, Commander? You're the star of this party!
+<strong>Alpha Four:</strong> Where are you going, Commander? You're the star of this party!
 
-**Lilya:** Come on, quit with the titles. Lilya's just fine.
+<strong>Lilya:</strong> Come on, quit with the titles. Lilya's just fine.
 
-**Lilya:** I'm just going to get some more drinks from the city.
+<strong>Lilya:</strong> I'm just going to get some more drinks from the city.
 
-**Sergey:** Oho, flying under the influence? You sure?
+<strong>Sergey:</strong> Oho, flying under the influence? You sure?
 
-**Lilya:** Catch me if you can.
+<strong>Lilya:</strong> Catch me if you can.
 
-The engine flares orange. Her new broom, carrying Lilya and the name Red 38, shoots into the clouds and disappears.
+<em>The engine flares orange. Her new broom, carrying Lilya and the name Red 38, shoots into the clouds and disappears.</em>
 
-The commander examines the trail toward Bereggrad with a puzzled look. Then he lifts the tent flap and steps inside.
+<em>The commander examines the trail toward Bereggrad with a puzzled look. Then he lifts the tent flap and steps inside.</em>
 
-**Commander Ivan:** Where's Lieutenant Lilya off to?
+<strong>Commander Ivan:</strong> Where's Lieutenant Lilya off to?
 
-**Sternova:** The city. Said she'll bring back more drinks.
+<strong>Sternova:</strong> The city. Said she'll bring back more drinks.
 
-Weighing the bottle in his hand, he lapses into silence.
+<em>Weighing the bottle in his hand, he lapses into silence.</em>
 
-**Igor:** I'm afraid there won't be any judgment for me, Lieutenant Lilya.
+<strong>Igor:</strong> I'm afraid there won't be any judgment for me, Lieutenant Lilya.
 
-**Lilya:** Oh yeah? What's got you so confident?
+<strong>Lilya:</strong> Oh yeah? What's got you so confident?
 
-**Igor:** This war between Manus Vindictae and the Foundation will grind on for a long time to come. They won't give the order to arrest me until it ends.
+<strong>Igor:</strong> This war between Manus Vindictae and the Foundation will grind on for a long time to come. They won't give the order to arrest me until it ends.
 
-The gun presses harder against his head.
+<em>The gun presses harder against his head.</em>
 
-An arcanist's skull is like any other. It has no defense against a bullet.
+<em>An arcanist's skull is like any other. It has no defense against a bullet.</em>
 
-**Igor:** They might call us traitors, but still, our names and faces are listed as martyrs in Zeno's Hall of Merit. They know that others doubt, and they fear for their morale.
+<strong>Igor:</strong> They might call us traitors, but still, our names and faces are listed as martyrs in Zeno's Hall of Merit. They know that others doubt, and they fear for their morale.
 
-**Igor:** They know I still live, of course. Even so, the Foundation gains nothing from making an enemy of me, so long as I remain a potential ally.
+<strong>Igor:</strong> They know I still live, of course. Even so, the Foundation gains nothing from making an enemy of me, so long as I remain a potential ally.
 
-The threat brings him no fear. He only answers her anger with measured calm.
+<em>The threat brings him no fear. He only answers her anger with measured calm.</em>
 
-**Igor:** And as a result of my actions in São Paulo, the rift between the Foundation and the various factions of Zeno has been laid bare.
+<strong>Igor:</strong> And as a result of my actions in São Paulo, the rift between the Foundation and the various factions of Zeno has been laid bare.
 
-**Lilya:** Rift?
+<strong>Lilya:</strong> Rift?
 
-Zeno should have been at the front lines of this war with Manus Vindictae, yet the joint command sent them to the Eastern Front.
+<em>Zeno should have been at the front lines of this war with Manus Vindictae, yet the joint command sent them to the Eastern Front.</em>
 
-Lilya knows he speaks the truth.
+<em>Lilya knows he speaks the truth.</em>
 
-**Lilya:** Huh. So if the Foundation put you on trial, it'd be like they're spitting in Zeno's face.
+<strong>Lilya:</strong> Huh. So if the Foundation put you on trial, it'd be like they're spitting in Zeno's face.
 
-She looks up at the sky despite herself.
+<em>She looks up at the sky despite herself.</em>
 
-The Flying Witches she put on patrol pass overhead. Their gray and white Foundation uniforms make them look like fluttering doves.
+<em>The Flying Witches she put on patrol pass overhead. Their gray and white Foundation uniforms make them look like fluttering doves.</em>
 
-**Lilya:** But the Pax House will intervene.
+<strong>Lilya:</strong> But the Pax House will intervene.
 
-**Igor:** Even if their direct intervention would sever all trust between the Foundation and Zeno?
+<strong>Igor:</strong> Even if their direct intervention would sever all trust between the Foundation and Zeno?
 
-**Lilya:** Sever all trust? How?
+<strong>Lilya:</strong> Sever all trust? How?
 
-**Igor:** The last thing Zeno wants is to relive the shame of São Paulo. Likewise, the Foundation has no desire to reveal how deep their network goes.
+<strong>Igor:</strong> The last thing Zeno wants is to relive the shame of São Paulo. Likewise, the Foundation has no desire to reveal how deep their network goes.
 
-**Igor:** If the Pax House intervenes, that delicate balance will crumble.
+<strong>Igor:</strong> If the Pax House intervenes, that delicate balance will crumble.
 
-**Lilya:** Wait, network? Do you mean the soldiers you "dealt with" in São Paulo?
+<strong>Lilya:</strong> Wait, network? Do you mean the soldiers you "dealt with" in São Paulo?
 
-**Igor:** Ten humans and four arcanists refused to join our rebellion.
+<strong>Igor:</strong> Ten humans and four arcanists refused to join our rebellion.
 
-**Igor:** Three were spies we had long sniffed out. As for the rest ...
+<strong>Igor:</strong> Three were spies we had long sniffed out. As for the rest ...
 
-Igor closes his eyes. He won't defend himself any further.
+<em>Igor closes his eyes. He won't defend himself any further.</em>
 
-**Lilya:** Ahhh!
+<strong>Lilya:</strong> Ahhh!
 
-**Lilya:** Bulls\*\*t! They were all our comrades, every one of them!
+<strong>Lilya:</strong> Bulls\*\*t! They were all our comrades, every one of them!
 
-A trembling finger tightens on the trigger.
+<em>A trembling finger tightens on the trigger.</em>
 
-**Lilya:** They fought together with you! Shared their canteens and rations with you!
+<strong>Lilya:</strong> They fought together with you! Shared their canteens and rations with you!
 
-**Lilya:** You could've sent them off somewhere! Could've arrested them, knocked them out, put them to sleep! You had a million ways to pull off your rebellion without killing them!
+<strong>Lilya:</strong> You could've sent them off somewhere! Could've arrested them, knocked them out, put them to sleep! You had a million ways to pull off your rebellion without killing them!
 
-**Lilya:** You chose to murder them! Why?
+<strong>Lilya:</strong> You chose to murder them! Why?
 
-The old man's breath doesn't hasten, but his chest heaves.
+<em>The old man's breath doesn't hasten, but his chest heaves.</em>
 
-**Igor:** The Apostles Brotherhood was watching.
+<strong>Igor:</strong> The Apostles Brotherhood was watching.
 
-**Igor:** To reach a future free from meaningless sacrifices, some cost must be paid.
+<strong>Igor:</strong> To reach a future free from meaningless sacrifices, some cost must be paid.
 
-**Lilya:** So, you used them, ended them so you could go on with the Manus!
+<strong>Lilya:</strong> So, you used them, ended them so you could go on with the Manus!
 
-**Igor:** ...
+<strong>Igor:</strong> ...
 
-**Igor:** Yes.
+<strong>Igor:</strong> Yes.
 
-**Lilya:** You'll pay for what you did!
+<strong>Lilya:</strong> You'll pay for what you did!
 
-**Igor:** I've committed many crimes. I will not run from them. I will be ready to surrender my life when the day comes.
+<strong>Igor:</strong> I've committed many crimes. I will not run from them. I will be ready to surrender my life when the day comes.
 
-**Igor:** But it has not come. Until it does, I will continue to assist the Timekeeper. Her fight is only just beginning.
+<strong>Igor:</strong> But it has not come. Until it does, I will continue to assist the Timekeeper. Her fight is only just beginning.
 
-The wind drops and the grassland falls still. Only the young pilot's breath grows heavier.
+<em>The wind drops and the grassland falls still. Only the young pilot's breath grows heavier.</em>
 
-**Lilya:** ...
+<strong>Lilya:</strong> ...
 
-**Lilya:** Motherf\*\*ker!
+<strong>Lilya:</strong> Motherf\*\*ker!
 
-She flings the revolver to the ground, the wild grass swallowing it.
+<em>She flings the revolver to the ground, the wild grass swallowing it.</em>
 
-**Lilya:** Of all the goddamned arrogance! You're ready to die? No, your death won't fix anything!
+<strong>Lilya:</strong> Of all the goddamned arrogance! You're ready to die? No, your death won't fix anything!
 
-**Lilya:** What about everyone who decided to follow you, huh? What about Lopera? You owe her an explanation!
+<strong>Lilya:</strong> What about everyone who decided to follow you, huh? What about Lopera? You owe her an explanation!
 
-**Lilya:** Damn it! You were right about this old fart, Ivan.
+<strong>Lilya:</strong> Damn it! You were right about this old fart, Ivan.
 
-**Lilya:** He's got a screw loose in the brain. Someone should send him to Mesmer Jr. to sort him out!
+<strong>Lilya:</strong> He's got a screw loose in the brain. Someone should send him to Mesmer Jr. to sort him out!
 
-The commander steps out from behind a rise. Clearly he has been watching, unseen, from the start.
+<em>The commander steps out from behind a rise. Clearly he has been watching, unseen, from the start.</em>
 
-He studies Igor, searching for a trace of the past in his weathered eyes.
+<em>He studies Igor, searching for a trace of the past in his weathered eyes.</em>
 
-**Commander Ivan:** You are a madman, Igor.
+<strong>Commander Ivan:</strong> You are a madman, Igor.
 
-**Commander Ivan:** Except Manus Vindictae, who else dares challenge Zeno and the Foundation?
+<strong>Commander Ivan:</strong> Except Manus Vindictae, who else dares challenge Zeno and the Foundation?
 
-**Commander Ivan:** And now, even the Manus march against you. Your Legion walks amid tigers.
+<strong>Commander Ivan:</strong> And now, even the Manus march against you. Your Legion walks amid tigers.
 
-Igor turns to his old friend with an unusual calm, as if he weren't sinking into a mire.
+<em>Igor turns to his old friend with an unusual calm, as if he weren't sinking into a mire.</em>
 
-**Igor:** Amid tigers? No.
+<strong>Igor:</strong> Amid tigers? No.
 
-**Igor:** My Legion soars high above, like the indomitable gryphon.
+<strong>Igor:</strong> My Legion soars high above, like the indomitable gryphon.
 
-**Igor:** My children will rend their foes with claws and guard their friends with wings, and they will bear the ark safely through the currents of time.
+<strong>Igor:</strong> My children will rend their foes with claws and guard their friends with wings, and they will bear the ark safely through the currents of time.
 
-**Lilya:** Don't flatter yourself.
+<strong>Lilya:</strong> Don't flatter yourself.
 
-Lilya spits.
+<em>Lilya spits.</em>
 
-**Lilya:** Nothing you do will ever be enough to atone for what you've done.
+<strong>Lilya:</strong> Nothing you do will ever be enough to atone for what you've done.
 
-**Commander Ivan:** Agreed. Still, none can deny his deeds in Antarctica and Bereggrad.
+<strong>Commander Ivan:</strong> Agreed. Still, none can deny his deeds in Antarctica and Bereggrad.
 
-**Lilya:** Antarctica ...
+<strong>Lilya:</strong> Antarctica ...
 
-**Lilya:** I heard from the captain that Ulrich bypassed the Manus troops thanks to Lieutenant Moldir.
+<strong>Lilya:</strong> I heard from the captain that Ulrich bypassed the Manus troops thanks to Lieutenant Moldir.
 
-**Lilya:** That your order?
+<strong>Lilya:</strong> That your order?
 
-**Igor:** No. This was Moldir's choice. I did not intervene, true, but I cannot take any credit for it.
+<strong>Igor:</strong> No. This was Moldir's choice. I did not intervene, true, but I cannot take any credit for it.
 
-**Lilya:** \*sigh\* Stubborn old fart.
+<strong>Lilya:</strong> \*sigh\* Stubborn old fart.
 
-**Lilya:** If you step even one toe out of line, you're dead.
+<strong>Lilya:</strong> If you step even one toe out of line, you're dead.
 
-She mounts her broom. Before starting the engine, she looks back at Igor.
+<em>She mounts her broom. Before starting the engine, she looks back at Igor.</em>
 
-She points up at the Flying Witches in the clouds.
+<em>She points up at the Flying Witches in the clouds.</em>
 
-**Lilya:** We'll be watching you. I will be watching you.
+<strong>Lilya:</strong> We'll be watching you. I will be watching you.
 
-Igor responds with a slow nod.
+<em>Igor responds with a slow nod.</em>
 
-A shapeless anger sits in Lilya's chest. She snorts and tears into the sky.
+<em>A shapeless anger sits in Lilya's chest. She snorts and tears into the sky.</em>
 
-**Commander Ivan:** We were just like her once.
+<strong>Commander Ivan:</strong> We were just like her once.
 
-**Commander Ivan:** Young, unable to ignore anything we saw as unjust, compelled to personally right every wrong.
+<strong>Commander Ivan:</strong> Young, unable to ignore anything we saw as unjust, compelled to personally right every wrong.
 
-**Igor:** But we never put our lives on the line like her, did we? Ah, wait.
+<strong>Igor:</strong> But we never put our lives on the line like her, did we? Ah, wait.
 
-The scar on his brow moves with his smile. Memory does live in those old eyes.
+<em>The scar on his brow moves with his smile. Memory does live in those old eyes.</em>
 
-**Igor:** You did.
+<strong>Igor:</strong> You did.
 
-**Commander Ivan:** So did you.
+<strong>Commander Ivan:</strong> So did you.
 
-**Commander Ivan:** I never thought an old cat like you would change his spots. Not a change I favor, mind.
+<strong>Commander Ivan:</strong> I never thought an old cat like you would change his spots. Not a change I favor, mind.
 
-**Igor:** A river turns foul when it halts. We must all find our way to the ocean.
+<strong>Igor:</strong> A river turns foul when it halts. We must all find our way to the ocean.
 
-Igor steps toward the river, his boot spurs cutting lines in the soft mud at the bank.
+<em>Igor steps toward the river, his boot spurs cutting lines in the soft mud at the bank.</em>
 
-**Igor:** I suspect you were the one that persuaded the lieutenant to leave her gun unloaded.
+<strong>Igor:</strong> I suspect you were the one that persuaded the lieutenant to leave her gun unloaded.
 
-**Commander Ivan:** I owed you for what you did for the Corps.
+<strong>Commander Ivan:</strong> I owed you for what you did for the Corps.
 
-The commander runs an agitated hand through his hair and joins Igor.
+<em>The commander runs an agitated hand through his hair and joins Igor.</em>
 
-**Commander Ivan:** Got a cigarette?
+<strong>Commander Ivan:</strong> Got a cigarette?
 
-**Igor:** I quit back in 99.
+<strong>Igor:</strong> I quit back in 99.
 
-The famed commander of the Zeno Cavalry pulls a handful of grass from a nearby tuft.
+<em>The famed commander of the Zeno Cavalry pulls a handful of grass from a nearby tuft.</em>
 
-**Commander Ivan:** Do you have any idea how many of my silly pups wish to follow you after Tamarovka?
+<strong>Commander Ivan:</strong> Do you have any idea how many of my silly pups wish to follow you after Tamarovka?
 
-**Igor:** I've found a place, somewhere big enough to welcome you and the Corps.
+<strong>Igor:</strong> I've found a place, somewhere big enough to welcome you and the Corps.
 
-**Commander Ivan:** I'm not ready to have a bounty on my head.
+<strong>Commander Ivan:</strong> I'm not ready to have a bounty on my head.
 
-**Igor:** But you spoke in this bounty target's defense. What did you say to Lieutenant Lilya?
+<strong>Igor:</strong> But you spoke in this bounty target's defense. What did you say to Lieutenant Lilya?
 
-**Commander Ivan:** I gave her a choice: end your life with a bullet, or let you live bearing the pain of your guilt.
+<strong>Commander Ivan:</strong> I gave her a choice: end your life with a bullet, or let you live bearing the pain of your guilt.
 
-**Igor:** Did you ever consider that I might just be a cold-hearted tyrant? That I feel no guilt at all?
+<strong>Igor:</strong> Did you ever consider that I might just be a cold-hearted tyrant? That I feel no guilt at all?
 
-**Igor:** We've all changed since the "Storm."
+<strong>Igor:</strong> We've all changed since the "Storm."
 
-**Commander Ivan:** I read your letter, old friend.
+<strong>Commander Ivan:</strong> I read your letter, old friend.
 
-**Commander Ivan:** No truth serum could tell me more than it did.
+<strong>Commander Ivan:</strong> No truth serum could tell me more than it did.
 
-**Commander Ivan:** "I tarnished with my own hands the honor we once held dear."
+<strong>Commander Ivan:</strong> "I tarnished with my own hands the honor we once held dear."
 
-**Commander Ivan:** "Molly, please tell Lopera that—"
+<strong>Commander Ivan:</strong> "Molly, please tell Lopera that—"
 
-A dark arcane glow appears by the letter. A shadowy mouth emerges from it, chews it down, and drags it into the void.
+<em>A dark arcane glow appears by the letter. A shadowy mouth emerges from it, chews it down, and drags it into the void.</em>
 
-The jar in Igor's hand flickers. A firefly dims and falls to the bottom.
+<em>The jar in Igor's hand flickers. A firefly dims and falls to the bottom.</em>
 
-**Commander Ivan:** Really? Running your old bones deeper into the ground just to protect your privacy?
+<strong>Commander Ivan:</strong> Really? Running your old bones deeper into the ground just to protect your privacy?
 
-**Igor:** Ha, privacy. I thought you'd never heard of the word!
+<strong>Igor:</strong> Ha, privacy. I thought you'd never heard of the word!
 
-**Commander Ivan:** I didn't mean to pry. The soldiers were getting their letters. Yours was the only one with no name.
+<strong>Commander Ivan:</strong> I didn't mean to pry. The soldiers were getting their letters. Yours was the only one with no name.
 
-**Commander Ivan:** ...
+<strong>Commander Ivan:</strong> ...
 
-**Commander Ivan:** We ride out come morning. We all know that many of us will never return.
+<strong>Commander Ivan:</strong> We ride out come morning. We all know that many of us will never return.
 
-**Commander Ivan:** You still have a chance to come to the sich before we leave.
+<strong>Commander Ivan:</strong> You still have a chance to come to the sich before we leave.
 
-**Igor:** You want me to take those young soldiers in?
+<strong>Igor:</strong> You want me to take those young soldiers in?
 
-**Commander Ivan:** This was never meant to be their war.
+<strong>Commander Ivan:</strong> This was never meant to be their war.
 
-Lilya's aircraft has left a lingering line across the sky.
+<em>Lilya's aircraft has left a lingering line across the sky.</em>
 
-**Commander Ivan:** They deserve to see the new spring.
+<strong>Commander Ivan:</strong> They deserve to see the new spring.
 
-Five days later
+<em>Five days later</em>
 
 Inside the Suitcase
 
-**Irinei:** Located in a Foundation facility, completely confidential, and no field mission application required. You're more thoughtful than I expected, Timekeeper.
+<strong>Irinei:</strong> Located in a Foundation facility, completely confidential, and no field mission application required. You're more thoughtful than I expected, Timekeeper.
 
-**Vertin:** Let's make the most of our time, Mr. Irinei, before our absence draws unnecessary attention.
+<strong>Vertin:</strong> Let's make the most of our time, Mr. Irinei, before our absence draws unnecessary attention.
 
-**Irinei:** Then let's cut to the chase.
+<strong>Irinei:</strong> Then let's cut to the chase.
 
-**Irinei:** About the vessel ensoulment experiments conducted in the Amber Room laboratory.
+<strong>Irinei:</strong> About the vessel ensoulment experiments conducted in the Amber Room laboratory.
 
-**Irinei:** What have you learned?
+<strong>Irinei:</strong> What have you learned?
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** I managed to recover documents detailing the experiment's main procedures. However ...
+<strong>Vertin:</strong> I managed to recover documents detailing the experiment's main procedures. However ...
 
-**Vertin:** I didn't find anything signiﬁcant about Urd.
+<strong>Vertin:</strong> I didn't find anything signiﬁcant about Urd.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Another bullet bearing another name falls into a tumbling brass bag.
-
-> **Title card：** Crime and Punishment
-
-**Zeno Cavalryman I**：Raise your glass to the Zeno Cavalry Corps!
-
-**Sternova**：To the Corps! To the Flying Witches! And to Bereggrad!
-
-Oak mugs meet in a toast, golden liquor overflowing at their rims.
-
-**Alpha Four**：To everyone!
-
-**Zeno Cavalryman II**：Hmm, this is nothing like the samogon we brew in the village.
-
-**Alpha Four**：Too fiery for you?
-
-**Zeno Cavalryman II**：Not fiery enough!
-
-He drains his mug and lets out a hearty laugh.
-
-**Zeno Cavalryman II**：Hit me!
-
-Lilya sits with the celebrants, cheeks flushed, but her eyes still sharp on the sich gates outside the tent.
-
-When she sees the Gryphon soldiers leaving in twos and threes, she spits, picks up her broom, and strides out.
-
-**Alpha Four**：Where are you going, Commander? You're the star of this party!
-
-**Lilya**：Come on, quit with the titles. Lilya's just fine.
-
-**Lilya**：I'm just going to get some more drinks from the city.
-
-**Sergey**：Oho, flying under the influence? You sure?
-
-**Lilya**：Catch me if you can.
-
-The engine flares orange. Her new broom, carrying Lilya and the name Red 38, shoots into the clouds and disappears.
-
-The commander examines the trail toward Bereggrad with a puzzled look. Then he lifts the tent flap and steps inside.
-
-**Commander Ivan**：Where's Lieutenant Lilya off to?
-
-**Sternova**：The city. Said she'll bring back more drinks.
-
-Weighing the bottle in his hand, he lapses into silence.
-
-**Igor**：I'm afraid there won't be any judgment for me, Lieutenant Lilya.
-
-**Lilya**：Oh yeah? What's got you so confident?
-
-**Igor**：This war between Manus Vindictae and the Foundation will grind on for a long time to come. They won't give the order to arrest me until it ends.
-
-The gun presses harder against his head.
-
-An arcanist's skull is like any other. It has no defense against a bullet.
-
-**Igor**：They might call us traitors, but still, our names and faces are listed as martyrs in Zeno's Hall of Merit. They know that others doubt, and they fear for their morale.
-
-**Igor**：They know I still live, of course. Even so, the Foundation gains nothing from making an enemy of me, so long as I remain a potential ally.
-
-The threat brings him no fear. He only answers her anger with measured calm.
-
-**Igor**：And as a result of my actions in São Paulo, the rift between the Foundation and the various factions of Zeno has been laid bare.
-
-**Lilya**：Rift?
-
-Zeno should have been at the front lines of this war with Manus Vindictae, yet the joint command sent them to the Eastern Front.
-
-Lilya knows he speaks the truth.
-
-**Lilya**：Huh. So if the Foundation put you on trial, it'd be like they're spitting in Zeno's face.
-
-She looks up at the sky despite herself.
-
-The Flying Witches she put on patrol pass overhead. Their gray and white Foundation uniforms make them look like fluttering doves.
-
-**Lilya**：But the Pax House will intervene.
-
-**Igor**：Even if their direct intervention would sever all trust between the Foundation and Zeno?
-
-**Lilya**：Sever all trust? How?
-
-**Igor**：The last thing Zeno wants is to relive the shame of São Paulo. Likewise, the Foundation has no desire to reveal how deep their network goes.
-
-**Igor**：If the Pax House intervenes, that delicate balance will crumble.
-
-**Lilya**：Wait, network? Do you mean the soldiers you "dealt with" in São Paulo?
-
-**Igor**：Ten humans and four arcanists refused to join our rebellion.
-
-**Igor**：Three were spies we had long sniffed out. As for the rest ...
-
-Igor closes his eyes. He won't defend himself any further.
-
-**Lilya**：Ahhh!
-
-**Lilya**：Bulls**t! They were all our comrades, every one of them!
-
-A trembling finger tightens on the trigger.
-
-**Lilya**：They fought together with you! Shared their canteens and rations with you!
-
-**Lilya**：You could've sent them off somewhere! Could've arrested them, knocked them out, put them to sleep! You had a million ways to pull off your rebellion without killing them!
-
-**Lilya**：You chose to murder them! Why?
-
-The old man's breath doesn't hasten, but his chest heaves.
-
-**Igor**：The Apostles Brotherhood was watching.
-
-**Igor**：To reach a future free from meaningless sacrifices, some cost must be paid.
-
-**Lilya**：So, you used them, ended them so you could go on with the Manus!
-
-**Igor**：...
-
-**Igor**：Yes.
-
-**Lilya**：You'll pay for what you did!
-
-**Igor**：I've committed many crimes. I will not run from them. I will be ready to surrender my life when the day comes.
-
-**Igor**：But it has not come. Until it does, I will continue to assist the Timekeeper. Her fight is only just beginning.
-
-The wind drops and the grassland falls still. Only the young pilot's breath grows heavier.
-
-**Lilya**：...
-
-**Lilya**：Motherf**ker!
-
-She flings the revolver to the ground, the wild grass swallowing it.
-
-**Lilya**：Of all the goddamned arrogance! You're ready to die? No, your death won't fix anything!
-
-**Lilya**：What about everyone who decided to follow you, huh? What about Lopera? You owe her an explanation!
-
-**Lilya**：Damn it! You were right about this old fart, Ivan.
-
-**Lilya**：He's got a screw loose in the brain. Someone should send him to Mesmer Jr. to sort him out!
-
-The commander steps out from behind a rise. Clearly he has been watching, unseen, from the start.
-
-He studies Igor, searching for a trace of the past in his weathered eyes.
-
-**Commander Ivan**：You are a madman, Igor.
-
-**Commander Ivan**：Except Manus Vindictae, who else dares challenge Zeno and the Foundation?
-
-**Commander Ivan**：And now, even the Manus march against you. Your Legion walks amid tigers.
-
-Igor turns to his old friend with an unusual calm, as if he weren't sinking into a mire.
-
-**Igor**：Amid tigers? No.
-
-**Igor**：My Legion soars high above, like the indomitable gryphon.
-
-**Igor**：My children will rend their foes with claws and guard their friends with wings, and they will bear the ark safely through the currents of time.
-
-**Lilya**：Don't flatter yourself.
-
-Lilya spits.
-
-**Lilya**：Nothing you do will ever be enough to atone for what you've done.
-
-**Commander Ivan**：Agreed. Still, none can deny his deeds in Antarctica and Bereggrad.
-
-**Lilya**：Antarctica ...
-
-**Lilya**：I heard from the captain that Ulrich bypassed the Manus troops thanks to Lieutenant Moldir.
-
-**Lilya**：That your order?
-
-**Igor**：No. This was Moldir's choice. I did not intervene, true, but I cannot take any credit for it.
-
-**Lilya**：*sigh* Stubborn old fart.
-
-**Lilya**：If you step even one toe out of line, you're dead.
-
-She mounts her broom. Before starting the engine, she looks back at Igor.
-
-She points up at the Flying Witches in the clouds.
-
-**Lilya**：We'll be watching you. I will be watching you.
-
-Igor responds with a slow nod.
-
-A shapeless anger sits in Lilya's chest. She snorts and tears into the sky.
-
-**Commander Ivan**：We were just like her once.
-
-**Commander Ivan**：Young, unable to ignore anything we saw as unjust, compelled to personally right every wrong.
-
-**Igor**：But we never put our lives on the line like her, did we? Ah, wait.
-
-The scar on his brow moves with his smile. Memory does live in those old eyes.
-
-**Igor**：You did.
-
-**Commander Ivan**：So did you.
-
-**Commander Ivan**：I never thought an old cat like you would change his spots. Not a change I favor, mind.
-
-**Igor**：A river turns foul when it halts. We must all find our way to the ocean.
-
-Igor steps toward the river, his boot spurs cutting lines in the soft mud at the bank.
-
-**Igor**：I suspect you were the one that persuaded the lieutenant to leave her gun unloaded.
-
-**Commander Ivan**：I owed you for what you did for the Corps.
-
-The commander runs an agitated hand through his hair and joins Igor.
-
-**Commander Ivan**：Got a cigarette?
-
-**Igor**：I quit back in 99.
-
-The famed commander of the Zeno Cavalry pulls a handful of grass from a nearby tuft.
-
-**Commander Ivan**：Do you have any idea how many of my silly pups wish to follow you after Tamarovka?
-
-**Igor**：I've found a place, somewhere big enough to welcome you and the Corps.
-
-**Commander Ivan**：I'm not ready to have a bounty on my head.
-
-**Igor**：But you spoke in this bounty target's defense. What did you say to Lieutenant Lilya?
-
-**Commander Ivan**：I gave her a choice: end your life with a bullet, or let you live bearing the pain of your guilt.
-
-**Igor**：Did you ever consider that I might just be a cold-hearted tyrant? That I feel no guilt at all?
-
-**Igor**：We've all changed since the "Storm."
-
-**Commander Ivan**：I read your letter, old friend.
-
-**Commander Ivan**：No truth serum could tell me more than it did.
-
-**Commander Ivan**："I tarnished with my own hands the honor we once held dear."
-
-**Commander Ivan**："Molly, please tell Lopera that—"
-
-A dark arcane glow appears by the letter. A shadowy mouth emerges from it, chews it down, and drags it into the void.
-
-The jar in Igor's hand flickers. A firefly dims and falls to the bottom.
-
-**Commander Ivan**：Really? Running your old bones deeper into the ground just to protect your privacy?
-
-**Igor**：Ha, privacy. I thought you'd never heard of the word!
-
-**Commander Ivan**：I didn't mean to pry. The soldiers were getting their letters. Yours was the only one with no name.
-
-**Commander Ivan**：...
-
-**Commander Ivan**：We ride out come morning. We all know that many of us will never return.
-
-**Commander Ivan**：You still have a chance to come to the sich before we leave.
-
-**Igor**：You want me to take those young soldiers in?
-
-**Commander Ivan**：This was never meant to be their war.
-
-Lilya's aircraft has left a lingering line across the sky.
-
-**Commander Ivan**：They deserve to see the new spring.
-
-Five days later
-
-> **Title card：** Inside the Suitcase
-
-**Irinei**：Located in a Foundation facility, completely confidential, and no field mission application required. You're more thoughtful than I expected, Timekeeper.
-
-**Vertin**：Let's make the most of our time, Mr. Irinei, before our absence draws unnecessary attention.
-
-**Irinei**：Then let's cut to the chase.
-
-**Irinei**：About the vessel ensoulment experiments conducted in the Amber Room laboratory.
-
-**Irinei**：What have you learned?
-
-**Vertin**：...
-
-**Vertin**：I managed to recover documents detailing the experiment's main procedures. However ...
-
-**Vertin**：I didn't find anything signiﬁcant about Urd.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 

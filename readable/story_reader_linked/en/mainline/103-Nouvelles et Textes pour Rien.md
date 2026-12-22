@@ -36,241 +36,116 @@
 > Hands up and answer the question. A delicate badge will be given to the best student.
 
 <!-- reader-body:start -->
-**???:** What arcanists regard to be more important is the knowledge from another pathway, which is often known as Gnosis. Compared with mankind's knowledge gained from reasoning, what are the features of Gnosis?
+<strong>???:</strong> What arcanists regard to be more important is the knowledge from another pathway, which is often known as Gnosis. Compared with mankind's knowledge gained from reasoning, what are the features of Gnosis?
 
-**???:** Sonetto.
+<strong>???:</strong> Sonetto.
 
-**Sonetto:** Miss, the features of Gnosis are: one, it can not be verified by an independent third party; and two, it is impossible to be comprehended through reasoning.
+<strong>Sonetto:</strong> Miss, the features of Gnosis are: one, it can not be verified by an independent third party; and two, it is impossible to be comprehended through reasoning.
 
-**Instructor:** Exactly. And that's also one of the reasons that the knowledge of the study of arcanum is hard to be accepted by the academic world.
+<strong>Instructor:</strong> Exactly. And that's also one of the reasons that the knowledge of the study of arcanum is hard to be accepted by the academic world.
 
-**Instructor:** The academic research is required to be open to the public and can pass the independent tests, but the unpredictability of arcanum will lead the arcane researches to "methodological agnosticism."
+<strong>Instructor:</strong> The academic research is required to be open to the public and can pass the independent tests, but the unpredictability of arcanum will lead the arcane researches to "methodological agnosticism."
 
-**Instructor:** Thus, all the trainings and the scientific stabilizing appliances that the school provided for you is to overcome the instability of your arcane skill, in order to insure the peace and stability of human world.
+<strong>Instructor:</strong> Thus, all the trainings and the scientific stabilizing appliances that the school provided for you is to overcome the instability of your arcane skill, in order to insure the peace and stability of human world.
 
-**All Students:** May the peace be with us.
+<strong>All Students:</strong> May the peace be with us.
 
-**???:** …
+<strong>???:</strong> …
 
-**???:** Urgh ... I was almost quick enough to answer that question. How could, how could she be so fast …
+<strong>???:</strong> Urgh ... I was almost quick enough to answer that question. How could, how could she be so fast …
 
-**Instructor:** Next question. After the fall of the Roman Empire, the number of arcanists, along with the related literature, had reduced correspondingly. Who can tell us the history of that time in brief?
+<strong>Instructor:</strong> Next question. After the fall of the Roman Empire, the number of arcanists, along with the related literature, had reduced correspondingly. Who can tell us the history of that time in brief?
 
-**???:** Miiiss! Miiiiiiiiss!
+<strong>???:</strong> Miiiss! Miiiiiiiiss!
 
-**Sonetto:** I-I ... Miss, I know this one!
+<strong>Sonetto:</strong> I-I ... Miss, I know this one!
 
-**Instructor:** Sonetto.
+<strong>Instructor:</strong> Sonetto.
 
-**???:** Aww …
+<strong>???:</strong> Aww …
 
-**Sonetto:** As the Roman Empire declined, some arcanists were tempted by their irrational side of their nature and applied Magia Naturalis in warfare and disputes over interests, which irritated the Church and other powers of religion.
+<strong>Sonetto:</strong> As the Roman Empire declined, some arcanists were tempted by their irrational side of their nature and applied Magia Naturalis in warfare and disputes over interests, which irritated the Church and other powers of religion.
 
-**Sonetto:** At that time, people in Europe widely considered arcanum to be the paganism "that collaborates with the demons", hence the trials against arcanists.
+<strong>Sonetto:</strong> At that time, people in Europe widely considered arcanum to be the paganism "that collaborates with the demons", hence the trials against arcanists.
 
-**Sonetto:** In response, arcanists struck back fiercely. However, due to their spontaneous character and the unpredictability of their whereabouts, their communication was unsuccessful during the fight …
+<strong>Sonetto:</strong> In response, arcanists struck back fiercely. However, due to their spontaneous character and the unpredictability of their whereabouts, their communication was unsuccessful during the fight …
 
-**Sonetto:** Both sides struggled in repeated battles. In the end, mankind, jointly led by both their religious and secular leaders, prevailed.
+<strong>Sonetto:</strong> Both sides struggled in repeated battles. In the end, mankind, jointly led by both their religious and secular leaders, prevailed.
 
-**???:** ... Eh?
+<strong>???:</strong> ... Eh?
 
-**???:** That can't be ... That's not how Grandpa told me …
+<strong>???:</strong> That can't be ... That's not how Grandpa told me …
 
-**???:** Miss! She's wrong. I know, I know the right answer!
+<strong>???:</strong> Miss! She's wrong. I know, I know the right answer!
 
-**Instructor:** Alright. Give it a try, Matilda.
+<strong>Instructor:</strong> Alright. Give it a try, Matilda.
 
-**Matilda:** For what I know, it wasn't arcanists who started the war! The attack on Constantinople was waged by lordships in Western Europe to ransack the capital for resources and the literature of arcanum.
+<strong>Matilda:</strong> For what I know, it wasn't arcanists who started the war! The attack on Constantinople was waged by lordships in Western Europe to ransack the capital for resources and the literature of arcanum.
 
-**Matilda:** The nursery rhyme my grandpa sang for me tells me all about it!
+<strong>Matilda:</strong> The nursery rhyme my grandpa sang for me tells me all about it!
 
-**Matilda:** And! Long ago, arcanists weren't called by this name ...
+<strong>Matilda:</strong> And! Long ago, arcanists weren't called by this name ...
 
-**Matilda:** They were once gifted philosophers, diviners, or doctors ... until they were put on the labels of "pagans," "freaks," and "witches" and isolated by their people …
+<strong>Matilda:</strong> They were once gifted philosophers, diviners, or doctors ... until they were put on the labels of "pagans," "freaks," and "witches" and isolated by their people …
 
-**Matilda:** They were entirely forgotten. The next time people saw them, they had this new name—arcanists.
+<strong>Matilda:</strong> They were entirely forgotten. The next time people saw them, they had this new name—arcanists.
 
-**Instructor:** Inspiring. Do you remember its name?
+<strong>Instructor:</strong> Inspiring. Do you remember its name?
 
-**Matilda:** Err ... Grandpa never told me that …
+<strong>Matilda:</strong> Err ... Grandpa never told me that …
 
-**Instructor:** How about the melody? Could you present several lines for the class?
+<strong>Instructor:</strong> How about the melody? Could you present several lines for the class?
 
-**Matilda:** Let me think. It was like ...\*humming\* Emm, that's not it.
+<strong>Matilda:</strong> Let me think. It was like ...\*humming\* Emm, that's not it.
 
-**Matilda:** That's weird ... I-I can't remember it ...
+<strong>Matilda:</strong> That's weird ... I-I can't remember it ...
 
-**Student A:** Haha! Don't remember a thing but still feel confident enough to answer the question. Shame on you, little thing!
+<strong>Student A:</strong> Haha! Don't remember a thing but still feel confident enough to answer the question. Shame on you, little thing!
 
-**Matilda:** I was even humming the rhyme last night! It just ...
+<strong>Matilda:</strong> I was even humming the rhyme last night! It just ...
 
-**Instructor:** Sit down please, Matilda.
+<strong>Instructor:</strong> Sit down please, Matilda.
 
-**Instructor:** Sonetto is correct.
+<strong>Instructor:</strong> Sonetto is correct.
 
-**Instructor:** Matilda, you have just transferred here. It may take you some time to get used to our curriculum.
+<strong>Instructor:</strong> Matilda, you have just transferred here. It may take you some time to get used to our curriculum.
 
-**Instructor:** A rhyme can be used in studying folklore, but it's still different from a formal historical intelligence.
+<strong>Instructor:</strong> A rhyme can be used in studying folklore, but it's still different from a formal historical intelligence.
 
-**Matilda:** ...
+<strong>Matilda:</strong> ...
 
-**Instructor:** Class, please turn to the last question of the test.
+<strong>Instructor:</strong> Class, please turn to the last question of the test.
 
-**Instructor:** After the Ottoman Empire seized control over Constantinople, Georgios Gemistos, a member of our Sharan Commune, also an arcanist and philosopher of the Roman Empire, traveled to Florence.
+<strong>Instructor:</strong> After the Ottoman Empire seized control over Constantinople, Georgios Gemistos, a member of our Sharan Commune, also an arcanist and philosopher of the Roman Empire, traveled to Florence.
 
-**Instructor:** He brought one classical literature of ancient Theurgy into the city, which sparked discussion and later brought about the annual humanists gathering—the Chaldean Conference, where the study of arcanum was debated over its use for mankind development.
+<strong>Instructor:</strong> He brought one classical literature of ancient Theurgy into the city, which sparked discussion and later brought about the annual humanists gathering—the Chaldean Conference, where the study of arcanum was debated over its use for mankind development.
 
-**Instructor:** Who knows the name of this work brought by Gemistos?
+<strong>Instructor:</strong> Who knows the name of this work brought by Gemistos?
 
-**Sonetto:** Miiiss, me, me!
+<strong>Sonetto:</strong> Miiiss, me, me!
 
-**Matilda:** Miss, please!! I know this one. I do know!!!
+<strong>Matilda:</strong> Miss, please!! I know this one. I do know!!!
 
-**Instructor:** ...
+<strong>Instructor:</strong> ...
 
-Her eyes fall on the desk next to Sonetto. There is a short wall made of books on the desktop.
+<em>Her eyes fall on the desk next to Sonetto. There is a short wall made of books on the desktop.</em>
 
-**Instructor:** Vertin, do you know the answer to this question?
+<strong>Instructor:</strong> Vertin, do you know the answer to this question?
 
-**Instructor:** Vertin?
+<strong>Instructor:</strong> Vertin?
 
-**Instructor:** …
+<strong>Instructor:</strong> …
 
-The instructor walks down from the podium.
+<em>The instructor walks down from the podium.</em>
 
-**Instructor:** ... Vertin. She is absent again?
+<strong>Instructor:</strong> ... Vertin. She is absent again?
 
-**Sonetto:** …
+<strong>Sonetto:</strong> …
 
-**Matilda:** Miiiiss, I know the answer!
+<strong>Matilda:</strong> Miiiiss, I know the answer!
 
-**Matilda:** It is Chaldean Oracles!
+<strong>Matilda:</strong> It is Chaldean Oracles!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Hands up and answer the question. A delicate badge will be given to the best student.
-
-> **Title card：** Nouvelles et Textes pour rien
-
-> **Title card：** Chaldea Oracles
-
-**???**：What arcanists regard to be more important is the knowledge from another pathway, which is often known as Gnosis. Compared with mankind's knowledge gained from reasoning, what are the features of Gnosis?
-
-**???**：Sonetto.
-
-**Sonetto**：Miss, the features of Gnosis are: one, it can not be verified by an independent third party; and two, it is impossible to be comprehended through reasoning.
-
-**Instructor**：Exactly. And that's also one of the reasons that the knowledge of the study of arcanum is hard to be accepted by the academic world.
-
-**Instructor**：The academic research is required to be open to the public and can pass the independent tests, but the unpredictability of arcanum will lead the arcane researches to "methodological agnosticism."
-
-**Instructor**：Thus, all the trainings and the scientific stabilizing appliances that the school provided for you is to overcome the instability of your arcane skill, in order to insure the peace and stability of human world.
-
-**All Students**：May the peace be with us.
-
-**???**：…
-
-**???**：Urgh ... I was almost quick enough to answer that question. How could, how could she be so fast …
-
-**Instructor**：Next question. After the fall of the Roman Empire, the number of arcanists, along with the related literature, had reduced correspondingly. Who can tell us the history of that time in brief?
-
-**???**：Miiiss! Miiiiiiiiss!
-
-**Sonetto**：I-I ... Miss, I know this one!
-
-**Instructor**：Sonetto.
-
-**???**：Aww …
-
-**Sonetto**：As the Roman Empire declined, some arcanists were tempted by their irrational side of their nature and applied Magia Naturalis in warfare and disputes over interests, which irritated the Church and other powers of religion.
-
-**Sonetto**：At that time, people in Europe widely considered arcanum to be the paganism "that collaborates with the demons", hence the trials against arcanists.
-
-**Sonetto**：In response, arcanists struck back fiercely. However, due to their spontaneous character and the unpredictability of their whereabouts, their communication was unsuccessful during the fight …
-
-**Sonetto**：Both sides struggled in repeated battles. In the end, mankind, jointly led by both their religious and secular leaders, prevailed.
-
-**???**：... Eh?
-
-**???**：That can't be ... That's not how Grandpa told me …
-
-**???**：Miss! She's wrong. I know, I know the right answer!
-
-**Instructor**：Alright. Give it a try, Matilda.
-
-**Matilda**：For what I know, it wasn't arcanists who started the war! The attack on Constantinople was waged by lordships in Western Europe to ransack the capital for resources and the literature of arcanum.
-
-**Matilda**：The nursery rhyme my grandpa sang for me tells me all about it!
-
-**Matilda**：And! Long ago, arcanists weren't called by this name ...
-
-**Matilda**：They were once gifted philosophers, diviners, or doctors ... until they were put on the labels of "pagans," "freaks," and "witches" and isolated by their people …
-
-**Matilda**：They were entirely forgotten. The next time people saw them, they had this new name—arcanists.
-
-**Instructor**：Inspiring. Do you remember its name?
-
-**Matilda**：Err ... Grandpa never told me that …
-
-**Instructor**：How about the melody? Could you present several lines for the class?
-
-**Matilda**：Let me think. It was like ...*humming* Emm, that's not it.
-
-**Matilda**：That's weird ... I-I can't remember it ...
-
-**Student A**：Haha! Don't remember a thing but still feel confident enough to answer the question. Shame on you, little thing!
-
-**Matilda**：I was even humming the rhyme last night! It just ...
-
-**Instructor**：Sit down please, Matilda.
-
-**Instructor**：Sonetto is correct.
-
-**Instructor**：Matilda, you have just transferred here. It may take you some time to get used to our curriculum.
-
-**Instructor**：A rhyme can be used in studying folklore, but it's still different from a formal historical intelligence.
-
-**Matilda**：...
-
-**Instructor**：Class, please turn to the last question of the test.
-
-**Instructor**：After the Ottoman Empire seized control over Constantinople, Georgios Gemistos, a member of our Sharan Commune, also an arcanist and philosopher of the Roman Empire, traveled to Florence.
-
-**Instructor**：He brought one classical literature of ancient Theurgy into the city, which sparked discussion and later brought about the annual humanists gathering—the Chaldean Conference, where the study of arcanum was debated over its use for mankind development.
-
-**Instructor**：Who knows the name of this work brought by Gemistos?
-
-**Sonetto**：Miiiss, me, me!
-
-**Matilda**：Miss, please!! I know this one. I do know!!!
-
-**Instructor**：...
-
-Her eyes fall on the desk next to Sonetto. There is a short wall made of books on the desktop.
-
-**Instructor**：Vertin, do you know the answer to this question?
-
-**Instructor**：Vertin?
-
-**Instructor**：…
-
-The instructor walks down from the podium.
-
-**Instructor**：... Vertin. She is absent again?
-
-**Sonetto**：…
-
-**Matilda**：Miiiiss, I know the answer!
-
-**Matilda**：It is Chaldean Oracles!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Open Sandwich
 
@@ -362,7 +237,6 @@ Opened Sandwich
 
 ???: Okay, take your suitcase. Now it's time ... Get lost!
 
-
 ### Trail · Trail ② A Dream Ⅰ
 
 - Element：`1030102`
@@ -373,8 +247,6 @@ Opened Sandwich
 
 Thorny, and pure-blooded.
 
-
-
 ---
 
 <a id="episode-10302"></a>
@@ -383,259 +255,126 @@ Thorny, and pure-blooded.
 > Pebbles, frogs, the attic with stinky socks... They're just a teeny tiny part of the whole world.
 
 <!-- reader-body:start -->
-The last class is over.
+<em>The last class is over.</em>
 
-Students leave the classroom with their friends in groups.
+<em>Students leave the classroom with their friends in groups.</em>
 
-**Sonetto:** Goodbye, Miss.
+<strong>Sonetto:</strong> Goodbye, Miss.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Sonetto:** ... I will just take another route.
+<strong>Sonetto:</strong> ... I will just take another route.
 
-**Vertin:** Sonetto!
+<strong>Vertin:</strong> Sonetto!
 
-**Vertin:** Come here.
+<strong>Vertin:</strong> Come here.
 
-**Vertin:** Is my book wall still there? She didn't push it down, right?
+<strong>Vertin:</strong> Is my book wall still there? She didn't push it down, right?
 
-**Sonetto:** She didn't.
+<strong>Sonetto:</strong> She didn't.
 
-**Vertin:** Phew ... she is nice. Unlike the bad potion instructor who turned my books into a puddle of mud ...
+<strong>Vertin:</strong> Phew ... she is nice. Unlike the bad potion instructor who turned my books into a puddle of mud ...
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Vertin:** Oh, right! Guess what I found today?
+<strong>Vertin:</strong> Oh, right! Guess what I found today?
 
-**Vertin:** Here, give me your hand.
+<strong>Vertin:</strong> Here, give me your hand.
 
-**Vertin:** Look, the foreteller of the rain—the Hyla arborea!
+<strong>Vertin:</strong> Look, the foreteller of the rain—the Hyla arborea!
 
-**Vertin:** I caught it through the school's front gate. I even got stung by the electric fence when I took my hands back.
+<strong>Vertin:</strong> I caught it through the school's front gate. I even got stung by the electric fence when I took my hands back.
 
-**Vertin:** It keeps croaking in my pocket! Look, it's still raining outside.
+<strong>Vertin:</strong> It keeps croaking in my pocket! Look, it's still raining outside.
 
-**Sonetto:** Aren't you aware that you've been given a time-out, Ms. Vertin?
+<strong>Sonetto:</strong> Aren't you aware that you've been given a time-out, Ms. Vertin?
 
-**Vertin:** ...?
+<strong>Vertin:</strong> ...?
 
-**Sonetto:** I don't understand ... why you always skip classes.
+<strong>Sonetto:</strong> I don't understand ... why you always skip classes.
 
-**Sonetto:** You know that we are not supposed to pay too much attention to affairs outside the school. Please ... don't bring me these pebbles and frogs anymore.
+<strong>Sonetto:</strong> You know that we are not supposed to pay too much attention to affairs outside the school. Please ... don't bring me these pebbles and frogs anymore.
 
-**Sonetto:** These are ... meaningless.
+<strong>Sonetto:</strong> These are ... meaningless.
 
-**Sonetto:** ... We are born to die martyrs.
+<strong>Sonetto:</strong> ... We are born to die martyrs.
 
-**Vertin:** ... Why? Just because the Student Handbook says so?
+<strong>Vertin:</strong> ... Why? Just because the <em>Student Handbook</em> says so?
 
-**Sonetto:** That's right.
+<strong>Sonetto:</strong> That's right.
 
-**Vertin:** I don't like the handbook. It smells like those stinky socks in the attic.
+<strong>Vertin:</strong> I don't like the handbook. It smells like those stinky socks in the attic.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Vertin:** Sonetto, aren't you really curious about what is outside the school?
+<strong>Vertin:</strong> Sonetto, aren't you really curious about what is outside the school?
 
-**Vertin:** You were also in that parade outside the school before ...
+<strong>Vertin:</strong> You were also in that parade outside the school before ...
 
-**Vertin:** The pebbles, the frogs, the attic with stinky socks ... They're just a teeny tiny part of the whole world. I once met a girl who came to our school ...
+<strong>Vertin:</strong> The pebbles, the frogs, the attic with stinky socks ... They're just a teeny tiny part of the whole world. I once met a girl who came to our school ...
 
-**Sonetto:** Pl-please stop.
+<strong>Sonetto:</strong> Pl-please stop.
 
-**Sonetto:** These are very dangerous things.
+<strong>Sonetto:</strong> These are very dangerous things.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Sonetto:** The Student Handbook is protecting us.
+<strong>Sonetto:</strong> The <em>Student Handbook</em> is protecting us.
 
-**Sonetto:** It is protecting us from harm and regrets.
+<strong>Sonetto:</strong> It is protecting us from harm and regrets.
 
-**Sonetto:** As the instructors have told us, to live is to lose things around us until the day we lose life itself to death. That's why we should only focus on the supreme missions.
+<strong>Sonetto:</strong> As the instructors have told us, to live is to lose things around us until the day we lose life itself to death. That's why we should only focus on the supreme missions.
 
-**Vertin:** Until the day we lose life itself ...
+<strong>Vertin:</strong> Until the day we lose life itself ...
 
-**Vertin:** To death?
+<strong>Vertin:</strong> To death?
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**???:** \*tut\* Failed.
+<strong>???:</strong> \*tut\* Failed.
 
 Laplace Rehabilitation Center
 
-**???:** Her traumatic segment has been reactivated. Increase the power, stabilize her psychube.
+<strong>???:</strong> Her traumatic segment has been reactivated. Increase the power, stabilize her psychube.
 
-**???:** Try the next dream.
+<strong>???:</strong> Try the next dream.
 
-**Z:** The artificial somnambulism therapy may not work on her, Mesmer.
+<strong>Z:</strong> The artificial somnambulism therapy may not work on her, Mesmer.
 
-**Mesmer Jr.:** Hm? You're here, Madam Z.
+<strong>Mesmer Jr.:</strong> Hm? You're here, Madam Z.
 
-**Mesmer Jr.:** All patients who have the symptoms of stress disorder need to receive treatments in the rehabilitation center. Her trauma level was assessed as Type II. I needed to take responsibility for her health.
+<strong>Mesmer Jr.:</strong> All patients who have the symptoms of stress disorder need to receive treatments in the rehabilitation center. Her trauma level was assessed as Type II. I needed to take responsibility for her health.
 
-**Z:** Back in the year when she became the Timekeeper ... she didn't receive any treatment. I know her well. She has enough power in her to make it through.
+<strong>Z:</strong> Back in the year when she became the Timekeeper ... she didn't receive any treatment. I know her well. She has enough power in her to make it through.
 
-**Mesmer Jr.:** I'm just following orders, madam.
+<strong>Mesmer Jr.:</strong> I'm just following orders, madam.
 
-**Mesmer Jr.:** It's the committee's direct order to treat Vertin.
+<strong>Mesmer Jr.:</strong> It's the committee's direct order to treat Vertin.
 
-**Mesmer Jr.:** If you have anything to say, convince the vice president first.
+<strong>Mesmer Jr.:</strong> If you have anything to say, convince the vice president first.
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Z:** She hasn't had any food for days. Give her a glucose injection. I have a meeting later, so if you would excuse me.
+<strong>Z:</strong> She hasn't had any food for days. Give her a glucose injection. I have a meeting later, so if you would excuse me.
 
-Madam Z takes her thermos cup and leaves the room.
+<em>Madam Z takes her thermos cup and leaves the room.</em>
 
-The ward becomes silent again. There are barely any other sounds except the slight electrical buzzing.
+<em>The ward becomes silent again. There are barely any other sounds except the slight electrical buzzing.</em>
 
-**Mesmer Jr.:** I did expect you would have learned your lesson in such a long time ...
+<strong>Mesmer Jr.:</strong> I did expect you would have learned your lesson in such a long time ...
 
-**Mesmer Jr.:** Timekeeper ... No, I'm more used to calling you Vertin.
+<strong>Mesmer Jr.:</strong> Timekeeper ... No, I'm more used to calling you Vertin.
 
-**Mesmer Jr.:** I have changed.
+<strong>Mesmer Jr.:</strong> I have changed.
 
-**Mesmer Jr.:** Have you? Are you still suffering from those ... pointless things?
+<strong>Mesmer Jr.:</strong> Have you? Are you still suffering from those ... pointless things?
 
-She shakes her head; her eyes shift onto the screen.
+<em>She shakes her head; her eyes shift onto the screen.</em>
 
-The psychube amplitude is leaping in a repeated, fixed pattern; Vertin doesn't give her response.
+<em>The psychube amplitude is leaping in a repeated, fixed pattern; Vertin doesn't give her response.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Pebbles, frogs, the attic with stinky socks... They're just a teeny tiny part of the whole world.
-
-> **Title card：** Frog and Toffee
-
-The last class is over.
-
-Students leave the classroom with their friends in groups.
-
-**Sonetto**：Goodbye, Miss.
-
-**Sonetto**：...
-
-**Vertin**：...
-
-**Sonetto**：... I will just take another route.
-
-**Vertin**：Sonetto!
-
-**Vertin**：Come here.
-
-**Vertin**：Is my book wall still there? She didn't push it down, right?
-
-**Sonetto**：She didn't.
-
-**Vertin**：Phew ... she is nice. Unlike the bad potion instructor who turned my books into a puddle of mud ...
-
-**Sonetto**：...
-
-**Vertin**：Oh, right! Guess what I found today?
-
-**Vertin**：Here, give me your hand.
-
-**Vertin**：Look, the foreteller of the rain—the Hyla arborea!
-
-**Vertin**：I caught it through the school's front gate. I even got stung by the electric fence when I took my hands back.
-
-**Vertin**：It keeps croaking in my pocket! Look, it's still raining outside.
-
-**Sonetto**：Aren't you aware that you've been given a time-out, Ms. Vertin?
-
-**Vertin**：...?
-
-**Sonetto**：I don't understand ... why you always skip classes.
-
-**Sonetto**：You know that we are not supposed to pay too much attention to affairs outside the school. Please ... don't bring me these pebbles and frogs anymore.
-
-**Sonetto**：These are ... meaningless.
-
-**Sonetto**：... We are born to die martyrs.
-
-**Vertin**：... Why? Just because the Student Handbook says so?
-
-**Sonetto**：That's right.
-
-**Vertin**：I don't like the handbook. It smells like those stinky socks in the attic.
-
-**Sonetto**：...
-
-**Vertin**：Sonetto, aren't you really curious about what is outside the school?
-
-**Vertin**：You were also in that parade outside the school before ...
-
-**Vertin**：The pebbles, the frogs, the attic with stinky socks ... They're just a teeny tiny part of the whole world. I once met a girl who came to our school ...
-
-**Sonetto**：Pl-please stop.
-
-**Sonetto**：These are very dangerous things.
-
-**Vertin**：...
-
-**Sonetto**：The Student Handbook is protecting us.
-
-**Sonetto**：It is protecting us from harm and regrets.
-
-**Sonetto**：As the instructors have told us, to live is to lose things around us until the day we lose life itself to death. That's why we should only focus on the supreme missions.
-
-**Vertin**：Until the day we lose life itself ...
-
-**Vertin**：To death?
-
-**Vertin**：...
-
-**???**：*tut* Failed.
-
-> **Title card：** Laplace Rehabilitation Center
-
-**???**：Her traumatic segment has been reactivated. Increase the power, stabilize her psychube.
-
-**???**：Try the next dream.
-
-**Z**：The artificial somnambulism therapy may not work on her, Mesmer.
-
-**Mesmer Jr.**：Hm? You're here, Madam Z.
-
-**Mesmer Jr.**：All patients who have the symptoms of stress disorder need to receive treatments in the rehabilitation center. Her trauma level was assessed as Type II. I needed to take responsibility for her health.
-
-**Z**：Back in the year when she became the Timekeeper ... she didn't receive any treatment. I know her well. She has enough power in her to make it through.
-
-**Mesmer Jr.**：I'm just following orders, madam.
-
-**Mesmer Jr.**：It's the committee's direct order to treat Vertin.
-
-**Mesmer Jr.**：If you have anything to say, convince the vice president first.
-
-**Z**：...
-
-**Z**：She hasn't had any food for days. Give her a glucose injection. I have a meeting later, so if you would excuse me.
-
-Madam Z takes her thermos cup and leaves the room.
-
-The ward becomes silent again. There are barely any other sounds except the slight electrical buzzing.
-
-**Mesmer Jr.**：I did expect you would have learned your lesson in such a long time ...
-
-**Mesmer Jr.**：Timekeeper ... No, I'm more used to calling you Vertin.
-
-**Mesmer Jr.**：I have changed.
-
-**Mesmer Jr.**：Have you? Are you still suffering from those ... pointless things?
-
-She shakes her head; her eyes shift onto the screen.
-
-The psychube amplitude is leaping in a repeated, fixed pattern; Vertin doesn't give her response.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① "Timetable"
 
@@ -647,22 +386,83 @@ The psychube amplitude is leaping in a repeated, fixed pattern; Vertin doesn't g
 
 "Timetable" of Laplace Rehabilitation Center Staff
 
-07:30 a.m. - 08:30 a.m. Patrolled the lobby and the surrounding areas. 08:30 a.m. - 09:30 a.m. Reported for duty at the reception, and received 1 visitor. Reciting the whole employee number? Can anyone actually do that? 09:30 a.m. - 09:35 a.m. Done with breakfast. P.S. the nut scone today was a bit hard. 09:35 a.m. - 12:30 p.m. Reception time. Smile, Sandy, smile. 12:30 p.m. - 01:30 p.m. Lunch time. Roast spinach with potato and roast pork chop. 01:30 p.m. - 02:00 p.m. Reception time. Never had a pork chop this small! 02:00 p.m. - 03:00 p.m. Reception time. Where on earth is the 12th issue of Weird Tales? Who would steal a stupid pulp magazine?! Damn it ... Somebody tell me the ending! 03:00 p.m. - 03:05 p.m. Reception time. Phew, smile, Sandy, smile ... 03:05 p.m. - 04:05 p.m. Reception time. There seems to be uproar in other areas ... Ugh ... I think I need to go to the bathroom. 04:05 p.m. - 04:10 p.m. Reception time. Okay ... Hmm? That was just 5 minutes? Seriously? 04:10 p.m. - 05:30 p.m. Reception time. Amanda should have reported for duty much earlier. She was late for unbelievably 45 minutes last time! 05:30 p.m. - 06:30 p.m. Reception time. Great, she's late ... LATE! For how much longer do I have to sit in this dump today?! 06:30 p.m. - 07:00 p.m. Take a deep breath, Sandy, and smile ... Only 30 minutes to go ... 07:3000 pmm - 13312 App\*\*&^le ... Hea\*&lthy way to dri@#&\*nk every&&hour ... ... 08:00 p.m. - 09:00 p.m. Help, deal with, the, f\*\*cking emergency! Somebody please lock those lunatics!! They are running towards the corridor! **Request for Leave**: Sandy **Time**: 2  3 days **Reason**: Mental trauma!!!
+07:30 a.m. - 08:30 a.m.
 
+Patrolled the lobby and the surrounding areas.
 
-<details>
-<summary>Client transcript</summary>
+08:30 a.m. - 09:30 a.m.
 
-<!-- client-body:start -->
-- Description：A record of a day in Laplace Rehabilitation Center.
-- Action：Try to understand
+Reported for duty at the reception, and received 1 visitor.
 
-> **Title card：** "Timetable" of Laplace Rehabilitation Center Staff
+Reciting the whole employee number? Can anyone actually do that?
 
-07:30 a.m. - 08:30 a.m.<br>Patrolled the lobby and the surrounding areas.<br><br>08:30 a.m. - 09:30 a.m.<br>Reported for duty at the reception, and received 1 visitor.<br>Reciting the whole employee number? Can anyone actually do that?<br><br>09:30 a.m. - 09:35 a.m.<br>Done with breakfast. P.S. the nut scone today was a bit hard.<br><br>09:35 a.m. - 12:30 p.m.<br>Reception time. Smile, Sandy, smile.<br><br>12:30 p.m. - 01:30 p.m.<br>Lunch time. Roast spinach with potato and roast pork chop.<br><br>01:30 p.m. - 02:00 p.m.<br>Reception time. Never had a pork chop this small!<br><br>02:00 p.m. - 03:00 p.m.<br>Reception time. Where on earth is the 12th issue of Weird Tales? Who would steal a stupid pulp magazine?! Damn it ... Somebody tell me the ending!<br><br>03:00 p.m. - 03:05 p.m.<br>Reception time. Phew, smile, Sandy, smile ...<br><br>03:05 p.m. - 04:05 p.m.<br>Reception time. There seems to be uproar in other areas ...<br>Ugh ... I think I need to go to the bathroom.<br><br>04:05 p.m. - 04:10 p.m.<br>Reception time. Okay ... Hmm? That was just 5 minutes? Seriously?<br><br>04:10 p.m. - 05:30 p.m.<br>Reception time. Amanda should have reported for duty much earlier.<br>She was late for unbelievably 45 minutes last time!<br><br>05:30 p.m. - 06:30 p.m.<br>Reception time. Great, she's late ... LATE!<br>For how much longer do I have to sit in this dump today?!<br><br>06:30 p.m. - 07:00 p.m.<br>Take a deep breath, Sandy, and smile ... Only 30 minutes to go ...<br><br>07:3000 pmm - 13312<br>App**&^le ... Hea*<hy way to dri@#&*nk every&&hour ...<br><br>...<br><br>08:00 p.m. - 09:00 p.m.<br>Help, deal with, the, f**cking emergency!<br>Somebody please lock those lunatics!! They are running towards the corridor!<br><br><br>Request for Leave: Sandy<br>Time: 2   3 days<br>Reason: Mental trauma!!!
-<!-- client-body:end -->
+09:30 a.m. - 09:35 a.m.
 
-</details>
+Done with breakfast. P.S. the nut scone today was a bit hard.
+
+09:35 a.m. - 12:30 p.m.
+
+Reception time. Smile, Sandy, smile.
+
+12:30 p.m. - 01:30 p.m.
+
+Lunch time. Roast spinach with potato and roast pork chop.
+
+01:30 p.m. - 02:00 p.m.
+
+Reception time. Never had a pork chop this small!
+
+02:00 p.m. - 03:00 p.m.
+
+Reception time. Where on earth is the 12th issue of Weird Tales? Who would steal a stupid pulp magazine?! Damn it ... Somebody tell me the ending!
+
+03:00 p.m. - 03:05 p.m.
+
+Reception time. Phew, smile, Sandy, smile ...
+
+03:05 p.m. - 04:05 p.m.
+
+Reception time. There seems to be uproar in other areas ...
+
+Ugh ... I think I need to go to the bathroom.
+
+04:05 p.m. - 04:10 p.m.
+
+Reception time. Okay ... Hmm? That was just 5 minutes? Seriously?
+
+04:10 p.m. - 05:30 p.m.
+
+Reception time. Amanda should have reported for duty much earlier.
+
+She was late for unbelievably 45 minutes last time!
+
+05:30 p.m. - 06:30 p.m.
+
+Reception time. Great, she's late ... LATE!
+
+For how much longer do I have to sit in this dump today?!
+
+06:30 p.m. - 07:00 p.m.
+
+Take a deep breath, Sandy, and smile ... Only 30 minutes to go ...
+
+07:3000 pmm - 13312
+
+App\*\*&^le ... Hea\*&lthy way to dri@#&\*nk every&&hour ...
+
+...
+
+08:00 p.m. - 09:00 p.m.
+
+Help, deal with, the, f\*\*cking emergency!
+
+Somebody please lock those lunatics!! They are running towards the corridor!
+
+<strong>Request for Leave</strong>: Sandy
+
+<strong>Time</strong>: <del>2</del>  3 days
+
+<strong>Reason</strong>: Mental trauma!!!
 
 ### Trail · Trail ② Another Dream Ⅱ
 
@@ -676,9 +476,13 @@ The green is yours from now on.
 
 Hyla Arborea
 
-The petite ones that are good at jumping often hang around lakes or groves. They can always make it to under the leaves before the rain drops. That is how the students who paid attention at class locate where they are, And catch them with their own hands.
+The petite ones that are good at jumping often hang around lakes or groves.
 
+They can always make it to under the leaves before the rain drops.
 
+That is how the students who paid attention at class locate where they are,
+
+And catch them with their own hands.
 
 ---
 
@@ -688,155 +492,149 @@ The petite ones that are good at jumping often hang around lakes or groves. They
 > It is immoral to stalk others, and we all know that.
 
 <!-- reader-body:start -->
-> **Title card：** Stalkee
+<strong>Sonetto:</strong> Hello, this is Sonetto, the chief assistant of the Foundation's Timekeeper. My employee number is SF38000000801102Y. Could you please register a visit to Ward 1525 for me?
 
-**Sonetto:** Hello, this is Sonetto, the chief assistant of the Foundation's Timekeeper. My employee number is SF38000000801102Y. Could you please register a visit to Ward 1525 for me?
+<strong>Receptionist:</strong> Please present your ID.
 
-**Receptionist:** Please present your ID.
+<strong>Receptionist:</strong> Hold that crystal with your right hand until the color changes.
 
-**Receptionist:** Hold that crystal with your right hand until the color changes.
+<strong>Sonetto:</strong> O-okay.
 
-**Sonetto:** O-okay.
+<strong>Receptionist:</strong> What is the shape of the sun, a sphere or a cube?
 
-**Receptionist:** What is the shape of the sun, a sphere or a cube?
+<strong>Sonetto:</strong> A sphere.
 
-**Sonetto:** A sphere.
+<strong>Receptionist:</strong> Which is edible, rubber, cabbage, or Carbuncle?
 
-**Receptionist:** Which is edible, rubber, cabbage, or Carbuncle?
+<strong>Sonetto:</strong> Cabbage.
 
-**Sonetto:** Cabbage.
+<strong>Receptionist:</strong> Does the rain come down from the sky or the other way around?
 
-**Receptionist:** Does the rain come down from the sky or the other way around?
+<strong>Sonetto:</strong> ... Can be both.
 
-**Sonetto:** ... Can be both.
+<strong>Receptionist:</strong> You're good to go.
 
-**Receptionist:** You're good to go.
+<strong>Receptionist:</strong> Take these materials with you. The Visitor Guide is between the second page and third page. Go in from the left, turn right twice, and take the lift. Keep walking, and you will see the ward.
 
-**Receptionist:** Take these materials with you. The Visitor Guide is between the second page and third page. Go in from the left, turn right twice, and take the lift. Keep walking, and you will see the ward.
+<strong>Sonetto:</strong> I see. Thank you. Is there anything else I should know?
 
-**Sonetto:** I see. Thank you. Is there anything else I should know?
+<strong>Receptionist:</strong> ...
 
-**Receptionist:** ...
+<strong>Receptionist:</strong> Just leave the number out next time.
 
-**Receptionist:** Just leave the number out next time.
+<strong>Receptionist:</strong> Will you?
 
-**Receptionist:** Will you?
+<strong>Sonetto:</strong> …
 
-**Sonetto:** …
+<em>The receptionist disappears once again behind the counter.</em>
 
-The receptionist disappears once again behind the counter.
+<strong>Sonetto:</strong> The nurses seem busy here.
 
-**Sonetto:** The nurses seem busy here.
+<strong>Sonetto:</strong> The registration is also more rigorous than it was before. I wonder if this is because of the "Storm" ...
 
-**Sonetto:** The registration is also more rigorous than it was before. I wonder if this is because of the "Storm" ...
+<strong>Sonetto:</strong> Turn right again ... hm? But there is only one way and it goes left.
 
-**Sonetto:** Turn right again ... hm? But there is only one way and it goes left.
+<strong>Sonetto:</strong> Did I miss any crossings?
 
-**Sonetto:** Did I miss any crossings?
+<em>Sonetto looks back over her shoulder. A shadow swiftly disappears around the corner.</em>
 
-Sonetto looks back over her shoulder. A shadow swiftly disappears around the corner.
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> What's that?
 
-**Sonetto:** What's that?
+<em>She goes to the corner. There's only a machine with a shaking console.</em>
 
-She goes to the corner. There's only a machine with a shaking console.
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> Maybe I'm seeing things.
 
-**Sonetto:** Maybe I'm seeing things.
+<em>The buildings of Laplace Scientific Computing Center have been cleverly designed.</em>
 
-The buildings of Laplace Scientific Computing Center have been cleverly designed.
+<em>A crossing is hidden in this corner.</em>
 
-A crossing is hidden in this corner.
+<strong>Sonetto:</strong> Hm? So here is the junction to the right ...
 
-**Sonetto:** Hm? So here is the junction to the right ...
+<em>Sonetto walks to the junction and disappears into the light.</em>
 
-Sonetto walks to the junction and disappears into the light.
+<em>Behind her, one of the doors in the hallway opens. A shadow follows her into the light.</em>
 
-Behind her, one of the doors in the hallway opens. A shadow follows her into the light.
+<em>Footsteps. Sometimes near, sometimes far.</em>
 
-Footsteps. Sometimes near, sometimes far.
+<em>It follows Sonetto.</em>
 
-It follows Sonetto.
+<em>Speeding up ...</em>
 
-Speeding up ...
+<em>It speeds up.</em>
 
-It speeds up.
+<em>Slowing down ...</em>
 
-Slowing down ...
+<em>It slows down as well.</em>
 
-It slows down as well.
+<em>Well then ...</em>
 
-Well then ...
+<em>Let's go faster, and faster.</em>
 
-Let's go faster, and faster.
+<em>Until the shoes are about to be lifted out from the ground, and even the ankles are starting to hurt. Go quickly, and more quickly, qui ...</em>
 
-Until the shoes are about to be lifted out from the ground, and even the ankles are starting to hurt. Go quickly, and more quickly, qui ...
+<em>... And now, run!</em>
 
-... And now, run!
+<strong>Sonetto:</strong> Phew ...
 
-**Sonetto:** Phew ...
+<strong>Sonetto:</strong> Press every button here to buy some time ...
 
-**Sonetto:** Press every button here to buy some time ...
+<strong>Sonetto:</strong> Who was that? Could be a disoriented patient ... or a Manus's spy? Or ...
 
-**Sonetto:** Who was that? Could be a disoriented patient ... or a Manus's spy? Or ...
+<strong>Sonetto:</strong> I can't get away from "it."
 
-**Sonetto:** I can't get away from "it."
+<strong>Sonetto:</strong> And I will not bring danger to the Timekeeper.
 
-**Sonetto:** And I will not bring danger to the Timekeeper.
+<strong>Sonetto:</strong> I will catch this person.
 
-**Sonetto:** I will catch this person.
+<em>The elevator stops at the 15th floor. It's rather empty and spacious here.</em>
 
-The elevator stops at the 15th floor. It's rather empty and spacious here.
+<em>One can only hear Sonetto's footsteps, aside from the evergoing automatic broadcasts in the building.</em>
 
-One can only hear Sonetto's footsteps, aside from the evergoing automatic broadcasts in the building.
+<strong>Broadcast:</strong> The rehabilitation Center is established to provide effective medical services and trainings to the patients, for their bodily functions to be restored.
 
-**Broadcast:** The rehabilitation Center is established to provide effective medical services and trainings to the patients, for their bodily functions to be restored.
+<strong>Broadcast:</strong> This center is managed by Laplace Scientific Computing Center; if you have any special requirements or have encountered any suspicious persons, please move to the ground floor lobby for help.
 
-**Broadcast:** This center is managed by Laplace Scientific Computing Center; if you have any special requirements or have encountered any suspicious persons, please move to the ground floor lobby for help.
+<strong>Broadcast:</strong> If you are distant from the lobby, please press the yellow button next to the fire hose cabinets. The security on your floor will come to assist shortly.
 
-**Broadcast:** If you are distant from the lobby, please press the yellow button next to the fire hose cabinets. The security on your floor will come to assist shortly.
+<em>The footsteps appear again.</em>
 
-The footsteps appear again.
+<strong>Sonetto:</strong> They're here.
 
-**Sonetto:** They're here.
+<strong>Sonetto:</strong> I don't see any cabinets ... That's fine.
 
-**Sonetto:** I don't see any cabinets ... That's fine.
+<strong>Broadcast:</strong> If no help or assistance has come to you in time, you may take action to defend yourself. A free wake-up procedure will be administered on any unresponsive persons if any.
 
-**Broadcast:** If no help or assistance has come to you in time, you may take action to defend yourself. A free wake-up procedure will be administered on any unresponsive persons if any.
+<strong>Sonetto:</strong> Good, just what I need.
 
-**Sonetto:** Good, just what I need.
+<strong>Sonetto:</strong> The sanitary trolley is parked at the next turn. I've left the biggest garbage bag on it.
 
-**Sonetto:** The sanitary trolley is parked at the next turn. I've left the biggest garbage bag on it.
+<em>She suddenly speeds up and quickly turns into the corner.</em>
 
-She suddenly speeds up and quickly turns into the corner.
+<strong>???:</strong> ...!
 
-**???:** ...!
+<em>The unknown follower becomes anxious and runs to the corner ...</em>
 
-The unknown follower becomes anxious and runs to the corner ...
+<strong>Sonetto:</strong> Hey ...!
 
-**Sonetto:** Hey ...!
+<strong>???:</strong> Whoaa ...!
 
-**???:** Whoaa ...!
+<strong>Sonetto:</strong> Who are you? Speak up ...! Why are you following me?
 
-**Sonetto:** Who are you? Speak up ...! Why are you following me?
+<strong>???:</strong> Aww ...
 
-**???:** Aww ...
+<em>The follower refuses to respond. It clutches the bag to cover its face and tries desperately to escape.</em>
 
-The follower refuses to respond. It clutches the bag to cover its face and tries desperately to escape.
+<strong>Sonetto:</strong> Stop! You're not getting away!
 
-**Sonetto:** Stop! You're not getting away!
+<em>The bag is struggling with all efforts. This is a battle of dignity.</em>
 
-The bag is struggling with all efforts. This is a battle of dignity.
+<em>Sonetto feels it is slipping away from her grasp, so she pulls out her wand ...</em>
 
-Sonetto feels it is slipping away from her grasp, so she pulls out her wand ...
-
-**Sonetto:** Whoever you are ... May the peace be with us!
-
-
-> **Title card：** TO BE CONTINUED…
-
+<strong>Sonetto:</strong> Whoever you are ... May the peace be with us!
 
 ***
 
@@ -844,9 +642,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-
-
 
 ---
 
@@ -856,149 +651,140 @@ COMBAT:
 > The new blood will rush into the gigantic body, making every effort to serve it.
 
 <!-- reader-body:start -->
-> **Title card：** New Blood
+<strong>Sonetto:</strong> Ma-Matilda ...? It's you?
 
-**Sonetto:** Ma-Matilda ...? It's you?
+<strong>Sonetto:</strong> I'm sorry! I-I ... thought it was someone suspicious, so ...
 
-**Sonetto:** I'm sorry! I-I ... thought it was someone suspicious, so ...
+<strong>Matilda:</strong> ...
 
-**Matilda:** ...
+<em>Matilda buries her face in her palms and shrugs her shoulders.</em>
 
-Matilda buries her face in her palms and shrugs her shoulders.
+<strong>Sonetto:</strong> Matilda ... Are you alright?
 
-**Sonetto:** Matilda ... Are you alright?
+<em>Matilda gives Sonetto a push and steps back. Her face blushes.</em>
 
-Matilda gives Sonetto a push and steps back. Her face blushes.
+<strong>Sonetto:</strong> Um ...!
 
-**Sonetto:** Um ...!
+<strong>Matilda:</strong> Sonetto! How dare you!
 
-**Matilda:** Sonetto! How dare you!
+<strong>Matilda:</strong> Attacked the monitor student in Primary Defense, and disturbed the peace in public, YOU!
 
-**Matilda:** Attacked the monitor student in Primary Defense, and disturbed the peace in public, YOU!
+<strong>Matilda:</strong> As your classmate used-to-be, I'm obliged to stop you from making a scene here and disturbing the patients!
 
-**Matilda:** As your classmate used-to-be, I'm obliged to stop you from making a scene here and disturbing the patients!
+<strong>Matilda:</strong> I'm, I'm here to give you my warning ...
 
-**Matilda:** I'm, I'm here to give you my warning ...
+<em>She suddenly runs towards the other end of the hallway before Sonetto can possibly react to it and do something.</em>
 
-She suddenly runs towards the other end of the hallway before Sonetto can possibly react to it and do something.
+<strong>Sonetto:</strong> Please wait ...!
 
-**Sonetto:** Please wait ...!
+<em>Bump ...!</em>
 
-Bump ...!
+<strong>Matilda:</strong> Ouch!
 
-**Matilda:** Ouch!
+<strong>Mesmer Jr.:</strong> Oh, isn't it the "Sonneteer"? And ... our outstanding graduate.
 
-**Mesmer Jr.:** Oh, isn't it the "Sonneteer"? And ... our outstanding graduate.
+<strong>Mesmer Jr.:</strong> I thought it was some acute mania patient getting out, waiting for my fancy transcranial magnetic stimulation therapy.
 
-**Mesmer Jr.:** I thought it was some acute mania patient getting out, waiting for my fancy transcranial magnetic stimulation therapy.
+<strong>Matilda:</strong> Err ... it hurts.
 
-**Matilda:** Err ... it hurts.
+<strong>Matilda:</strong> Wh-what! Sonneteer?! How would I have anything to do with her ...?!
 
-**Matilda:** Wh-what! Sonneteer?! How would I have anything to do with her ...?!
+<strong>Matilda:</strong> I'm Matilda Bouanich, the Top 3 student in school, the monitor assistant, and the speaker of graceful French!
 
-**Matilda:** I'm Matilda Bouanich, the Top 3 student in school, the monitor assistant, and the speaker of graceful French!
+<strong>Matilda:</strong> None shall forget my name after making the acquaintance of me!
 
-**Matilda:** None shall forget my name after making the acquaintance of me!
+<strong>Mesmer Jr.:</strong> I didn't, but I guess no one will remember the third place.
 
-**Mesmer Jr.:** I didn't, but I guess no one will remember the third place.
+<strong>Matilda:</strong> Wha-
 
-**Matilda:** Wha-
+<strong>Matilda:</strong> Go away, go! Don't stand in my way!
 
-**Matilda:** Go away, go! Don't stand in my way!
+<strong>Sonetto:</strong> Matilda! Please take ...
 
-**Sonetto:** Matilda! Please take ...
+<em>Matilda runs away without looking back. Sonetto stands there, with a handkerchief in her hand. She is about to give it to Matilda.</em>
 
-Matilda runs away without looking back. Sonetto stands there, with a handkerchief in her hand. She is about to give it to Matilda.
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** ...
+<strong>Mesmer Jr.:</strong> She just ran away like that? There is even garbage dust on her hair.
 
-**Mesmer Jr.:** She just ran away like that? There is even garbage dust on her hair.
+<strong>Sonetto:</strong> I didn't know she was the one following me. I shouldn't have acted in haste ...
 
-**Sonetto:** I didn't know she was the one following me. I shouldn't have acted in haste ...
+<strong>Mesmer Jr.:</strong> Alright, get down to business.
 
-**Mesmer Jr.:** Alright, get down to business.
+<strong>Mesmer Jr.:</strong> Sonetto, you are here visiting the timekeeper, right?
 
-**Mesmer Jr.:** Sonetto, you are here visiting the timekeeper, right?
+<strong>Mesmer Jr.:</strong> Follow me.
 
-**Mesmer Jr.:** Follow me.
-
-**Sonetto:** Okay.
+<strong>Sonetto:</strong> Okay.
 
 Joint Committee of SF
 
-**???:** A little bird told me you went to visit Vertin, is that right?
+<strong>???:</strong> A little bird told me you went to visit Vertin, is that right?
 
-**Z:** Yes.
+<strong>Z:</strong> Yes.
 
-**???:** How was she doing?
+<strong>???:</strong> How was she doing?
 
-**Z:** Just like the other patients.
+<strong>Z:</strong> Just like the other patients.
 
-**Z:** Unconscious.
+<strong>Z:</strong> Unconscious.
 
-**???:** Artificial Somnambulism Therapy shall be good for her.
+<strong>???:</strong> Artificial Somnambulism Therapy shall be good for her.
 
-**???:** It's been four years since she became the Timekeeper. She surely needs a break.
+<strong>???:</strong> It's been four years since she became the Timekeeper. She surely needs a break.
 
-**Z:** Yes, and I have no other opinion about this, Madam Vice President.
+<strong>Z:</strong> Yes, and I have no other opinion about this, Madam Vice President.
 
-**Z:** I'm here for another issue.
+<strong>Z:</strong> I'm here for another issue.
 
-Madam Z places a stack of files on the desk.
+<em>Madam Z places a stack of files on the desk.</em>
 
-**Constantine:** The proposal of additional manpower submitted by the House of Integratus ... I have given it consideration. It's not worth a committee hearing.
+<strong>Constantine:</strong> The proposal of additional manpower submitted by the House of Integratus ... I have given it consideration. It's not worth a committee hearing.
 
-**Constantine:** Are you here to talk about dead plans?
+<strong>Constantine:</strong> Are you here to talk about dead plans?
 
-**Z:** Yes, because I have the exact opposite view.
+<strong>Z:</strong> Yes, because I have the exact opposite view.
 
-**Z:** Vertin's suitcase will not be affected by the "Storm," just like the buildings in our headquarters.
+<strong>Z:</strong> Vertin's suitcase will not be affected by the "Storm," just like the buildings in our headquarters.
 
-**Z:** Which means she will soon be able to form a team ... indirectly controlled by the Foundation.
+<strong>Z:</strong> Which means she will soon be able to form a team ... indirectly controlled by the Foundation.
 
-**Z:** I suggest putting her in command of an independent autonomous unit. With enough support, they should soon become another reliable force of the Foundation.
+<strong>Z:</strong> I suggest putting her in command of an independent autonomous unit. With enough support, they should soon become another reliable force of the Foundation.
 
-**Z:** And it also facilitates our relationship with Vertin.
+<strong>Z:</strong> And it also facilitates our relationship with Vertin.
 
-**Constantine:** The people Vertin brought back with her, who are they?
+<strong>Constantine:</strong> The people Vertin brought back with her, who are they?
 
-**Z:** Arcanists who have stable personalities, good command over their arcane skills, and some social experiences.
+<strong>Z:</strong> Arcanists who have stable personalities, good command over their arcane skills, and some social experiences.
 
-**Constantine:** If you ask me, they are some pitiful exiles who lost everything in the "Storm."
+<strong>Constantine:</strong> If you ask me, they are some pitiful exiles who lost everything in the "Storm."
 
-**Constantine:** So desperate, horrified, and overwhelmed, longing for something stable to hold on to.
+<strong>Constantine:</strong> So desperate, horrified, and overwhelmed, longing for something stable to hold on to.
 
-**Constantine:** Vertin is not here. Only the Foundation can give them what they want.
+<strong>Constantine:</strong> Vertin is not here. Only the Foundation can give them what they want.
 
-**Constantine:** But what can they give us in return?
+<strong>Constantine:</strong> But what can they give us in return?
 
-**Constantine:** The innate arbitrariness of arcanists? Or questioning our beliefs of mankind supremacy because they have nobler blood?
+<strong>Constantine:</strong> The innate arbitrariness of arcanists? Or questioning our beliefs of mankind supremacy because they have nobler blood?
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Constantine:** Of course, the Foundation needs new blood. Especially those ...
+<strong>Constantine:</strong> Of course, the Foundation needs new blood. Especially those ...
 
-**Constantine:** who are highly obedient and know the importance of order.
+<strong>Constantine:</strong> who are highly obedient and know the importance of order.
 
-**Constantine:** That's why these poor refugees need no independent unit or autonomy.
+<strong>Constantine:</strong> That's why these poor refugees need no independent unit or autonomy.
 
-**Constantine:** They need the guidance of disciplines, a teaching more comprehensive than what's been given to those naive children in school.
+<strong>Constantine:</strong> They need the guidance of disciplines, a teaching more comprehensive than what's been given to those naive children in school.
 
-**Z:** I see.
+<strong>Z:</strong> I see.
 
-**Z:** What you want is a group of dumb puppets.
+<strong>Z:</strong> What you want is a group of dumb puppets.
 
-**Constantine:** I'm always the optimist in the room, and you know that, Ms. Z.
+<strong>Constantine:</strong> I'm always the optimist in the room, and you know that, Ms. Z.
 
-**Constantine:** This won't so much be a dead plan if one day they can prove they are not some dumb puppets.
-
-> **Title card：** TO BE CONTINUED…
-
-
+<strong>Constantine:</strong> This won't so much be a dead plan if one day they can prove they are not some dumb puppets.
 <!-- reader-body:end -->
-
-
-
 
 ---
 
@@ -1008,73 +794,73 @@ Madam Z places a stack of files on the desk.
 > Bodies breaking down into pieces, in tetrahedrons and cubes. Your head is a pretty octahedron.
 
 <!-- reader-body:start -->
-**Matilda:** \*deep breath\* Easy now, easy ...
+<strong>Matilda:</strong> \*deep breath\* Easy now, easy ...
 
-**Matilda:** I didn't follow anyone. I was just taking a walk in the hallway as usual. SHE was the ill-intentioned one ...
+<strong>Matilda:</strong> I didn't follow anyone. I was just taking a walk in the hallway as usual. SHE was the ill-intentioned one ...
 
-**Matilda:** It was she who jumped on my back!
+<strong>Matilda:</strong> It was she who jumped on my back!
 
-**Matilda:** \*sobbing\*
+<strong>Matilda:</strong> \*sobbing\*
 
-**Matilda:** I must have looked miserable when I got away ...
+<strong>Matilda:</strong> I must have looked miserable when I got away ...
 
-**Matilda:** I just wanted to tell her what I read from the latest divination ... The friends they brought may be in danger ...
+<strong>Matilda:</strong> I just wanted to tell her what I read from the latest divination ... The friends they brought may be in danger ...
 
-**Matilda:** Huh ... Don't know when Vertin would be conscious again. She was ... more or less a remarkable person ...
+<strong>Matilda:</strong> Huh ... Don't know when Vertin would be conscious again. She was ... more or less a remarkable person ...
 
-**Matilda:** Not to mention she is now Sonetto's supervisor! ... Don't know if I should be angry or sad about this.
+<strong>Matilda:</strong> Not to mention she is now Sonetto's supervisor! ... Don't know if I should be angry or sad about this.
 
-**Matilda:** Sonetto must be terribly worried about her ...
+<strong>Matilda:</strong> Sonetto must be terribly worried about her ...
 
-**Matilda:** Wish I could be of some help.
+<strong>Matilda:</strong> Wish I could be of some help.
 
-**Matilda:** It's been a long time since we last met. Her hair has grown and smells nice ...
+<strong>Matilda:</strong> It's been a long time since we last met. Her hair has grown and smells nice ...
 
-**Matilda:** Aaah!! What did I say ...
+<strong>Matilda:</strong> Aaah!! What did I say ...
 
-**Matilda:** Shut it, shut up! You are Matilda, the person who will beat the best in class!
+<strong>Matilda:</strong> Shut it, shut up! You are Matilda, the person who will beat the best in class!
 
-She stops talking to herself and hears the sound of metals clattering near her.
+<em>She stops talking to herself and hears the sound of metals clattering near her.</em>
 
-Then a wind. An ice-cold wind.
+<em>Then a wind. An ice-cold wind.</em>
 
-**???:** Skull ...
+<strong>???:</strong> Skull ...
 
-A weary voice emerges behind her back. It is a man in a patient's gown.
+<em>A weary voice emerges behind her back. It is a man in a patient's gown.</em>
 
-**Matilda:** ...! Who are you?
+<strong>Matilda:</strong> ...! Who are you?
 
-**???:** Your skull is falling. I was picking it up for you.
+<strong>???:</strong> Your skull is falling. I was picking it up for you.
 
-**Matilda:** What are you jibber-jabbering about? Are you a patient here? Where's your assigned care worker?
+<strong>Matilda:</strong> What are you jibber-jabbering about? Are you a patient here? Where's your assigned care worker?
 
-**Patient:** \*sobbing\* ... I saw it, I saw it all. Bodies breaking down into pieces, in tetrahedrons and cubes ... Your head is a pretty octahedron ...
+<strong>Patient:</strong> \*sobbing\* ... I saw it, I saw it all. Bodies breaking down into pieces, in tetrahedrons and cubes ... Your head is a pretty octahedron ...
 
-**Patient:** I can't let your octahedron fall to the ground too. Be careful with your ears ...!
+<strong>Patient:</strong> I can't let your octahedron fall to the ground too. Be careful with your ears ...!
 
-Matilda steps back and moves away from the patient. She notices an iron collar on his neck—a common auxiliary apparatus in the rehabilitation center.
+<em>Matilda steps back and moves away from the patient. She notices an iron collar on his neck—a common auxiliary apparatus in the rehabilitation center.</em>
 
-There is a bunch of keys in his hand, with some red stains on the sharp ends.
+<em>There is a bunch of keys in his hand, with some red stains on the sharp ends.</em>
 
-Luckily, the emergency button in bright yellow is located a few meters away behind him. Matilda takes a deep breath.
+<em>Luckily, the emergency button in bright yellow is located a few meters away behind him. Matilda takes a deep breath.</em>
 
-**Matilda:** Thanks for reminding me. I will take good care of myself.
+<strong>Matilda:</strong> Thanks for reminding me. I will take good care of myself.
 
-**Matilda:** See, this is my orb. Come up. Touch it. What's its shape?
+<strong>Matilda:</strong> See, this is my orb. Come up. Touch it. What's its shape?
 
-**Patient:** This is ...
+<strong>Patient:</strong> This is ...
 
-**Patient:** ... Arrgh!!
+<strong>Patient:</strong> ... Arrgh!!
 
-His fingers turn gray and pale—a sign of frostbite.
+<em>His fingers turn gray and pale—a sign of frostbite.</em>
 
-**Patient:** Aahh ...!!
+<strong>Patient:</strong> Aahh ...!!
 
-He tightens his fingers around the keys, like holding many sharpened knives in his hand, and charges at her wildly.
+<em>He tightens his fingers around the keys, like holding many sharpened knives in his hand, and charges at her wildly.</em>
 
-**Matilda:** Harrumph, I see you didn't learn your lesson then! You have wounded a caretaker and took the keys. I'm obliged to take you down!
+<strong>Matilda:</strong> Harrumph, I see you didn't learn your lesson then! You have wounded a caretaker and took the keys. I'm obliged to take you down!
 
-**Matilda:** May the peace be with us!
+<strong>Matilda:</strong> May the peace be with us!
 
 ***
 
@@ -1082,267 +868,94 @@ COMBAT:
 
 ***
 
-**Sonetto:** The "Storm" took our friend from us.
+<strong>Sonetto:</strong> The "Storm" took our friend from us.
 
-**Sonetto:** In fact, we all knew this would happen. But ... it took place too soon, caught us all off guard.
+<strong>Sonetto:</strong> In fact, we all knew this would happen. But ... it took place too soon, caught us all off guard.
 
-**Mesmer Jr.:** And there were only clothes left?
+<strong>Mesmer Jr.:</strong> And there were only clothes left?
 
-**Sonetto:** ... That's right.
+<strong>Sonetto:</strong> ... That's right.
 
-**Sonetto:** I've looked up the directory of arcanists in the U.S. in 1929. None of their family is on it.
+<strong>Sonetto:</strong> I've looked up the directory of arcanists in the U.S. in 1929. None of their family is on it.
 
-**Sonetto:** She was Greco's biological daughter. Schneider was a pseudonym.
+<strong>Sonetto:</strong> She was Greco's biological daughter. Schneider was a pseudonym.
 
-**Sonetto:** I haven't worked out the reason behind this, but she was indeed ...
+<strong>Sonetto:</strong> I haven't worked out the reason behind this, but she was indeed ...
 
-Sonetto looks confused and painful.
+<em>Sonetto looks confused and painful.</em>
 
-**Sonetto:** A human who casts arcane skills.
+<strong>Sonetto:</strong> A human who casts arcane skills.
 
-**Mesmer Jr.:** Hmm. Thanks for sharing.
+<strong>Mesmer Jr.:</strong> Hmm. Thanks for sharing.
 
-**Mesmer Jr.:** It could help with my disease analysis.
+<strong>Mesmer Jr.:</strong> It could help with my disease analysis.
 
-Mesmer Jr. adds something to her report. She spins around on her swivel.
+<em>Mesmer Jr. adds something to her report. She spins around on her swivel.</em>
 
-**Mesmer Jr.:** Timekeeper has been diagnosed with Type II trauma. Do you know what that means?
+<strong>Mesmer Jr.:</strong> Timekeeper has been diagnosed with Type II trauma. Do you know what that means?
 
-**Sonetto:** I don't know much about psychology ...
+<strong>Sonetto:</strong> I don't know much about psychology ...
 
-**Mesmer Jr.:** It means she had suffered the same traumatic experience repeatedly.
+<strong>Mesmer Jr.:</strong> It means she had suffered the same traumatic experience repeatedly.
 
-**Mesmer Jr.:** Even so, she showed no behavioral or cognitive impairment. Back then, as we held her down and put the helmet on her, she even advised me in an extremely calm manner ...
+<strong>Mesmer Jr.:</strong> Even so, she showed no behavioral or cognitive impairment. Back then, as we held her down and put the helmet on her, she even advised me in an extremely calm manner ...
 
-**Mesmer Jr.:** "I agree with your judgement, but it's just for this time."
+<strong>Mesmer Jr.:</strong> "I agree with your judgement, but it's just for this time."
 
-**Mesmer Jr.:** ... She was the bellwether of the "break-away" incident after all. I'll say she's been well-behaved this time.
+<strong>Mesmer Jr.:</strong> ... She was the bellwether of the "break-away" incident after all. I'll say she's been well-behaved this time.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** I-I thought ... Timekeeper is receiving treatment for her low spirit. But you said you held her down ...
+<strong>Sonetto:</strong> I-I thought ... Timekeeper is receiving treatment for her low spirit. But you said you held her down ...
 
-**Mesmer Jr.:** Oh, that's just another description of the method used for the same purpose. The aim was to ensure Vertin was unconscious and taken back.
+<strong>Mesmer Jr.:</strong> Oh, that's just another description of the method used for the same purpose. The aim was to ensure Vertin was unconscious and taken back.
 
-**Mesmer Jr.:** That's the direct order from the vice president of the committee, Constantine.
+<strong>Mesmer Jr.:</strong> That's the direct order from the vice president of the committee, Constantine.
 
-**Mesmer Jr.:** The order from on high was given on the premise of rational thinking and consideration over pros and cons—you are not questioning the reasoning of mankind, are you?
+<strong>Mesmer Jr.:</strong> The order from on high was given on the premise of rational thinking and consideration over pros and cons—you are not questioning the reasoning of mankind, are you?
 
-**Sonetto:** I am not.
+<strong>Sonetto:</strong> I am not.
 
-**Mesmer Jr.:** Sharing the same set of values is the reason I'd like to share these interesting details with you.
+<strong>Mesmer Jr.:</strong> Sharing the same set of values is the reason I'd like to share these interesting details with you.
 
-**Mesmer Jr.:** Of course, if you were a pure blood human, I would appreciate you more.
+<strong>Mesmer Jr.:</strong> Of course, if you were a pure blood human, I would appreciate you more.
 
-She turns her swivel to the Artificial Somnambulism device.
+<em>She turns her swivel to the Artificial Somnambulism device.</em>
 
-**Mesmer Jr.:** Vertin's magnetic field always maintains a nuanced balance. She barely dreams proactively.
+<strong>Mesmer Jr.:</strong> Vertin's magnetic field always maintains a nuanced balance. She barely dreams proactively.
 
-**Mesmer Jr.:** So, I have to deploy different dreams to search for the very first dream, which reflects the source of her trauma.
+<strong>Mesmer Jr.:</strong> So, I have to deploy different dreams to search for the very first dream, which reflects the source of her trauma.
 
-**Sonetto:** How much longer is this therapy going to take, in your view?
+<strong>Sonetto:</strong> How much longer is this therapy going to take, in your view?
 
-**Mesmer Jr.:** However long it takes. As long as I receive a new order.
+<strong>Mesmer Jr.:</strong> However long it takes. As long as I receive a new order.
 
-Sonetto stands up furiously.
+<em>Sonetto stands up furiously.</em>
 
-**Sonetto:** So none of these have been applied for the Timekeeper's wellbeing.
+<strong>Sonetto:</strong> So none of these have been applied for the Timekeeper's wellbeing.
 
-**Mesmer Jr.:** Yes. What's wrong with you, Sonetto?
+<strong>Mesmer Jr.:</strong> Yes. What's wrong with you, Sonetto?
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** ... I-I don't know.
+<strong>Sonetto:</strong> ... I-I don't know.
 
-**Sonetto:** Sorry, I overreacted. I don't feel quite myself today ...
+<strong>Sonetto:</strong> Sorry, I overreacted. I don't feel quite myself today ...
 
-**Sonetto:** I can't tell what's wrong. Perhaps I ate something bad for breakfast.
+<strong>Sonetto:</strong> I can't tell what's wrong. Perhaps I ate something bad for breakfast.
 
-**Mesmer Jr.:** Go back and rest if you're feeling unwell. Don't be too hard on yourself.
+<strong>Mesmer Jr.:</strong> Go back and rest if you're feeling unwell. Don't be too hard on yourself.
 
-**Sonetto:** Thank you. Please take good care of the Timekeeper. I'll be on my way.
+<strong>Sonetto:</strong> Thank you. Please take good care of the Timekeeper. I'll be on my way.
 
-Mesmer Jr. watches her walk out of the room. There is confusion on her face. She adjusts her cufflinks subconsciously.
+<em>Mesmer Jr. watches her walk out of the room. There is confusion on her face. She adjusts her cufflinks subconsciously.</em>
 
-The screen suddenly lights up.
+<em>The screen suddenly lights up.</em>
 
-Particle groups start to flow on the screen—it is a dream initiated by the owner of the body.
+<em>Particle groups start to flow on the screen—it is a dream initiated by the owner of the body.</em>
 
-**Mesmer Jr.:** Huh?
+<strong>Mesmer Jr.:</strong> Huh?
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Bodies breaking down into pieces, in tetrahedrons and cubes. Your head is a pretty octahedron.
-
-### Segment 1 · `script 100305`
-
-> **Title card：** A Deep Sleep
-
-**Matilda**：*deep breath* Easy now, easy ...
-
-**Matilda**：I didn't follow anyone. I was just taking a walk in the hallway as usual. SHE was the ill-intentioned one ...
-
-**Matilda**：It was she who jumped on my back!
-
-**Matilda**：*sobbing*
-
-**Matilda**：I must have looked miserable when I got away ...
-
-**Matilda**：I just wanted to tell her what I read from the latest divination ... The friends they brought may be in danger ...
-
-**Matilda**：Huh ... Don't know when Vertin would be conscious again. She was ... more or less a remarkable person ...
-
-**Matilda**：Not to mention she is now Sonetto's supervisor! ... Don't know if I should be angry or sad about this.
-
-**Matilda**：Sonetto must be terribly worried about her ...
-
-**Matilda**：Wish I could be of some help.
-
-**Matilda**：It's been a long time since we last met. Her hair has grown and smells nice ...
-
-**Matilda**：Aaah!! What did I say ...
-
-**Matilda**：Shut it, shut up! You are Matilda, the person who will beat the best in class!
-
-She stops talking to herself and hears the sound of metals clattering near her.
-
-Then a wind. An ice-cold wind.
-
-**???**：Skull ...
-
-A weary voice emerges behind her back. It is a man in a patient's gown.
-
-**Matilda**：...! Who are you?
-
-**???**：Your skull is falling. I was picking it up for you.
-
-**Matilda**：What are you jibber-jabbering about? Are you a patient here? Where's your assigned care worker?
-
-**Patient**：*sobbing* ... I saw it, I saw it all. Bodies breaking down into pieces, in tetrahedrons and cubes ... Your head is a pretty octahedron ...
-
-**Patient**：I can't let your octahedron fall to the ground too. Be careful with your ears ...!
-
-Matilda steps back and moves away from the patient. She notices an iron collar on his neck—a common auxiliary apparatus in the rehabilitation center.
-
-There is a bunch of keys in his hand, with some red stains on the sharp ends.
-
-Luckily, the emergency button in bright yellow is located a few meters away behind him. Matilda takes a deep breath.
-
-**Matilda**：Thanks for reminding me. I will take good care of myself.
-
-**Matilda**：See, this is my orb. Come up. Touch it. What's its shape?
-
-**Patient**：This is ...
-
-**Patient**：... Arrgh!!
-
-His fingers turn gray and pale—a sign of frostbite.
-
-**Patient**：Aahh ...!!
-
-He tightens his fingers around the keys, like holding many sharpened knives in his hand, and charges at her wildly.
-
-**Matilda**：Harrumph, I see you didn't learn your lesson then! You have wounded a caretaker and took the keys. I'm obliged to take you down!
-
-**Matilda**：May the peace be with us!
-
-### Segment 2 · `script 100306`
-
-**Sonetto**：The "Storm" took our friend from us.
-
-**Sonetto**：In fact, we all knew this would happen. But ... it took place too soon, caught us all off guard.
-
-**Mesmer Jr.**：And there were only clothes left?
-
-**Sonetto**：... That's right.
-
-**Sonetto**：I've looked up the directory of arcanists in the U.S. in 1929. None of their family is on it.
-
-**Sonetto**：She was Greco's biological daughter. Schneider was a pseudonym.
-
-**Sonetto**：I haven't worked out the reason behind this, but she was indeed ...
-
-Sonetto looks confused and painful.
-
-**Sonetto**：A human who casts arcane skills.
-
-**Mesmer Jr.**：Hmm. Thanks for sharing.
-
-**Mesmer Jr.**：It could help with my disease analysis.
-
-Mesmer Jr. adds something to her report. She spins around on her swivel.
-
-**Mesmer Jr.**：Timekeeper has been diagnosed with Type II trauma. Do you know what that means?
-
-**Sonetto**：I don't know much about psychology ...
-
-**Mesmer Jr.**：It means she had suffered the same traumatic experience repeatedly.
-
-**Mesmer Jr.**：Even so, she showed no behavioral or cognitive impairment. Back then, as we held her down and put the helmet on her, she even advised me in an extremely calm manner ...
-
-**Mesmer Jr.**："I agree with your judgement, but it's just for this time."
-
-**Mesmer Jr.**：... She was the bellwether of the "break-away" incident after all. I'll say she's been well-behaved this time.
-
-**Sonetto**：...
-
-**Sonetto**：I-I thought ... Timekeeper is receiving treatment for her low spirit. But you said you held her down ...
-
-**Mesmer Jr.**：Oh, that's just another description of the method used for the same purpose. The aim was to ensure Vertin was unconscious and taken back.
-
-**Mesmer Jr.**：That's the direct order from the vice president of the committee, Constantine.
-
-**Mesmer Jr.**：The order from on high was given on the premise of rational thinking and consideration over pros and cons—you are not questioning the reasoning of mankind, are you?
-
-**Sonetto**：I am not.
-
-**Mesmer Jr.**：Sharing the same set of values is the reason I'd like to share these interesting details with you.
-
-**Mesmer Jr.**：Of course, if you were a pure blood human, I would appreciate you more.
-
-She turns her swivel to the Artificial Somnambulism device.
-
-**Mesmer Jr.**：Vertin's magnetic field always maintains a nuanced balance. She barely dreams proactively.
-
-**Mesmer Jr.**：So, I have to deploy different dreams to search for the very first dream, which reflects the source of her trauma.
-
-**Sonetto**：How much longer is this therapy going to take, in your view?
-
-**Mesmer Jr.**：However long it takes. As long as I receive a new order.
-
-Sonetto stands up furiously.
-
-**Sonetto**：So none of these have been applied for the Timekeeper's wellbeing.
-
-**Mesmer Jr.**：Yes. What's wrong with you, Sonetto?
-
-**Sonetto**：...!
-
-**Sonetto**：... I-I don't know.
-
-**Sonetto**：Sorry, I overreacted. I don't feel quite myself today ...
-
-**Sonetto**：I can't tell what's wrong. Perhaps I ate something bad for breakfast.
-
-**Mesmer Jr.**：Go back and rest if you're feeling unwell. Don't be too hard on yourself.
-
-**Sonetto**：Thank you. Please take good care of the Timekeeper. I'll be on my way.
-
-Mesmer Jr. watches her walk out of the room. There is confusion on her face. She adjusts her cufflinks subconsciously.
-
-The screen suddenly lights up.
-
-Particle groups start to flow on the screen—it is a dream initiated by the owner of the body.
-
-**Mesmer Jr.**：Huh?
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① For the Sleeper
 
@@ -1354,7 +967,6 @@ Particle groups start to flow on the screen—it is a dream initiated by the own
 
 Trapped in a natural dream, or an artificial one.
 
-
 ### Trail · The Nursery Rhyme that Doesn't Rhyme
 
 - Element：`1030502`
@@ -1365,9 +977,37 @@ A small acorn from a tree with a name.
 
 The Nursery Rhyme that Doesn't Rhyme
 
-George the Oak, George the Oak. An acorn between the branches falls from above. The birdlings fly into the marble cage. Little acorn, please help them. George the Oak, George the Oak. The acorn in the bag is picked up by the child. The huge white umbrella gives it a shelter. Tall canopy, please help them. George the Oak, George the Oak. The acorn buried in the soil falls asleep. The glimmering fireflies slowly approach. Deep tree hole, please help them. George the Oak, George the Oak. The acorn has rooted and is waiting to sprout. The casket has become a lonely boat. Free breeze, please help them.
+George the Oak, George the Oak.
 
+An acorn between the branches falls from above.
 
+The birdlings fly into the marble cage.
+
+Little acorn, please help them.
+
+George the Oak, George the Oak.
+
+The acorn in the bag is picked up by the child.
+
+The huge white umbrella gives it a shelter.
+
+Tall canopy, please help them.
+
+George the Oak, George the Oak.
+
+The acorn buried in the soil falls asleep.
+
+The glimmering fireflies slowly approach.
+
+Deep tree hole, please help them.
+
+George the Oak, George the Oak.
+
+The acorn has rooted and is waiting to sprout.
+
+The casket has become a lonely boat.
+
+Free breeze, please help them.
 
 ---
 
@@ -1377,215 +1017,215 @@ George the Oak, George the Oak. An acorn between the branches falls from above. 
 > So she mustered the courage and jumped high into the air. That was when the seed was planted in her heart.
 
 <!-- reader-body:start -->
-**Principal:** In 388 B.C., standing in the garden paths of the Athens, there was an academia of philosophers.
+<strong>Principal:</strong> In 388 B.C., standing in the garden paths of the Athens, there was an academia of philosophers.
 
-**Principal:** Thirty-six human ideologists present that day were thinking about the ever-present old question, just as you are ...
+<strong>Principal:</strong> Thirty-six human ideologists present that day were thinking about the ever-present old question, just as you are ...
 
-**Principal:** What passes knowledge? What maintains the world's balance?
+<strong>Principal:</strong> What passes knowledge? What maintains the world's balance?
 
-**Principal:** Students, don't forget the exhortation from the philosophers.
+<strong>Principal:</strong> Students, don't forget the exhortation from the philosophers.
 
-**All Students:** Heritage, honor, rationality, responsibility!
+<strong>All Students:</strong> Heritage, honor, rationality, responsibility!
 
-The principal nods. He holds out his hands like a conductor.
+<em>The principal nods. He holds out his hands like a conductor.</em>
 
-**Principal:** This will be your lifelong pursuit.
+<strong>Principal:</strong> This will be your lifelong pursuit.
 
-**All Students:** May the peace be with us. May the peace be with mankind!
+<strong>All Students:</strong> May the peace be with us. May the peace be with mankind!
 
-He's pleased with the responses.
+<em>He's pleased with the responses.</em>
 
-**Principal:** Last year, 45% of our graduates were chosen to work in the St. Pavlov Foundation headquarters. A particular excellent student has even been accepted by the House of Integratus.
+<strong>Principal:</strong> Last year, 45% of our graduates were chosen to work in the St. Pavlov Foundation headquarters. A particular excellent student has even been accepted by the House of Integratus.
 
-**Principal:** The rest of the children, too, have become front-line investigators, staffs of Foundation office in other countries, or professional soldiers, dedicating themselves to the magnificent cause of mankind.
+<strong>Principal:</strong> The rest of the children, too, have become front-line investigators, staffs of Foundation office in other countries, or professional soldiers, dedicating themselves to the magnificent cause of mankind.
 
-**Principal:** For thousands of years, we have taken in countless young arcanists from workhouses and foundling hospitals, and have raised them to be outstanding students and models in every industry.
+<strong>Principal:</strong> For thousands of years, we have taken in countless young arcanists from workhouses and foundling hospitals, and have raised them to be outstanding students and models in every industry.
 
-**Principal:** Soon, you will also be the backbone in preserving world order, and ...
+<strong>Principal:</strong> Soon, you will also be the backbone in preserving world order, and ...
 
-**Principal:** ... Hmm?
+<strong>Principal:</strong> ... Hmm?
 
-There is one student standing out in the neat line of students.
+<em>There is one student standing out in the neat line of students.</em>
 
-She is in the wrong line, or say, she is never in any lines.
+<em>She is in the wrong line, or say, she is never in any lines.</em>
 
-Sandwiched in between two neat lines, she looks like a pipe organ stop that has fallen out of place.
+<em>Sandwiched in between two neat lines, she looks like a pipe organ stop that has fallen out of place.</em>
 
-**Principal:** Do you have any questions, Vertin?
+<strong>Principal:</strong> Do you have any questions, Vertin?
 
-**Vertin:** No.
+<strong>Vertin:</strong> No.
 
-**Principal:** Then why aren't you standing in the line?
+<strong>Principal:</strong> Then why aren't you standing in the line?
 
-**Vertin:** I'm sorry. I just wanted to see you clearly since your speech was so wonderful.
+<strong>Vertin:</strong> I'm sorry. I just wanted to see you clearly since your speech was so wonderful.
 
-The principal watches Vertin walking quietly back to the line.
+<em>The principal watches Vertin walking quietly back to the line.</em>
 
-**Principal:** Vertin, you are the youngest child we've ever taken in. You were just a month old when you came to the school.
+<strong>Principal:</strong> Vertin, you are the youngest child we've ever taken in. You were just a month old when you came to the school.
 
-**Principal:** And by now, you've spent almost 12 years in here.
+<strong>Principal:</strong> And by now, you've spent almost 12 years in here.
 
-**Principal:** I'd like to hear your thoughts since you are the most unique child in the school. Whatever the question or opinion is, I will respond with an answer.
+<strong>Principal:</strong> I'd like to hear your thoughts since you are the most unique child in the school. Whatever the question or opinion is, I will respond with an answer.
 
-She stops.
+<em>She stops.</em>
 
-**Vertin:** ... Any ... question?
+<strong>Vertin:</strong> ... Any ... question?
 
-**Principal:** Of course, as you wish.
+<strong>Principal:</strong> Of course, as you wish.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** What is the "Storm," sir?
+<strong>Vertin:</strong> What is the "Storm," sir?
 
-\*a piercing sound\*
+<em>\*a piercing sound\*</em>
 
 The School Path
 
-**Vertin:** May I ask ... how much further do we have to go?
+<strong>Vertin:</strong> May I ask ... how much further do we have to go?
 
-**Instructor:** What?
+<strong>Instructor:</strong> What?
 
-**Vertin:** Till we get to the guardhouse ...
+<strong>Vertin:</strong> Till we get to the guardhouse ...
 
-**Instructor:** We're almost there. Don't worry.
+<strong>Instructor:</strong> We're almost there. Don't worry.
 
-**Vertin:** Ok.
+<strong>Vertin:</strong> Ok.
 
-**Instructor:** As your punishment, no dinner will be served tonight. You will stay here until tomorrow ... someone picks you up at noon.
+<strong>Instructor:</strong> As your punishment, no dinner will be served tonight. You will stay here until tomorrow ... someone picks you up at noon.
 
-**Vertin:** Ok.
+<strong>Vertin:</strong> Ok.
 
-**Instructor:** I won't ask you how you knew "that word." But you have to promise that you won't mention it again.
+<strong>Instructor:</strong> I won't ask you how you knew "that word." But you have to promise that you won't mention it again.
 
-**Vertin:** I promise.
+<strong>Vertin:</strong> I promise.
 
-**Instructor:** Alright, here we are.
+<strong>Instructor:</strong> Alright, here we are.
 
-**Instructor:** This is not some friendly place. The arcane skills I taught you before may help.
+<strong>Instructor:</strong> This is not some friendly place. The arcane skills I taught you before may help.
 
-**Instructor:** ... I hope you have paid close attention in that class.
+<strong>Instructor:</strong> ... I hope you have paid close attention in that class.
 
-The instructor gently pushs her back.
+<em>The instructor gently pushs her back.</em>
 
-**Instructor:** Get inside. Think carefully, or next time it won't be just confinement.
+<strong>Instructor:</strong> Get inside. Think carefully, or next time it won't be just confinement.
 
 The Guardhouse
 
-A damp, muddy room.
+<em>A damp, muddy room.</em>
 
-Water keeps dropping onto the ground intermittently.
+<em>Water keeps dropping onto the ground intermittently.</em>
 
-The ground is covered by old footprints in disarray.
+<em>The ground is covered by old footprints in disarray.</em>
 
-Buzz, buzz.
+<em>Buzz, buzz.</em>
 
-Something is wiggling in the dark.
+<em>Something is wiggling in the dark.</em>
 
-**Vertin:** This is ...
+<strong>Vertin:</strong> This is ...
 
-**Vertin:** The Shamir worm?!
+<strong>Vertin:</strong> The Shamir worm?!
 
-Under the dim light, these worms, less than two inches, are crawling across the ground towards here.
+<em>Under the dim light, these worms, less than two inches, are crawling across the ground towards here.</em>
 
-**Vertin:** So cool.
+<strong>Vertin:</strong> So cool.
 
-**Vertin:** It's said that the Shamirs are marvelous creatures, even King Solomon searched for them for years. They are incredible engravers—more skilled than the greatest craftsman among human. They can engrave on leaves, metal, and gemstones, build a sacred temple, or destroy a giant vessel.
+<strong>Vertin:</strong> It's said that the Shamirs are marvelous creatures, even King Solomon searched for them for years. They are incredible engravers—more skilled than the greatest craftsman among human. They can engrave on leaves, metal, and gemstones, build a sacred temple, or destroy a giant vessel.
 
-**Vertin:** But now ... they have become tools for punishing naughty kids.
+<strong>Vertin:</strong> But now ... they have become tools for punishing naughty kids.
 
-A round Shamir firstly crawls up her calf, interrupting her thoughts. It starts to do its work.
+<em>A round Shamir firstly crawls up her calf, interrupting her thoughts. It starts to do its work.</em>
 
-**Vertin:** Urgh ...! It hurts.
+<strong>Vertin:</strong> Urgh ...! It hurts.
 
-**Vertin:** There are at least a few hundred Shamirs here ... and they are all moving towards me.
+<strong>Vertin:</strong> There are at least a few hundred Shamirs here ... and they are all moving towards me.
 
-**Vertin:** The instructor did teach two incantations to repel insects, but Shamirs are not any ordinary worms. They are, in fact, a kind of advanced critter. The elementary arcane skills won't work on them ...
+<strong>Vertin:</strong> The instructor did teach two incantations to repel insects, but Shamirs are not any ordinary worms. They are, in fact, a kind of advanced critter. The elementary arcane skills won't work on them ...
 
-**Vertin:** Let alone there are no signs of my arcanum abilities up till now ... Maybe, I'm not an arcanist at all ...
+<strong>Vertin:</strong> Let alone there are no signs of my arcanum abilities up till now ... Maybe, I'm not an arcanist at all ...
 
-The second Shamir has successfully landed on the moon! They are hardworking twins.
+<em>The second Shamir has successfully landed on the moon! They are hardworking twins.</em>
 
-**Vertin:** Ouch ...! Please don't bite me two times in a row!
+<strong>Vertin:</strong> Ouch ...! Please don't bite me two times in a row!
 
-**Vertin:** No, stop, I have to focus now. There must be a way I can think of.
+<strong>Vertin:</strong> No, stop, I have to focus now. There must be a way I can think of.
 
 > **Choice 1：** Look around.
 
-Patting the Shamirs off and thinking.
+<em>Patting the Shamirs off and thinking.</em>
 
-**Vertin:** Water keeps dripping down from the side of the ceiling near the window. But, it hasn't rained for days.
+<strong>Vertin:</strong> Water keeps dripping down from the side of the ceiling near the window. But, it hasn't rained for days.
 
-**Vertin:** Here is a thin layer of mud on the ground. Judging from its volume, it's not likely to be brought in by other children who were once here for confinement.
+<strong>Vertin:</strong> Here is a thin layer of mud on the ground. Judging from its volume, it's not likely to be brought in by other children who were once here for confinement.
 
-**Vertin:** The dripping water has made the ground uneven. For these tiny worms, these descending areas are like impassable gulfs.
+<strong>Vertin:</strong> The dripping water has made the ground uneven. For these tiny worms, these descending areas are like impassable gulfs.
 
-**Vertin:** ... Could the ground be left like this so as to slow down the worms and give us the time to cast incantations?
+<strong>Vertin:</strong> ... Could the ground be left like this so as to slow down the worms and give us the time to cast incantations?
 
-**Vertin:** But why would they gather around my feet ...?
+<strong>Vertin:</strong> But why would they gather around my feet ...?
 
-**Vertin:** Hmm ... This is ...
+<strong>Vertin:</strong> Hmm ... This is ...
 
-It is not mud on the ground. The floor is covered by a heap of grains and corns, which take up one square foot of the room.
+<em>It is not mud on the ground. The floor is covered by a heap of grains and corns, which take up one square foot of the room.</em>
 
-Under such dim lights, one can hardly realize that they are standing on a pile of mushy oat brans and corns.
+<em>Under such dim lights, one can hardly realize that they are standing on a pile of mushy oat brans and corns.</em>
 
-**Vertin:** Is this their food?
+<strong>Vertin:</strong> Is this their food?
 
-**Vertin:** Turns out their route has been planned already.
+<strong>Vertin:</strong> Turns out their route has been planned already.
 
-A yellow wool blanket lies in the other corner of the room. No Shamirs have yet approached there.
+<em>A yellow wool blanket lies in the other corner of the room. No Shamirs have yet approached there.</em>
 
 > **Choice 2：** Need to find a safe spot first.
 
-Patting the Shamirs off and looking around.
+<em>Patting the Shamirs off and looking around.</em>
 
-A yellow wool blanket lies in the other corner of the room. No Shamirs have ever approached there.
+<em>A yellow wool blanket lies in the other corner of the room. No Shamirs have ever approached there.</em>
 
-**Vertin:** Hop to there first.
+<strong>Vertin:</strong> Hop to there first.
 
-**Vertin:** Phew ... Weird, why no Shamirs here?
+<strong>Vertin:</strong> Phew ... Weird, why no Shamirs here?
 
-**Vertin:** Hm? These things sticking to my shoe are ... oat brans?
+<strong>Vertin:</strong> Hm? These things sticking to my shoe are ... oat brans?
 
-Looking back at where she stood seconds ago, some grains are left scattered on the muddy ground.
+<em>Looking back at where she stood seconds ago, some grains are left scattered on the muddy ground.</em>
 
-One can hardly see these with such dim lights.
+<em>One can hardly see these with such dim lights.</em>
 
-**Vertin:** I've jumped over here, but the Shamirs just keep crawling towards the grains.
+<strong>Vertin:</strong> I've jumped over here, but the Shamirs just keep crawling towards the grains.
 
-**Vertin:** Seems that they are not oriented by sounds. What matters to them is the grain.
+<strong>Vertin:</strong> Seems that they are not oriented by sounds. What matters to them is the grain.
 
-**Vertin:** But I can't stay here forever. There are foods in every corner. They will get here sooner or later.
+<strong>Vertin:</strong> But I can't stay here forever. There are foods in every corner. They will get here sooner or later.
 
-Itchiness on the leg. Some Shamirs fall on the wool blanket as Vertin pats them off, and hastily crawl away from the blanket.
+<em>Itchiness on the leg. Some Shamirs fall on the wool blanket as Vertin pats them off, and hastily crawl away from the blanket.</em>
 
-Others are still wandering by the edge of the wool blanket.
+<em>Others are still wandering by the edge of the wool blanket.</em>
 
-**Vertin:** Um, they can't do anything to this wool blanket?
+<strong>Vertin:</strong> Um, they can't do anything to this wool blanket?
 
-**Vertin:** Wool ...
+<strong>Vertin:</strong> Wool ...
 
-**Vertin:** Oh, so that's the case ...
+<strong>Vertin:</strong> Oh, so that's the case ...
 
-**Vertin:** The legend says that the way to store Shamir worms is to wrap them in wool and store them in a container made of lead,
+<strong>Vertin:</strong> The legend says that the way to store Shamir worms is to wrap them in wool and store them in a container made of lead,
 
-**Vertin:** which means the wall of this room should be made of ...
+<strong>Vertin:</strong> which means the wall of this room should be made of ...
 
-Picks up the wool blanket and wipes it on the wall. An off-white mark appears on the blanket.
+<em>Picks up the wool blanket and wipes it on the wall. An off-white mark appears on the blanket.</em>
 
-It's alloy. Quickly forming a film on the surface—this has to be Lead(II) carbonate.
+<em>It's alloy. Quickly forming a film on the surface—this has to be Lead(II) carbonate.</em>
 
-**Vertin:** This is poisonous to them ...
+<strong>Vertin:</strong> This is poisonous to them ...
 
-**Vertin:** Well, to me, as well.
+<strong>Vertin:</strong> Well, to me, as well.
 
-This is when a handkerchief comes in handy. It would make a good mask and glove.
+<em>This is when a handkerchief comes in handy. It would make a good mask and glove.</em>
 
-**Vertin:** I have everything I need. Grains to lure them and wools to drive them away.
+<strong>Vertin:</strong> I have everything I need. Grains to lure them and wools to drive them away.
 
-**Vertin:** The solutions are more than I expected.
+<strong>Vertin:</strong> The solutions are more than I expected.
 
-**Vertin:** Alright, let's move! Expel them to the corner.
+<strong>Vertin:</strong> Alright, let's move! Expel them to the corner.
 
 ***
 
@@ -1593,229 +1233,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** So she mustered the courage and jumped high into the air. That was when the seed was planted in her heart.
-
-> **Title card：** Black Sheep Wall
-
-**Principal**：In 388 B.C., standing in the garden paths of the Athens, there was an academia of philosophers.
-
-**Principal**：Thirty-six human ideologists present that day were thinking about the ever-present old question, just as you are ...
-
-**Principal**：What passes knowledge? What maintains the world's balance?
-
-**Principal**：Students, don't forget the exhortation from the philosophers.
-
-**All Students**：Heritage, honor, rationality, responsibility!
-
-The principal nods. He holds out his hands like a conductor.
-
-**Principal**：This will be your lifelong pursuit.
-
-**All Students**：May the peace be with us. May the peace be with mankind!
-
-He's pleased with the responses.
-
-**Principal**：Last year, 45% of our graduates were chosen to work in the St. Pavlov Foundation headquarters. A particular excellent student has even been accepted by the House of Integratus.
-
-**Principal**：The rest of the children, too, have become front-line investigators, staffs of Foundation office in other countries, or professional soldiers, dedicating themselves to the magnificent cause of mankind.
-
-**Principal**：For thousands of years, we have taken in countless young arcanists from workhouses and foundling hospitals, and have raised them to be outstanding students and models in every industry.
-
-**Principal**：Soon, you will also be the backbone in preserving world order, and ...
-
-**Principal**：... Hmm?
-
-There is one student standing out in the neat line of students.
-
-She is in the wrong line, or say, she is never in any lines.
-
-Sandwiched in between two neat lines, she looks like a pipe organ stop that has fallen out of place.
-
-**Principal**：Do you have any questions, Vertin?
-
-**Vertin**：No.
-
-**Principal**：Then why aren't you standing in the line?
-
-**Vertin**：I'm sorry. I just wanted to see you clearly since your speech was so wonderful.
-
-The principal watches Vertin walking quietly back to the line.
-
-**Principal**：Vertin, you are the youngest child we've ever taken in. You were just a month old when you came to the school.
-
-**Principal**：And by now, you've spent almost 12 years in here.
-
-**Principal**：I'd like to hear your thoughts since you are the most unique child in the school. Whatever the question or opinion is, I will respond with an answer.
-
-She stops.
-
-**Vertin**：... Any ... question?
-
-**Principal**：Of course, as you wish.
-
-**Vertin**：...
-
-**Vertin**：What is the "Storm," sir?
-
-*a piercing sound*
-
-> **Title card：** The School Path
-
-**Vertin**：May I ask ... how much further do we have to go?
-
-**Instructor**：What?
-
-**Vertin**：Till we get to the guardhouse ...
-
-**Instructor**：We're almost there. Don't worry.
-
-**Vertin**：Ok.
-
-**Instructor**：As your punishment, no dinner will be served tonight. You will stay here until tomorrow ... someone picks you up at noon.
-
-**Vertin**：Ok.
-
-**Instructor**：I won't ask you how you knew "that word." But you have to promise that you won't mention it again.
-
-**Vertin**：I promise.
-
-**Instructor**：Alright, here we are.
-
-**Instructor**：This is not some friendly place. The arcane skills I taught you before may help.
-
-**Instructor**：... I hope you have paid close attention in that class.
-
-The instructor gently pushs her back.
-
-**Instructor**：Get inside. Think carefully, or next time it won't be just confinement.
-
-> **Title card：** The Guardhouse
-
-A damp, muddy room.
-
-Water keeps dropping onto the ground intermittently.
-
-The ground is covered by old footprints in disarray.
-
-Buzz, buzz.
-
-Something is wiggling in the dark.
-
-**Vertin**：This is ...
-
-**Vertin**：The Shamir worm?!
-
-Under the dim light, these worms, less than two inches, are crawling across the ground towards here.
-
-**Vertin**：So cool.
-
-**Vertin**：It's said that the Shamirs are marvelous creatures, even King Solomon searched for them for years. They are incredible engravers—more skilled than the greatest craftsman among human. They can engrave on leaves, metal, and gemstones, build a sacred temple, or destroy a giant vessel.
-
-**Vertin**：But now ... they have become tools for punishing naughty kids.
-
-A round Shamir firstly crawls up her calf, interrupting her thoughts. It starts to do its work.
-
-**Vertin**：Urgh ...! It hurts.
-
-**Vertin**：There are at least a few hundred Shamirs here ... and they are all moving towards me.
-
-**Vertin**：The instructor did teach two incantations to repel insects, but Shamirs are not any ordinary worms. They are, in fact, a kind of advanced critter. The elementary arcane skills won't work on them ...
-
-**Vertin**：Let alone there are no signs of my arcanum abilities up till now ... Maybe, I'm not an arcanist at all ...
-
-The second Shamir has successfully landed on the moon! They are hardworking twins.
-
-**Vertin**：Ouch ...! Please don't bite me two times in a row!
-
-**Vertin**：No, stop, I have to focus now. There must be a way I can think of.
-
-- **Choice：** Look around.
-  - Patting the Shamirs off and thinking.
-
-  - **Vertin**：Water keeps dripping down from the side of the ceiling near the window. But, it hasn't rained for days.
-
-  - **Vertin**：Here is a thin layer of mud on the ground. Judging from its volume, it's not likely to be brought in by other children who were once here for confinement.
-
-  - **Vertin**：The dripping water has made the ground uneven. For these tiny worms, these descending areas are like impassable gulfs.
-
-  - **Vertin**：... Could the ground be left like this so as to slow down the worms and give us the time to cast incantations?
-
-  - **Vertin**：But why would they gather around my feet ...?
-
-  - **Vertin**：Hmm ... This is ...
-
-  - It is not mud on the ground. The floor is covered by a heap of grains and corns, which take up one square foot of the room.
-
-  - Under such dim lights, one can hardly realize that they are standing on a pile of mushy oat brans and corns.
-
-  - **Vertin**：Is this their food?
-
-  - **Vertin**：Turns out their route has been planned already.
-
-  - A yellow wool blanket lies in the other corner of the room. No Shamirs have yet approached there.
-
-
-- **Choice：** Need to find a safe spot first.
-  - Patting the Shamirs off and looking around.
-
-  - A yellow wool blanket lies in the other corner of the room. No Shamirs have ever approached there.
-
-  - **Vertin**：Hop to there first.
-
-  - **Vertin**：Phew ... Weird, why no Shamirs here?
-
-  - **Vertin**：Hm? These things sticking to my shoe are ... oat brans?
-
-  - Looking back at where she stood seconds ago, some grains are left scattered on the muddy ground.
-
-  - One can hardly see these with such dim lights.
-
-  - **Vertin**：I've jumped over here, but the Shamirs just keep crawling towards the grains.
-
-  - **Vertin**：Seems that they are not oriented by sounds. What matters to them is the grain.
-
-  - **Vertin**：But I can't stay here forever. There are foods in every corner. They will get here sooner or later.
-
-  - Itchiness on the leg. Some Shamirs fall on the wool blanket as Vertin pats them off, and hastily crawl away from the blanket.
-
-  - Others are still wandering by the edge of the wool blanket.
-
-  - **Vertin**：Um, they can't do anything to this wool blanket?
-
-
-**Vertin**：Wool ...
-
-**Vertin**：Oh, so that's the case ...
-
-**Vertin**：The legend says that the way to store Shamir worms is to wrap them in wool and store them in a container made of lead,
-
-**Vertin**：which means the wall of this room should be made of ...
-
-Picks up the wool blanket and wipes it on the wall. An off-white mark appears on the blanket.
-
-**Vertin**：It's alloy. Quickly forming a film on the surface—this has to be Lead(II) carbonate.
-
-**Vertin**：This is poisonous to them ...
-
-**Vertin**：Well, to me, as well.
-
-This is when a handkerchief comes in handy. It would make a good mask and glove.
-
-**Vertin**：I have everything I need. Grains to lure them and wools to drive them away.
-
-**Vertin**：The solutions are more than I expected.
-
-**Vertin**：Alright, let's move! Expel them to the corner.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① With the City Builder
 
@@ -1829,9 +1246,15 @@ The tiny sound of gnawing is nowhere to be found. They have left, at least for n
 
 There Is Not Only Darkness
 
-Hunger, silence, the dim light, and a little trouble. Aside from these elements, a standard guardhouse has to have two other things: Critters which are not too difficult for kids to handle and tools for the kids to solve the problems. The interior of the guardhouse will be examined and evaluated regularly, and every week people will come to maintain the facilities and clean it up. However, some words in childish handwriting were left in the room. They were written on crumpled little notes or on the corner of the wall, look like hints, or were left there for reasons which are unidentifiable now. For some reason, these fragments of information were never completely erased in the frequent cleanings.
+Hunger, silence, the dim light, and a little trouble.
 
+Aside from these elements, a standard guardhouse has to have two other things:
 
+Critters which are not too difficult for kids to handle and tools for the kids to solve the problems.
+
+The interior of the guardhouse will be examined and evaluated regularly, and every week people will come to maintain the facilities and clean it up.
+
+However, some words in childish handwriting were left in the room. They were written on crumpled little notes or on the corner of the wall, look like hints, or were left there for reasons which are unidentifiable now. For some reason, these fragments of information were never completely erased in the frequent cleanings.
 
 ---
 
@@ -1841,157 +1264,157 @@ Hunger, silence, the dim light, and a little trouble. Aside from these elements,
 > Grease, starch and meat. It's the fish and chips we all like.
 
 <!-- reader-body:start -->
-**Vertin:** Finally, get them all to the corner.
+<strong>Vertin:</strong> Finally, get them all to the corner.
 
-Grr—
+<em>Grr—</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** I'm a bit hungry.
+<strong>Vertin:</strong> I'm a bit hungry.
 
-**Vertin:** Oh right. I'll check what this padlock is made of and see if it can be consumed by the Shamirs ...
+<strong>Vertin:</strong> Oh right. I'll check what this padlock is made of and see if it can be consumed by the Shamirs ...
 
-Checks it under the lights.
+<em>Checks it under the lights.</em>
 
-Very ordinary metal. It's just a common metal lock, with a bit of rust on the shackle.
+<em>Very ordinary metal. It's just a common metal lock, with a bit of rust on the shackle.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** I see. With plenty of food on the ground, Shamirs won't notice the ironware hanging above.
+<strong>Vertin:</strong> I see. With plenty of food on the ground, Shamirs won't notice the ironware hanging above.
 
-**Vertin:** Heh. Time to try a brand new dish, you old gentlemen.
+<strong>Vertin:</strong> Heh. Time to try a brand new dish, you old gentlemen.
 
-Closes the door of the room and sneaks through the hallway. There is no light in here.
+<em>Closes the door of the room and sneaks through the hallway. There is no light in here.</em>
 
-There are two guardhouses on each side of the hallway.
+<em>There are two guardhouses on each side of the hallway.</em>
 
-Pass by the rooms, and the front gate would be ahead. There is no lock on the gate.
+<em>Pass by the rooms, and the front gate would be ahead. There is no lock on the gate.</em>
 
-**???:** Psst-psssst!
+<strong>???:</strong> Psst-psssst!
 
-A gray-eyed boy pops his head up at the cell window.
+<em>A gray-eyed boy pops his head up at the cell window.</em>
 
-**Vertin:** ... Who are you?
+<strong>Vertin:</strong> ... Who are you?
 
-**“The Ring”:** I am "The Ring." I can catch anything with a toss.
+<strong>“The Ring”:</strong> I am "The Ring." I can catch anything with a toss.
 
-**“The Ring”:** Look!
+<strong>“The Ring”:</strong> Look!
 
-He throws out an iron hoop, which is the size of a finger ring. The ring rolls over and clogs up Vertin's shoelaces.
+<em>He throws out an iron hoop, which is the size of a finger ring. The ring rolls over and clogs up Vertin's shoelaces.</em>
 
-**Vertin:** So cool!
+<strong>Vertin:</strong> So cool!
 
-**“The Ring”:** You can open these doors, can't you?
+<strong>“The Ring”:</strong> You can open these doors, can't you?
 
-**Vertin:** Yes.
+<strong>Vertin:</strong> Yes.
 
-**“The Ring”:** Can you help me out of here? And I swear I will be at your service.
+<strong>“The Ring”:</strong> Can you help me out of here? And I swear I will be at your service.
 
 > **Choice 1：** How?
 
-**“The Ring”:** Cast that special skill of yours and open this lock on my door ...
+<strong>“The Ring”:</strong> Cast that special skill of yours and open this lock on my door ...
 
-**Vertin:** And so you can leave without a backward glance?
+<strong>Vertin:</strong> And so you can leave without a backward glance?
 
-**“The Ring”:** Listen to you! I'm not going back in here again.
+<strong>“The Ring”:</strong> Listen to you! I'm not going back in here again.
 
-**Vertin:** No way, then.
+<strong>Vertin:</strong> No way, then.
 
 > **Choice 2：** No way, mate.
 
-**“The Ring”:** Fine. Thought we are on the same boat.
+<strong>“The Ring”:</strong> Fine. Thought we are on the same boat.
 
-**Vertin:** If I let you out, will you come back?
+<strong>Vertin:</strong> If I let you out, will you come back?
 
-**“The Ring”:** Of course not! Not even for a minute.
+<strong>“The Ring”:</strong> Of course not! Not even for a minute.
 
-**Vertin:** But if you don't come back, the instructor will give us a harsher punishment.
+<strong>Vertin:</strong> But if you don't come back, the instructor will give us a harsher punishment.
 
-**Vertin:** I'm just sneaking out for food. I'll be back.
+<strong>Vertin:</strong> I'm just sneaking out for food. I'll be back.
 
-**“The Ring”:** ...
+<strong>“The Ring”:</strong> ...
 
-**Vertin:** What would you like to have?
+<strong>Vertin:</strong> What would you like to have?
 
-**“The Ring”:** ... Fish and chips. Some onion vinaigrette on the side, if they have any.
+<strong>“The Ring”:</strong> ... Fish and chips. Some onion vinaigrette on the side, if they have any.
 
-**Vertin:** No problem. I will bring some mashed peas too.
+<strong>Vertin:</strong> No problem. I will bring some mashed peas too.
 
-Three hours later
+<em>Three hours later</em>
 
-**“The Ring”:** So you managed to control the Shamirs and got out?
+<strong>“The Ring”:</strong> So you managed to control the Shamirs and got out?
 
-**Vertin:** Yes. How about you? Any odd things in your room?
+<strong>Vertin:</strong> Yes. How about you? Any odd things in your room?
 
-**“The Ring”:** Nothing peculiar. Just some stinky rats. Didn't even take me long to take care of them.
+<strong>“The Ring”:</strong> Nothing peculiar. Just some stinky rats. Didn't even take me long to take care of them.
 
-He shrugs his shoulders uncaringly and takes a good bite of the fish.
+<em>He shrugs his shoulders uncaringly and takes a good bite of the fish.</em>
 
-**“The Ring”:** Nom-nom! The Staff Canteen does serve some good fish and chips ...
+<strong>“The Ring”:</strong> Nom-nom! The Staff Canteen does serve some good fish and chips ...
 
-**“The Ring”:** What you have in the Second Canteen is not even close to it! Keep missing the dressings and sometimes it's not even cod they fried!
+<strong>“The Ring”:</strong> What you have in the Second Canteen is not even close to it! Keep missing the dressings and sometimes it's not even cod they fried!
 
-**“The Ring”:** Hmm ... So, why are you here?
+<strong>“The Ring”:</strong> Hmm ... So, why are you here?
 
-**Vertin:** ... I said "that word."
+<strong>Vertin:</strong> ... I said "that word."
 
-**“The Ring”:** What word?
+<strong>“The Ring”:</strong> What word?
 
-**Vertin:** "That word." I said it at the pre-parade assembly.
+<strong>Vertin:</strong> "That word." I said it at the pre-parade assembly.
 
-**“The Ring”:** Oooh, you mean the S-word? At the school assembly?
+<strong>“The Ring”:</strong> Oooh, you mean the S-word? At the school assembly?
 
-**“The Ring”:** Hahahahahaha ...!
+<strong>“The Ring”:</strong> Hahahahahaha ...!
 
-**“The Ring”:** Good for you ... Hahaha ... The Big Head is gonna be so pissed!
+<strong>“The Ring”:</strong> Good for you ... Hahaha ... The Big Head is gonna be so pissed!
 
-**Vertin:** \*sighs\* I don't understand ... It was he who said that I could ask any questions I want.
+<strong>Vertin:</strong> \*sighs\* I don't understand ... It was he who said that I could ask any questions I want.
 
-**“The Ring”:** Where did you learn "that word"?
+<strong>“The Ring”:</strong> Where did you learn "that word"?
 
-**Vertin:** I heard it from the janitor of our dormitory. That was the last thing he said.
+<strong>Vertin:</strong> I heard it from the janitor of our dormitory. That was the last thing he said.
 
-**Vertin:** I saw him being escorted outside the school gate and onto a truck.
+<strong>Vertin:</strong> I saw him being escorted outside the school gate and onto a truck.
 
-**Vertin:** He screamed all along, "The 'Storm' is coming ... The 'Storm' is coming ..."
+<strong>Vertin:</strong> He screamed all along, "The 'Storm' is coming ... The 'Storm' is coming ..."
 
-**Vertin:** Er-m, I said it again ...
+<strong>Vertin:</strong> Er-m, I said it again ...
 
-**Vertin:** ... Shoot.
+<strong>Vertin:</strong> ... Shoot.
 
-**“The Ring”:** Never mind, keep going.
+<strong>“The Ring”:</strong> Never mind, keep going.
 
-**Vertin:** ... I asked many people, but none was bothered to answer. Uncle Morris said the janitor left the school at an inappropriate time and saw some inappropriate things, so he needed treatment.
+<strong>Vertin:</strong> ... I asked many people, but none was bothered to answer. Uncle Morris said the janitor left the school at an inappropriate time and saw some inappropriate things, so he needed treatment.
 
-**“The Ring”:** So I was right. The school is blocking the news feed.
+<strong>“The Ring”:</strong> So I was right. The school is blocking the news feed.
 
-**Vertin:** What do you mean?
+<strong>Vertin:</strong> What do you mean?
 
-**“The Ring”:** Look at this. I snuck this out from the staff office.
+<strong>“The Ring”:</strong> Look at this. I snuck this out from the staff office.
 
-**Vertin:** THE WORLD-CHANGING "STORM": TRUTH COVERED BY THE FOUNDATION?
+<strong>Vertin:</strong> <em>THE WORLD-CHANGING "STORM": TRUTH COVERED BY THE FOUNDATION</em>?
 
-**“The Ring”:** Yes. It wrote about a phenomenon called the "Storm," which will bring everybody in danger.
+<strong>“The Ring”:</strong> Yes. It wrote about a phenomenon called the "Storm," which will bring everybody in danger.
 
-**“The Ring”:** Yet, the Foundation has stayed in silence about it. We are not allowed to say "that word." And this is the evidence.
+<strong>“The Ring”:</strong> Yet, the Foundation has stayed in silence about it. We are not allowed to say "that word." And this is the evidence.
 
-The newspaper has already become soft in hand after all the foldings. Some of its printings have even become blurry.
+<em>The newspaper has already become soft in hand after all the foldings. Some of its printings have even become blurry.</em>
 
-**Vertin:** It doesn't tell us exactly what "that word" is, either.
+<strong>Vertin:</strong> It doesn't tell us exactly what "that word" is, either.
 
-**Vertin:** There's a line in bold at the end of the article ... "Welcome to Manus Vindictae"?
+<strong>Vertin:</strong> There's a line in bold at the end of the article ... "Welcome to Manus Vindictae"?
 
-**Vertin:** What’s Manus Vindictae?
+<strong>Vertin:</strong> What’s Manus Vindictae?
 
-**“The Ring”:** Dunno, never heard of it.
+<strong>“The Ring”:</strong> Dunno, never heard of it.
 
-**Vertin:** Something has been printed on the back too. Hmm, let me see ...
+<strong>Vertin:</strong> Something has been printed on the back too. Hmm, let me see ...
 
-**Vertin:** Nor happiness, nor harmony, nor fame,
+<strong>Vertin:</strong> Nor happiness, nor harmony, nor fame,
 
-**Vertin:** Nor pride, nor strength, nor skill in arms or arts,
+<strong>Vertin:</strong> Nor pride, nor strength, nor skill in arms or arts,
 
-**Vertin:** Shepherd those herds whom blindness makes tame;
+<strong>Vertin:</strong> Shepherd those herds whom blindness makes tame;
 
 Their eyes see not one light of Bright Stars.
 
@@ -2015,7 +1438,7 @@ On vanquished will, quelling the challenges
 
 Of hopes and fears, being himself alone.
 
-**“The Ring”:**  Their eyes see not one light of Bright Stars.
+<strong>“The Ring”:</strong>  Their eyes see not one light of Bright Stars.
 
 Men’s past ways are shaded by their shame,
 
@@ -2037,23 +1460,23 @@ On vanquished will, quelling the challenges
 
 Of hopes and fears, being himself alone.
 
-...
+<em>...</em>
 
-...
+<em>...</em>
 
-...
+<em>...</em>
 
-The night is quiet.
+<em>The night is quiet.</em>
 
-Yet disturbances are about to come out of the dark.
+<em>Yet disturbances are about to come out of the dark.</em>
 
-Squeak, squeak.
+<em>Squeak, squeak.</em>
 
-**“The Ring”:** What's going on? Great, the chips have brought in more rats!
+<strong>“The Ring”:</strong> What's going on? Great, the chips have brought in more rats!
 
-**“The Ring”:** Vertin? Vertin!
+<strong>“The Ring”:</strong> Vertin? Vertin!
 
-**“The Ring”:** Do you have to drift off now? Come over and help!
+<strong>“The Ring”:</strong> Do you have to drift off now? Come over and help!
 
 ***
 
@@ -2061,187 +1484,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Grease, starch and meat. It's the fish and chips we all like.
-
-> **Title card：** Scottish
-
-**Vertin**：Finally, get them all to the corner.
-
-Grr—
-
-**Vertin**：...
-
-**Vertin**：I'm a bit hungry.
-
-**Vertin**：Oh right. I'll check what this padlock is made of and see if it can be consumed by the Shamirs ...
-
-Checks it under the lights.
-
-Very ordinary metal. It's just a common metal lock, with a bit of rust on the shackle.
-
-**Vertin**：...
-
-**Vertin**：I see. With plenty of food on the ground, Shamirs won't notice the ironware hanging above.
-
-**Vertin**：Heh. Time to try a brand new dish, you old gentlemen.
-
-Closes the door of the room and sneaks through the hallway. There is no light in here.
-
-There are two guardhouses on each side of the hallway.
-
-Pass by the rooms, and the front gate would be ahead. There is no lock on the gate.
-
-**???**：Psst-psssst!
-
-A gray-eyed boy pops his head up at the cell window.
-
-**Vertin**：... Who are you?
-
-**“The Ring”**：I am "The Ring." I can catch anything with a toss.
-
-**“The Ring”**：Look!
-
-He throws out an iron hoop, which is the size of a finger ring. The ring rolls over and clogs up Vertin's shoelaces.
-
-**Vertin**：So cool!
-
-**“The Ring”**：You can open these doors, can't you?
-
-**Vertin**：Yes.
-
-**“The Ring”**：Can you help me out of here? And I swear I will be at your service.
-
-- **Choice：** How?
-  - **“The Ring”**：Cast that special skill of yours and open this lock on my door ...
-
-  - **Vertin**：And so you can leave without a backward glance?
-
-  - **“The Ring”**：Listen to you! I'm not going back in here again.
-
-  - **Vertin**：No way, then.
-
-
-- **Choice：** No way, mate.
-  - **“The Ring”**：Fine. Thought we are on the same boat.
-
-  - **Vertin**：If I let you out, will you come back?
-
-  - **“The Ring”**：Of course not! Not even for a minute.
-
-
-**Vertin**：But if you don't come back, the instructor will give us a harsher punishment.
-
-**Vertin**：I'm just sneaking out for food. I'll be back.
-
-**“The Ring”**：...
-
-**Vertin**：What would you like to have?
-
-**“The Ring”**：... Fish and chips. Some onion vinaigrette on the side, if they have any.
-
-**Vertin**：No problem. I will bring some mashed peas too.
-
-Three hours later
-
-**“The Ring”**：So you managed to control the Shamirs and got out?
-
-**Vertin**：Yes. How about you? Any odd things in your room?
-
-**“The Ring”**：Nothing peculiar. Just some stinky rats. Didn't even take me long to take care of them.
-
-He shrugs his shoulders uncaringly and takes a good bite of the fish.
-
-**“The Ring”**：Nom-nom! The Staff Canteen does serve some good fish and chips ...
-
-**“The Ring”**：What you have in the Second Canteen is not even close to it! Keep missing the dressings and sometimes it's not even cod they fried!
-
-**“The Ring”**：Hmm ... So, why are you here?
-
-**Vertin**：... I said "that word."
-
-**“The Ring”**：What word?
-
-**Vertin**："That word." I said it at the pre-parade assembly.
-
-**“The Ring”**：Oooh, you mean the S-word? At the school assembly?
-
-**“The Ring”**：Hahahahahaha ...!
-
-**“The Ring”**：Good for you ... Hahaha ... The Big Head is gonna be so pissed!
-
-**Vertin**：*sighs* I don't understand ... It was he who said that I could ask any questions I want.
-
-**“The Ring”**：Where did you learn "that word"?
-
-**Vertin**：I heard it from the janitor of our dormitory. That was the last thing he said.
-
-**Vertin**：I saw him being escorted outside the school gate and onto a truck.
-
-**Vertin**：He screamed all along, "The 'Storm' is coming ... The 'Storm' is coming ..."
-
-**Vertin**：Er-m, I said it again ...
-
-**Vertin**：... Shoot.
-
-**“The Ring”**：Never mind, keep going.
-
-**Vertin**：... I asked many people, but none was bothered to answer. Uncle Morris said the janitor left the school at an inappropriate time and saw some inappropriate things, so he needed treatment.
-
-**“The Ring”**：So I was right. The school is blocking the news feed.
-
-**Vertin**：What do you mean?
-
-**“The Ring”**：Look at this. I snuck this out from the staff office.
-
-**Vertin**：THE WORLD-CHANGING "STORM": TRUTH COVERED BY THE FOUNDATION?
-
-**“The Ring”**：Yes. It wrote about a phenomenon called the "Storm," which will bring everybody in danger.
-
-**“The Ring”**：Yet, the Foundation has stayed in silence about it. We are not allowed to say "that word." And this is the evidence.
-
-The newspaper has already become soft in hand after all the foldings. Some of its printings have even become blurry.
-
-**Vertin**：It doesn't tell us exactly what "that word" is, either.
-
-**Vertin**：There's a line in bold at the end of the article ... "Welcome to Manus Vindictae"?
-
-**Vertin**：What’s Manus Vindictae?
-
-**“The Ring”**：Dunno, never heard of it.
-
-**Vertin**：Something has been printed on the back too. Hmm, let me see ...
-
-**Vertin**：Nor happiness, nor harmony, nor fame,
-
-**Vertin**：Nor pride, nor strength, nor skill in arms or arts,
-
-**Vertin**：Shepherd those herds whom blindness makes tame;
-
-**“The Ring”**：Their eyes see not one light of Bright Stars.<br>               Men’s past ways are shaded by their shame,<br>               Paeans are but admiration’s mirror half.<br><br>               Tides run in blind by their ever-be routine,<br>               Staining that Heaven with obscene calamity.<br>               When folly wrecks wit, where do stand we? <br><br>               Before a cruel whip? Man who man would be,<br>               Must rule the empire of himself; in it <br>               Must be supreme, establishing his throne<br>               On vanquished will, quelling the challenges<br>               Of hopes and fears, being himself alone.
-
-...
-
-The night is quiet.
-
-Yet disturbances are about to come out of the dark.
-
-Squeak, squeak.
-
-**“The Ring”**：What's going on? Great, the chips have brought in more rats!
-
-**“The Ring”**：Vertin? Vertin!
-
-**“The Ring”**：Do you have to drift off now? Come over and help!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Stuffed Robber
 
@@ -2253,7 +1495,6 @@ Squeak, squeak.
 
 The smell is indeed tempting.
 
-
 ### Trail · Fish and Chips in the Kitchen
 
 - Element：`1030702`
@@ -2264,8 +1505,6 @@ The smell is indeed tempting.
 
 Lemon and white vinegar are both good choices, but Atlantic cod is always necessary.
 
-
-
 ---
 
 <a id="episode-10308"></a>
@@ -2274,143 +1513,143 @@ Lemon and white vinegar are both good choices, but Atlantic cod is always necess
 > They fall like snowflakes, bringing with it horrible news and whispers of temptation.
 
 <!-- reader-body:start -->
-Someone is at the door.
+<em>Someone is at the door.</em>
 
-**Z:** Madam Vice President.
+<strong>Z:</strong> Madam Vice President.
 
-Holding a chess piece of bishop in her hand, Constantine doesn't even bother to look up.
+<em>Holding a chess piece of bishop in her hand, Constantine doesn't even bother to look up.</em>
 
-**Constantine:** Come in.
+<strong>Constantine:</strong> Come in.
 
-**Z:** Here is the monthly department report.
+<strong>Z:</strong> Here is the monthly department report.
 
-**Constantine:** Any news I shouldn't miss?
+<strong>Constantine:</strong> Any news I shouldn't miss?
 
-**Z:** The mainstream media in Europe are on our side and have no extra coverage on the issue. In fact, as long as there is no tangible evidence, they won't act upon this rashly.
+<strong>Z:</strong> The mainstream media in Europe are on our side and have no extra coverage on the issue. In fact, as long as there is no tangible evidence, they won't act upon this rashly.
 
-**Z:** The "Storm" ... hasn't come to this era yet.
+<strong>Z:</strong> The "Storm" ... hasn't come to this era yet.
 
-**Z:** For most of the people, what Manus Vindictae has said in their pamphlets is totally unfounded and ludicrous.
+<strong>Z:</strong> For most of the people, what Manus Vindictae has said in their pamphlets is totally unfounded and ludicrous.
 
-Constantine gets on her feet.
+<em>Constantine gets on her feet.</em>
 
-**Constantine:** They have been making quite a scene here and there, as I heard.
+<strong>Constantine:</strong> They have been making quite a scene here and there, as I heard.
 
-**Z:** Yes. Residents nearby have all received their pamphlets. Even the SPDM (School of Primary Defense of Mankind) has reported some cases.
+<strong>Z:</strong> Yes. Residents nearby have all received their pamphlets. Even the SPDM (School of Primary Defense of Mankind) has reported some cases.
 
-**Z:** Affected by the time reversion, our manpower and resources have become much less than before. It will take us a long time to complete the city-wide air defense system.
+<strong>Z:</strong> Affected by the time reversion, our manpower and resources have become much less than before. It will take us a long time to complete the city-wide air defense system.
 
-**Constantine:** Were these pamphlets airdropped?
+<strong>Constantine:</strong> Were these pamphlets airdropped?
 
-**Z:** Yes, most of them were.
+<strong>Z:</strong> Yes, most of them were.
 
-**Constantine:** Give me the visual of the "ariel carriers" of Manus Vindictae.
+<strong>Constantine:</strong> Give me the visual of the "ariel carriers" of Manus Vindictae.
 
-**Z:** These are Olitiaus. Their sizes are about four to six feet, covered mostly in black.
+<strong>Z:</strong> These are Olitiaus. Their sizes are about four to six feet, covered mostly in black.
 
-**Z:** They have a similar appearance to manta rays and have good manoeuvrability and explosive power.
+<strong>Z:</strong> They have a similar appearance to manta rays and have good manoeuvrability and explosive power.
 
-**Constantine:** Olitiau 04. This type of Olitiau has limited operation range and cannot take a long-haul. They are too dependent on the water.
+<strong>Constantine:</strong> Olitiau 04. This type of Olitiau has limited operation range and cannot take a long-haul. They are too dependent on the water.
 
-**Z:** Indeed. According to our report, they usually leave after a three-hour hovering every day.
+<strong>Z:</strong> Indeed. According to our report, they usually leave after a three-hour hovering every day.
 
-**Constantine:** Heh-heh ...
+<strong>Constantine:</strong> Heh-heh ...
 
-**Constantine:** Ms. Z, where do you see fit for this bishop ...?
+<strong>Constantine:</strong> Ms. Z, where do you see fit for this bishop ...?
 
-**Z:** Hmm ...
+<strong>Z:</strong> Hmm ...
 
-**Z:** I think it should go to b5.
+<strong>Z:</strong> I think it should go to b5.
 
-**Constantine:** Yes, I thought the same.
+<strong>Constantine:</strong> Yes, I thought the same.
 
-**Constantine:** Olitiaus are highly adequate for low-altitude aerial reconnaissance surveys. But they are only found in the southern part of Cameroon and difficult to capture. It is a very rare arcane species.
+<strong>Constantine:</strong> Olitiaus are highly adequate for low-altitude aerial reconnaissance surveys. But they are only found in the southern part of Cameroon and difficult to capture. It is a very rare arcane species.
 
-**Constantine:** Sending these many Olitiaus on such short notice ... I would presume Manus Vindictae has already established a command post somewhere nearby.
+<strong>Constantine:</strong> Sending these many Olitiaus on such short notice ... I would presume Manus Vindictae has already established a command post somewhere nearby.
 
-**Z:** I don't see how this is helpful. As they said themselves, the "Storm" is coming ...
+<strong>Z:</strong> I don't see how this is helpful. As they said themselves, the "Storm" is coming ...
 
-**Constantine:** What do you say if this new command post of theirs, like our headquarters ...
+<strong>Constantine:</strong> What do you say if this new command post of theirs, like our headquarters ...
 
-**Constantine:** is a building that will not be affected by the "Storm"?
+<strong>Constantine:</strong> is a building that will not be affected by the "Storm"?
 
-**Z:** ...!
+<strong>Z:</strong> ...!
 
-**Z:** They need to make sure that Olitiaus won't be affected by the "Storm" ...
+<strong>Z:</strong> They need to make sure that Olitiaus won't be affected by the "Storm" ...
 
-**Constantine:** I think you know what to do, Ms. Z.
+<strong>Constantine:</strong> I think you know what to do, Ms. Z.
 
-**Z:** Take over the initiative, find their location.
+<strong>Z:</strong> Take over the initiative, find their location.
 
-**Constantine:** Exactly. Send a scout squad to follow the Olitiaus and get the others to search in the water catchment areas within 100 miles from here.
+<strong>Constantine:</strong> Exactly. Send a scout squad to follow the Olitiaus and get the others to search in the water catchment areas within 100 miles from here.
 
-**Constantine:** We are going behind their front lines, just like this bishop ...
+<strong>Constantine:</strong> We are going behind their front lines, just like this bishop ...
 
-**Z:** I will forward these to the Secretary of the Army.
+<strong>Z:</strong> I will forward these to the Secretary of the Army.
 
-**Constantine:** Make a copy to the Pax House as well.
+<strong>Constantine:</strong> Make a copy to the Pax House as well.
 
-**Z:** ... Copy that.
+<strong>Z:</strong> ... Copy that.
 
-**Z:** What about the school's air defense?
+<strong>Z:</strong> What about the school's air defense?
 
-**Z:** There have been rumors in school. I'm worried the students might be affected.
+<strong>Z:</strong> There have been rumors in school. I'm worried the students might be affected.
 
-**Constantine:** Send Zeno's air force trainees to the school.
+<strong>Constantine:</strong> Send Zeno's air force trainees to the school.
 
-**Z:** Affirmative. Olitiaus are crafty creatures. I will pick those who are equipped with field experience.
+<strong>Z:</strong> Affirmative. Olitiaus are crafty creatures. I will pick those who are equipped with field experience.
 
-Constantine does not respond.
+<em>Constantine does not respond.</em>
 
-She stares at the black king on the board and broods.
+<em>She stares at the black king on the board and broods.</em>
 
-**Constantine:** \*sighs\* We are leading ourselves into a death trap ...
+<strong>Constantine:</strong> \*sighs\* We are leading ourselves into a death trap ...
 
-**Constantine:** We need someone to forecast the "Storm."
+<strong>Constantine:</strong> We need someone to forecast the "Storm."
 
 School of Primary Defense of Mankind
 
-**???:** Hah ...! Finally got to let my baby Su-01ве out for a ride. It feels right!
+<strong>???:</strong> Hah ...! Finally got to let my baby Su-01ве out for a ride. It feels right!
 
-Lazy laughter comes from above.
+<em>Lazy laughter comes from above.</em>
 
-**???:** This is where they train those little lab rats?
+<strong>???:</strong> This is where they train those little lab rats?
 
-**???:** Uh-huh. Five canteens ... Way better than that stupid Zeno!
+<strong>???:</strong> Uh-huh. Five canteens ... Way better than that stupid Zeno!
 
-**Airforce Trainee:** Oi, Lilya! We don't have the signal yet. You must NOT take off!
+<strong>Airforce Trainee:</strong> Oi, Lilya! We don't have the signal yet. You must NOT take off!
 
-**Airforce Trainee:** Get down here, now!
+<strong>Airforce Trainee:</strong> Get down here, now!
 
-**Lilya:** Nobody cares, dude. There will always be a signal.
+<strong>Lilya:</strong> Nobody cares, dude. There will always be a signal.
 
-**Lilya:** Either you move your ass ... or swallow my exhaust! Haha!
+<strong>Lilya:</strong> Either you move your ass ... or swallow my exhaust! Haha!
 
-She leaves like a wind.
+<em>She leaves like a wind.</em>
 
-**Airforce Trainee:** This is outrageous. For once I forgot my rabbit's foot and I got assigned to team up with her ...
+<strong>Airforce Trainee:</strong> This is outrageous. For once I forgot my rabbit's foot and I got assigned to team up with her ...
 
-He looks at the lookout tower from a distance. Behind him, danger approaches and yet he has no idea.
+<em>He looks at the lookout tower from a distance. Behind him, danger approaches and yet he has no idea.</em>
 
-Olitiaus, two of them, are charging towards him from his blind spots.
+<em>Olitiaus, two of them, are charging towards him from his blind spots.</em>
 
-**Lilya:** Andrew, head down!!
+<strong>Lilya:</strong> Andrew, head down!!
 
-**Airforce Trainee:** What ...?!
+<strong>Airforce Trainee:</strong> What ...?!
 
-As soon as Andrew lowers his head, Lilya's Su-01ве rips the Olitiaus' abdominals with a swift and clean cut.
+<em>As soon as Andrew lowers his head, Lilya's Su-01ве rips the Olitiaus' abdominals with a swift and clean cut.</em>
 
-**Airforce Trainee:** Watch where you go! You gonna slice my head off if I weren't quick enough!
+<strong>Airforce Trainee:</strong> Watch where you go! You gonna slice my head off if I weren't quick enough!
 
-**Lilya:** Shut up and take your broom.
+<strong>Lilya:</strong> Shut up and take your broom.
 
-**Lilya:** See those dark "bats" there?
+<strong>Lilya:</strong> See those dark "bats" there?
 
-**Lilya:** Let's see who come back with more trophies.
+<strong>Lilya:</strong> Let's see who come back with more trophies.
 
-**Lilya:** Loser loser, vodka coaster!
+<strong>Lilya:</strong> Loser loser, vodka coaster!
 
-**Airforce Trainee:** Oi, hey ... Wait up!
+<strong>Airforce Trainee:</strong> Oi, hey ... Wait up!
 
 ***
 
@@ -2418,157 +1657,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** They fall like snowflakes, bringing with it horrible news and whispers of temptation.
-
-> **Title card：** Scattered Pamphlets
-
-Someone is at the door.
-
-**Z**：Madam Vice President.
-
-Holding a chess piece of bishop in her hand, Constantine doesn't even bother to look up.
-
-**Constantine**：Come in.
-
-**Z**：Here is the monthly department report.
-
-**Constantine**：Any news I shouldn't miss?
-
-**Z**：The mainstream media in Europe are on our side and have no extra coverage on the issue. In fact, as long as there is no tangible evidence, they won't act upon this rashly.
-
-**Z**：The "Storm" ... hasn't come to this era yet.
-
-**Z**：For most of the people, what Manus Vindictae has said in their pamphlets is totally unfounded and ludicrous.
-
-Constantine gets on her feet.
-
-**Constantine**：They have been making quite a scene here and there, as I heard.
-
-**Z**：Yes. Residents nearby have all received their pamphlets. Even the SPDM (School of Primary Defense of Mankind) has reported some cases.
-
-**Z**：Affected by the time reversion, our manpower and resources have become much less than before. It will take us a long time to complete the city-wide air defense system.
-
-**Constantine**：Were these pamphlets airdropped?
-
-**Z**：Yes, most of them were.
-
-**Constantine**：Give me the visual of the "ariel carriers" of Manus Vindictae.
-
-**Z**：These are Olitiaus. Their sizes are about four to six feet, covered mostly in black.
-
-**Z**：They have a similar appearance to manta rays and have good manoeuvrability and explosive power.
-
-**Constantine**：Olitiau 04. This type of Olitiau has limited operation range and cannot take a long-haul. They are too dependent on the water.
-
-**Z**：Indeed. According to our report, they usually leave after a three-hour hovering every day.
-
-**Constantine**：Heh-heh ...
-
-**Constantine**：Ms. Z, where do you see fit for this bishop ...?
-
-**Z**：Hmm ...
-
-**Z**：I think it should go to b5.
-
-**Constantine**：Yes, I thought the same.
-
-**Constantine**：Olitiaus are highly adequate for low-altitude aerial reconnaissance surveys. But they are only found in the southern part of Cameroon and difficult to capture. It is a very rare arcane species.
-
-**Constantine**：Sending these many Olitiaus on such short notice ... I would presume Manus Vindictae has already established a command post somewhere nearby.
-
-**Z**：I don't see how this is helpful. As they said themselves, the "Storm" is coming ...
-
-**Constantine**：What do you say if this new command post of theirs, like our headquarters ...
-
-**Constantine**：is a building that will not be affected by the "Storm"?
-
-**Z**：...!
-
-**Z**：They need to make sure that Olitiaus won't be affected by the "Storm" ...
-
-**Constantine**：I think you know what to do, Ms. Z.
-
-**Z**：Take over the initiative, find their location.
-
-**Constantine**：Exactly. Send a scout squad to follow the Olitiaus and get the others to search in the water catchment areas within 100 miles from here.
-
-**Constantine**：We are going behind their front lines, just like this bishop ...
-
-**Z**：I will forward these to the Secretary of the Army.
-
-**Constantine**：Make a copy to the Pax House as well.
-
-**Z**：... Copy that.
-
-**Z**：What about the school's air defense?
-
-**Z**：There have been rumors in school. I'm worried the students might be affected.
-
-**Constantine**：Send Zeno's air force trainees to the school.
-
-**Z**：Affirmative. Olitiaus are crafty creatures. I will pick those who are equipped with field experience.
-
-Constantine does not respond.
-
-She stares at the black king on the board and broods.
-
-**Constantine**：*sighs* We are leading ourselves into a death trap ...
-
-**Constantine**：We need someone to forecast the "Storm."
-
-> **Title card：** School of Primary Defense of Mankind
-
-**???**：Hah ...! Finally got to let my baby Su-01ве out for a ride. It feels right!
-
-Lazy laughter comes from above.
-
-**???**：This is where they train those little lab rats?
-
-**???**：Uh-huh. Five canteens ... Way better than that stupid Zeno!
-
-**Airforce Trainee**：Oi, Lilya! We don't have the signal yet. You must NOT take off!
-
-**Airforce Trainee**：Get down here, now!
-
-**Lilya**：Nobody cares, dude. There will always be a signal.
-
-**Lilya**：Either you move your ass ... or swallow my exhaust! Haha!
-
-She leaves like a wind.
-
-**Airforce Trainee**：This is outrageous. For once I forgot my rabbit's foot and I got assigned to team up with her ...
-
-He looks at the lookout tower from a distance. Behind him, danger approaches and yet he has no idea.
-
-Olitiaus, two of them, are charging towards him from his blind spots.
-
-**Lilya**：Andrew, head down!!
-
-**Airforce Trainee**：What ...?!
-
-As soon as Andrew lowers his head, Lilya's Su-01ве rips the Olitiaus' abdominals with a swift and clean cut.
-
-**Airforce Trainee**：Watch where you go! You gonna slice my head off if I weren't quick enough!
-
-**Lilya**：Shut up and take your broom.
-
-**Lilya**：See those dark "bats" there?
-
-**Lilya**：Let's see who come back with more trophies.
-
-**Lilya**：Loser loser, vodka coaster!
-
-**Airforce Trainee**：Oi, hey ... Wait up!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Arcanum Military Equipment List
 
@@ -2582,9 +1670,13 @@ A piece of paper torn from somewhere. It has avoided the fate of being stolen.
 
 Arcanum Military Equipment List: Individual Vehicles
 
-An air combat broom of the Su-01ве (Witch) series for individual combat. With high mobility, high attack and wide range, this arcane vehicle can bring an aerial advantage to its pilot. The series applies titanium alloy and a lancet-like design. As a result, its streamlines allow it to fly faster than any other models (maximum level speed: 1553 mph). Beneath the main body is a wedge-shaped air inlet which guarantees the aerodynamic performance and there is an arcanum detector in the middle of the body. The broom is also equipped with an ST-30-1 30mm Instant Arcane Skill Casting Device at the bottom which works with a high-precision laser ranging aiming system. The Su-01ве (Witch) series was cooperatively developed by the Sukhoi Design Bureau and ■■■■. Experience of piloting arcanum vehicle is required for its operation. Besides, the pilot must possess outstanding G-tolerance as the overload brought by the excessive mobility is inevitable. For now all the models of the Su-01ве (Witch) series belong to the Zeno Arms Academy and work as its main tactical vehicles. Only pilots who have been trained rigorously and systematically are qualified for piloting.
+An air combat broom of the Su-01ве (Witch) series for individual combat. With high mobility, high attack and wide range, this arcane vehicle can bring an aerial advantage to its pilot.
 
+The series applies titanium alloy and a lancet-like design. As a result, its streamlines allow it to fly faster than any other models (maximum level speed: 1553 mph). Beneath the main body is a wedge-shaped air inlet which guarantees the aerodynamic performance and there is an arcanum detector in the middle of the body. The broom is also equipped with an ST-30-1 30mm Instant Arcane Skill Casting Device at the bottom which works with a high-precision laser ranging aiming system.
 
+The Su-01ве (Witch) series was cooperatively developed by the Sukhoi Design Bureau and ■■■■. Experience of piloting arcanum vehicle is required for its operation. Besides, the pilot must possess outstanding G-tolerance as the overload brought by the excessive mobility is inevitable.
+
+For now all the models of the Su-01ве (Witch) series belong to the Zeno Arms Academy and work as its main tactical vehicles. Only pilots who have been trained rigorously and systematically are qualified for piloting.
 
 ---
 
@@ -2594,91 +1686,91 @@ An air combat broom of the Su-01ве (Witch) series for individual combat. With 
 > A beautiful tree that brings shade and reassuring blessing.
 
 <!-- reader-body:start -->
-A wrinkled note is passing in the class.
+<em>A wrinkled note is passing in the class.</em>
 
-It begins its journey from the second-to-last row, and soon visits every seat in the classroom.
+<em>It begins its journey from the second-to-last row, and soon visits every seat in the classroom.</em>
 
-It doesn't have a particular destination. The next student is where it would go to.
+<em>It doesn't have a particular destination. The next student is where it would go to.</em>
 
-On the back of it says, "Open it."
+<em>On the back of it says, "Open it."</em>
 
-**Isabella:** Umm ... Okay.
+<strong>Isabella:</strong> Umm ... Okay.
 
-After reading it, Isabella folds the note, with an odd look on her face. She passes it to the student sitting next to her.
+<em>After reading it, Isabella folds the note, with an odd look on her face. She passes it to the student sitting next to her.</em>
 
-**Student B:** For whom?
+<strong>Student B:</strong> For whom?
 
-**Isabella:** Hmm ... for you ...
+<strong>Isabella:</strong> Hmm ... for you ...
 
-**Student B:** From whom?
+<strong>Student B:</strong> From whom?
 
-**Isabella:** No idea, quit asking! Just open it and pass it down ...
+<strong>Isabella:</strong> No idea, quit asking! Just open it and pass it down ...
 
-**Student B:** \*tut\* If you do this to waste my time taking notes, I will ...
+<strong>Student B:</strong> \*tut\* If you do this to waste my time taking notes, I will ...
 
-He unfolds the note. His face suddenly goes pale.
+<em>He unfolds the note. His face suddenly goes pale.</em>
 
-There's only one sentence on the note, written in a crooked font.
+<em>There's only one sentence on the note, written in a crooked font.</em>
 
-"If ur also curious abt the world outside—9 tonight under George the Oak."
+<em>"If ur also curious abt the world outside—9 tonight under George the Oak."</em>
 
-**Student B:** ...
+<strong>Student B:</strong> ...
 
-**Joseph:** Hey! Vertin!
+<strong>Joseph:</strong> Hey! Vertin!
 
-**Vertin:** Hm ...?
+<strong>Vertin:</strong> Hm ...?
 
-**Joseph:** Did you write this note?
+<strong>Joseph:</strong> Did you write this note?
 
-He waves his fist; a note is in his grasp. Two more students come up to Vertin.
+<em>He waves his fist; a note is in his grasp. Two more students come up to Vertin.</em>
 
-**Vertin:** Yes. Are you coming?
+<strong>Vertin:</strong> Yes. Are you coming?
 
-**Joseph:** Ha ... No.
+<strong>Joseph:</strong> Ha ... No.
 
-**Joseph:** You are gonna shine my shoes for the rest of the week.
+<strong>Joseph:</strong> You are gonna shine my shoes for the rest of the week.
 
 > **Choice 1：** Why would I do that?
 
-**Joseph:** Why? Because of this nonsense you wrote ...!
+<strong>Joseph:</strong> Why? Because of this nonsense you wrote ...!
 
-**Joseph:** Seems like you need another lesson in the guardhouse, huh?
+<strong>Joseph:</strong> Seems like you need another lesson in the guardhouse, huh?
 
-**Joseph:** I have the accusation AND the evidence. Surely you don't want one of the instructors to have it, right?
+<strong>Joseph:</strong> I have the accusation AND the evidence. Surely you don't want one of the instructors to have it, right?
 
 > **Choice 2：** Why, did you step on something?
 
-**Joseph:** Damn it ... No! Don't you change the subject!
+<strong>Joseph:</strong> Damn it ... No! Don't you change the subject!
 
-**Joseph:** Not only did you pass notes in class, but also did so to spread such ... such horrifying information ...!
+<strong>Joseph:</strong> Not only did you pass notes in class, but also did so to spread such ... such horrifying information ...!
 
-**Joseph:** Ha, you don't want this to be given to the instructors, do you?
+<strong>Joseph:</strong> Ha, you don't want this to be given to the instructors, do you?
 
-**Vertin:** So that's what you mean ...
+<strong>Vertin:</strong> So that's what you mean ...
 
-**Vertin:** I don't care, Joseph. You can deal with it as you want.
+<strong>Vertin:</strong> I don't care, Joseph. You can deal with it as you want.
 
-**Joseph:** Come on, cut the crap! Shine my shoes for a week or cry in the guardhouse again!
+<strong>Joseph:</strong> Come on, cut the crap! Shine my shoes for a week or cry in the guardhouse again!
 
-**Vertin:** I'm messing with you. How would you prove that I wrote it?
+<strong>Vertin:</strong> I'm messing with you. How would you prove that I wrote it?
 
-**Joseph:** You ...!
+<strong>Joseph:</strong> You ...!
 
-**Vertin:** That's not what my writing looks like when I use my right hand.
+<strong>Vertin:</strong> That's not what my writing looks like when I use my right hand.
 
-**Vertin:** And now you are the one holding the note—I could say it's you who wrote it, right?
+<strong>Vertin:</strong> And now you are the one holding the note—I could say it's you who wrote it, right?
 
-**Vertin:** I'll call the instructor over for you.
+<strong>Vertin:</strong> I'll call the instructor over for you.
 
-**Joseph:** You jerk ...! Err-ah!
+<strong>Joseph:</strong> You jerk ...! Err-ah!
 
-Joseph's face and ears get red. He jumps on Vertin at full strength ...
+<em>Joseph's face and ears get red. He jumps on Vertin at full strength ...</em>
 
-**Vertin:** Um ...!
+<strong>Vertin:</strong> Um ...!
 
-**Joseph:** You freak, you're just a bastard that can't even cast an incantation!
+<strong>Joseph:</strong> You freak, you're just a bastard that can't even cast an incantation!
 
-**Joseph:** Go on, you two! I want her legs broken today!
+<strong>Joseph:</strong> Go on, you two! I want her legs broken today!
 
 ***
 
@@ -2686,129 +1778,16 @@ COMBAT:
 
 ***
 
-**All Students:** The instructor is here! The instructor is here! Stop fighting!
+<strong>All Students:</strong> The instructor is here! The instructor is here! Stop fighting!
 
-Children scatter and run away.
+<em>Children scatter and run away.</em>
 
-**Vertin:** \*coughs\* ... I need to hide quickly ...
+<strong>Vertin:</strong> \*coughs\* ... I need to hide quickly ...
 
-There's an empty classroom right next to her. A good place to hide.
+<em>There's an empty classroom right next to her. A good place to hide.</em>
 
-The clamor subsides. The hallway restores its peace gradually.
+<em>The clamor subsides. The hallway restores its peace gradually.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A beautiful tree that brings shade and reassuring blessing.
-
-### Segment 1 · `script 100310`
-
-> **Title card：** George the Oak
-
-A wrinkled note is passing in the class.
-
-It begins its journey from the second-to-last row, and soon visits every seat in the classroom.
-
-It doesn't have a particular destination. The next student is where it would go to.
-
-On the back of it says, "Open it."
-
-**Isabella**：Umm ... Okay.
-
-After reading it, Isabella folds the note, with an odd look on her face. She passes it to the student sitting next to her.
-
-**Student B**：For whom?
-
-**Isabella**：Hmm ... for you ...
-
-**Student B**：From whom?
-
-**Isabella**：No idea, quit asking! Just open it and pass it down ...
-
-**Student B**：*tut* If you do this to waste my time taking notes, I will ...
-
-He unfolds the note. His face suddenly goes pale.
-
-There's only one sentence on the note, written in a crooked font.
-
-"If ur also curious abt the world outside—9 tonight under George the Oak."
-
-**Student B**：...
-
-**Joseph**：Hey! Vertin!
-
-**Vertin**：Hm ...?
-
-**Joseph**：Did you write this note?
-
-**Joseph**：He waves his fist; a note is in his grasp. Two more students come up to Vertin.
-
-**Vertin**：Yes. Are you coming?
-
-**Joseph**：Ha ... No.
-
-**Joseph**：You are gonna shine my shoes for the rest of the week.
-
-- **Choice：** Why would I do that?
-  - **Joseph**：Why? Because of this nonsense you wrote ...!
-
-  - **Joseph**：Seems like you need another lesson in the guardhouse, huh?
-
-  - **Joseph**：I have the accusation AND the evidence. Surely you don't want one of the instructors to have it, right?
-
-
-- **Choice：** Why, did you step on something?
-  - **Joseph**：Damn it ... No! Don't you change the subject!
-
-  - **Joseph**：Not only did you pass notes in class, but also did so to spread such ... such horrifying information ...!
-
-  - **Joseph**：Ha, you don't want this to be given to the instructors, do you?
-
-
-**Vertin**：So that's what you mean ...
-
-**Vertin**：I don't care, Joseph. You can deal with it as you want.
-
-**Joseph**：Come on, cut the crap! Shine my shoes for a week or cry in the guardhouse again!
-
-**Vertin**：I'm messing with you. How would you prove that I wrote it?
-
-**Joseph**：You ...!
-
-**Vertin**：That's not what my writing looks like when I use my right hand.
-
-**Vertin**：And now you are the one holding the note—I could say it's you who wrote it, right?
-
-**Vertin**：I'll call the instructor over for you.
-
-**Joseph**：You jerk ...! Err-ah!
-
-**Joseph**：Joseph's face and ears get red. He jumps on Vertin at full strength ...
-
-**Vertin**：Um ...!
-
-**Joseph**：You freak, you're just a bastard that can't even cast an incantation!
-
-**Joseph**：Go on, you two! I want her legs broken today!
-
-### Segment 2 · `script 100311`
-
-**All Students**：The instructor is here! The instructor is here! Stop fighting!
-
-**All Students**：Children scatter and run away.
-
-**Vertin**：*coughs* ... I need to hide quickly ...
-
-**Vertin**：There's an empty classroom right next to her. A good place to hide.
-
-**Vertin**：The clamor subsides. The hallway restores its peace gradually.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Bitter Medicine
 
@@ -2822,9 +1801,19 @@ You see a dull formula.
 
 Appendix to Foundation Potion Management Ⅱ
 
-- **Bitter Mute** - Warning: Appendix - Ⅱ Bitter Mute is an arcanum drug of Schedule Ⅱ. Arcanum Drug Possession License of the St. Pavlov Foundation is required for its possession. Organizations without the license must not produce or store the drug. The drug is a concentrated solution for external use. When used, the solution should be diluted with pure water until the concentration reduces to the recommended range (45% - 65%). The concentration is adjustable depending on the condition (maximum safe concentration: 77%). \[Active ingredient\] Screaming mandrake root, flying squirrel bile, toad liver (collected on full moon), two-headed snake tail scale powder, three-year-old belladonna (whole plant), leech. \[Caution\] Use a copper cauldron for the production. \[Appearance & Property\] A dark blue or dark brown concentrated solution with a pungent smell and an extremely bitter taste. \[Use\] The drug can cause mental stability, and the bitter taste can cause temporary vision disorder and speech disorder. High concentrations can cause mild paralysis and even hallucination. Nowadays the drug's use in criminal penalty has been abolished and it is mainly equipped by the patrols and branches of the St. Pavlov Foundation. During daily patrols or under extreme circumstances mentioned by the Emergency Defense Code of St. Pavlov Foundation, the drug can be used as an effective suppression method against individuals or groups.
+\- <strong>Bitter Mute</strong> -
 
+Warning: Appendix - Ⅱ Bitter Mute is an arcanum drug of Schedule Ⅱ. Arcanum Drug Possession License of the St. Pavlov Foundation is required for its possession. Organizations without the license must not produce or store the drug.
 
+The drug is a concentrated solution for external use. When used, the solution should be diluted with pure water until the concentration reduces to the recommended range (45% - 65%). The concentration is adjustable depending on the condition (maximum safe concentration: 77%).
+
+\[Active ingredient\] Screaming mandrake root, flying squirrel bile, toad liver (collected on full moon), two-headed snake tail scale powder, three-year-old belladonna (whole plant), leech.
+
+\[Caution\] Use a copper cauldron for the production.
+
+\[Appearance & Property\] A dark blue or dark brown concentrated solution with a pungent smell and an extremely bitter taste.
+
+\[Use\] The drug can cause mental stability, and the bitter taste can cause temporary vision disorder and speech disorder. High concentrations can cause mild paralysis and even hallucination. Nowadays the drug's use in criminal penalty has been abolished and it is mainly equipped by the patrols and branches of the St. Pavlov Foundation. During daily patrols or under extreme circumstances mentioned by the Emergency Defense Code of St. Pavlov Foundation, the drug can be used as an effective suppression method against individuals or groups.
 
 ---
 
@@ -2836,399 +1825,194 @@ Appendix to Foundation Potion Management Ⅱ
 <!-- reader-body:start -->
 George the Oak
 
-There is a huge, dark hole in the trunk of George the Oak. The hole connects to the ground, creating a natural fortress for animals.
+<em>There is a huge, dark hole in the trunk of George the Oak. The hole connects to the ground, creating a natural fortress for animals.</em>
 
-This oak has been here for 700 years. It has witnessed each of the Parade Ceremonies.
+<em>This oak has been here for 700 years. It has witnessed each of the Parade Ceremonies.</em>
 
-Red squirrels and woodpeckers live in this hole all year round. Now, The Ring is kicking acorns inside. The clattering sound echoes in the huge hole.
+<em>Red squirrels and woodpeckers live in this hole all year round. Now, The Ring is kicking acorns inside. The clattering sound echoes in the huge hole.</em>
 
-**“The Ring”:** Do you think they are gonna come?
+<strong>“The Ring”:</strong> Do you think they are gonna come?
 
-**“The Ring”:** What if, in the end, no one shows up ...
+<strong>“The Ring”:</strong> What if, in the end, no one shows up ...
 
-He paces in anxiety, kicking the acorns all over the place.
+<em>He paces in anxiety, kicking the acorns all over the place.</em>
 
-**“The Ring”:** Maybe nobody cares what's outside the school; maybe everyone's happy with what they've learnt in the school ...
+<strong>“The Ring”:</strong> Maybe nobody cares what's outside the school; maybe everyone's happy with what they've learnt in the school ...
 
-**Vertin:** At least there will be two ... I guess.
+<strong>Vertin:</strong> At least there will be two ... I guess.
 
-**Vertin:** Isabella ...When she just got into the school, she was crying all the time and wanted to go home. Maybe she will come ...
+<strong>Vertin:</strong> Isabella ...When she just got into the school, she was crying all the time and wanted to go home. Maybe she will come ...
 
-But this is something no one can guarantee.
+<em>But this is something no one can guarantee.</em>
 
-... It'd be good enough as long as none of the instructors show up.
+<em>... It'd be good enough as long as none of the instructors show up.</em>
 
-**“The Ring”:** Vertin! Lo ... look outside ...!
+<strong>“The Ring”:</strong> Vertin! Lo ... look outside ...!
 
-**Vertin:** ...!
+<strong>Vertin:</strong> ...!
 
-Spots of light, just one or two of them, though dim as the fireflies, emerge in the dark.
+<em>Spots of light, just one or two of them, though dim as the fireflies, emerge in the dark.</em>
 
-Followed by many more of those.
+<em>Followed by many more of those.</em>
 
-Like stars in the night sky, the lights move quietly and slowly, merging into a Milky Way leading here.
+<em>Like stars in the night sky, the lights move quietly and slowly, merging into a Milky Way leading here.</em>
 
-**“The Ring”:** They are here ...! My God, that's ... Oh, and they—Everyone is here ...!
+<strong>“The Ring”:</strong> They are here ...! My God, that's ... Oh, and they—Everyone is here ...!
 
-**“The Ring”:** How, how come there are so many of them!
+<strong>“The Ring”:</strong> How, how come there are so many of them!
 
-Those are familiar faces—the silent ones during the day.
+<em>Those are familiar faces—the silent ones during the day.</em>
 
-**Vertin:** They're ...
+<strong>Vertin:</strong> They're ...
 
-**Vertin:** Mesmer Jr., Isabella, "Penny," Matilda ... You are all here.
+<strong>Vertin:</strong> Mesmer Jr., Isabella, "Penny," Matilda ... You are all here.
 
-Counting The Ring's classmates in, half of a class has gathered here.
+<em>Counting The Ring's classmates in, half of a class has gathered here.</em>
 
-They jump into the tree hole one after another; the spacious hole suddenly becomes rather crowded.
+<em>They jump into the tree hole one after another; the spacious hole suddenly becomes rather crowded.</em>
 
-**All Students:** ...
+<strong>All Students:</strong> ...
 
-After everyone has settled down with a place to sit or stand, there are sudden tensions in the air.
+<em>After everyone has settled down with a place to sit or stand, there are sudden tensions in the air.</em>
 
-They look at each other. After all, this is a gathering that has been strictly prohibited and will be regarded as unethical and evil.
+<em>They look at each other. After all, this is a gathering that has been strictly prohibited and will be regarded as unethical and evil.</em>
 
-There is a long, breathtaking silence. Eventually, someone comes forward with a question.
+<em>There is a long, breathtaking silence. Eventually, someone comes forward with a question.</em>
 
-**Mesmer Jr.:** Vertin ... You gathered us all here. Are you going to hold out against the principal?
+<strong>Mesmer Jr.:</strong> Vertin ... You gathered us all here. Are you going to hold out against the principal?
 
-**Vertin:** What ...?!
+<strong>Vertin:</strong> What ...?!
 
-**Vertin:** Absolutely not! I've never thought of that!
+<strong>Vertin:</strong> Absolutely not! I've never thought of that!
 
-**Mesmer Jr.:** Phew ... That’s a relief.
+<strong>Mesmer Jr.:</strong> Phew ... That’s a relief.
 
-**Student B:** I was so nervous. That was a harsh question you asked, Mesmer! But thank goodness ...
+<strong>Student B:</strong> I was so nervous. That was a harsh question you asked, Mesmer! But thank goodness ...
 
-**Student C:** I'll be the first one out of here if it were a rebellion! This peace lover is not up against anyone!
+<strong>Student C:</strong> I'll be the first one out of here if it were a rebellion! This peace lover is not up against anyone!
 
-Laughter from the crowd fills this narrow space.
+<em>Laughter from the crowd fills this narrow space.</em>
 
-**Isabella:** Then what is it you want? We ... we came here in secrecy.
+<strong>Isabella:</strong> Then what is it you want? We ... we came here in secrecy.
 
-**Vertin:** I didn't expect so many of you.
+<strong>Vertin:</strong> I didn't expect so many of you.
 
-**Vertin:** So many of you in school are just like The Ring and me ...
+<strong>Vertin:</strong> So many of you in school are just like The Ring and me ...
 
-**Vertin:** ... want to know more about the things outside ...
+<strong>Vertin:</strong> ... want to know more about the things outside ...
 
-**“The Ring”:** Those rumors ... Have you heard?
+<strong>“The Ring”:</strong> Those rumors ... Have you heard?
 
-**“The Ring”:** Yet we are prohibited not only to say "that word," but also to speak about anything related to the outside world.
+<strong>“The Ring”:</strong> Yet we are prohibited not only to say "that word," but also to speak about anything related to the outside world.
 
-**Vertin:** Our life is all about training, peace, and mankind. Nothing else.
+<strong>Vertin:</strong> Our life is all about training, peace, and mankind. Nothing else.
 
-**Vertin:** We have different hair colors, speak with different accents, and cast different arcane skills ...
+<strong>Vertin:</strong> We have different hair colors, speak with different accents, and cast different arcane skills ...
 
-**Vertin:** But the Student Handbook asks us to forget about all these. It aims at eliminating our differences and ensuring conformity in the school.
+<strong>Vertin:</strong> But the <em>Student Handbook</em> asks us to forget about all these. It aims at eliminating our differences and ensuring conformity in the school.
 
-**“The Ring”:** We have found some pamphlets with poems from the outside world printed on them.
+<strong>“The Ring”:</strong> We have found some pamphlets with poems from the outside world printed on them.
 
-**“The Ring”:** This is something we've never been taught in class ...
+<strong>“The Ring”:</strong> This is something we've never been taught in class ...
 
-**Vertin:** That poem inspired me with so many things ...
+<strong>Vertin:</strong> That poem inspired me with so many things ...
 
-**Vertin:** We are the chosen ones. We are meant to be the backbone of the primary defense for mankind.
+<strong>Vertin:</strong> We are the chosen ones. We are meant to be the backbone of the primary defense for mankind.
 
-**Vertin:** But all of you here today ... Must still be curious about who you really are and what is in the world outside ...
+<strong>Vertin:</strong> But all of you here today ... Must still be curious about who you really are and what is in the world outside ...
 
-**Vertin:** We cannot leave here, but we can know the truth through another way.
+<strong>Vertin:</strong> We cannot leave here, but we can know the truth through another way.
 
-**Vertin:** Fellow students, before entering the school ... Where did you live? What kind of life did you lead?
+<strong>Vertin:</strong> Fellow students, before entering the school ... Where did you live? What kind of life did you lead?
 
-**Vertin:** Did people there cast incantations too? Did they like scone just as we do ...?
+<strong>Vertin:</strong> Did people there cast incantations too? Did they like scone just as we do ...?
 
-**Vertin:** By piecing together our memories from all over the world, we can "rebuild" the very world outside!
+<strong>Vertin:</strong> By piecing together our memories from all over the world, we can "rebuild" the very world outside!
 
-**All Students:** Wow!
+<strong>All Students:</strong> Wow!
 
-**Mesmer Jr.:** So that's how you know the world ...!
+<strong>Mesmer Jr.:</strong> So that's how you know the world ...!
 
-**“The Ring”:** This is the safest method we can think of. Given that none of us are leaving the school ...
+<strong>“The Ring”:</strong> This is the safest method we can think of. Given that none of us are leaving the school ...
 
-**Student C:** I-I tucked some of these pamphlets in my pocket! And the stained glass balls an instructor left to me when he resigned!
+<strong>Student C:</strong> I-I tucked some of these pamphlets in my pocket! And the stained glass balls an instructor left to me when he resigned!
 
-**Student C:** I'd say these are a part of the outside world!
+<strong>Student C:</strong> I'd say these are a part of the outside world!
 
-**Matilda:** Shh, silence! No one speaks before Matilda!
+<strong>Matilda:</strong> Shh, silence! No one speaks before Matilda!
 
-**Matilda:** My name is Matilda Bouanich! I am the most senior transfer student in the school—in fact, I was too senior to be taken in, if not for that special approval. That is to say, I remember the outside world a lot more than you do ...
+<strong>Matilda:</strong> My name is Matilda Bouanich! I am the most senior transfer student in the school—in fact, I was too senior to be taken in, if not for that special approval. That is to say, I remember the outside world a lot more than you do ...
 
-**Isabella:** I-I'm Isabella. I was taken here at four, so I don't remember much of the outside world ...
+<strong>Isabella:</strong> I-I'm Isabella. I was taken here at four, so I don't remember much of the outside world ...
 
-**Isabella:** Hmm, I can recall Mother Superior used to like wearing floral dresses in pale blue, and ...
+<strong>Isabella:</strong> Hmm, I can recall Mother Superior used to like wearing floral dresses in pale blue, and ...
 
-**Isabella:** We don't have much rain from where I grew up. The cloudless sky stretched out over our head and fell into the horizon ...
+<strong>Isabella:</strong> We don't have much rain from where I grew up. The cloudless sky stretched out over our head and fell into the horizon ...
 
-**Mesmer Jr.:** Our family has been psychologists for generations in the arcanum world. "Animal Magnetism" was invented by my grandfather's grandfather's grandfather's ... grandfather.
+<strong>Mesmer Jr.:</strong> Our family has been psychologists for generations in the arcanum world. "Animal Magnetism" was invented by my grandfather's grandfather's grandfather's ... grandfather.
 
-**Mesmer Jr.:** But I'm not interested in arcanists. They are all mad people, and we had to treat them after all ... They looked scary.
+<strong>Mesmer Jr.:</strong> But I'm not interested in arcanists. They are all mad people, and we had to treat them after all ... They looked scary.
 
-**Mesmer Jr.:** Oh and, there was a big football field near my house. Bare spots were on the turf everywhere, and there was also rust on the goals ...
+<strong>Mesmer Jr.:</strong> Oh and, there was a big football field near my house. Bare spots were on the turf everywhere, and there was also rust on the goals ...
 
-**“The Ring”:** Slow down, SLOW DOWN! What's football? And goal? I can't follow ...!
+<strong>“The Ring”:</strong> Slow down, SLOW DOWN! What's football? And goal? I can't follow ...!
 
-The Ring takes down everything. The paper beneath his pen has been densely packed with words, and the note goes on for pages.
+<em>The Ring takes down everything. The paper beneath his pen has been densely packed with words, and the note goes on for pages.</em>
 
-Everyone is trying hard to recall the days before coming to school. They feel warm and even united.
+<em>Everyone is trying hard to recall the days before coming to school. They feel warm and even united.</em>
 
-They've never been so united before. They have different pasts, but now face the same fate. These experiences make them who they are.
+<em>They've never been so united before. They have different pasts, but now face the same fate. These experiences make them who they are.</em>
 
-**Isabella:** ... This is a beautiful poem.
+<strong>Isabella:</strong> ... This is a beautiful poem.
 
-Isabella mutters at the pamphlet.
+<em>Isabella mutters at the pamphlet.</em>
 
-**Isabella:** I want to sing it!
+<strong>Isabella:</strong> I want to sing it!
 
-She suddenly stands up, which startles the group.
+<em>She suddenly stands up, which startles the group.</em>
 
-**“The Ring”:** Sing it? How?
+<strong>“The Ring”:</strong> Sing it? How?
 
-**Isabella:** To the melody of our school song!
+<strong>Isabella:</strong> To the melody of our school song!
 
-**Isabella:** See, each word is well-matched to the rhythm!
+<strong>Isabella:</strong> See, each word is well-matched to the rhythm!
 
-**“The Ring”:** Nor happiness, nor harmony, nor fame, Nor pride, nor strength, nor skill in arms or arts ... ♪
+<strong>“The Ring”:</strong> Nor happiness, nor harmony, nor fame, Nor pride, nor strength, nor skill in arms or arts ... ♪
 
-**“The Ring”:** ... My, they do go well together!
+<strong>“The Ring”:</strong> ... My, they do go well together!
 
-**Isabella:** Shepherd those herds whom blindness makes tame ... ♪
+<strong>Isabella:</strong> Shepherd those herds whom blindness makes tame ... ♪
 
-**Matilda:** Their eyes see not one light of Bright Stars ... ♪
+<strong>Matilda:</strong> Their eyes see not one light of Bright Stars ... ♪
 
-They all stood up with excitement.
+<em>They all stood up with excitement.</em>
 
-**Student C:** God, each syllable is joining the notes so well …
+<strong>Student C:</strong> God, each syllable is joining the notes so well …
 
-**Matilda:** Is this a sign revealed by destiny? Are we told to, told to ...
+<strong>Matilda:</strong> Is this a sign revealed by destiny? Are we told to, told to ...
 
-**Isabella:** To sing it at the Parade Ceremony!
+<strong>Isabella:</strong> To sing it at the Parade Ceremony!
 
-**Vertin:** ...!
+<strong>Vertin:</strong> ...!
 
-**Mesmer Jr.:** Impossible! We will definitely get caught!
+<strong>Mesmer Jr.:</strong> Impossible! We will definitely get caught!
 
-**“The Ring”:** But in doing so, the Big Head will hear our voices!
+<strong>“The Ring”:</strong> But in doing so, the Big Head will hear our voices!
 
-**“The Ring”:** They will come to realize that we ... we have this wish ...
+<strong>“The Ring”:</strong> They will come to realize that we ... we have this wish ...
 
-**Isabella:** They will understand us, won't they, Vertin? After all, it is they who brought us up and who cared for us!
+<strong>Isabella:</strong> They will understand us, won't they, Vertin? After all, it is they who brought us up and who cared for us!
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** They may be upset, or blame us ...
+<strong>Vertin:</strong> They may be upset, or blame us ...
 
-**Vertin:** But, let's give it a try!
+<strong>Vertin:</strong> But, let's give it a try!
 
-In the darkness, their hands join in silence.
+<em>In the darkness, their hands join in silence.</em>
 
-**Vertin:** The song ... sounds much better than it was before.
+<strong>Vertin:</strong> The song ... sounds much better than it was before.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Gosh! I've never done anything this wild! And ... nobody has understood me this much.
-
-> **Title card：** O Captain!
-
-> **Title card：** George the Oak
-
-There is a huge, dark hole in the trunk of George the Oak. The hole connects to the ground, creating a natural fortress for animals.
-
-This oak has been here for 700 years. It has witnessed each of the Parade Ceremonies.
-
-Red squirrels and woodpeckers live in this hole all year round. Now, The Ring is kicking acorns inside. The clattering sound echoes in the huge hole.
-
-**“The Ring”**：Do you think they are gonna come?
-
-**“The Ring”**：What if, in the end, no one shows up ...
-
-**“The Ring”**：He paces in anxiety, kicking the acorns all over the place.
-
-**“The Ring”**：Maybe nobody cares what's outside the school; maybe everyone's happy with what they've learnt in the school ...
-
-**Vertin**：At least there will be two ... I guess.
-
-**Vertin**：Isabella ...When she just got into the school, she was crying all the time and wanted to go home. Maybe she will come ...
-
-**Vertin**：But this is something no one can guarantee.
-
-**Vertin**：... It'd be good enough as long as none of the instructors show up.
-
-**“The Ring”**：Vertin! Lo ... look outside ...!
-
-**Vertin**：...!
-
-...!
-
-Spots of light, just one or two of them, though dim as the fireflies, emerge in the dark.
-
-Followed by many more of those.
-
-Like stars in the night sky, the lights move quietly and slowly, merging into a Milky Way leading here.
-
-**“The Ring”**：They are here ...! My God, that's ... Oh, and they—Everyone is here ...!
-
-**“The Ring”**：How, how come there are so many of them!
-
-**“The Ring”**：Those are familiar faces—the silent ones during the day.
-
-**Vertin**：They're ...
-
-**Vertin**：Mesmer Jr., Isabella, "Penny," Matilda ... You are all here.
-
-**Vertin**：Counting The Ring's classmates in, half of a class has gathered here.
-
-**Vertin**：They jump into the tree hole one after another; the spacious hole suddenly becomes rather crowded.
-
-**All Students**：...
-
-**All Students**：After everyone has settled down with a place to sit or stand, there are sudden tensions in the air.
-
-**All Students**：They look at each other. After all, this is a gathering that has been strictly prohibited and will be regarded as unethical and evil.
-
-**All Students**：There is a long, breathtaking silence. Eventually, someone comes forward with a question.
-
-**Mesmer Jr.**：Vertin ... You gathered us all here. Are you going to hold out against the principal?
-
-**Vertin**：What ...?!
-
-**Vertin**：Absolutely not! I've never thought of that!
-
-**Mesmer Jr.**：Phew ... That’s a relief.
-
-**Student B**：I was so nervous. That was a harsh question you asked, Mesmer! But thank goodness ...
-
-**Student C**：I'll be the first one out of here if it were a rebellion! This peace lover is not up against anyone!
-
-**Student C**：Laughter from the crowd fills this narrow space.
-
-**Isabella**：Then what is it you want? We ... we came here in secrecy.
-
-**Vertin**：I didn't expect so many of you.
-
-**Vertin**：So many of you in school are just like The Ring and me ...
-
-**Vertin**：... want to know more about the things outside ...
-
-**“The Ring”**：Those rumors ... Have you heard?
-
-**“The Ring”**：Yet we are prohibited not only to say "that word," but also to speak about anything related to the outside world.
-
-**Vertin**：Our life is all about training, peace, and mankind. Nothing else.
-
-**Vertin**：We have different hair colors, speak with different accents, and cast different arcane skills ...
-
-**Vertin**：But the Student Handbook asks us to forget about all these. It aims at eliminating our differences and ensuring conformity in the school.
-
-**“The Ring”**：We have found some pamphlets with poems from the outside world printed on them.
-
-**“The Ring”**：This is something we've never been taught in class ...
-
-**Vertin**：That poem inspired me with so many things ...
-
-**Vertin**：We are the chosen ones. We are meant to be the backbone of the primary defense for mankind.
-
-**Vertin**：But all of you here today ... Must still be curious about who you really are and what is in the world outside ...
-
-**Vertin**：We cannot leave here, but we can know the truth through another way.
-
-**Vertin**：Fellow students, before entering the school ... Where did you live? What kind of life did you lead?
-
-**Vertin**：Did people there cast incantations too? Did they like scone just as we do ...?
-
-**Vertin**：By piecing together our memories from all over the world, we can "rebuild" the very world outside!
-
-**All Students**：Wow!
-
-**Mesmer Jr.**：So that's how you know the world ...!
-
-**“The Ring”**：This is the safest method we can think of. Given that none of us are leaving the school ...
-
-**Student C**：I-I tucked some of these pamphlets in my pocket! And the stained glass balls an instructor left to me when he resigned!
-
-**Student C**：I'd say these are a part of the outside world!
-
-**Matilda**：Shh, silence! No one speaks before Matilda!
-
-**Matilda**：My name is Matilda Bouanich! I am the most senior transfer student in the school—in fact, I was too senior to be taken in, if not for that special approval. That is to say, I remember the outside world a lot more than you do ...
-
-**Isabella**：I-I'm Isabella. I was taken here at four, so I don't remember much of the outside world ...
-
-**Isabella**：Hmm, I can recall Mother Superior used to like wearing floral dresses in pale blue, and ...
-
-**Isabella**：We don't have much rain from where I grew up. The cloudless sky stretched out over our head and fell into the horizon ...
-
-**Mesmer Jr.**：Our family has been psychologists for generations in the arcanum world. "Animal Magnetism" was invented by my grandfather's grandfather's grandfather's ... grandfather.
-
-**Mesmer Jr.**：But I'm not interested in arcanists. They are all mad people, and we had to treat them after all ... They looked scary.
-
-**Mesmer Jr.**：Oh and, there was a big football field near my house. Bare spots were on the turf everywhere, and there was also rust on the goals ...
-
-**“The Ring”**：Slow down, SLOW DOWN! What's football? And goal? I can't follow ...!
-
-**“The Ring”**：The Ring takes down everything. The paper beneath his pen has been densely packed with words, and the note goes on for pages.
-
-Everyone is trying hard to recall the days before coming to school. They feel warm and even united.
-
-They've never been so united before. They have different pasts, but now face the same fate. These experiences make them who they are.
-
-**Isabella**：... This is a beautiful poem.
-
-**Isabella**：Isabella mutters at the pamphlet.
-
-**Isabella**：I want to sing it!
-
-**Isabella**：She suddenly stands up, which startles the group.
-
-**“The Ring”**：Sing it? How?
-
-**Isabella**：To the melody of our school song!
-
-**Isabella**：See, each word is well-matched to the rhythm!
-
-**“The Ring”**：Nor happiness, nor harmony, nor fame,<br>Nor pride, nor strength, nor skill in arms or arts ... ♪
-
-**“The Ring”**：... My, they do go well together!
-
-**Isabella**：Shepherd those herds whom blindness makes tame ... ♪
-
-**Matilda**：Their eyes see not one light of Bright Stars ... ♪
-
-**Isabella**：They all stood up with excitement.
-
-**Student C**：God, each syllable is joining the notes so well …
-
-**Matilda**：Is this a sign revealed by destiny? Are we told to, told to ...
-
-**Isabella**：To sing it at the Parade Ceremony!
-
-**Vertin**：...!
-
-**Mesmer Jr.**：Impossible! We will definitely get caught!
-
-**“The Ring”**：But in doing so, the Big Head will hear our voices!
-
-**“The Ring”**：They will come to realize that we ... we have this wish ...
-
-**Isabella**：They will understand us, won't they, Vertin? After all, it is they who brought us up and who cared for us!
-
-**Vertin**：...
-
-**Vertin**：They may be upset, or blame us ...
-
-**Vertin**：But, let's give it a try!
-
-**Vertin**：In the darkness, their hands join in silence.
-
-**Vertin**：The song ... sounds much better than it was before.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Subtraction
 
@@ -3274,7 +2058,6 @@ Subtraction
 
 ???: To a brand-new future, you dumbass.
 
-
 ### Trail · Trail ② Guard of the Green
 
 - Element：`1031002`
@@ -3287,9 +2070,13 @@ No matter you like what you see or not, you have satisfied your curiosity.
 
 A dropped gift
 
-These clear, glistening, rainbow-colored accessories are the favorable tokens of friendship among the teenagers which allow them to hear the secret whispers. They all came from a student of decent arcane family. Unlike other students who were taken here, she asked to study in this school. Given her keenness of study and prestige background, her belongings weren't put through any close assessment when she enrolled. She hid them in her pocket and waited patiently. She was so preoccupied, paying so much attention on what would happen next, that she didn't notice one of the crystals was left lying on the floor.
+These clear, glistening, rainbow-colored accessories are the favorable tokens of friendship among the teenagers which allow them to hear the secret whispers.
 
+They all came from a student of decent arcane family. Unlike other students who were taken here, she asked to study in this school. Given her keenness of study and prestige background, her belongings weren't put through any close assessment when she enrolled.
 
+She hid them in her pocket and waited patiently.
+
+She was so preoccupied, paying so much attention on what would happen next, that she didn't notice one of the crystals was left lying on the floor.
 
 ---
 
@@ -3299,131 +2086,131 @@ These clear, glistening, rainbow-colored accessories are the favorable tokens of
 > A song that is not allowed used to be sung here.
 
 <!-- reader-body:start -->
-Two weeks later
+<em>Two weeks later</em>
 
-Today is the day of the Parade Ceremony.
+<em>Today is the day of the Parade Ceremony.</em>
 
-Junior students walk in pairs, carrying their little stools and heading to the square.
+<em>Junior students walk in pairs, carrying their little stools and heading to the square.</em>
 
-The student performers line up on the stage. Some palms within those white gloves have even become slightly sweaty out of anxiety.
+<em>The student performers line up on the stage. Some palms within those white gloves have even become slightly sweaty out of anxiety.</em>
 
-**Sonetto:** You weren't in the dormitory last night.
+<strong>Sonetto:</strong> You weren't in the dormitory last night.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** Were you on duty yesterday?
+<strong>Vertin:</strong> Were you on duty yesterday?
 
-**Sonetto:** Yes, as I am today.
+<strong>Sonetto:</strong> Yes, as I am today.
 
-**Sonetto:** I know you are planning something behind the instructors' backs. Please do not act against any regulation stipulated in the Student Handbook.
+<strong>Sonetto:</strong> I know you are planning something behind the instructors' backs. Please do not act against any regulation stipulated in the Student Handbook.
 
-**Sonetto:** Otherwise, I'm obliged to report this to the instructor as the monitor student on duty.
+<strong>Sonetto:</strong> Otherwise, I'm obliged to report this to the instructor as the monitor student on duty.
 
-**Vertin:** ... Okay.
+<strong>Vertin:</strong> ... Okay.
 
-Doves are hovering above the square.
+<em>Doves are hovering above the square.</em>
 
-The principal walks onto the stage from the side stair—this can be clearly seen from the stage.
+<em>The principal walks onto the stage from the side stair—this can be clearly seen from the stage.</em>
 
-**“The Ring”:** Are we ready?
+<strong>“The Ring”:</strong> Are we ready?
 
-**Vertin:** Yes.
+<strong>Vertin:</strong> Yes.
 
-**Isabella:** We got this ...!
+<strong>Isabella:</strong> We got this ...!
 
-**Student B:** Let's do this!
+<strong>Student B:</strong> Let's do this!
 
-**Student B:** Good luck to us all!!
+<strong>Student B:</strong> Good luck to us all!!
 
-The whispering words of encouragement go from one to another and go on.
+<em>The whispering words of encouragement go from one to another and go on.</em>
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Principal:** Today, I am honored to be accompanied by the young representative of the St. Pavlov Foundation Committee, Ms. Z;
+<strong>Principal:</strong> Today, I am honored to be accompanied by the young representative of the St. Pavlov Foundation Committee, Ms. Z;
 
-**Principal:** the principal of our close partner, Mr. Claude Smith of Zeno Academy; and the outstanding alumni who graduated last year—
+<strong>Principal:</strong> the principal of our close partner, Mr. Claude Smith of Zeno Academy; and the outstanding alumni who graduated last year—
 
-**Principal:** to our annual Parade Ceremony!
+<strong>Principal:</strong> to our annual Parade Ceremony!
 
-**Principal:** The Parade Ceremony where we show our best image and morale once a year. Each year, the best students would be selected to take a three-month intense training, and become the honor guard of our school and present the fabulous demeanor of our students.
+<strong>Principal:</strong> The Parade Ceremony where we show our best image and morale once a year. Each year, the best students would be selected to take a three-month intense training, and become the honor guard of our school and present the fabulous demeanor of our students.
 
-**Principal:** And now everyone, the first part of the ceremony—school song.
+<strong>Principal:</strong> And now everyone, the first part of the ceremony—school song.
 
-**Principal:** "Peace Lives On."
+<strong>Principal:</strong> <em>"Peace Lives On."</em>
 
-...
+<em>...</em>
 
-Looking down the stage, many people sit in lines like those pegs on the pipe organ.
+<em>Looking down the stage, many people sit in lines like those pegs on the pipe organ.</em>
 
-Isabella is the leading singer. Her voice is trembling.
+<em>Isabella is the leading singer. Her voice is trembling.</em>
 
-**Isabella:** ...
+<strong>Isabella:</strong> ...
 
-**Isabella:** Nor happiness, nor harmony, nor fame, nor pride, nor strength, nor skill in arms or arts ... ♪
+<strong>Isabella:</strong> Nor happiness, nor harmony, nor fame, nor pride, nor strength, nor skill in arms or arts ... ♪
 
-**Isabella:** Shepherd those herds whom blindness makes tame ... ♪
+<strong>Isabella:</strong> Shepherd those herds whom blindness makes tame ... ♪
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** What ... what are you singing ...?
+<strong>Sonetto:</strong> What ... what are you singing ...?
 
-Sonetto is in shock. Mesmer Jr. skips her lyrics and keeps singing in her tender voice.
+<em>Sonetto is in shock. Mesmer Jr. skips her lyrics and keeps singing in her tender voice.</em>
 
-The voice is thin and hesitant at first, but it later becomes gentler, stronger, and brighter.
+<em>The voice is thin and hesitant at first, but it later becomes gentler, stronger, and brighter.</em>
 
-And the principal sitting under the stage finally understands what they are singing.
+<em>And the principal sitting under the stage finally understands what they are singing.</em>
 
-**Principal:** ...?!
+<strong>Principal:</strong> ...?!
 
-**Principal:** What ... what are they singing?!
+<strong>Principal:</strong> What ... what are they singing?!
 
-**Music Instructor:** Mister, Mister! They are singing that poem ... the one on the back of the pamphlet ...!
+<strong>Music Instructor:</strong> Mister, Mister! They are singing that poem ... the one on the back of the pamphlet ...!
 
-She almost loses her beautiful voice in shock. She sounds tongue-tied.
+<em>She almost loses her beautiful voice in shock. She sounds tongue-tied.</em>
 
-**Principal:** Stop! You stop right now!
+<strong>Principal:</strong> Stop! You stop right now!
 
-**Music Instructor:** Sopranos and tenors, stop right now! I forbid you to sing along!
+<strong>Music Instructor:</strong> Sopranos and tenors, stop right now! I forbid you to sing along!
 
-**Instructor:** Sonetto! Stop them!
+<strong>Instructor:</strong> Sonetto! Stop them!
 
-**Sonetto:** ...!
+<strong>Sonetto:</strong> ...!
 
-**Sonetto:** I ...
+<strong>Sonetto:</strong> I ...
 
-The song that should not have existed comes out from all around.
+<em>The song that should not have existed comes out from all around.</em>
 
-From the front, the back, her left, and her right. The sound of the unfamiliar lyrics engulfs her like an inescapable trap.
+<em>From the front, the back, her left, and her right. The sound of the unfamiliar lyrics engulfs her like an inescapable trap.</em>
 
-Sonetto has never felt her heart beating so fast. She becomes dizzy because of this.
+<em>Sonetto has never felt her heart beating so fast. She becomes dizzy because of this.</em>
 
-**Vertin:** Sir, please, listen to us.
+<strong>Vertin:</strong> Sir, please, listen to us.
 
-**Vertin:** Please, give us a chance. Let us be ... let us be ourselves.
+<strong>Vertin:</strong> Please, give us a chance. Let us be ... let us be ourselves.
 
-**Principal:** ...
+<strong>Principal:</strong> ...
 
-The principal's face becomes pale. He turns to the security guard on the side.
+<em>The principal's face becomes pale. He turns to the security guard on the side.</em>
 
-**Principal:** Get the girl on the right off the stage. NOW!!
+<strong>Principal:</strong> Get the girl on the right off the stage. NOW!!
 
-**Guard:** Copy that.
+<strong>Guard:</strong> Copy that.
 
-**Safety Supervisor:** Move! Get the water pipe attached on the tap and prepare for the Dumbitter Potion!
+<strong>Safety Supervisor:</strong> Move! Get the water pipe attached on the tap and prepare for the Dumbitter Potion!
 
-Splash!!
+<em>Splash!!</em>
 
-**Isabella:** Um ...! Let, let go of me!
+<strong>Isabella:</strong> Um ...! Let, let go of me!
 
-More security guards run onto the stage from the side stairs. Isabella, standing on the fringes of the crowd, has been taken down by the guards with their batons.
+<em>More security guards run onto the stage from the side stairs. Isabella, standing on the fringes of the crowd, has been taken down by the guards with their batons.</em>
 
-They can barely open their eyes in the spraying potion.
+<em>They can barely open their eyes in the spraying potion.</em>
 
-**Vertin:** ... Isabella!!
+<strong>Vertin:</strong> ... Isabella!!
 
-Isabella looks at her. This tiny girl gives her a sad smile while being pushed and pulled around by the guards by her side.
+<em>Isabella looks at her. This tiny girl gives her a sad smile while being pushed and pulled around by the guards by her side.</em>
 
-**Vertin:** Protect Isabella!!
+<strong>Vertin:</strong> Protect Isabella!!
 
 ***
 
@@ -3431,211 +2218,36 @@ COMBAT:
 
 ***
 
-Behind them, more and more people join in the singsing.
+<em>Behind them, more and more people join in the singsing.</em>
 
-The bewildered and helpless children have finally come to realize the adults don't see the world as they do.
+<em>The bewildered and helpless children have finally come to realize the adults don't see the world as they do.</em>
 
-They only have each other in this.
+<em>They only have each other in this.</em>
 
-With fear, anger, and the feeling of being deprived of the rights to know anything about the outside world for 12 years.
+<em>With fear, anger, and the feeling of being deprived of the rights to know anything about the outside world for 12 years.</em>
 
-Against the potion, they sing with crying voices and refuse to stop.
+<em>Against the potion, they sing with crying voices and refuse to stop.</em>
 
-**Vertin:** Step back! Step back! Protect yourself. Don't get hurt!
+<strong>Vertin:</strong> Step back! Step back! Protect yourself. Don't get hurt!
 
-**Vertin:** Listen, stand in circle, hand in hand! Short guys inside!
+<strong>Vertin:</strong> Listen, stand in circle, hand in hand! Short guys inside!
 
-**Principal:** Bloody, it doesn't stop! I just want them to shut up! Is the tear gas in position? Shoot it above them!
+<strong>Principal:</strong> Bloody, it doesn't stop! I just want them to shut up! Is the tear gas in position? Shoot it above them!
 
-**Safety Supervisor:** Tear gas is here ...
+<strong>Safety Supervisor:</strong> Tear gas is here ...
 
-**Vertin:** Watch out for the guard batons. Don't get hur ...
+<strong>Vertin:</strong> Watch out for the guard batons. Don't get hur ...
 
-Pap!
+<em>Pap!</em>
 
-**Principal:** I said shoot it ABOVE them! Why did you shoot it AT them?!
+<strong>Principal:</strong> I said shoot it ABOVE them! Why did you shoot it AT them?!
 
-**Safety Supervisor:** It, it, it slipped in my hand ...
+<strong>Safety Supervisor:</strong> It, it, it slipped in my hand ...
 
-This is a song with a surprising opening and a forbidden ending.
+<em>This is a song with a surprising opening and a forbidden ending.</em>
 
-The end of the farce.
+<em>The end of the farce.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A song that is not allowed used to be sung here.
-
-### Segment 1 · `script 100313`
-
-> **Title card：** Freedom of the Dumb
-
-Two weeks later
-
-Today is the day of the Parade Ceremony.
-
-Junior students walk in pairs, carrying their little stools and heading to the square.
-
-The student performers line up on the stage. Some palms within those white gloves have even become slightly sweaty out of anxiety.
-
-**Sonetto**：You weren't in the dormitory last night.
-
-**Vertin**：...
-
-**Vertin**：Were you on duty yesterday?
-
-**Sonetto**：Yes, as I am today.
-
-**Sonetto**：I know you are planning something behind the instructors' backs. Please do not act against any regulation stipulated in the Student Handbook.
-
-**Sonetto**：Otherwise, I'm obliged to report this to the instructor as the monitor student on duty.
-
-**Vertin**：... Okay.
-
-**Vertin**：Doves are hovering above the square.
-
-**Vertin**：The principal walks onto the stage from the side stair—this can be clearly seen from the stage.
-
-**“The Ring”**：Are we ready?
-
-**Vertin**：Yes.
-
-**Isabella**：We got this ...!
-
-**Student B**：Let's do this!
-
-**Student B**：Good luck to us all!!
-
-The whispering words of encouragement go from one to another and go on.
-
-**Sonetto**：...
-
-**Principal**：Today, I am honored to be accompanied by the young representative of the St. Pavlov Foundation Committee, Ms. Z;
-
-**Principal**：the principal of our close partner, Mr. Claude Smith of Zeno Academy; and the outstanding alumni who graduated last year—
-
-**Principal**：to our annual Parade Ceremony!
-
-**Principal**：The Parade Ceremony where we show our best image and morale once a year. Each year, the best students would be selected to take a three-month intense training, and become the honor guard of our school and present the fabulous demeanor of our students.
-
-**Principal**：And now everyone, the first part of the ceremony—school song.
-
-**Principal**："Peace Lives On."
-
-...
-
-Looking down the stage, many people sit in lines like those pegs on the pipe organ.
-
-Isabella is the leading singer. Her voice is trembling.
-
-**Isabella**：...
-
-**Isabella**：Nor happiness, nor harmony, nor fame, nor pride, nor strength, nor skill in arms or arts ... ♪
-
-**Isabella**：Shepherd those herds whom blindness makes tame ... ♪
-
-**Sonetto**：...!
-
-**Sonetto**：What ... what are you singing ...?
-
-**Sonetto**：Sonetto is in shock. Mesmer Jr. skips her lyrics and keeps singing in her tender voice.
-
-**Sonetto**：The voice is thin and hesitant at first, but it later becomes gentler, stronger, and brighter.
-
-**Sonetto**：And the principal sitting under the stage finally understands what they are singing.
-
-**Principal**：...?!
-
-**Principal**：What ... what are they singing?!
-
-**Music Instructor**：Mister, Mister! They are singing that poem ... the one on the back of the pamphlet ...!
-
-**Music Instructor**：She almost loses her beautiful voice in shock. She sounds tongue-tied.
-
-**Principal**：Stop! You stop right now!
-
-**Music Instructor**：Sopranos and tenors, stop right now! I forbid you to sing along!
-
-**Instructor**：Sonetto! Stop them!
-
-**Sonetto**：...!
-
-**Sonetto**：I ...
-
-**Sonetto**：The song that should not have existed comes out from all around.
-
-**Sonetto**：From the front, the back, her left, and her right. The sound of the unfamiliar lyrics engulfs her like an inescapable trap.
-
-**Sonetto**：Sonetto has never felt her heart beating so fast. She becomes dizzy because of this.
-
-**Vertin**：Sir, please, listen to us.
-
-**Vertin**：Please, give us a chance. Let us be ... let us be ourselves.
-
-**Principal**：...
-
-**Principal**：——
-
-The principal's face becomes pale. He turns to the security guard on the side.
-
-**Principal**：Get the girl on the right off the stage. NOW!!
-
-**Guard**：Copy that.
-
-**Safety Supervisor**：Move! Get the water pipe attached on the tap and prepare for the Dumbitter Potion!
-
-**Safety Supervisor**：Splash!!
-
-**Isabella**：Um ...! Let, let go of me!
-
-More security guards run onto the stage from the side stairs. Isabella, standing on the fringes of the crowd, has been taken down by the guards with their batons.
-
-They can barely open their eyes in the spraying potion.
-
-**Vertin**：... Isabella!!
-
-**Vertin**：Isabella looks at her. This tiny girl gives her a sad smile while being pushed and pulled around by the guards by her side.
-
-**Vertin**：Protect Isabella!!
-
-### Segment 2 · `script 100314`
-
-Behind them, more and more people join in the singsing.
-
-The bewildered and helpless children have finally come to realize the adults don't see the world as they do.
-
-They only have each other in this.
-
-With fear, anger, and the feeling of being deprived of the rights to know anything about the outside world for 12 years.
-
-Against the potion, they sing with crying voices and refuse to stop.
-
-**Vertin**：Step back! Step back! Protect yourself. Don't get hurt!
-
-**Vertin**：Listen, stand in circle, hand in hand! Short guys inside!
-
-**Principal**：Bloody, it doesn't stop! I just want them to shut up! Is the tear gas in position? Shoot it above them!
-
-**Safety Supervisor**：Tear gas is here ...
-
-**Vertin**：Watch out for the guard batons. Don't get hur ...
-
-**Vertin**：Pap!
-
-**Principal**：I said shoot it ABOVE them! Why did you shoot it AT them?!
-
-**Safety Supervisor**：It, it, it slipped in my hand ...
-
-**Safety Supervisor**：This is a song with a surprising opening and a forbidden ending.
-
-**Safety Supervisor**：The end of the farce.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · The Puppy You know
 
@@ -3647,9 +2259,31 @@ A poem on the puppy, which describes the moist nose and eyes that bring you mixe
 
 The Puppy You know
 
-The warm fur, the little feet, The orange color under the light spots, and the pure white yarn. The unbreakable neck ring that symbolizes loyalty, And a sincere heart that deserves no suspicion. Softly, mildly, without resistance, It licks the white marble. The frogs, the pebbles, and the stinky socks in the attic forgotten, It climbs up the cliff like a pious believer, Poking into the untrackable breeze At the closest place. Between the gaps of the stone gate Are the moist nose and eyes That you couldn't bear to face.
+The warm fur, the little feet,
 
+The orange color under the light spots, and the pure white yarn.
 
+The unbreakable neck ring that symbolizes loyalty,
+
+And a sincere heart that deserves no suspicion.
+
+Softly, mildly, without resistance,
+
+It licks the white marble.
+
+The frogs, the pebbles, and the stinky socks in the attic forgotten,
+
+It climbs up the cliff like a pious believer,
+
+Poking into the untrackable breeze
+
+At the closest place.
+
+Between the gaps of the stone gate
+
+Are the moist nose and eyes
+
+That you couldn't bear to face.
 
 ---
 
@@ -3661,233 +2295,112 @@ The warm fur, the little feet, The orange color under the light spots, and the p
 <!-- reader-body:start -->
 Joint Committee of SF
 
-**Z:** We've investigated the event in the school.
+<strong>Z:</strong> We've investigated the event in the school.
 
-**Z:** Incited by the Manus pamphlets, a girl named Vertin assembled about 20 students to sing a revised version of the school song at the Parade Ceremony.
+<strong>Z:</strong> Incited by the Manus pamphlets, a girl named Vertin assembled about 20 students to sing a revised version of the school song at the Parade Ceremony.
 
-**Z:** Principal Richard and the safety supervisor failed to dissuade them, and thus deployed guards, Dumbitter Potion, and non-lethal weapons.
+<strong>Z:</strong> Principal Richard and the safety supervisor failed to dissuade them, and thus deployed guards, Dumbitter Potion, and non-lethal weapons.
 
-**Z:** During the conflict, Vertin's lap was accidentally shot by a non-lethal weapon. She fell into a coma.
+<strong>Z:</strong> During the conflict, Vertin's lap was accidentally shot by a non-lethal weapon. She fell into a coma.
 
-**Z:** With the treatment provided by the school clinic, she was discharged after making a full recovery. She should be back to school today.
+<strong>Z:</strong> With the treatment provided by the school clinic, she was discharged after making a full recovery. She should be back to school today.
 
-**Constantine:** ... What a bad move.
+<strong>Constantine:</strong> ... What a bad move.
 
-**Z:** Whose move?
+<strong>Z:</strong> Whose move?
 
-Constantine shakes her head. She doesn't intend to respond.
+<em>Constantine shakes her head. She doesn't intend to respond.</em>
 
-**Constantine:** What was their appeal?
+<strong>Constantine:</strong> What was their appeal?
 
-**Z:** They wanted to know the outside world ... especially, the "Storm."
+<strong>Z:</strong> They wanted to know the outside world ... especially, the "Storm."
 
-**Constantine:** ...
+<strong>Constantine:</strong> ...
 
-**Constantine:** This Vertin, is the one that we know of?
+<strong>Constantine:</strong> This Vertin, is the one that we know of?
 
-**Constantine:** The kid who stretched her arms outside the front gate to catch a frog during the "Storm"—THAT Vertin?
+<strong>Constantine:</strong> The kid who stretched her arms outside the front gate to catch a frog during the "Storm"—THAT Vertin?
 
-**Z:** Yes.
+<strong>Z:</strong> Yes.
 
-**Constantine:** If I recall correctly, the report described her arm didn't show any signs of change after getting soaked in the "Storm."
+<strong>Constantine:</strong> If I recall correctly, the report described her arm didn't show any signs of change after getting soaked in the "Storm."
 
-**Constantine:** Nor inflammation, nor decaying, nor deformation, nor any other diseases.
+<strong>Constantine:</strong> Nor inflammation, nor decaying, nor deformation, nor any other diseases.
 
-**Constantine:** She's special. Makes me think of her mother.
+<strong>Constantine:</strong> She's special. Makes me think of her mother.
 
-**Z:** ... I've never met her mother. Such a pity.
+<strong>Z:</strong> ... I've never met her mother. Such a pity.
 
-Constantine returns to her chessboard. Her eyes glimmer in the dark.
+<em>Constantine returns to her chessboard. Her eyes glimmer in the dark.</em>
 
-**Constantine:** Please inform Richard that the school is now under special supervision. The committee will take charge from here.
+<strong>Constantine:</strong> Please inform Richard that the school is now under special supervision. The committee will take charge from here.
 
-**Z:** What's the plan now?
+<strong>Z:</strong> What's the plan now?
 
-**Constantine:** We have made a bad move.
+<strong>Constantine:</strong> We have made a bad move.
 
-**Constantine:** They've made it such a scene, which will inevitably place us on the opposite side of those kids.
+<strong>Constantine:</strong> They've made it such a scene, which will inevitably place us on the opposite side of those kids.
 
-**Constantine:** They sowed a seed of doubt in those children.
+<strong>Constantine:</strong> They sowed a seed of doubt in those children.
 
-**Constantine:** What happened this time will have a long-lasting effect, and Manus will not sit tight by it.
+<strong>Constantine:</strong> What happened this time will have a long-lasting effect, and Manus will not sit tight by it.
 
-**Constantine:** And I ...
+<strong>Constantine:</strong> And I ...
 
-**Constantine:** I need Vertin to grow.
+<strong>Constantine:</strong> I need Vertin to grow.
 
-**Constantine:** The way I prefer.
+<strong>Constantine:</strong> The way I prefer.
 
 School of Primary Defense of Mankind
 
-**Instructor:** When an Olitiau gets nervous, it may attack people.
+<strong>Instructor:</strong> When an Olitiau gets nervous, it may attack people.
 
-**Instructor:** Whenever this happens, we need to lower our body as much as we can and act friendly to avoid irritating it ...
+<strong>Instructor:</strong> Whenever this happens, we need to lower our body as much as we can and act friendly to avoid irritating it ...
 
-An opened notebook is passed quietly from the other side of the table.
+<em>An opened notebook is passed quietly from the other side of the table.</em>
 
-It is a copy of class notes for this week.
+<em>It is a copy of class notes for this week.</em>
 
-**Sonetto:** I ... I think you may find this helpful.
+<strong>Sonetto:</strong> I ... I think you may find this helpful.
 
 > **Choice 1：** Thank you.
 
-**Sonetto:** You're welcome. Are you feeling better now?
+<strong>Sonetto:</strong> You're welcome. Are you feeling better now?
 
-**Sonetto:** I heard you were in a coma for two days.
+<strong>Sonetto:</strong> I heard you were in a coma for two days.
 
 > **Choice 2：** It's rare that you would come and speak to me.
 
-**Sonetto:** I ...
+<strong>Sonetto:</strong> I ...
 
-**Sonetto:** I may have misunderstood you. I'm sorry ...
+<strong>Sonetto:</strong> I may have misunderstood you. I'm sorry ...
 
-**Sonetto:** How are you feeling now? I heard you were in a coma for two days.
+<strong>Sonetto:</strong> How are you feeling now? I heard you were in a coma for two days.
 
-**Vertin:** I'm fine. It doesn't hurt so much now. It hurt more when the tear gas burnt me.
+<strong>Vertin:</strong> I'm fine. It doesn't hurt so much now. It hurt more when the tear gas burnt me.
 
-Sonetto drops her head. She seems out of words.
+<em>Sonetto drops her head. She seems out of words.</em>
 
-**Sonetto:** The song ... was beautiful.
+<strong>Sonetto:</strong> The song ... was beautiful.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** ... Glad to hear you say so.
+<strong>Vertin:</strong> ... Glad to hear you say so.
 
-**Vertin:** But we won't sing it anymore. I think other students are still locked in the guardhouse ...
+<strong>Vertin:</strong> But we won't sing it anymore. I think other students are still locked in the guardhouse ...
 
-**Sonetto:** Yes. I heard it's dreadful in there ... I went to visit with some food but was turned away by the instructor.
+<strong>Sonetto:</strong> Yes. I heard it's dreadful in there ... I went to visit with some food but was turned away by the instructor.
 
-**Sonetto:** They will be out next week ...
+<strong>Sonetto:</strong> They will be out next week ...
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Sonetto:** They are welcome to borrow my notes.
+<strong>Sonetto:</strong> They are welcome to borrow my notes.
 
-**Vertin:** Thank you for your kindness.
+<strong>Vertin:</strong> Thank you for your kindness.
 
-**Vertin:** I hope they will have the chance to use them.
+<strong>Vertin:</strong> I hope they will have the chance to use them.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A stroke of thick smoke attacked us. Soon we were choked with tears.
-
-> **Title card：** Burning Tears
-
-> **Title card：** Joint Committee of SF
-
-**Z**：We've investigated the event in the school.
-
-**Z**：Incited by the Manus pamphlets, a girl named Vertin assembled about 20 students to sing a revised version of the school song at the Parade Ceremony.
-
-**Z**：Principal Richard and the safety supervisor failed to dissuade them, and thus deployed guards, Dumbitter Potion, and non-lethal weapons.
-
-**Z**：During the conflict, Vertin's lap was accidentally shot by a non-lethal weapon. She fell into a coma.
-
-**Z**：With the treatment provided by the school clinic, she was discharged after making a full recovery. She should be back to school today.
-
-**Constantine**：... What a bad move.
-
-**Z**：Whose move?
-
-Constantine shakes her head. She doesn't intend to respond.
-
-**Constantine**：What was their appeal?
-
-**Z**：They wanted to know the outside world ... especially, the "Storm."
-
-**Constantine**：...
-
-**Constantine**：This Vertin, is the one that we know of?
-
-**Constantine**：The kid who stretched her arms outside the front gate to catch a frog during the "Storm"—THAT Vertin?
-
-**Z**：Yes.
-
-**Constantine**：If I recall correctly, the report described her arm didn't show any signs of change after getting soaked in the "Storm."
-
-**Constantine**：Nor inflammation, nor decaying, nor deformation, nor any other diseases.
-
-**Constantine**：She's special. Makes me think of her mother.
-
-**Z**：... I've never met her mother. Such a pity.
-
-Constantine returns to her chessboard. Her eyes glimmer in the dark.
-
-**Constantine**：Please inform Richard that the school is now under special supervision. The committee will take charge from here.
-
-**Z**：What's the plan now?
-
-**Constantine**：We have made a bad move.
-
-**Constantine**：They've made it such a scene, which will inevitably place us on the opposite side of those kids.
-
-**Constantine**：They sowed a seed of doubt in those children.
-
-**Constantine**：What happened this time will have a long-lasting effect, and Manus will not sit tight by it.
-
-**Constantine**：And I ...
-
-**Constantine**：I need Vertin to grow.
-
-**Constantine**：The way I prefer.
-
-> **Title card：** School of Primary Defense of Mankind
-
-**Instructor**：When an Olitiau gets nervous, it may attack people.
-
-**Instructor**：Whenever this happens, we need to lower our body as much as we can and act friendly to avoid irritating it ...
-
-An opened notebook is passed quietly from the other side of the table.
-
-It is a copy of class notes for this week.
-
-**Sonetto**：I ... I think you may find this helpful.
-
-- **Choice：** Thank you.
-  - **Sonetto**：You're welcome. Are you feeling better now?
-
-  - **Sonetto**：I heard you were in a coma for two days.
-
-
-- **Choice：** It's rare that you would come and speak to me.
-  - **Sonetto**：I ...
-
-  - **Sonetto**：I may have misunderstood you. I'm sorry ...
-
-  - **Sonetto**：How are you feeling now? I heard you were in a coma for two days.
-
-
-**Vertin**：I'm fine. It doesn't hurt so much now. It hurt more when the tear gas burnt me.
-
-**Vertin**：Sonetto drops her head. She seems out of words.
-
-**Sonetto**：The song ... was beautiful.
-
-**Vertin**：...
-
-**Vertin**：... Glad to hear you say so.
-
-**Vertin**：But we won't sing it anymore. I think other students are still locked in the guardhouse ...
-
-**Sonetto**：Yes. I heard it's dreadful in there ... I went to visit with some food but was turned away by the instructor.
-
-**Sonetto**：They will be out next week ...
-
-**Vertin**：...
-
-**Sonetto**：They are welcome to borrow my notes.
-
-**Vertin**：Thank you for your kindness.
-
-**Vertin**：I hope they will have the chance to use them.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Sonetto's Note
 
@@ -3899,8 +2412,49 @@ It is a copy of class notes for this week.
 
 Sonetto's Notebook
 
-Chapter 1 Section 1, Mammalia, Tetrapod 1. pp.13–14, Monoceros thevetii (the species in India has major differences from the local species in England) 2. 3 layers of the horn: keratin, prism, pearl 3.  丿  **Sorry, please see the next page** Chapter 1 Section 1, Mammalia Tetrapod Classification (p.13) 1. Monoceros thevetii: the species in India is about 40 inches long, and has red hair after reaching maturity. **(just the color of the candy from Fiona. Though I didn't ... just for reference)** The local species in England is smaller, about 20-35 inches long, and has dark brown hair. **(Monoceros thevetii may be included by the classification test in the future. Remember: stroke the spot 3 inches below the back of its neck, but keep it less than 4 times in case of panic)** 2. The horn consists of a structure of 3 layers: **(refer to the shell of tridacna gigas)** - Keratin layer: the external layer. Major component: chitin. Gray in most cases, it grows along with its owner; - Prism layer: the middle layer. Major component: calcium carbonate crystal - Pearl layer: the internal layer, composed of horizontally aligned calcium carbonate slices **(imagine the crispy roast fish slice you can get at the left window of the Second Canteen)** 3. ... ... **Dear classmate,** **Wish you get well soon.**
+Chapter 1
 
+Section 1, Mammalia, Tetrapod
+
+1. pp.13–14, Monoceros thevetii
+
+<em>(the species in India has major differences from the local species in England)</em>
+
+2. 3 layers of the horn: keratin, prism, pearl
+
+3.  <del>丿</del>
+
+<strong><em>Sorry, please see the next page</em></strong>
+
+Chapter 1
+
+Section 1, Mammalia
+
+Tetrapod Classification (p.13)
+
+1. Monoceros thevetii: the species in India is about 40 inches long, and has red hair after reaching maturity.
+
+<strong><em>(just the color of the candy from Fiona. Though I didn't ... just for reference)</em></strong>
+
+The local species in England is smaller, about 20-35 inches long, and has dark brown hair.
+
+<strong><em>(Monoceros thevetii may be included by the classification test in the future. Remember: stroke the spot 3 inches below the back of its neck, but keep it less than 4 times in case of panic)</em></strong>
+
+2. The horn consists of a structure of 3 layers: <strong><em>(refer to the shell of tridacna gigas)</em></strong>
+
+\- Keratin layer: the external layer. Major component: chitin. Gray in most cases, it grows along with its owner;
+
+\- Prism layer: the middle layer. Major component: calcium carbonate crystal
+
+\- Pearl layer: the internal layer, composed of horizontally aligned calcium carbonate slices <strong><em>(imagine the crispy roast fish slice you can get at the left window of the Second Canteen)</em></strong>
+
+3. ...
+
+...
+
+<strong><em>Dear classmate,</em></strong>
+
+<strong><em>Wish you get well soon.</em></strong>
 
 ### Trail · Plan of Escape Route
 
@@ -3912,8 +2466,6 @@ Chapter 1 Section 1, Mammalia, Tetrapod 1. pp.13–14, Monoceros thevetii (the s
 
 Considering what you can do, it's perfect.
 
-
-
 ---
 
 <a id="episode-10313"></a>
@@ -3924,183 +2476,183 @@ Considering what you can do, it's perfect.
 <!-- reader-body:start -->
 SPDM Library
 
-**Vertin:** Hello, I'm here to return this book.
+<strong>Vertin:</strong> Hello, I'm here to return this book.
 
-**Librarian:** Sure.
+<strong>Librarian:</strong> Sure.
 
-She looks up and sees Vertin. She briefly adjusts her glasses and looks down at the book again.
+<em>She looks up and sees Vertin. She briefly adjusts her glasses and looks down at the book again.</em>
 
-Selected Speeches of School Principals.
+<em>Selected Speeches of School Principals.</em>
 
-**Librarian:** ...
+<strong>Librarian:</strong> ...
 
-**Librarian:** I'm glad to see you reflecting on your actions. The principal and the instructors would never do harm to their students. I think you understand now.
+<strong>Librarian:</strong> I'm glad to see you reflecting on your actions. The principal and the instructors would never do harm to their students. I think you understand now.
 
-**Vertin:** Thank you, instructor.
+<strong>Vertin:</strong> Thank you, instructor.
 
-**Vertin:** I will be on my way. Hope you have a wonderful day.
+<strong>Vertin:</strong> I will be on my way. Hope you have a wonderful day.
 
-The librarian, with satisfaction, watches Vertin leave. She places the book on top of the stack located on a trolley.
+<em>The librarian, with satisfaction, watches Vertin leave. She places the book on top of the stack located on a trolley.</em>
 
-**Librarian:** Isabella, put these back on the shelf.
+<strong>Librarian:</strong> Isabella, put these back on the shelf.
 
-**Isabella:** Yes, Miss.
+<strong>Isabella:</strong> Yes, Miss.
 
-She takes the trolley and slowly walks into the collection area.
+<em>She takes the trolley and slowly walks into the collection area.</em>
 
-Isabella stops at a quiet corner. She starts to flip through the pages of Selected Speeches of School Principals.
+<em>Isabella stops at a quiet corner. She starts to flip through the pages of <em>Selected Speeches of School Principals.</em></em>
 
-**Isabella:** ...
+<strong>Isabella:</strong> ...
 
-——"I have very important things to say to you."
+<em>——"I have very important things to say to you."</em>
 
-——"I've now obtained the map of the school, including the blocks around it. "
+<em>——"I've now obtained the map of the school, including the blocks around it. "</em>
 
-——"But now we can't meet in public places, as there are students watching us."
+<em>——"But now we can't meet in public places, as there are students watching us."</em>
 
-——"George the Oak was also zoned to the alert area. We need a new location for gathering. Better meet tonight."
+<em>——"George the Oak was also zoned to the alert area. We need a new location for gathering. Better meet tonight."</em>
 
-Isabella calmly leaves the book on the shelf next to her. Yet apparently, this is not where the book belonged.
+<em>Isabella calmly leaves the book on the shelf next to her. Yet apparently, this is not where the book belonged.</em>
 
-Ten minutes or so later, The Ring shows up on the same floor.
+<em>Ten minutes or so later, The Ring shows up on the same floor.</em>
 
-He wanders around casually and soon grabs a book that doesn't seem to fit his character.
+<em>He wanders around casually and soon grabs a book that doesn't seem to fit his character.</em>
 
-——"I know a place. It is right beneath this building."
+<em>——"I know a place. It is right beneath this building."</em>
 
-——"It was an air-raid tunnel under the library. No one would come down there ..."
+<em>——"It was an air-raid tunnel under the library. No one would come down there ..."</em>
 
-——"We can walk there from the basement level 2 of the girls' dorm. There will be a gate but it opens at an easy push."
+<em>——"We can walk there from the basement level 2 of the girls' dorm. There will be a gate but it opens at an easy push."</em>
 
-——"But it'll be a long way to walk, and we will have to walk through the basement level of the clinic."
+<em>——"But it'll be a long way to walk, and we will have to walk through the basement level of the clinic."</em>
 
-——"Nice. Girls' dorm, right? Don't worry. Easy enough for me."
+<em>——"Nice. Girls' dorm, right? Don't worry. Easy enough for me."</em>
 
-——"I also have some important info to share with you! See you at 7!"
+<em>——"I also have some important info to share with you! See you at 7!"</em>
 
-——"I'll bring along the others so don't you worry!"
+<em>——"I'll bring along the others so don't you worry!"</em>
 
-The Ring stops writing and leaves his note in the book.
+<em>The Ring stops writing and leaves his note in the book.</em>
 
-People are walking around and minding their own business. No one notices him putting an ordinary book back onto the shelf.
+<em>People are walking around and minding their own business. No one notices him putting an ordinary book back onto the shelf.</em>
 
-This time the book has changed to A Study of SPDM History: An Everlasting Order.
+<em>This time the book has changed to A Study of SPDM History: An Everlasting Order.</em>
 
 Air-raid Tunnel
 
-This tunnel is transformed from a military site. It goes on in all directions in dark. An occasional rustle echos between the walls.
+<em>This tunnel is transformed from a military site. It goes on in all directions in dark. An occasional rustle echos between the walls.</em>
 
-Eight or nine students are standing here, face to face, not even making the slightest sound.
+<em>Eight or nine students are standing here, face to face, not even making the slightest sound.</em>
 
-**Matilda:** I went to Mesmer Jr.'s dorm and the teaching building to look her up, but she's not in any of the places ... So I just came on my own!
+<strong>Matilda:</strong> I went to Mesmer Jr.'s dorm and the teaching building to look her up, but she's not in any of the places ... So I just came on my own!
 
-**Matilda:** Probably she's studying in secret. Good for her, but she will not get the better of me, humph!
+<strong>Matilda:</strong> Probably she's studying in secret. Good for her, but she will not get the better of me, humph!
 
-**Matilda:** What about the others? I can see some people are missing.
+<strong>Matilda:</strong> What about the others? I can see some people are missing.
 
-**“The Ring”:** They no longer speak to me after coming out of the guardhouse ...
+<strong>“The Ring”:</strong> They no longer speak to me after coming out of the guardhouse ...
 
-**“The Ring”:** These are all the companions we have now.
+<strong>“The Ring”:</strong> These are all the companions we have now.
 
-**Vertin:** It's alright, "Ring." What we're going to do this time ... is much more dangerous than last time, and we may lose everything we have ...
+<strong>Vertin:</strong> It's alright, "Ring." What we're going to do this time ... is much more dangerous than last time, and we may lose everything we have ...
 
-**Student B:** We're here because we've made up our minds.
+<strong>Student B:</strong> We're here because we've made up our minds.
 
-**Student B:** If not for the Ceremony ... I wouldn't have thought ...
+<strong>Student B:</strong> If not for the Ceremony ... I wouldn't have thought ...
 
-**Student C:** That the principal, as well as the instructors, are afraid of us knowing even the slightest thing about the outside world ... They are even more afraid that we would become puppets that break away from the threads.
+<strong>Student C:</strong> That the principal, as well as the instructors, are afraid of us knowing even the slightest thing about the outside world ... They are even more afraid that we would become puppets that break away from the threads.
 
-**Student C:** I don't wanna live like this anymore ...
+<strong>Student C:</strong> I don't wanna live like this anymore ...
 
-**Isabella:** Vertin, that's why you gathered us here, right?
+<strong>Isabella:</strong> Vertin, that's why you gathered us here, right?
 
-**Isabella:** When I vomited in the guardhouse because of extreme hunger ... I prayed that one day ...
+<strong>Isabella:</strong> When I vomited in the guardhouse because of extreme hunger ... I prayed that one day ...
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** Look, this is the full map of our school, including the aerial view of the school and the blocks nearby.
+<strong>Vertin:</strong> Look, this is the full map of our school, including the aerial view of the school and the blocks nearby.
 
-**Vertin:** I've found the technical drawings of the air defense renovation in the library and added the missing underground tunnel part to the map.
+<strong>Vertin:</strong> I've found the technical drawings of the air defense renovation in the library and added the missing underground tunnel part to the map.
 
-**Vertin:** I didn't realize until I put all these together and found that the underground air-raid tunnel connects the northwest and southeast watchtowers. And the two first floors of these towers are the only two exits towards the outside world aside from the gate.
+<strong>Vertin:</strong> I didn't realize until I put all these together and found that the underground air-raid tunnel connects the northwest and southeast watchtowers. And the two first floors of these towers are the only two exits towards the outside world aside from the gate.
 
-**“The Ring”:** ...!
+<strong>“The Ring”:</strong> ...!
 
-**“The Ring”:** The air-raid tunnel ... How clever!
+<strong>“The Ring”:</strong> The air-raid tunnel ... How clever!
 
-**“The Ring”:** You see, it is impossible to sneak out from the front gate under their surveillance from the watchtowers.
+<strong>“The Ring”:</strong> You see, it is impossible to sneak out from the front gate under their surveillance from the watchtowers.
 
-**Student B:** Haha! Having such an open view, they will never see us coming out from underneath ...! A blind spot attack!
+<strong>Student B:</strong> Haha! Having such an open view, they will never see us coming out from underneath ...! A blind spot attack!
 
-**Isabella:** Then which one of the two towers are we going to? Have you planned out the route?
+<strong>Isabella:</strong> Then which one of the two towers are we going to? Have you planned out the route?
 
-**Vertin:** The safest plan is to go to the clinic through the girls' dormitory. There is only a door between the southeast watchtower and the clinic. Taking the Shamirs with us then we don't have to worry about the keys.
+<strong>Vertin:</strong> The safest plan is to go to the clinic through the girls' dormitory. There is only a door between the southeast watchtower and the clinic. Taking the Shamirs with us then we don't have to worry about the keys.
 
-**Vertin:** The map only shows the blocks outside the southeast watchtower. I noticed that there are many options for transportation in the neighborhood, easy for escape.
+<strong>Vertin:</strong> The map only shows the blocks outside the southeast watchtower. I noticed that there are many options for transportation in the neighborhood, easy for escape.
 
-**Isabella:** This is a nice map ... Where did you get it?
+<strong>Isabella:</strong> This is a nice map ... Where did you get it?
 
-**“The Ring”:** Air-dropped by one of the Olitiaus. You have to be quick and stealthy in collecting them ... Hehe, that's my ring's for.
+<strong>“The Ring”:</strong> Air-dropped by one of the Olitiaus. You have to be quick and stealthy in collecting them ... Hehe, that's my ring's for.
 
-**Vertin:** The number of Olitiaus has recently increased. Airdropping packages with various stuff ...
+<strong>Vertin:</strong> The number of Olitiaus has recently increased. Airdropping packages with various stuff ...
 
-**Vertin:** Maps, newspapers headlining Foundation Cover-ups, survival guides ... they even dropped some field rations recently.
+<strong>Vertin:</strong> Maps, newspapers headlining Foundation Cover-ups, survival guides ... they even dropped some field rations recently.
 
-**Vertin:** By coincidence or not, I think this "Manus Vindictae" is helping us all the time ...
+<strong>Vertin:</strong> By coincidence or not, I think this "Manus Vindictae" is helping us all the time ...
 
-**Isabella:** That'd be great then! We should thank them dearly after we get out!
+<strong>Isabella:</strong> That'd be great then! We should thank them dearly after we get out!
 
-**Vertin:** Yes, we should!
+<strong>Vertin:</strong> Yes, we should!
 
-**“The Ring”:** Ahem! I also have news about our timing to move. The headquarters will visit our school in five days. Before their arrival, the school will keep tabs on us.
+<strong>“The Ring”:</strong> Ahem! I also have news about our timing to move. The headquarters will visit our school in five days. Before their arrival, the school will keep tabs on us.
 
-**“The Ring”:** That's why we should leave on the next day after those big guns have left. I know how it's gonna be, that all the instructors and securities will be as lax as the crumbs from a pandoro. Nothing will keep them getting together!
+<strong>“The Ring”:</strong> That's why we should leave on the next day after those big guns have left. I know how it's gonna be, that all the instructors and securities will be as lax as the crumbs from a pandoro. Nothing will keep them getting together!
 
-**Vertin:** Good, then this is it.
+<strong>Vertin:</strong> Good, then this is it.
 
-**Vertin:** Prepare food and clothes ... The "break-away" action starts a week later from now!
+<strong>Vertin:</strong> Prepare food and clothes ... The "break-away" action starts a week later from now!
 
-**All Students:** No problem!
+<strong>All Students:</strong> No problem!
 
-Every face is aglow with hope.
+<em>Every face is aglow with hope.</em>
 
-The Ring and Isabella walk the rest of the group back to their dorm. The emergency light casts long shadows of them on the floor.
+<em>The Ring and Isabella walk the rest of the group back to their dorm. The emergency light casts long shadows of them on the floor.</em>
 
-**Matilda:** Vertin ...
+<strong>Matilda:</strong> Vertin ...
 
-A frightened voice comes from behind.
+<em>A frightened voice comes from behind.</em>
 
-**Vertin:** What's wrong? Matilda, you look like you're crying.
+<strong>Vertin:</strong> What's wrong? Matilda, you look like you're crying.
 
-**Matilda:** I-I can't be a part of this ... this "break-away" action ...
+<strong>Matilda:</strong> I-I can't be a part of this ... this "break-away" action ...
 
-**Matilda:** I didn't know this is what you planned to do ...
+<strong>Matilda:</strong> I didn't know this is what you planned to do ...
 
-**Matilda:** Unlike you and the others, it was my own wish to be transferred here ... One time I saw the school's ceremony by the campus fence, and she ... No, never mind that.
+<strong>Matilda:</strong> Unlike you and the others, it was my own wish to be transferred here ... One time I saw the school's ceremony by the campus fence, and she ... No, never mind that.
 
-**Matilda:** To put it in brief, I can't keep messing about with you people anymore! No matter how they have disciplined us, how awful they sometimes could be ... I've never thought about leaving here!
+<strong>Matilda:</strong> To put it in brief, I can't keep messing about with you people anymore! No matter how they have disciplined us, how awful they sometimes could be ... I've never thought about leaving here!
 
-**Matilda:** I, Matilda Bouanich, haven't become the top student in school ...
+<strong>Matilda:</strong> I, Matilda Bouanich, haven't become the top student in school ...
 
-**Vertin:** Matilda ...
+<strong>Vertin:</strong> Matilda ...
 
-**Vertin:** We won't force you to do anything you don't want to. After all, we're here because ... we are longing for freedom.
+<strong>Vertin:</strong> We won't force you to do anything you don't want to. After all, we're here because ... we are longing for freedom.
 
-**Vertin:** We once fought side by side. That would be enough.
+<strong>Vertin:</strong> We once fought side by side. That would be enough.
 
-**Vertin:** Oh, by the way, could you tell our plan to Mesmer Jr. for me? She is one of us too. I don't want to leave her behind.
+<strong>Vertin:</strong> Oh, by the way, could you tell our plan to Mesmer Jr. for me? She is one of us too. I don't want to leave her behind.
 
-**Matilda:** ... Thank you.
+<strong>Matilda:</strong> ... Thank you.
 
-**Matilda:** I promise to tell her about this.
+<strong>Matilda:</strong> I promise to tell her about this.
 
-**Student C:** Vertin! Come help us! There are so many critters here ...!
+<strong>Student C:</strong> Vertin! Come help us! There are so many critters here ...!
 
-**Student B:** They're sticking to the door. We can't open it!
+<strong>Student B:</strong> They're sticking to the door. We can't open it!
 
-**Matilda:** Let me! Get away ...! Let me try a new trick on them ...!
+<strong>Matilda:</strong> Let me! Get away ...! Let me try a new trick on them ...!
 
-Matilda wipes her eyes and runs towards the critters.
+<em>Matilda wipes her eyes and runs towards the critters.</em>
 
 ***
 
@@ -4108,183 +2660,6 @@ COMBAT:
 
 ***
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** 7 days later, the lovely kids will face a brand new, completely different world.
-
-> **Title card：** A Yard
-
-> **Title card：** SPDM Library
-
-**Vertin**：Hello, I'm here to return this book.
-
-**Librarian**：Sure.
-
-She looks up and sees Vertin. She briefly adjusts her glasses and looks down at the book again.
-
-Selected Speeches of School Principals.
-
-**Librarian**：...
-
-**Librarian**：I'm glad to see you reflecting on your actions. The principal and the instructors would never do harm to their students. I think you understand now.
-
-**Vertin**：Thank you, instructor.
-
-**Vertin**：I will be on my way. Hope you have a wonderful day.
-
-**Vertin**：The librarian, with satisfaction, watches Vertin leave. She places the book on top of the stack located on a trolley.
-
-**Librarian**：Isabella, put these back on the shelf.
-
-**Isabella**：Yes, Miss.
-
-She takes the trolley and slowly walks into the collection area.
-
-Isabella stops at a quiet corner. She starts to flip through the pages of Selected Speeches of School Principals.
-
-**Isabella**：...
-
-**Vertin**：——"I have very important things to say to you."<br><br>——"I've now obtained the map of the school, including the blocks around it. "<br><br><br>——"But now we can't meet in public places, as there are students watching us."<br><br>——"George the Oak was also zoned to the alert area. We need a new location for gathering. Better meet tonight."
-
-Isabella calmly leaves the book on the shelf next to her. Yet apparently, this is not where the book belonged.
-
-Ten minutes or so later, The Ring shows up on the same floor.
-
-He wanders around casually and soon grabs a book that doesn't seem to fit his character.
-
-——"I know a place. It is right beneath this building."<br><br>——"It was an air-raid tunnel under the library. No one would come down there ..."<br><br>——"We can walk there from the basement level 2 of the girls' dorm. There will be a gate but it opens at an easy push."<br><br><br>——"But it'll be a long way to walk, and we will have to walk through the basement level of the clinic."
-
-——"Nice. Girls' dorm, right? Don't worry. Easy enough for me."<br><br>——"I also have some important info to share with you! See you at 7!"<br><br>——"I'll bring along the others so don't you worry!"
-
-The Ring stops writing and leaves his note in the book.
-
-People are walking around and minding their own business. No one notices him putting an ordinary book back onto the shelf.
-
-This time the book has changed to A Study of SPDM History: An Everlasting Order.
-
-> **Title card：** Air-raid Tunnel
-
-This tunnel is transformed from a military site. It goes on in all directions in dark. An occasional rustle echos between the walls.
-
-Eight or nine students are standing here, face to face, not even making the slightest sound.
-
-**Matilda**：I went to Mesmer Jr.'s dorm and the teaching building to look her up, but she's not in any of the places ... So I just came on my own!
-
-**Matilda**：Probably she's studying in secret. Good for her, but she will not get the better of me, humph!
-
-**Matilda**：What about the others? I can see some people are missing.
-
-**“The Ring”**：They no longer speak to me after coming out of the guardhouse ...
-
-**“The Ring”**：These are all the companions we have now.
-
-**Vertin**：It's alright, "Ring." What we're going to do this time ... is much more dangerous than last time, and we may lose everything we have ...
-
-**Student B**：We're here because we've made up our minds.
-
-**Student B**：If not for the Ceremony ... I wouldn't have thought ...
-
-**Student C**：That the principal, as well as the instructors, are afraid of us knowing even the slightest thing about the outside world ... They are even more afraid that we would become puppets that break away from the threads.
-
-**Student C**：I don't wanna live like this anymore ...
-
-**Isabella**：Vertin, that's why you gathered us here, right?
-
-**Isabella**：When I vomited in the guardhouse because of extreme hunger ... I prayed that one day ...
-
-**Vertin**：...
-
-**Vertin**：Look, this is the full map of our school, including the aerial view of the school and the blocks nearby.
-
-**Vertin**：I've found the technical drawings of the air defense renovation in the library and added the missing underground tunnel part to the map.
-
-**Vertin**：I didn't realize until I put all these together and found that the underground air-raid tunnel connects the northwest and southeast watchtowers. And the two first floors of these towers are the only two exits towards the outside world aside from the gate.
-
-**“The Ring”**：...!
-
-**“The Ring”**：The air-raid tunnel ... How clever!
-
-**“The Ring”**：You see, it is impossible to sneak out from the front gate under their surveillance from the watchtowers.
-
-**Student B**：Haha! Having such an open view, they will never see us coming out from underneath ...! A blind spot attack!
-
-**Isabella**：Then which one of the two towers are we going to? Have you planned out the route?
-
-**Vertin**：The safest plan is to go to the clinic through the girls' dormitory. There is only a door between the southeast watchtower and the clinic. Taking the Shamirs with us then we don't have to worry about the keys.
-
-**Vertin**：The map only shows the blocks outside the southeast watchtower. I noticed that there are many options for transportation in the neighborhood, easy for escape.
-
-**Isabella**：This is a nice map ... Where did you get it?
-
-**“The Ring”**：Air-dropped by one of the Olitiaus. You have to be quick and stealthy in collecting them ... Hehe, that's my ring's for.
-
-**Vertin**：The number of Olitiaus has recently increased. Airdropping packages with various stuff ...
-
-**Vertin**：Maps, newspapers headlining Foundation Cover-ups, survival guides ... they even dropped some field rations recently.
-
-**Vertin**：By coincidence or not, I think this "Manus Vindictae" is helping us all the time ...
-
-**Isabella**：That'd be great then! We should thank them dearly after we get out!
-
-**Vertin**：Yes, we should!
-
-**“The Ring”**：Ahem! I also have news about our timing to move. The headquarters will visit our school in five days. Before their arrival, the school will keep tabs on us.
-
-**“The Ring”**：That's why we should leave on the next day after those big guns have left. I know how it's gonna be, that all the instructors and securities will be as lax as the crumbs from a pandoro. Nothing will keep them getting together!
-
-**Vertin**：Good, then this is it.
-
-**Vertin**：Prepare food and clothes ... The "break-away" action starts a week later from now!
-
-**All Students**：No problem!
-
-Every face is aglow with hope.
-
-The Ring and Isabella walk the rest of the group back to their dorm. The emergency light casts long shadows of them on the floor.
-
-**Matilda**：Vertin ...
-
-A frightened voice comes from behind.
-
-**Vertin**：What's wrong? Matilda, you look like you're crying.
-
-**Matilda**：I-I can't be a part of this ... this "break-away" action ...
-
-**Matilda**：I didn't know this is what you planned to do ...
-
-**Matilda**：Unlike you and the others, it was my own wish to be transferred here ... One time I saw the school's ceremony by the campus fence, and she ... No, never mind that.
-
-**Matilda**：To put it in brief, I can't keep messing about with you people anymore! No matter how they have disciplined us, how awful they sometimes could be ... I've never thought about leaving here!
-
-**Matilda**：I, Matilda Bouanich, haven't become the top student in school ...
-
-**Vertin**：Matilda ...
-
-**Vertin**：We won't force you to do anything you don't want to. After all, we're here because ... we are longing for freedom.
-
-**Vertin**：We once fought side by side. That would be enough.
-
-**Vertin**：Oh, by the way, could you tell our plan to Mesmer Jr. for me? She is one of us too. I don't want to leave her behind.
-
-**Matilda**：... Thank you.
-
-**Matilda**：I promise to tell her about this.
-
-**Student C**：Vertin! Come help us! There are so many critters here ...!
-
-**Student B**：They're sticking to the door. We can't open it!
-
-**Matilda**：Let me! Get away ...! Let me try a new trick on them ...!
-
-Matilda wipes her eyes and runs towards the critters.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① Rumors from the Alley
 
@@ -4296,8 +2671,9 @@ Matilda wipes her eyes and runs towards the critters.
 
 Rumors from the Alley
 
-"Hey, be quiet ... First of all, forget what those senior believers of the Manus say! As far as I know ... you know Jerry? Yeah, Jerry Wilson! He was captured and taken to that strange building ... Yeah, I heard that place is covered with gray and white marble, including the floor ... You don't know how miserable he was when he got there, like a drowned rat! That's right, his Arcane Skill is transforming into a rat. Not anything special to us, huh? But they said his mother can get a small sum of money every month ... Yeah, it's from Jerry! The point is, it's sent from that strange building! Unbelievable." "Harry said he saw Jerry once ... just for once though, Jerry got no more mud, stains or strange smell on him! What have they done? If that's how he got all those good stuff, you know, just by giving them some information ... I mean, what if that's an option?"
+"Hey, be quiet ... First of all, forget what those senior believers of the Manus say! As far as I know ... you know Jerry? Yeah, Jerry Wilson! He was captured and taken to that strange building ... Yeah, I heard that place is covered with gray and white marble, including the floor ... You don't know how miserable he was when he got there, like a drowned rat! That's right, his Arcane Skill is transforming into a rat. Not anything special to us, huh? But they said his mother can get a small sum of money every month ... Yeah, it's from Jerry! The point is, it's sent from that strange building! Unbelievable."
 
+"Harry said he saw Jerry once ... just for once though, Jerry got no more mud, stains or strange smell on him! What have they done? If that's how he got all those good stuff, you know, just by giving them some information ... I mean, what if that's an option?"
 
 ### Trail · Trail ② Hatched Eggs
 
@@ -4311,9 +2687,15 @@ You gradually walk away from fear.
 
 Hatched Eggs
 
-A horrifying tale, an ominous sign. An hatching egg. It was laid in the fire of the Jersey Devil, accompanied by terror and chaos. A frequent visitor to those almost mentally traumatizing nightmares, it is. The instructors of the Foundation are also familiar with it, for it is their favorite subject in the bedtime warnings.
+A horrifying tale, an ominous sign. An hatching egg.
 
+It was laid in the fire of the Jersey Devil, accompanied by terror and chaos.
 
+A frequent visitor to those almost mentally traumatizing nightmares, it is.
+
+The instructors of the Foundation are also familiar with it,
+
+for it is their favorite subject in the bedtime warnings.
 
 ---
 
@@ -4325,297 +2707,144 @@ A horrifying tale, an ominous sign. An hatching egg. It was laid in the fire of 
 <!-- reader-body:start -->
 Joint Committee of SF
 
-**Constantine:** You've done an excellent job, Mesmer Jr.
+<strong>Constantine:</strong> You've done an excellent job, Mesmer Jr.
 
-**Constantine:** Taking care of all those patients who suffered from the "Storm" must have been quite harsh, right? I am sorry you had to go through all these at such a young age.
+<strong>Constantine:</strong> Taking care of all those patients who suffered from the "Storm" must have been quite harsh, right? I am sorry you had to go through all these at such a young age.
 
-**Constantine:** The Mesmers and we have a long history working together ... I believe you, as the heir, will be strong enough to know the truth ...
+<strong>Constantine:</strong> The Mesmers and we have a long history working together ... I believe you, as the heir, will be strong enough to know the truth ...
 
-**Constantine:** ... of the "Storm."
+<strong>Constantine:</strong> ... of the "Storm."
 
-**Mesmer Jr.:** ... They are ... mad people ...
+<strong>Mesmer Jr.:</strong> ... They are ... mad people ...
 
-**Constantine:** They were once ordinary people just like us.
+<strong>Constantine:</strong> They were once ordinary people just like us.
 
-**Constantine:** It was not their fault. They were just not ready to take the truth.
+<strong>Constantine:</strong> It was not their fault. They were just not ready to take the truth.
 
-**Constantine:** Not everyone can be as strong as you are, Mesmer Jr. Here we have many other patients waiting for your help.
+<strong>Constantine:</strong> Not everyone can be as strong as you are, Mesmer Jr. Here we have many other patients waiting for your help.
 
-**Mesmer Jr.:** ... I will try my best.
+<strong>Mesmer Jr.:</strong> ... I will try my best.
 
-**Constantine:** There's one more thing we found in your locker.
+<strong>Constantine:</strong> There's one more thing we found in your locker.
 
-She raises her hands and shows Mesmer Jr. a map with marks.
+<em>She raises her hands and shows Mesmer Jr. a map with marks.</em>
 
-**Constantine:** Do you mind if we keep it for you? It looks like a new plan from a friend of yours.
+<strong>Constantine:</strong> Do you mind if we keep it for you? It looks like a new plan from a friend of yours.
 
-**Mesmer Jr.:** Vertin ...
+<strong>Mesmer Jr.:</strong> Vertin ...
 
-**Mesmer Jr.:** ...!
+<strong>Mesmer Jr.:</strong> ...!
 
-**Mesmer Jr.:** Please, help them. They don't know ... They have no idea what happened ...
+<strong>Mesmer Jr.:</strong> Please, help them. They don't know ... They have no idea what happened ...
 
-**Mesmer Jr.:** Don't let them be in danger ... \*sobbing\*
+<strong>Mesmer Jr.:</strong> Don't let them be in danger ... \*sobbing\*
 
-**Constantine:** Of course. That's what I'm here for.
+<strong>Constantine:</strong> Of course. That's what I'm here for.
 
-**Constantine:** Go have some rest now. Maybe there will be new patients coming in the next few days.
+<strong>Constantine:</strong> Go have some rest now. Maybe there will be new patients coming in the next few days.
 
-**Mesmer Jr.:** Thank you for telling me all these ... Thank you.
+<strong>Mesmer Jr.:</strong> Thank you for telling me all these ... Thank you.
 
-She leaves sobbing.
+<em>She leaves sobbing.</em>
 
-Constantine holds a chess piece in her hand and looks outside the window.
+<em>Constantine holds a chess piece in her hand and looks outside the window.</em>
 
-The other door in the room opens.
+<em>The other door in the room opens.</em>
 
-The white figure comes forward at a brisk pace.
+<em>The white figure comes forward at a brisk pace.</em>
 
-**Z:** He spoke. We have the time of the next "Storm."
+<strong>Z:</strong> He spoke. We have the time of the next "Storm."
 
-**Z:** They predicted that it will take place in the 27th evening this month.
+<strong>Z:</strong> They predicted that it will take place in the 27th evening this month.
 
-Constantine turns to Madam Z; her face is glowing in the dark with a smile.
+<em>Constantine turns to Madam Z; her face is glowing in the dark with a smile.</em>
 
-**Constantine:** You see, I was right on this. Threats would never have persuaded a Manus Vindictae to speak to us ... but interest and love would.
+<strong>Constantine:</strong> You see, I was right on this. Threats would never have persuaded a Manus Vindictae to speak to us ... but interest and love would.
 
-**Constantine:** Thanks to our scout squad, we have not only found the post commanding the Olitiaus, but also captured a prisoner. And now, the problem with Vertin has also been taken care of.
+<strong>Constantine:</strong> Thanks to our scout squad, we have not only found the post commanding the Olitiaus, but also captured a prisoner. And now, the problem with Vertin has also been taken care of.
 
-**Constantine:** Hmm ... The "break-away" action starts on the 20th ... Why ...?
+<strong>Constantine:</strong> Hmm ... The "break-away" action starts on the 20th ... Why ...?
 
-**Constantine:** Oh. I see ...
+<strong>Constantine:</strong> Oh. I see ...
 
-**Z:** Do you have anything in mind?
+<strong>Z:</strong> Do you have anything in mind?
 
-Madam Z also walks next to the table, looking down at the map.
+<em>Madam Z also walks next to the table, looking down at the map.</em>
 
-**Z:** We don't know which of the students have been involved in this plan. But we can send people to the watchtower and rescue those lost lambs on that day.
+<strong>Z:</strong> We don't know which of the students have been involved in this plan. But we can send people to the watchtower and rescue those lost lambs on that day.
 
-**Constantine:** No, heh heh ... My dear.
+<strong>Constantine:</strong> No, heh heh ... My dear.
 
-**Constantine:** I want the inspection date to be put off to the 26th, and have everyone stay on their posts before then. We will remove one of the guards from each of the watchtowers after the 26th.
+<strong>Constantine:</strong> I want the inspection date to be put off to the 26th, and have everyone stay on their posts before then. We will remove one of the guards from each of the watchtowers after the 26th.
 
-**Constantine:** In the meantime, get rid of the door in the air-raid tunnel from the girl's dorm to the clinic, install a new door made of lead compounds.
+<strong>Constantine:</strong> In the meantime, get rid of the door in the air-raid tunnel from the girl's dorm to the clinic, install a new door made of lead compounds.
 
-**Constantine:** Also, transfer some of the patients in the Foundation to the school clinic. Make sure the clinic is 24-hour secured.
+<strong>Constantine:</strong> Also, transfer some of the patients in the Foundation to the school clinic. Make sure the clinic is 24-hour secured.
 
-**Z:** These are ... I don't get it. We can't build doors with lead.
+<strong>Z:</strong> These are ... I don't get it. We can't build doors with lead.
 
-**Constantine:** Heh heh, still confused? This is a map air-dropped by the Manus. They will wait to pick them up outside the southeast watchtower.
+<strong>Constantine:</strong> Heh heh, still confused? This is a map air-dropped by the Manus. They will wait to pick them up outside the southeast watchtower.
 
-**Constantine:** But I will not surrender the students WE fostered and trained to the enemy.
+<strong>Constantine:</strong> But I will not surrender the students WE fostered and trained to the enemy.
 
-**Constantine:** They shall, and only shall leave from the route I planned and at the time I assigned.
+<strong>Constantine:</strong> They shall, and only shall leave from the route I planned and at the time I assigned.
 
-**Z:** Leave?
+<strong>Z:</strong> Leave?
 
-**Z:** From the route you planned ... the day after 26th ...
+<strong>Z:</strong> From the route you planned ... the day after 26th ...
 
-**Z:** Are you ... are you planning to ...
+<strong>Z:</strong> Are you ... are you planning to ...
 
-**Constantine:** To fulfill their dreams.
+<strong>Constantine:</strong> To fulfill their dreams.
 
-**Constantine:** It is time to let them see the "Storm" with their own eyes.
+<strong>Constantine:</strong> It is time to let them see the "Storm" with their own eyes.
 
-**Z:** Why?! We can't do this ... This, this is too cruel ...
+<strong>Z:</strong> Why?! We can't do this ... This, this is too cruel ...
 
-**Z:** Have you considered that the time they left the school ... will also be the time of the "Storm"?
+<strong>Z:</strong> Have you considered that the time they left the school ... will also be the time of the "Storm"?
 
-**Z:** Everyone, except for Vertin, will be reversed!
+<strong>Z:</strong> Everyone, except for Vertin, will be reversed!
 
-**Constantine:** Ha-ha ...
+<strong>Constantine:</strong> Ha-ha ...
 
-**Z:** ... Yes, of course you have. And it's exactly what you want ... right?
+<strong>Z:</strong> ... Yes, of course you have. And it's exactly what you want ... right?
 
-**Constantine:** We have no choice.
+<strong>Constantine:</strong> We have no choice.
 
-**Constantine:** Our protection, in their interpretation, has become a deception.
+<strong>Constantine:</strong> Our protection, in their interpretation, has become a deception.
 
-**Constantine:** Nothing looks innocent anymore once it's under the cloud of suspicion, and let's not forget—the Manus has their eyes on us.
+<strong>Constantine:</strong> Nothing looks innocent anymore once it's under the cloud of suspicion, and let's not forget—the Manus has their eyes on us.
 
-**Constantine:** If we make the best use of these sacrifices and have Vertin pledge her loyalty in return, who would condemn us for this Queen's Gambit?
+<strong>Constantine:</strong> If we make the best use of these sacrifices and have Vertin pledge her loyalty in return, who would condemn us for this Queen's Gambit?
 
-**Constantine:** She's one of a kind.
+<strong>Constantine:</strong> She's one of a kind.
 
-**Constantine:** I've been looking forward to her transformation ... since 1999.
+<strong>Constantine:</strong> I've been looking forward to her transformation ... since 1999.
 
-**Constantine:** And I need her to learn the price of rebellion.
+<strong>Constantine:</strong> And I need her to learn the price of rebellion.
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Constantine:** Do you have any other questions?
+<strong>Constantine:</strong> Do you have any other questions?
 
-**Z:** ...
+<strong>Z:</strong> ...
 
-**Constantine:** If not, you may go on with your task now.
+<strong>Constantine:</strong> If not, you may go on with your task now.
 
-**Z:** Affirmative.
+<strong>Z:</strong> Affirmative.
 
-She wraps up the paper and steps away from Constantine. Her face is barely visible under the dim lighting.
+<em>She wraps up the paper and steps away from Constantine. Her face is barely visible under the dim lighting.</em>
 
-**Z:** But I will never, ever, agree with this plan.
+<strong>Z:</strong> But I will never, ever, agree with this plan.
 
-**Constantine:** That's just because you don't understand the game of politics.
+<strong>Constantine:</strong> That's just because you don't understand the game of politics.
 
-**Z:** I don't ...
+<strong>Z:</strong> I don't ...
 
-**Z:** Too bad, I'm just a scientist.
+<strong>Z:</strong> Too bad, I'm just a scientist.
 
-**Vertin:** Change of plan. Emergency, change of plan!
+<strong>Vertin:</strong> Change of plan. Emergency, change of plan!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Dear, it's not their fault. All the kids need is proper guidance.
-
-> **Title card：** Lost Lambs
-
-> **Title card：** Joint Committee of SF
-
-**Constantine**：You've done an excellent job, Mesmer Jr.
-
-**Constantine**：Taking care of all those patients who suffered from the "Storm" must have been quite harsh, right? I am sorry you had to go through all these at such a young age.
-
-**Constantine**：The Mesmers and we have a long history working together ... I believe you, as the heir, will be strong enough to know the truth ...
-
-**Constantine**：... of the "Storm."
-
-**Mesmer Jr.**：... They are ... mad people ...
-
-**Constantine**：They were once ordinary people just like us.
-
-**Constantine**：It was not their fault. They were just not ready to take the truth.
-
-**Constantine**：Not everyone can be as strong as you are, Mesmer Jr. Here we have many other patients waiting for your help.
-
-**Mesmer Jr.**：... I will try my best.
-
-**Constantine**：There's one more thing we found in your locker.
-
-She raises her hands and shows Mesmer Jr. a map with marks.
-
-**Constantine**：Do you mind if we keep it for you? It looks like a new plan from a friend of yours.
-
-**Mesmer Jr.**：Vertin ...
-
-**Mesmer Jr.**：...!
-
-**Mesmer Jr.**：Please, help them. They don't know ... They have no idea what happened ...
-
-**Mesmer Jr.**：Don't let them be in danger ... *sobbing*
-
-**Constantine**：Of course. That's what I'm here for.
-
-**Constantine**：Go have some rest now. Maybe there will be new patients coming in the next few days.
-
-**Mesmer Jr.**：Thank you for telling me all these ... Thank you.
-
-She leaves sobbing.
-
-Constantine holds a chess piece in her hand and looks outside the window.
-
-The other door in the room opens.
-
-The white figure comes forward at a brisk pace.
-
-**Z**：He spoke. We have the time of the next "Storm."
-
-**Z**：They predicted that it will take place in the 27th evening this month.
-
-Constantine turns to Madam Z; her face is glowing in the dark with a smile.
-
-**Constantine**：You see, I was right on this. Threats would never have persuaded a Manus Vindictae to speak to us ... but interest and love would.
-
-**Constantine**：Thanks to our scout squad, we have not only found the post commanding the Olitiaus, but also captured a prisoner. And now, the problem with Vertin has also been taken care of.
-
-**Constantine**：Hmm ... The "break-away" action starts on the 20th ... Why ...?
-
-**Constantine**：Oh. I see ...
-
-**Z**：Do you have anything in mind?
-
-Madam Z also walks next to the table, looking down at the map.
-
-**Z**：We don't know which of the students have been involved in this plan. But we can send people to the watchtower and rescue those lost lambs on that day.
-
-**Constantine**：No, heh heh ... My dear.
-
-**Constantine**：I want the inspection date to be put off to the 26th, and have everyone stay on their posts before then. We will remove one of the guards from each of the watchtowers after the 26th.
-
-**Constantine**：In the meantime, get rid of the door in the air-raid tunnel from the girl's dorm to the clinic, install a new door made of lead compounds.
-
-**Constantine**：Also, transfer some of the patients in the Foundation to the school clinic. Make sure the clinic is 24-hour secured.
-
-**Z**：These are ... I don't get it. We can't build doors with lead.
-
-**Constantine**：Heh heh, still confused? This is a map air-dropped by the Manus. They will wait to pick them up outside the southeast watchtower.
-
-**Constantine**：But I will not surrender the students WE fostered and trained to the enemy.
-
-**Constantine**：They shall, and only shall leave from the route I planned and at the time I assigned.
-
-**Z**：Leave?
-
-**Z**：From the route you planned ... the day after 26th ...
-
-**Z**：Are you ... are you planning to ...
-
-**Constantine**：To fulfill their dreams.
-
-**Constantine**：It is time to let them see the "Storm" with their own eyes.
-
-**Z**：Why?! We can't do this ... This, this is too cruel ...
-
-**Z**：Have you considered that the time they left the school ... will also be the time of the "Storm"?
-
-**Z**：Everyone, except for Vertin, will be reversed!
-
-**Constantine**：Ha-ha ...
-
-**Z**：... Yes, of course you have. And it's exactly what you want ... right?
-
-**Constantine**：We have no choice.
-
-**Constantine**：Our protection, in their interpretation, has become a deception.
-
-**Constantine**：Nothing looks innocent anymore once it's under the cloud of suspicion, and let's not forget—the Manus has their eyes on us.
-
-**Constantine**：If we make the best use of these sacrifices and have Vertin pledge her loyalty in return, who would condemn us for this Queen's Gambit?
-
-**Constantine**：She's one of a kind.
-
-**Constantine**：I've been looking forward to her transformation ... since 1999.
-
-**Constantine**：And I need her to learn the price of rebellion.
-
-**Z**：...
-
-**Constantine**：Do you have any other questions?
-
-**Z**：...
-
-**Constantine**：If not, you may go on with your task now.
-
-**Z**：Affirmative.
-
-She wraps up the paper and steps away from Constantine. Her face is barely visible under the dim lighting.
-
-**Z**：But I will never, ever, agree with this plan.
-
-**Constantine**：That's just because you don't understand the game of politics.
-
-**Z**：I don't ...
-
-**Z**：Too bad, I'm just a scientist.
-
-**Vertin**：Change of plan. Emergency, change of plan!
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Trail ① A Group Photo
 
@@ -4685,7 +2914,6 @@ A Group Photo
 
 ???: Tomorrow, or the day after tomorrow ... Hah! We'll lose it all!
 
-
 ### Trail · Trail ② Duty
 
 - Element：`1031402`
@@ -4698,9 +2926,17 @@ Politician, janitor, or young therapist. Everyone has their own job.
 
 Greenery
 
-A plant. It was taken to the rehab center from the student dormitory. It has no objection against the relocating, and it seems happy with its life. The cleaner of the dormitory once took good care of it, and generously shared its flowers with curious students. Its current owner was one of the students who received the flowers. As a staff of the rehab center, she knows they have many means to treat their patients. What she can do now is to look after the patients more carefully, like she does to the plant.
+A plant.
 
+It was taken to the rehab center from the student dormitory. It has no objection against the relocating, and it seems happy with its life.
 
+The cleaner of the dormitory once took good care of it, and generously shared its flowers with curious students.
+
+Its current owner was one of the students who received the flowers.
+
+As a staff of the rehab center, she knows they have many means to treat their patients.
+
+What she can do now is to look after the patients more carefully, like she does to the plant.
 
 ---
 
@@ -4710,175 +2946,175 @@ A plant. It was taken to the rehab center from the student dormitory. It has no 
 > Everyone has the right to choose their future, right?
 
 <!-- reader-body:start -->
-**Vertin:** Years after, when I think of that escape ...
+<strong>Vertin:</strong> Years after, when I think of that escape ...
 
-**Vertin:** Still feels like I was in a chess game, playing against an invisible enemy.
+<strong>Vertin:</strong> Still feels like I was in a chess game, playing against an invisible enemy.
 
-**Vertin:** Back then, I knew nothing about chess, nor resigning, let alone the fact I was in the zugzwang.
+<strong>Vertin:</strong> Back then, I knew nothing about chess, nor resigning, let alone the fact I was in the zugzwang.
 
-On the night of the 27th
+<em>On the night of the 27th</em>
 
-**Vertin:** It's impossible to go to the clinic through the girls' dorm. The clinic is now crowded with people, and we must give up the road to the southeast watchtower.
+<strong>Vertin:</strong> It's impossible to go to the clinic through the girls' dorm. The clinic is now crowded with people, and we must give up the road to the southeast watchtower.
 
-**Vertin:** We have another option: to go to the classroom first, then enter the air-raid tunnel from the library.
+<strong>Vertin:</strong> We have another option: to go to the classroom first, then enter the air-raid tunnel from the library.
 
-**Isabella:** That is to say, we are heading to the northwest tower?
+<strong>Isabella:</strong> That is to say, we are heading to the northwest tower?
 
-**Vertin:** Exactly. Once we get down to the tunnel, we will be much safer. Have you left the window open on the first floor?
+<strong>Vertin:</strong> Exactly. Once we get down to the tunnel, we will be much safer. Have you left the window open on the first floor?
 
-**Isabella:** Yes, don't worry. I didn't lock it ... Or I can take you in from the library's front door, if the window were to be locked by the caretaker.
+<strong>Isabella:</strong> Yes, don't worry. I didn't lock it ... Or I can take you in from the library's front door, if the window were to be locked by the caretaker.
 
-**Vertin:** The most dangerous part is from the dorm to the library. Not only will we pass the classroom, but also be exposed under the surveillance of the central watchtower.
+<strong>Vertin:</strong> The most dangerous part is from the dorm to the library. Not only will we pass the classroom, but also be exposed under the surveillance of the central watchtower.
 
-**“The Ring”:** Leave that with me! I will cut the fuse in the central watchtower, and that should give you a five-minute blackout.
+<strong>“The Ring”:</strong> Leave that with me! I will cut the fuse in the central watchtower, and that should give you a five-minute blackout.
 
-**Student C:** And you gotta watch out for the patrol team! I will drive them away from you.
+<strong>Student C:</strong> And you gotta watch out for the patrol team! I will drive them away from you.
 
-**Vertin:** Ok. Now split up. Once the central watchtower's lights is out, we move. I will see you under the A12 window of the library.
+<strong>Vertin:</strong> Ok. Now split up. Once the central watchtower's lights is out, we move. I will see you under the A12 window of the library.
 
-**Vertin:** And these crystal earrings are gifts from Matilda before I left.
+<strong>Vertin:</strong> And these crystal earrings are gifts from Matilda before I left.
 
-**Vertin:** Wear these and we can hear each other within a certain distance.
+<strong>Vertin:</strong> Wear these and we can hear each other within a certain distance.
 
-**Vertin:** That's all. Be careful. I will see you soon!
+<strong>Vertin:</strong> That's all. Be careful. I will see you soon!
 
-**“The Ring”:** This is The Ring. En route to the central tower. No visible personnel. All clear.
+<strong>“The Ring”:</strong> This is The Ring. En route to the central tower. No visible personnel. All clear.
 
-**Vertin:** Copy. Be careful. Keep in touch.
+<strong>Vertin:</strong> Copy. Be careful. Keep in touch.
 
-**“The Ring”:** Hmm? The thing ahead is ...
+<strong>“The Ring”:</strong> Hmm? The thing ahead is ...
 
-**“The Ring”:** ... Damn it! It's the patrol team.
+<strong>“The Ring”:</strong> ... Damn it! It's the patrol team.
 
-**Vertin:** People in the classroom, distract them.
+<strong>Vertin:</strong> People in the classroom, distract them.
 
-**Student C:** Roger that!
+<strong>Student C:</strong> Roger that!
 
-**Patroller:** It'll be the curfew soon. What are you doing here?
+<strong>Patroller:</strong> It'll be the curfew soon. What are you doing here?
 
-**“The Ring”:** I ... I had an upset stomach and was trying to walk it off. Sorry, sir, I'm heading back to the dorm now.
+<strong>“The Ring”:</strong> I ... I had an upset stomach and was trying to walk it off. Sorry, sir, I'm heading back to the dorm now.
 
-**Patroller:** Stop. Show me your ID.
+<strong>Patroller:</strong> Stop. Show me your ID.
 
-**Constantine:** Ba4. Cut off the power for the central watchtower for five minutes.
+<strong>Constantine:</strong> Ba4. Cut off the power for the central watchtower for five minutes.
 
-**Vertin:** ...! Fuse box tripped?! Now is the time! Go!
+<strong>Vertin:</strong> ...! Fuse box tripped?! Now is the time! Go!
 
-**Student C:** Sir, sir ...! The light is out in the central tower. Please come take a look! Is it gonna be problematic?
+<strong>Student C:</strong> Sir, sir ...! The light is out in the central tower. Please come take a look! Is it gonna be problematic?
 
-**Patroller:** What ... We are going back.
+<strong>Patroller:</strong> What ... We are going back.
 
-**Vertin:** Everyone, go to the library now!
+<strong>Vertin:</strong> Everyone, go to the library now!
 
-**Vertin:** It's difficult to sneak out of the dorm at this time ... Isabella, if we get stopped by the supervisor, be prepared for conflict.
+<strong>Vertin:</strong> It's difficult to sneak out of the dorm at this time ... Isabella, if we get stopped by the supervisor, be prepared for conflict.
 
-**Constantine:** Bb3. Are the flower bouquets for the dorm supervisor in position? There're also quite a number of gifts in them.
+<strong>Constantine:</strong> Bb3. Are the flower bouquets for the dorm supervisor in position? There're also quite a number of gifts in them.
 
-**Vertin:** Heads down, stay low ... Don't get caught ... hm?
+<strong>Vertin:</strong> Heads down, stay low ... Don't get caught ... hm?
 
-**Isabella:** How come there're so many visitors at the supervisor's office ... They won't see us getting by.
+<strong>Isabella:</strong> How come there're so many visitors at the supervisor's office ... They won't see us getting by.
 
-**Vertin:** Great. Go!
+<strong>Vertin:</strong> Great. Go!
 
-**Student B:** How long until you get here? I'm already at the back of the library.
+<strong>Student B:</strong> How long until you get here? I'm already at the back of the library.
 
-**Isabella:** Is the window still open at A12? The caretakers didn't notice it, did they?
+<strong>Isabella:</strong> Is the window still open at A12? The caretakers didn't notice it, did they?
 
-**Student B:** Yeah, but ... window A12 is a small one! Only little girls like you can get in!
+<strong>Student B:</strong> Yeah, but ... window A12 is a small one! Only little girls like you can get in!
 
-**Isabella:** Ah ... How come ...
+<strong>Isabella:</strong> Ah ... How come ...
 
-**Isabella:** I chose it for it's hidden in the corner ... This is awful ...
+<strong>Isabella:</strong> I chose it for it's hidden in the corner ... This is awful ...
 
-**Student B:** It's ok, don't worry! Ha ...! I'm in! A11 is not locked either!
+<strong>Student B:</strong> It's ok, don't worry! Ha ...! I'm in! A11 is not locked either!
 
-**Student B:** You can get in through A11 too!
+<strong>Student B:</strong> You can get in through A11 too!
 
-**Constantine:** 0-0. The windows were all left opened, just in case.
+<strong>Constantine:</strong> 0-0. The windows were all left opened, just in case.
 
-**Constantine:** The caretaker would of course be careless at work, given the inspection was just over.
+<strong>Constantine:</strong> The caretaker would of course be careless at work, given the inspection was just over.
 
-**Constantine:** What's your move then, Vertin? To boldly push forward or ... start to feel skeptical?
+<strong>Constantine:</strong> What's your move then, Vertin? To boldly push forward or ... start to feel skeptical?
 
-**Vertin:** Amazing, everything is going so well today. You keep watching. We will be right there!
+<strong>Vertin:</strong> Amazing, everything is going so well today. You keep watching. We will be right there!
 
-**Constantine:** Heh-heh ...
+<strong>Constantine:</strong> Heh-heh ...
 
-The top level of the central tower smells like alcohol.
+<em>The top level of the central tower smells like alcohol.</em>
 
-**Lilya:** The black-out watchtower, curtained-up classroom windows, blind patrol teams ...
+<strong>Lilya:</strong> The black-out watchtower, curtained-up classroom windows, blind patrol teams ...
 
-**Lilya:** Ha ...
+<strong>Lilya:</strong> Ha ...
 
-**Lilya:** What a well-planned malpractice show.
+<strong>Lilya:</strong> What a well-planned malpractice show.
 
-**Lilya:** No wonder ... burp! Giving me this fine vodka is just ... a trade for my dizzy head and half-shut eyes.
+<strong>Lilya:</strong> No wonder ... burp! Giving me this fine vodka is just ... a trade for my dizzy head and half-shut eyes.
 
-**Lilya:** Burp ... look who's after those kids! Hopefully I'm not too drunk to get it wrong ... Is that the good student?
+<strong>Lilya:</strong> Burp ... look who's after those kids! Hopefully I'm not too drunk to get it wrong ... Is that the good student?
 
-**Lilya:** Hahaha ...! Interesting. Your flying ace, reporting for duty!
+<strong>Lilya:</strong> Hahaha ...! Interesting. Your flying ace, reporting for duty!
 
-She pulls out a crumpled map from her pocket and takes a few mouthfuls from the bottle.
+<em>She pulls out a crumpled map from her pocket and takes a few mouthfuls from the bottle.</em>
 
-A red shadow, flying low, heads towards the library.
+<em>A red shadow, flying low, heads towards the library.</em>
 
 Air-raid Tunnel
 
-**Vertin:** According to the map, we are now out of the library. Keep going, everyone!
+<strong>Vertin:</strong> According to the map, we are now out of the library. Keep going, everyone!
 
-**Isabella:** What, what is that noise ...? It's scary.
+<strong>Isabella:</strong> What, what is that noise ...? It's scary.
 
-**“The Ring”:** We should be under the sports field now. Probably some big shot is having some fun with his levitating car ...
+<strong>“The Ring”:</strong> We should be under the sports field now. Probably some big shot is having some fun with his levitating car ...
 
-**Vertin:** No, it's thunder.
+<strong>Vertin:</strong> No, it's thunder.
 
-**Vertin:** It's about to rain.
+<strong>Vertin:</strong> It's about to rain.
 
-**Vertin:** Everything goes so well today ... too well maybe, making me uneasy.
+<strong>Vertin:</strong> Everything goes so well today ... too well maybe, making me uneasy.
 
-**“The Ring”:** Don't think like that. Look! We are entering the northwest tower after this crossing.
+<strong>“The Ring”:</strong> Don't think like that. Look! We are entering the northwest tower after this crossing.
 
-**“The Ring”:** Who knows what will be there waiting for us. Let's ...
+<strong>“The Ring”:</strong> Who knows what will be there waiting for us. Let's ...
 
-**Isabella:** Arrgh!!
+<strong>Isabella:</strong> Arrgh!!
 
-**Vertin:** What's wrong!
+<strong>Vertin:</strong> What's wrong!
 
-**Isabella:** Person, a person ... sits at the intersection.
+<strong>Isabella:</strong> Person, a person ... sits at the intersection.
 
-The person walks out under the light, wobbly.
+<em>The person walks out under the light, wobbly.</em>
 
-**Lilya:** Finally? My patience is running out.
+<strong>Lilya:</strong> Finally? My patience is running out.
 
-**Vertin:** You are ... air force from Zeno! What are you doing here?
+<strong>Vertin:</strong> You are ... air force from Zeno! What are you doing here?
 
-**Lilya:** Being dedicated to duty ... burp! And catch you guys!
+<strong>Lilya:</strong> Being dedicated to duty ... burp! And catch you guys!
 
-**Lilya:** You really think escaping can be so easy?
+<strong>Lilya:</strong> You really think escaping can be so easy?
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** She is a soldier with field experience. If we can't take advantage within the first few rounds ...
+<strong>Vertin:</strong> She is a soldier with field experience. If we can't take advantage within the first few rounds ...
 
-**Vertin:** You guys retreat immediately, and I'll cover for you. As long as one of us can get out of school, our plan succeeds.
+<strong>Vertin:</strong> You guys retreat immediately, and I'll cover for you. As long as one of us can get out of school, our plan succeeds.
 
-**Lilya:** Oh? I can hear you.
+<strong>Lilya:</strong> Oh? I can hear you.
 
-**Lilya:** In that case, I have to be extra careful, in case any of you lab rats runs away.
+<strong>Lilya:</strong> In that case, I have to be extra careful, in case any of you lab rats runs away.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Sonetto:** Please be mindful of your language, Lilya!
+<strong>Sonetto:</strong> Please be mindful of your language, Lilya!
 
-**Sonetto:** Your duty is to eliminate the Olitiaus in the campus, not attacking the students!
+<strong>Sonetto:</strong> Your duty is to eliminate the Olitiaus in the campus, not attacking the students!
 
-**Vertin:** ...! Sonetto! Why are you here ...
+<strong>Vertin:</strong> ...! Sonetto! Why are you here ...
 
-She walks up to Vertin and yet doesn't respond to her question. She pulls out her wand and stands before Lilya.
+<em>She walks up to Vertin and yet doesn't respond to her question. She pulls out her wand and stands before Lilya.</em>
 
-**Lilya:** ... Haha, seriously? Is malpractice a compulsory course in your Foundation?
+<strong>Lilya:</strong> ... Haha, seriously? Is malpractice a compulsory course in your Foundation?
 
-**Lilya:** Then try me ... Let me see the best you got!
+<strong>Lilya:</strong> Then try me ... Let me see the best you got!
 
 ***
 
@@ -4886,303 +3122,62 @@ COMBAT:
 
 ***
 
-**Sonetto:** Stono Swift!
+<strong>Sonetto:</strong> Stono Swift!
 
-**Sonetto:** Okay. She's now temporarily paralyzed.
+<strong>Sonetto:</strong> Okay. She's now temporarily paralyzed.
 
-She places Lilya against the wall and falls silent.
+<em>She places Lilya against the wall and falls silent.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-There are still so many mysteries.
+<em>There are still so many mysteries.</em>
 
-When did she start to follow? What are her plans and thoughts ...
+<em>When did she start to follow? What are her plans and thoughts ...</em>
 
-But there is not much time left.
+<em>But there is not much time left.</em>
 
-**Vertin:** We're leaving, Sonetto.
+<strong>Vertin:</strong> We're leaving, Sonetto.
 
-**Vertin:** Thank you for your assistance. Goodbye.
+<strong>Vertin:</strong> Thank you for your assistance. Goodbye.
 
-**Sonetto:** ... You're going to do something very dangerous, aren't you?
+<strong>Sonetto:</strong> ... You're going to do something very dangerous, aren't you?
 
-**Vertin:** Yes.
+<strong>Vertin:</strong> Yes.
 
-**Sonetto:** Even if ... it will cost you everything you've had here ...
+<strong>Sonetto:</strong> Even if ... it will cost you everything you've had here ...
 
-**Sonetto:** You will not be regretful, right?
+<strong>Sonetto:</strong> You will not be regretful, right?
 
-**Vertin:** We have prepared for everything that could happen. No regrets.
+<strong>Vertin:</strong> We have prepared for everything that could happen. No regrets.
 
-Sonetto looks at the students' faces and tightly holds her wand in her hand.
+<em>Sonetto looks at the students' faces and tightly holds her wand in her hand.</em>
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-**Sonetto:** Seems like you ... won't be needing my notebook anymore.
+<strong>Sonetto:</strong> Seems like you ... won't be needing my notebook anymore.
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Vertin:** We chose a different future.
+<strong>Vertin:</strong> We chose a different future.
 
-**Vertin:** But future has no right or wrong, Sonetto.
+<strong>Vertin:</strong> But future has no right or wrong, Sonetto.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-The Ring pulls down the switch of the blast door.
+<em>The Ring pulls down the switch of the blast door.</em>
 
-A stone wall is slowly put down before Sonetto.
+<em>A stone wall is slowly put down before Sonetto.</em>
 
-**Vertin:** Go back. Get yourself out of these things.
+<strong>Vertin:</strong> Go back. Get yourself out of these things.
 
-**Sonetto:** ...
+<strong>Sonetto:</strong> ...
 
-Her face gradually disappears on the other side of the door.
+<em>Her face gradually disappears on the other side of the door.</em>
 
-**Sonetto:** ... It was a pleasure to be your deskmate, Vertin.
+<strong>Sonetto:</strong> ... It was a pleasure to be your deskmate, Vertin.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Everyone has the right to choose their future, right?
-
-### Segment 1 · `script 100318`
-
-> **Title card：** The Other Future
-
-**Vertin**：Years after, when I think of that escape ...
-
-**Vertin**：Still feels like I was in a chess game, playing against an invisible enemy.
-
-**Vertin**：Back then, I knew nothing about chess, nor resigning, let alone the fact I was in the zugzwang.
-
-On the night of the 27th
-
-**Vertin**：It's impossible to go to the clinic through the girls' dorm. The clinic is now crowded with people, and we must give up the road to the southeast watchtower.
-
-**Vertin**：We have another option: to go to the classroom first, then enter the air-raid tunnel from the library.
-
-**Isabella**：That is to say, we are heading to the northwest tower?
-
-**Vertin**：Exactly. Once we get down to the tunnel, we will be much safer. Have you left the window open on the first floor?
-
-**Isabella**：Yes, don't worry. I didn't lock it ... Or I can take you in from the library's front door, if the window were to be locked by the caretaker.
-
-**Vertin**：The most dangerous part is from the dorm to the library. Not only will we pass the classroom, but also be exposed under the surveillance of the central watchtower.
-
-**“The Ring”**：Leave that with me! I will cut the fuse in the central watchtower, and that should give you a five-minute blackout.
-
-**Student C**：And you gotta watch out for the patrol team! I will drive them away from you.
-
-**Vertin**：Ok. Now split up. Once the central watchtower's lights is out, we move. I will see you under the A12 window of the library.
-
-**Vertin**：And these crystal earrings are gifts from Matilda before I left.
-
-**Vertin**：Wear these and we can hear each other within a certain distance.
-
-**Vertin**：That's all. Be careful. I will see you soon!
-
-**“The Ring”**：This is The Ring. En route to the central tower. No visible personnel. All clear.
-
-**Vertin**：Copy. Be careful. Keep in touch.
-
-**“The Ring”**：Hmm? The thing ahead is ...
-
-**“The Ring”**：... Damn it! It's the patrol team.
-
-**Vertin**：People in the classroom, distract them.
-
-**Student C**：Roger that!
-
-**Patroller**：It'll be the curfew soon. What are you doing here?
-
-**“The Ring”**：I ... I had an upset stomach and was trying to walk it off. Sorry, sir, I'm heading back to the dorm now.
-
-**Patroller**：Stop. Show me your ID.
-
-**Constantine**：Ba4. Cut off the power for the central watchtower for five minutes.
-
-**Vertin**：...! Fuse box tripped?! Now is the time! Go!
-
-**Student C**：Sir, sir ...! The light is out in the central tower. Please come take a look! Is it gonna be problematic?
-
-**Patroller**：What ... We are going back.
-
-**Vertin**：Everyone, go to the library now!
-
-**Vertin**：It's difficult to sneak out of the dorm at this time ... Isabella, if we get stopped by the supervisor, be prepared for conflict.
-
-**Constantine**：Bb3. Are the flower bouquets for the dorm supervisor in position? There're also quite a number of gifts in them.
-
-**Vertin**：Heads down, stay low ... Don't get caught ... hm?
-
-**Isabella**：How come there're so many visitors at the supervisor's office ... They won't see us getting by.
-
-**Vertin**：Great. Go!
-
-**Student B**：How long until you get here? I'm already at the back of the library.
-
-**Isabella**：Is the window still open at A12? The caretakers didn't notice it, did they?
-
-**Student B**：Yeah, but ... window A12 is a small one! Only little girls like you can get in!
-
-**Isabella**：Ah ... How come ...
-
-**Isabella**：I chose it for it's hidden in the corner ... This is awful ...
-
-**Student B**：It's ok, don't worry! Ha ...! I'm in! A11 is not locked either!
-
-**Student B**：You can get in through A11 too!
-
-**Constantine**：0-0. The windows were all left opened, just in case.
-
-**Constantine**：The caretaker would of course be careless at work, given the inspection was just over.
-
-**Constantine**：What's your move then, Vertin? To boldly push forward or ... start to feel skeptical?
-
-**Vertin**：Amazing, everything is going so well today. You keep watching. We will be right there!
-
-**Constantine**：Heh-heh ...
-
-The top level of the central tower smells like alcohol.
-
-**Lilya**：The black-out watchtower, curtained-up classroom windows, blind patrol teams ...
-
-**Lilya**：Ha ...
-
-**Lilya**：What a well-planned malpractice show.
-
-**Lilya**：No wonder ... burp! Giving me this fine vodka is just ... a trade for my dizzy head and half-shut eyes.
-
-**Lilya**：Burp ... look who's after those kids! Hopefully I'm not too drunk to get it wrong ... Is that the good student?
-
-**Lilya**：Hahaha ...! Interesting. Your flying ace, reporting for duty!
-
-She pulls out a crumpled map from her pocket and takes a few mouthfuls from the bottle.
-
-A red shadow, flying low, heads towards the library.
-
-> **Title card：** Air-raid Tunnel
-
-**Vertin**：According to the map, we are now out of the library. Keep going, everyone!
-
-**Isabella**：What, what is that noise ...? It's scary.
-
-**“The Ring”**：We should be under the sports field now. Probably some big shot is having some fun with his levitating car ...
-
-**Vertin**：No, it's thunder.
-
-**Vertin**：It's about to rain.
-
-**Vertin**：Everything goes so well today ... too well maybe, making me uneasy.
-
-**“The Ring”**：Don't think like that. Look! We are entering the northwest tower after this crossing.
-
-**“The Ring”**：Who knows what will be there waiting for us. Let's ...
-
-**Isabella**：Arrgh!!
-
-**Vertin**：What's wrong!
-
-**Isabella**：Person, a person ... sits at the intersection.
-
-The person walks out under the light, wobbly.
-
-**Lilya**：Finally? My patience is running out.
-
-**Vertin**：You are ... air force from Zeno! What are you doing here?
-
-**Lilya**：Being dedicated to duty ... burp! And catch you guys!
-
-**Lilya**：You really think escaping can be so easy?
-
-**Vertin**：...
-
-**Vertin**：She is a soldier with field experience. If we can't take advantage within the first few rounds ...
-
-**Vertin**：You guys retreat immediately, and I'll cover for you. As long as one of us can get out of school, our plan succeeds.
-
-**Lilya**：Oh? I can hear you.
-
-**Lilya**：In that case, I have to be extra careful, in case any of you lab rats runs away.
-
-**Vertin**：...
-
-**Sonetto**：Please be mindful of your language, Lilya!
-
-**Sonetto**：Your duty is to eliminate the Olitiaus in the campus, not attacking the students!
-
-**Vertin**：...! Sonetto! Why are you here ...
-
-**Vertin**：She walks up to Vertin and yet doesn't respond to her question. She pulls out her wand and stands before Lilya.
-
-**Lilya**：... Haha, seriously? Is malpractice a compulsory course in your Foundation?
-
-**Lilya**：Then try me ... Let me see the best you got!
-
-### Segment 2 · `script 100319`
-
-**Sonetto**：Stono Swift!
-
-**Sonetto**：Okay. She's now temporarily paralyzed.
-
-She places Lilya against the wall and falls silent.
-
-**Vertin**：...
-
-There are still so many mysteries.
-
-When did she start to follow? What are her plans and thoughts ...
-
-But there is not much time left.
-
-**Vertin**：We're leaving, Sonetto.
-
-**Vertin**：Thank you for your assistance. Goodbye.
-
-**Sonetto**：... You're going to do something very dangerous, aren't you?
-
-**Vertin**：Yes.
-
-**Sonetto**：Even if ... it will cost you everything you've had here ...
-
-**Sonetto**：You will not be regretful, right?
-
-**Vertin**：We have prepared for everything that could happen. No regrets.
-
-Sonetto looks at the students' faces and tightly holds her wand in her hand.
-
-**Sonetto**：...
-
-**Sonetto**：Seems like you ... won't be needing my notebook anymore.
-
-**Vertin**：...
-
-**Vertin**：We chose a different future.
-
-**Vertin**：But future has no right or wrong, Sonetto.
-
-**Sonetto**：...
-
-The Ring pulls down the switch of the blast door.
-
-A stone wall is slowly put down before Sonetto.
-
-**Vertin**：Go back. Get yourself out of these things.
-
-**Sonetto**：...
-
-Her face gradually disappears on the other side of the door.
-
-**Sonetto**：... It was a pleasure to be your deskmate, Vertin.
-
-> **Title card：** TO BE CONTINUED…
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Unexpected Audience
 
@@ -5192,8 +3187,6 @@ Her face gradually disappears on the other side of the door.
 
 Red squirrels and woodpeckers
 
-
-
 ---
 
 <a id="episode-10316"></a>
@@ -5202,184 +3195,88 @@ Red squirrels and woodpeckers
 > We smelled food, we heard thunder, we saw the world of freedom. Everything is cheering for you and me.
 
 <!-- reader-body:start -->
-**Student B:** Did you hear it? Did you hear it?
+<strong>Student B:</strong> Did you hear it? Did you hear it?
 
-**Student B:** It's the rain! It's raining outside!
+<strong>Student B:</strong> It's the rain! It's raining outside!
 
-**Student B:** Climb up the stairs and open the lock ... and then we can get in the watchtower!
+<strong>Student B:</strong> Climb up the stairs and open the lock ... and then we can get in the watchtower!
 
-**Vertin:** Don't let down your guard. Let me see.
+<strong>Vertin:</strong> Don't let down your guard. Let me see.
 
-It's an ordinary iron gate. Through that door frame, everything on the first floor of the northwest watchtower is plainly presented.
+<em>It's an ordinary iron gate. Through that door frame, everything on the first floor of the northwest watchtower is plainly presented.</em>
 
-In the oval-shaped room, they see a wall phone, a coat rack, and some randomly hunched batons.
+<em>In the oval-shaped room, they see a wall phone, a coat rack, and some randomly hunched batons.</em>
 
-No signs of people on the first floor. Behind the shutters, lightning flashes and thunder rumbles outside.
+<em>No signs of people on the first floor. Behind the shutters, lightning flashes and thunder rumbles outside.</em>
 
-... That's the gunfire for freedom.
+<em>... That's the gunfire for freedom.</em>
 
-**“The Ring”:** How are the Shamirs with the lock? Oh! Good for them. The door is unlocked ...!
+<strong>“The Ring”:</strong> How are the Shamirs with the lock? Oh! Good for them. The door is unlocked ...!
 
-**Isabella:** Shhh ...! Don't get excited now! We haven't gone out yet!
+<strong>Isabella:</strong> Shhh ...! Don't get excited now! We haven't gone out yet!
 
-**Isabella:** One after another, keep it quiet ...! Don't touch anything.
+<strong>Isabella:</strong> One after another, keep it quiet ...! Don't touch anything.
 
-The kids walk out of the room one after another.
+<em>The kids walk out of the room one after another.</em>
 
-There's tension in the air.
+<em>There's tension in the air.</em>
 
-**“The Ring”:** The guards should be on the second floor. Let's move!
+<strong>“The Ring”:</strong> The guards should be on the second floor. Let's move!
 
-What stands between them and the outside world is a simple wooden door. There's no lock on it. It can be easily opened with a twist at the door knob.
+<em>What stands between them and the outside world is a simple wooden door. There's no lock on it. It can be easily opened with a twist at the door knob.</em>
 
-The round keyhole on the door feels warm.
+<em>The round keyhole on the door feels warm.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**“The Ring”:** Relax, Vertin. The best is yet to come!
+<strong>“The Ring”:</strong> Relax, Vertin. The best is yet to come!
 
-**“The Ring”:** Wait till we take a breath of the real air ... Till we stuff ourselves with delicious food ... And till we get back to our country ...
+<strong>“The Ring”:</strong> Wait till we take a breath of the real air ... Till we stuff ourselves with delicious food ... And till we get back to our country ...
 
-**“The Ring”:** There's so much more for us to be shivering at, but in excitement!
+<strong>“The Ring”:</strong> There's so much more for us to be shivering at, but in excitement!
 
-**Vertin:** You're right.
+<strong>Vertin:</strong> You're right.
 
-**Student B:** Let's open it together.
+<strong>Student B:</strong> Let's open it together.
 
-**Student C:** Three, two, one ...
+<strong>Student C:</strong> Three, two, one ...
 
-Their hands feel warm.
+<em>Their hands feel warm.</em>
 
-**Isabella:** May the freedom be with us!
+<strong>Isabella:</strong> May the freedom be with us!
 
-**Student B:** Let's goooo!
+<strong>Student B:</strong> Let's goooo!
 
-**Isabella:** Vertin ...! Come outside!!
+<strong>Isabella:</strong> Vertin ...! Come outside!!
 
-**“The Ring”:** Freedom ...! Long live liberty ...!
+<strong>“The Ring”:</strong> Freedom ...! Long live liberty ...!
 
-They wave at her happily.
+<em>They wave at her happily.</em>
 
-There is a gentle push at the back; Vertin finds herself standing outside the door.
+<em>There is a gentle push at the back; Vertin finds herself standing outside the door.</em>
 
-**Vertin:** Ha ...
+<strong>Vertin:</strong> Ha ...
 
-The first thing that comes to her senses is a moist, complex smell, coming from various kinds of food.
+<em>The first thing that comes to her senses is a moist, complex smell, coming from various kinds of food.</em>
 
-Then a loud thunder.
+<em>Then a loud thunder.</em>
 
-Like a celebratory salute ...
+<em>Like a celebratory salute ...</em>
 
-Meanwhile, people's clothes fall to the ground like confetti.
+<em>Meanwhile, people's clothes fall to the ground like confetti.</em>
 
-At last, a scratchy sound, like something ferrous, falls on the ground.
+<em>At last, a scratchy sound, like something ferrous, falls on the ground.</em>
 
-**Vertin:** ...?
+<strong>Vertin:</strong> ...?
 
-**Vertin:** ...!
+<strong>Vertin:</strong> ...!
 
-Vertin.
+<em>Vertin.</em>
 
-**Z:** Do you want to be ... the Timekeeper?
+<strong>Z:</strong> Do you want to be ... the Timekeeper?
 
-**Constantine:** Heh, checkmate.
+<strong>Constantine:</strong> Heh, checkmate.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** We smelled food, we heard thunder, we saw the world of freedom. Everything is cheering for you and me.
-
-> **Title card：** Storm and the New World
-
-**Student B**：Did you hear it? Did you hear it?
-
-**Student B**：It's the rain! It's raining outside!
-
-**Student B**：Climb up the stairs and open the lock ... and then we can get in the watchtower!
-
-**Vertin**：Don't let down your guard. Let me see.
-
-**Vertin**：It's an ordinary iron gate. Through that door frame, everything on the first floor of the northwest watchtower is plainly presented.
-
-**Vertin**：In the oval-shaped room, they see a wall phone, a coat rack, and some randomly hunched batons.
-
-**Vertin**：No signs of people on the first floor. Behind the shutters, lightning flashes and thunder rumbles outside.
-
-**Vertin**：... That's the gunfire for freedom.
-
-**“The Ring”**：How are the Shamirs with the lock? Oh! Good for them. The door is unlocked ...!
-
-**Isabella**：Shhh ...! Don't get excited now! We haven't gone out yet!
-
-**Isabella**：One after another, keep it quiet ...! Don't touch anything.
-
-The kids walk out of the room one after another.
-
-There's tension in the air.
-
-**“The Ring”**：The guards should be on the second floor. Let's move!
-
-What stands between them and the outside world is a simple wooden door. There's no lock on it. It can be easily opened with a twist at the door knob.
-
-The round keyhole on the door feels warm.
-
-**Vertin**：...
-
-**“The Ring”**：Relax, Vertin. The best is yet to come!
-
-**“The Ring”**：Wait till we take a breath of the real air ... Till we stuff ourselves with delicious food ... And till we get back to our country ...
-
-**“The Ring”**：There's so much more for us to be shivering at, but in excitement!
-
-**Vertin**：You're right.
-
-**Student B**：Let's open it together.
-
-**Student C**：Three, two, one ...
-
-Their hands feel warm.
-
-**Isabella**：May the freedom be with us!
-
-**Student B**：Let's goooo!
-
-**Isabella**：Vertin ...! Come outside!!
-
-**“The Ring”**：Freedom ...! Long live liberty ...!
-
-They wave at her happily.
-
-There is a gentle push at the back; Vertin finds herself standing outside the door.
-
-**Vertin**：Ha ...
-
-**Vertin**：The first thing that comes to her senses is a moist, complex smell, coming from various kinds of food.
-
-**Vertin**：Then a loud thunder.
-
-**Vertin**：Like a celebratory salute ...
-
-**Vertin**：Meanwhile, people's clothes fall to the ground like confetti.
-
-**Vertin**：At last, a scratchy sound, like something ferrous, falls on the ground.
-
-**Vertin**：...?
-
-**Vertin**：...!
-
-**Z**：Vertin.
-
-**Z**：Do you want to be ... the Timekeeper?
-
-**Constantine**：Heh, checkmate.
-
-> **Title card：** THE END
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 

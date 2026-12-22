@@ -23,105 +23,104 @@ We suggest that every researcher continue regular exercise or else apply for an 
 <!-- reader-body:start -->
 Mountainside, Sanctuary
 
-**Guard:** \*pant\* I knew this wouldn't exactly be a Sunday stroll. Urgh!
+<strong>Guard:</strong> \*pant\* I knew this wouldn't exactly be a Sunday stroll. Urgh!
 
-The guard pushes another obstructing boulder aside with effort.
+<em>The guard pushes another obstructing boulder aside with effort.</em>
 
-**Guard:** But I didn't think we'd literally be carving our own trail through the wilderness.
+<strong>Guard:</strong> But I didn't think we'd literally be carving our own trail through the wilderness.
 
-**Guard:** Boss, at this rate, the world'll be in absolute bedlam by the time we reach the top.
+<strong>Guard:</strong> Boss, at this rate, the world'll be in absolute bedlam by the time we reach the top.
 
-**Ulrich:** Hold on.
+<strong>Ulrich:</strong> Hold on.
 
-**Ulrich:** Let me check the map Lieutenant gave me.
+<strong>Ulrich:</strong> Let me check the map Lieutenant gave me.
 
-**Guard:** Lieutenant Moldir ... As grateful as I am that she set us free—which I absolutely am—I have to say, this isn't exactly the type of freedom I imagined.
+<strong>Guard:</strong> Lieutenant Moldir ... As grateful as I am that she set us free—which I absolutely am—I have to say, this isn't exactly the type of freedom I imagined.
 
-There's a rustling sound.
+<em>There's a rustling sound.</em>
 
-**Guard:** Who's there?
+<strong>Guard:</strong> Who's there?
 
-The guard fumbles for her gun, only to smash her elbow against the very boulder she just moved.
+<em>The guard fumbles for her gun, only to smash her elbow against the very boulder she just moved.</em>
 
-**Guard:** Tch! Ouch!
+<strong>Guard:</strong> Tch! Ouch!
 
-Several critter-like creatures burst forth from the snow.
+<em>Several critter-like creatures burst forth from the snow.</em>
 
-**Penguins:** Gaaahh!
+<strong>Penguins:</strong> Gaaahh!
 
-**Penguins:** ...
+<strong>Penguins:</strong> ...
 
-**Guard:** ...
+<strong>Guard:</strong> ...
 
-**Ulrich:** ...
+<strong>Ulrich:</strong> ...
 
-**Ulrich:** Penguins? Here?
+<strong>Ulrich:</strong> Penguins? Here?
 
-The penguins charge toward the climbers, their beaks already pecking at the coats.
+<em>The penguins charge toward the climbers, their beaks already pecking at the coats.</em>
 
-**Guard:** Hey! Give that grenade back!
+<strong>Guard:</strong> Hey! Give that grenade back!
 
-**Guard:** Uhh. "No interference," right, boss? I mean, you're not going to make me fight a penguin, are you? Look at their little faces!
+<strong>Guard:</strong> Uhh. "No interference," right, boss? I mean, you're not going to make me fight a penguin, are you? Look at their little faces!
 
-**???:** All members of the Sentinel Unit Antarctic Advance Party, attention!
+<strong>???:</strong> All members of the Sentinel Unit Antarctic Advance Party, attention!
 
-**Ulrich:** ...?
+<strong>Ulrich:</strong> ...?
 
-The penguins wobble into a perfectly aligned row, like well-trained circus performers. Or perhaps even soldiers.
+<em>The penguins wobble into a perfectly aligned row, like well-trained circus performers. Or perhaps even soldiers.</em>
 
-**???:** Alrighty, let's see what we got here. Rookie guard, check.
+<strong>???:</strong> Alrighty, let's see what we got here. Rookie guard, check.
 
-**???:** Awakened researcher with a fish tank for a head, check.
+<strong>???:</strong> Awakened researcher with a fish tank for a head, check.
 
-**Buddy Fairchild:** Mr. Ulrich! Allow me to apologize for the shock my jits have given ya.
+<strong>Buddy Fairchild:</strong> Mr. Ulrich! Allow me to apologize for the shock my jits have given ya.
 
-**Buddy Fairchild:** They're jumpier 'n a spring cricket at the moment. Lot of 'em just lost some dear friends o' theirs after gettin' back from Florida—brutal, really.
+<strong>Buddy Fairchild:</strong> They're jumpier 'n a spring cricket at the moment. Lot of 'em just lost some dear friends o' theirs after gettin' back from Florida—brutal, really.
 
-The little rodent standing before Ulrich snaps off a salute.
+<em>The little rodent standing before Ulrich snaps off a salute.</em>
 
-**Ulrich:** Penguins in Florida?
+<strong>Ulrich:</strong> Penguins in Florida?
 
-**Guard:** And a squirrel in Antarctica?
+<strong>Guard:</strong> And a squirrel in Antarctica?
 
-**Buddy Fairchild:** Not just any squirrel—yer lookin' at a sergeant, missy! Sergeant Buddy Fairchild, reportin' for duty!
+<strong>Buddy Fairchild:</strong> Not just any squirrel—yer lookin' at a sergeant, missy! Sergeant Buddy Fairchild, reportin' for duty!
 
-**Buddy Fairchild:** We been waitin' here on account o' the lieutenant's order.
+<strong>Buddy Fairchild:</strong> We been waitin' here on account o' the lieutenant's order.
 
-**Buddy Fairchild:** I been tasked with bein' yer Official Antarctic guide, and it's a good thing too, 'cause ya sure ain't gon' find no one else to guide ya 'round these parts.
+<strong>Buddy Fairchild:</strong> I been tasked with bein' yer Official Antarctic guide, and it's a good thing too, 'cause ya sure ain't gon' find no one else to guide ya 'round these parts.
 
-**Guard:** The lieutenant ... You mean Moldir?
+<strong>Guard:</strong> The lieutenant ... You mean Moldir?
 
-**Buddy Fairchild:** Sure as shootin'. Her message came in earlier today—told me yer fixin' to scale that there mountain and gave me the job o' gettin' ya there.
+<strong>Buddy Fairchild:</strong> Sure as shootin'. Her message came in earlier today—told me yer fixin' to scale that there mountain and gave me the job o' gettin' ya there.
 
-**Penguins:** Ga-gah!
+<strong>Penguins:</strong> Ga-gah!
 
-In unison, the entire penguin squad delivers a textbook Zeno salute.
+<em>In unison, the entire penguin squad delivers a textbook Zeno salute.</em>
 
-**Guard:** Ah, Moldir, I could kiss you!
+<strong>Guard:</strong> Ah, Moldir, I could kiss you!
 
-**Ulrich:** So, em, Sergeant Fairchild, you and these, uh, troops, are under Moldir's command?
+<strong>Ulrich:</strong> So, em, Sergeant Fairchild, you and these, uh, troops, are under Moldir's command?
 
-Ulrich struggles to process the surreal scenario.
+<em>Ulrich struggles to process the surreal scenario.</em>
 
-**Buddy Fairchild:** Let's skip the pleasantries, shall we? The lieutenant's orders were clear as the day is long.
+<strong>Buddy Fairchild:</strong> Let's skip the pleasantries, shall we? The lieutenant's orders were clear as the day is long.
 
-**Buddy Fairchild:** If ya really wanna help yer friends and save the world, then we better get yer bee-hinds up that mountain quicker 'n a cat on a hot tin roof and get that record playin'.
+<strong>Buddy Fairchild:</strong> If ya really wanna help yer friends and save the world, then we better get yer bee-hinds up that mountain quicker 'n a cat on a hot tin roof and get that record playin'.
 
-**Buddy Fairchild:** Now let's get movin' 'fore the Manus get their ritual goin'!
+<strong>Buddy Fairchild:</strong> Now let's get movin' 'fore the Manus get their ritual goin'!
 
-**Guard:** "Save the world"? I had no idea she thought so highly of us.
+<strong>Guard:</strong> "Save the world"? I had no idea she thought so highly of us.
 
-Buddy Fairchild clasps his hands behind his back, tapping the ground with his feet.
+<em>Buddy Fairchild clasps his hands behind his back, tapping the ground with his feet.</em>
 
-**Buddy Fairchild:** Hmm. Now, let's see here.
+<strong>Buddy Fairchild:</strong> Hmm. Now, let's see here.
 
-Circling Ulrich with paws still firmly behind his back, Buddy Fairchild sizes him up with a critical eye.
+<em>Circling Ulrich with paws still firmly behind his back, Buddy Fairchild sizes him up with a critical eye.</em>
 
-**Buddy Fairchild:** Mountain ain't no Everest, but it's sure as a storm in July to be a tough climb for ya'll big-n-tall'uns.
+<strong>Buddy Fairchild:</strong> Mountain ain't no Everest, but it's sure as a storm in July to be a tough climb for ya'll big-n-tall'uns.
 
-**Buddy Fairchild:** Well, can't never could. Buckle up, folks! I don't wanna see no bodies tumblin' down the mountain, ya hear?
+<strong>Buddy Fairchild:</strong> Well, can't never could. Buckle up, folks! I don't wanna see no bodies tumblin' down the mountain, ya hear?
 <!-- reader-body:end -->
-
 
 ---
 

@@ -44,45 +44,45 @@
 > A new era bearing many marks of another time, caught in an endless spiral of war.
 
 <!-- reader-body:start -->
-Everyone imagines their future.
+<em>Everyone imagines their future.</em>
 
-In most, they grow up, they make friends, get married, and hope to make their fathers and grandfathers proud.
+<em>In most, they grow up, they make friends, get married, and hope to make their fathers and grandfathers proud.</em>
 
-We entered this new era full of those same hopes for our future. We had no idea what lay in wait for us.
+<em>We entered this new era full of those same hopes for our future. We had no idea what lay in wait for us.</em>
 
-We called it the triumphant opening to the "greatest era in history," a rite of passage for every man-to-be.
+<em>We called it the triumphant opening to the "greatest era in history," a rite of passage for every man-to-be.</em>
 
-"Join us in an adventure side by side, bound by courage and loyalty!
+<em>"Join us in an adventure side by side, bound by courage and loyalty!</em>
 
-Return home victorious, and let your legend be told for generations to come!"
+<em>Return home victorious, and let your legend be told for generations to come!"</em>
 
-That was the future we imagined.
+<em>That was the future we imagined.</em>
 
-Now those sweet and fitting lies have melted away.
+<em>Now those sweet and fitting lies have melted away.</em>
 
-Barely more than children, we find ourselves bound, not for adventure, but for an open grave of mud and ruin.
+<em>Barely more than children, we find ourselves bound, not for adventure, but for an open grave of mud and ruin.</em>
 
-Those of us who were lucky—or unlucky—to survive this battlefield were forged into something new.
+<em>Those of us who were lucky—or unlucky—to survive this battlefield were forged into something new.</em>
 
-Numb.
+<em>Numb.</em>
 
-Cruel.
+<em>Cruel.</em>
 
-Corrupted.
+<em>Corrupted.</em>
 
-The earth became fire and mud, and all of us devils.
+<em>The earth became fire and mud, and all of us devils.</em>
 
-What was it that we wanted from this war?
+<em>What was it that we wanted from this war?</em>
 
-To be remembered, celebrated as heroes, or to forget and be forgotten?
+<em>To be remembered, celebrated as heroes, or to forget and be forgotten?</em>
 
-The answer may seem obvious, but the question itself lies at fault. Because death, meaningless death,
+<em>The answer may seem obvious, but the question itself lies at fault. Because death, meaningless death,</em>
 
-came for thousands of us every day, and we knew ...
+<em>came for thousands of us every day, and we knew ...</em>
 
-We soldiers never had a choice.
+<em>We soldiers never had a choice.</em>
 
-**???:** What do you see?
+<strong>???:</strong> What do you see?
 
 > **Choice 1：** Ice.
 
@@ -90,7 +90,7 @@ We soldiers never had a choice.
 
 > **Choice 3：** A huge iceberg.
 
-**???:** Anything else?
+<strong>???:</strong> Anything else?
 
 > **Choice 1：** Water.
 
@@ -98,7 +98,7 @@ We soldiers never had a choice.
 
 > **Choice 3：** A flood that drowns the entire era.
 
-**???:** Is the era gone?
+<strong>???:</strong> Is the era gone?
 
 > **Choice 1：** No ...
 
@@ -106,7 +106,7 @@ We soldiers never had a choice.
 
 > **Choice 3：** No!
 
-**???:** Well then, what year is it now?
+<strong>???:</strong> Well then, what year is it now?
 
 > **Choice 1：** 1920 ...
 
@@ -114,513 +114,220 @@ We soldiers never had a choice.
 
 > **Choice 3：** 1920!
 
-**???:** ...
+<strong>???:</strong> ...
 
-**???:** Subconscious stable. No sign of invasive illusions. Cognition-reality match rate normal ...
+<strong>???:</strong> Subconscious stable. No sign of invasive illusions. Cognition-reality match rate normal ...
 
-**???:** Our test subject awakens.
+<strong>???:</strong> Our test subject awakens.
 
 Ward, Rehab Center
 
-**Mesmer Jr.:** Last question. What's this?
+<strong>Mesmer Jr.:</strong> Last question. What's this?
 
 > **Choice 1：** An animal.
 
-**Vertin:** An elephant.
+<strong>Vertin:</strong> An elephant.
 
-Her questioner realizes she should have expected nothing less than a blunt answer.
+<em>Her questioner realizes she should have expected nothing less than a blunt answer.</em>
 
-**Mesmer Jr.:** Correct. A plain and simple answer like that is an excellent sign.
+<strong>Mesmer Jr.:</strong> Correct. A plain and simple answer like that is an excellent sign.
 
 > **Choice 2：** A monster.
 
-**Vertin:** Something with an abnormal number of heads and limbs, growing larger in a disturbing manner, a bit like a Yateveo.
+<strong>Vertin:</strong> Something with an abnormal number of heads and limbs, growing larger in a disturbing manner, a bit like a Yateveo.
 
-**Vertin:** Perhaps it's a chimera.
+<strong>Vertin:</strong> Perhaps it's a chimera.
 
-**Mesmer Jr.:** I believe you're experiencing some double vision.
+<strong>Mesmer Jr.:</strong> I believe you're experiencing some double vision.
 
-**Mesmer Jr.:** But the good news is your mental status is within normal parameters, for you at least.
+<strong>Mesmer Jr.:</strong> But the good news is your mental status is within normal parameters, for you at least.
 
 > **Choice 3：** The shadow of death.
 
-**Vertin:** The shadow of death, where a devil lurks within.
+<strong>Vertin:</strong> The shadow of death, where a devil lurks within.
 
-**Vertin:** Its claws are so sharp they might tear someone into pieces, shredding all rationality and hope.
+<strong>Vertin:</strong> Its claws are so sharp they might tear someone into pieces, shredding all rationality and hope.
 
-**Mesmer Jr.:** Not funny, Vertin. What a horrid image.
+<strong>Mesmer Jr.:</strong> Not funny, Vertin. What a horrid image.
 
-**Vertin:** Pardon me. Then it must be an elephant.
+<strong>Vertin:</strong> Pardon me. Then it must be an elephant.
 
-**Mesmer Jr.:** Bad jokes aside. Your mental status is within tolerances.
+<strong>Mesmer Jr.:</strong> Bad jokes aside. Your mental status is within tolerances.
 
-**Vertin:** This test isn't like the others from the Artificial Somnambulism we used to go through.
+<strong>Vertin:</strong> This test isn't like the others from the Artificial Somnambulism we used to go through.
 
-**Mesmer Jr.:** It's a special examination we've prepared for all personnel involved in the Antarctic operation. It wasn't my idea, by the way.
+<strong>Mesmer Jr.:</strong> It's a special examination we've prepared for all personnel involved in the Antarctic operation. It wasn't my idea, by the way.
 
-She powers down her equipment, the whirs and hums of its electric current fading with a soft drone.
+<em>She powers down her equipment, the whirs and hums of its electric current fading with a soft drone.</em>
 
-**Mesmer Jr.:** I would say, based on your recovery so far, you could have been discharged a week ago, but we had strict orders to complete our entire course of treatment outlined in the Medical Manual.
+<strong>Mesmer Jr.:</strong> I would say, based on your recovery so far, you could have been discharged a week ago, but we had strict orders to complete our entire course of treatment outlined in the Medical Manual.
 
-**Mesmer Jr.:** Whatever it is that hides under the Antarctic, it didn't do any additional harm to your mental health.
+<strong>Mesmer Jr.:</strong> Whatever it is that hides under the Antarctic, it didn't do any additional harm to your mental health.
 
-**Mesmer Jr.:** You're lucky, you know. Many others have suffered irreversible damage that will limit their day-to-day lives.
+<strong>Mesmer Jr.:</strong> You're lucky, you know. Many others have suffered irreversible damage that will limit their day-to-day lives.
 
-**Vertin:** What about Nautika and Ms. Stranger?
+<strong>Vertin:</strong> What about Nautika and Ms. Stranger?
 
-**Mesmer Jr.:** I have no access to Ms. Stranger's information. All I know is she's been sent to another department for treatment.
+<strong>Mesmer Jr.:</strong> I have no access to Ms. Stranger's information. All I know is she's been sent to another department for treatment.
 
-**Mesmer Jr.:** As for Nautika ... she's doing great.
+<strong>Mesmer Jr.:</strong> As for Nautika ... she's doing great.
 
-Mesmer Jr. offers her judgment in plain terms.
+<em>Mesmer Jr. offers her judgment in plain terms.</em>
 
-**Vertin:** Where is she now? Does she have enough space to stretch?
+<strong>Vertin:</strong> Where is she now? Does she have enough space to stretch?
 
-**Mesmer Jr.:** Mr. Hoffman cleared out a lecture hall for her. I wouldn't call it a palace, but it's spacious enough to meet her needs.
+<strong>Mesmer Jr.:</strong> Mr. Hoffman cleared out a lecture hall for her. I wouldn't call it a palace, but it's spacious enough to meet her needs.
 
-**Mesmer Jr.:** Too bad, though; now she's being cornered in there by every arcane biologist, ancient myth enthusiast, and crazy ritualist we have on staff.
+<strong>Mesmer Jr.:</strong> Too bad, though; now she's being cornered in there by every arcane biologist, ancient myth enthusiast, and crazy ritualist we have on staff.
 
-**Mesmer Jr.:** I guess they've decided she's an invaluable opportunity to learn more.
+<strong>Mesmer Jr.:</strong> I guess they've decided she's an invaluable opportunity to learn more.
 
-**Mesmer Jr.:** You do have access to that hall if you really want to know how she's doing. Just go knock on her door. She's also been asking about you.
+<strong>Mesmer Jr.:</strong> You do have access to that hall if you really want to know how she's doing. Just go knock on her door. She's also been asking about you.
 
-The therapist averts her gaze and shifts away to end the conversation as she begins to tidy the ward.
+<em>The therapist averts her gaze and shifts away to end the conversation as she begins to tidy the ward.</em>
 
-A soft knock at the door breaks the awkward tension.
+<em>A soft knock at the door breaks the awkward tension.</em>
 
-**Sonetto:** Timekeeper?
+<strong>Sonetto:</strong> Timekeeper?
 
-**Mesmer Jr.:** ...
+<strong>Mesmer Jr.:</strong> ...
 
-**Vertin:** Come on in, Sonetto.
+<strong>Vertin:</strong> Come on in, Sonetto.
 
-The splash of orange from her hair is a welcome break from the dull gray and white. Sonetto casts a polite glance toward her old classmate.
+<em>The splash of orange from her hair is a welcome break from the dull gray and white. Sonetto casts a polite glance toward her old classmate.</em>
 
-**Sonetto:** Hi, Mesmer. How's the Timekeeper doing?
+<strong>Sonetto:</strong> Hi, Mesmer. How's the Timekeeper doing?
 
-**Mesmer Jr.:** She's good to go.
+<strong>Mesmer Jr.:</strong> She's good to go.
 
-**Sonetto:** Thank you. Just a minute.
+<strong>Sonetto:</strong> Thank you. Just a minute.
 
-Sonetto recalls today's agenda.
+<em>Sonetto recalls today's agenda.</em>
 
-**Sonetto:** Timekeeper, Madam Z said the "Storm" investigation team is back. She's waiting for you in Madam Vice President's office.
+<strong>Sonetto:</strong> Timekeeper, Madam Z said the "Storm" investigation team is back. She's waiting for you in Madam Vice President's office.
 
-**Vertin:** Let's head that way, then.
+<strong>Vertin:</strong> Let's head that way, then.
 
-**Mesmer Jr.:** You two have fun. Take care.
+<strong>Mesmer Jr.:</strong> You two have fun. Take care.
 
-Mesmer Jr. sees the guests out, staying behind to wrap up her final tasks.
+<em>Mesmer Jr. sees the guests out, staying behind to wrap up her final tasks.</em>
 
 Hallway, Foundation
 
-The aftershocks of the tenth "Storm" still ripple through the Foundation.
+<em>The aftershocks of the tenth "Storm" still ripple through the Foundation.</em>
 
-Though they've long grown used to changing times, the staff move through the geometric corridors less like a well-oiled machine and more like a clogging artery.
+<em>Though they've long grown used to changing times, the staff move through the geometric corridors less like a well-oiled machine and more like a clogging artery.</em>
 
-**Sonetto:** There's so much tension in the air now.
+<strong>Sonetto:</strong> There's so much tension in the air now.
 
-**Vertin:** I suppose because this "Storm" was different from the ones we've seen before.
+<strong>Vertin:</strong> I suppose because this "Storm" was different from the ones we've seen before.
 
-**Vertin:** I look forward to hearing what Madam Z has to say about it.
+<strong>Vertin:</strong> I look forward to hearing what Madam Z has to say about it.
 
-**Foundation Commissioner:** I don't intend to waste my time on this anymore.
+<strong>Foundation Commissioner:</strong> I don't intend to waste my time on this anymore.
 
-**Sonetto:** ...?
+<strong>Sonetto:</strong> ...?
 
-A Committee member strides out of the office, his face completely distorted, in contrast to his neat uniform.
+<em>A Committee member strides out of the office, his face completely distorted, in contrast to his neat uniform.</em>
 
-Another man rushes behind him, doing his best to keep his pace in check.
+<em>Another man rushes behind him, doing his best to keep his pace in check.</em>
 
-**Pedra:** Please, I thought we reached an agreement, Irinei.
+<strong>Pedra:</strong> Please, I thought we reached an agreement, Irinei.
 
-However, the one he's chasing has already reached the fork at the far end of the hall.
+<em>However, the one he's chasing has already reached the fork at the far end of the hall.</em>
 
-**Irinei:** Naturally, I accept the Committee's decision.
+<strong>Irinei:</strong> Naturally, I accept the Committee's decision.
 
-**Irinei:** If you really think we don't have to prioritize the Manus, then be my guest.
+<strong>Irinei:</strong> If you really think we don't have to prioritize the Manus, then be my guest.
 
-**Pedra:** Our top priority is to restore peace and order to this era. You should know that ...
+<strong>Pedra:</strong> Our top priority is to restore peace and order to this era. You should know that ...
 
-**Irinei:** We're at war, Mr. Pacifist, one far more dangerous than you could possibly conceive.
+<strong>Irinei:</strong> We're at war, Mr. Pacifist, one far more dangerous than you could possibly conceive.
 
-**Pedra:** Pacifist ... What do you mean "Pacifist"?
+<strong>Pedra:</strong> Pacifist ... What do you mean "Pacifist"?
 
-Irinei doesn't respond. He turns down the left path and disappears from view.
+<em>Irinei doesn't respond. He turns down the left path and disappears from view.</em>
 
-**Pedra:** ...!
+<strong>Pedra:</strong> ...!
 
-The "pacifist" Committee member gives up his chase and takes the other path.
+<em>The "pacifist" Committee member gives up his chase and takes the other path.</em>
 
-**Sonetto:** Umm. The room they just came out of, is that ...?
+<strong>Sonetto:</strong> Umm. The room they just came out of, is that ...?
 
-**Vertin:** It does appear so: the Vice President's office.
+<strong>Vertin:</strong> It does appear so: the Vice President's office.
 
-**Vertin:** Let's go.
+<strong>Vertin:</strong> Let's go.
 
-**Sonetto:** After you.
+<strong>Sonetto:</strong> After you.
 
 Vice President's Office
 
-The expected occupant is nowhere to be seen. Only her chief of staff waits inside.
+<em>The expected occupant is nowhere to be seen. Only her chief of staff waits inside.</em>
 
-**Z:** Very nearly perfect timing, Vertin, Sonetto. I had heard that the Rehab Center cleared you for release, but it's all the more reassuring to see it for myself.
+<strong>Z:</strong> Very nearly perfect timing, Vertin, Sonetto. I had heard that the Rehab Center cleared you for release, but it's all the more reassuring to see it for myself.
 
-The signs of the fierce argument that took place linger in the mess of documents strewn over the table.
+<em>The signs of the fierce argument that took place linger in the mess of documents strewn over the table.</em>
 
-**Vertin:** Madam Z, we saw Irinei and Pedra at the door.
+<strong>Vertin:</strong> Madam Z, we saw Irinei and Pedra at the door.
 
-**Z:** Let's not talk about them for now.
+<strong>Z:</strong> Let's not talk about them for now.
 
-**Vertin:** Understood. So, the "Storm" investigation team has returned?
+<strong>Vertin:</strong> Understood. So, the "Storm" investigation team has returned?
 
-**Z:** Correct. Thanks to the Field Agent Squad and our investigators, we've collected enough proof to verify your hypothesis. History has changed.
+<strong>Z:</strong> Correct. Thanks to the Field Agent Squad and our investigators, we've collected enough proof to verify your hypothesis. History has changed.
 
-**Z:** The tenth "Storm" has brought us to an entirely different 1920 than we knew, one with a war still raging that should have long been over.
+<strong>Z:</strong> The tenth "Storm" has brought us to an entirely different 1920 than we knew, one with a war still raging that should have long been over.
 
-**Vertin:** Do we understand why history has changed?
+<strong>Vertin:</strong> Do we understand why history has changed?
 
-**Z:** Laplace has two hypotheses.
+<strong>Z:</strong> Laplace has two hypotheses.
 
-**Z:** The first centers on the ritual held in the Antarctic—despite being interrupted—its "Flood" might have changed the "Storm's" nature ...
+<strong>Z:</strong> The first centers on the ritual held in the Antarctic—despite being interrupted—its "Flood" might have changed the "Storm's" nature ...
 
-**Z:** Which has resulted in an even greater deviation from history as we knew it. Don't look so discouraged; that would be much better than the other theory—
+<strong>Z:</strong> Which has resulted in an even greater deviation from history as we knew it. Don't look so discouraged; that would be much better than the other theory—
 
-**Z:** After her "revival," Arcana may have obtained the power to use the "Storm" to alter the course of history.
+<strong>Z:</strong> After her "revival," Arcana may have obtained the power to use the "Storm" to alter the course of history.
 
-**Sonetto:** If that is the case, in all likelihood, that means this war ...
+<strong>Sonetto:</strong> If that is the case, in all likelihood, that means this war ...
 
-**Constantine:** —Is likely a result of intentional manipulation by Arcana. Manus Vindictae is trying to bring more chaos to the world.
+<strong>Constantine:</strong> —Is likely a result of intentional manipulation by Arcana. Manus Vindictae is trying to bring more chaos to the world.
 
-The solemn room welcomes its master.
+<em>The solemn room welcomes its master.</em>
 
-**Constantine:** It's been a long time since we last met in this room, Timekeeper.
+<strong>Constantine:</strong> It's been a long time since we last met in this room, Timekeeper.
 
-**Vertin:** It seems like nothing has changed.
+<strong>Vertin:</strong> It seems like nothing has changed.
 
-**Constantine:** Heh heh. But there's no time to dwell on that. I have some critical updates for you.
+<strong>Constantine:</strong> Heh heh. But there's no time to dwell on that. I have some critical updates for you.
 
-**Constantine:** This war may be close to its end. Though the fighting continues, we've begun engaging each side's leaders, and we believe a truce is possible.
+<strong>Constantine:</strong> This war may be close to its end. Though the fighting continues, we've begun engaging each side's leaders, and we believe a truce is possible.
 
-**Constantine:** There will be a peace talk, and the Committee has decided to act as its mediator. Peace is always the Foundation's top priority.
+<strong>Constantine:</strong> There will be a peace talk, and the Committee has decided to act as its mediator. Peace is always the Foundation's top priority.
 
-**Constantine:** After this situation is stabilized, we'll pool our resources and focus on the Manus.
+<strong>Constantine:</strong> After this situation is stabilized, we'll pool our resources and focus on the Manus.
 
-**Vertin:** I see. How's the progress so far?
+<strong>Vertin:</strong> I see. How's the progress so far?
 
-The chief of staff answers on her behalf for this minor detail.
+<em>The chief of staff answers on her behalf for this minor detail.</em>
 
-**Z:** Our branch leaders have built lines of communication, and we have reached an agreement on some of the terms with their respective governments.
+<strong>Z:</strong> Our branch leaders have built lines of communication, and we have reached an agreement on some of the terms with their respective governments.
 
-**Z:** Pedra will go to meet the commanders on behalf of the Foundation, with the aim to reach a lasting truce by the end of the month.
+<strong>Z:</strong> Pedra will go to meet the commanders on behalf of the Foundation, with the aim to reach a lasting truce by the end of the month.
 
-**Z:** If everything goes well, we may be able to restore peace before the new year.
+<strong>Z:</strong> If everything goes well, we may be able to restore peace before the new year.
 
-Now is the time to ask the question that's been lingering in her mind.
+<em>Now is the time to ask the question that's been lingering in her mind.</em>
 
-**Vertin:** As we arrived, I heard Irinei call Pedra a "Pacifist." Does Irinei disagree with the Foundation's policy regarding the war?
+<strong>Vertin:</strong> As we arrived, I heard Irinei call Pedra a "Pacifist." Does Irinei disagree with the Foundation's policy regarding the war?
 
-**Constantine:** It isn't a matter of the policy, but the means by which we achieve it, to be precise.
+<strong>Constantine:</strong> It isn't a matter of the policy, but the means by which we achieve it, to be precise.
 
-**Vertin:** How do you mean?
+<strong>Vertin:</strong> How do you mean?
 
-**Constantine:** He and a few others believe all attempts to restore peace are bound to fail unless we destroy the Manus first.
+<strong>Constantine:</strong> He and a few others believe all attempts to restore peace are bound to fail unless we destroy the Manus first.
 
-**Constantine:** In short, he wants to do things the tough way.
+<strong>Constantine:</strong> In short, he wants to do things the tough way.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A new era bearing many marks of another time, caught in an endless spiral of war.
-
-> **Title card：** A Long Long Way
-
-> **Title card：** After the Flood
-
-Everyone imagines their future.
-
-In most, they grow up, they make friends, get married, and hope to make their fathers and grandfathers proud.
-
-We entered this new era full of those same hopes for our future. We had no idea what lay in wait for us.
-
-We called it the triumphant opening to the "greatest era in history," a rite of passage for every man-to-be.
-
-"Join us in an adventure side by side, bound by courage and loyalty! <br>Return home victorious, and let your legend be told for generations to come!"
-
-That was the future we imagined.
-
-Now those sweet and fitting lies have melted away.
-
-Barely more than children, we find ourselves bound, not for adventure, but for an open grave of mud and ruin.
-
-Those of us who were lucky—or unlucky—to survive this battlefield were forged into something new.
-
-Numb.
-
-Cruel.
-
-Corrupted.
-
-The earth became fire and mud, and all of us devils.
-
-What was it that we wanted from this war?
-
-To be remembered, celebrated as heroes, or to forget and be forgotten?
-
-The answer may seem obvious, but the question itself lies at fault. Because death, meaningless death, <br>came for thousands of us every day, and we knew ...
-
-We soldiers never had a choice.
-
-**???**：What do you see?
-
-- **Choice：** Ice.
-
-- **Choice：** An iceberg.
-
-- **Choice：** A huge iceberg.
-
-**???**：Anything else?
-
-- **Choice：** Water.
-
-- **Choice：** A flood.
-
-- **Choice：** A flood that drowns the entire era.
-
-**???**：Is the era gone?
-
-- **Choice：** No ...
-
-- **Choice：** No.
-
-- **Choice：** No!
-
-**???**：Well then, what year is it now?
-
-- **Choice：** 1920 ...
-
-- **Choice：** 1920.
-
-- **Choice：** 1920!
-
-**???**：...
-
-**???**：Subconscious stable. No sign of invasive illusions. Cognition-reality match rate normal ...
-
-**???**：Our test subject awakens.
-
-> **Title card：** Ward, Rehab Center
-
-**Mesmer Jr.**：Last question. What's this?
-
-- **Choice：** An animal.
-  - **Vertin**：An elephant.
-
-  - Her questioner realizes she should have expected nothing less than a blunt answer.
-
-  - **Mesmer Jr.**：Correct. A plain and simple answer like that is an excellent sign.
-
-
-- **Choice：** A monster.
-  - **Vertin**：Something with an abnormal number of heads and limbs, growing larger in a disturbing manner, a bit like a Yateveo.
-
-  - **Vertin**：Perhaps it's a chimera.
-
-  - **Mesmer Jr.**：I believe you're experiencing some double vision.
-
-  - **Mesmer Jr.**：But the good news is your mental status is within normal parameters, for you at least.
-
-
-- **Choice：** The shadow of death.
-  - **Vertin**：The shadow of death, where a devil lurks within.
-
-  - **Vertin**：Its claws are so sharp they might tear someone into pieces, shredding all rationality and hope.
-
-  - **Mesmer Jr.**：Not funny, Vertin. What a horrid image.
-
-  - **Vertin**：Pardon me. Then it must be an elephant.
-
-  - **Mesmer Jr.**：Bad jokes aside. Your mental status is within tolerances.
-
-
-**Vertin**：This test isn't like the others from the Artificial Somnambulism we used to go through.
-
-**Mesmer Jr.**：It's a special examination we've prepared for all personnel involved in the Antarctic operation. It wasn't my idea, by the way.
-
-She powers down her equipment, the whirs and hums of its electric current fading with a soft drone.
-
-**Mesmer Jr.**：I would say, based on your recovery so far, you could have been discharged a week ago, but we had strict orders to complete our entire course of treatment outlined in the Medical Manual.
-
-**Mesmer Jr.**：Whatever it is that hides under the Antarctic, it didn't do any additional harm to your mental health.
-
-**Mesmer Jr.**：You're lucky, you know. Many others have suffered irreversible damage that will limit their day-to-day lives.
-
-**Vertin**：What about Nautika and Ms. Stranger?
-
-**Mesmer Jr.**：I have no access to Ms. Stranger's information. All I know is she's been sent to another department for treatment.
-
-**Mesmer Jr.**：As for Nautika ... she's doing great.
-
-Mesmer Jr. offers her judgment in plain terms.
-
-**Vertin**：Where is she now? Does she have enough space to stretch?
-
-**Mesmer Jr.**：Mr. Hoffman cleared out a lecture hall for her. I wouldn't call it a palace, but it's spacious enough to meet her needs.
-
-**Mesmer Jr.**：Too bad, though; now she's being cornered in there by every arcane biologist, ancient myth enthusiast, and crazy ritualist we have on staff.
-
-**Mesmer Jr.**：I guess they've decided she's an invaluable opportunity to learn more.
-
-**Mesmer Jr.**：You do have access to that hall if you really want to know how she's doing. Just go knock on her door. She's also been asking about you.
-
-The therapist averts her gaze and shifts away to end the conversation as she begins to tidy the ward.
-
-A soft knock at the door breaks the awkward tension.
-
-**Sonetto**：Timekeeper?
-
-**Mesmer Jr.**：...
-
-**Vertin**：Come on in, Sonetto.
-
-The splash of orange from her hair is a welcome break from the dull gray and white. Sonetto casts a polite glance toward her old classmate.
-
-**Sonetto**：Hi, Mesmer. How's the Timekeeper doing?
-
-**Mesmer Jr.**：She's good to go.
-
-**Sonetto**：Thank you. Just a minute.
-
-Sonetto recalls today's agenda.
-
-**Sonetto**：Timekeeper, Madam Z said the "Storm" investigation team is back. She's waiting for you in Madam Vice President's office.
-
-**Vertin**：Let's head that way, then.
-
-**Mesmer Jr.**：You two have fun. Take care.
-
-Mesmer Jr. sees the guests out, staying behind to wrap up her final tasks.
-
-> **Title card：** Hallway, Foundation
-
-The aftershocks of the tenth "Storm" still ripple through the Foundation.
-
-Though they've long grown used to changing times, the staff move through the geometric corridors less like a well-oiled machine and more like a clogging artery.
-
-**Sonetto**：There's so much tension in the air now.
-
-**Vertin**：I suppose because this "Storm" was different from the ones we've seen before.
-
-**Vertin**：I look forward to hearing what Madam Z has to say about it.
-
-**Foundation Commissioner**：I don't intend to waste my time on this anymore.
-
-**Sonetto**：...?
-
-A Committee member strides out of the office, his face completely distorted, in contrast to his neat uniform.
-
-Another man rushes behind him, doing his best to keep his pace in check.
-
-**Pedra**：Please, I thought we reached an agreement, Irinei.
-
-However, the one he's chasing has already reached the fork at the far end of the hall.
-
-**Irinei**：Naturally, I accept the Committee's decision.
-
-**Irinei**：If you really think we don't have to prioritize the Manus, then be my guest.
-
-**Pedra**：Our top priority is to restore peace and order to this era. You should know that ...
-
-**Irinei**：We're at war, Mr. Pacifist, one far more dangerous than you could possibly conceive.
-
-**Pedra**：Pacifist ... What do you mean "Pacifist"?
-
-Irinei doesn't respond. He turns down the left path and disappears from view.
-
-**Pedra**：...!
-
-The "pacifist" Committee member gives up his chase and takes the other path.
-
-**Sonetto**：Umm. The room they just came out of, is that ...?
-
-**Vertin**：It does appear so: the Vice President's office.
-
-**Vertin**：Let's go.
-
-**Sonetto**：After you.
-
-> **Title card：** Vice President's Office
-
-The expected occupant is nowhere to be seen. Only her chief of staff waits inside.
-
-**Z**：Very nearly perfect timing, Vertin, Sonetto. I had heard that the Rehab Center cleared you for release, but it's all the more reassuring to see it for myself.
-
-The signs of the fierce argument that took place linger in the mess of documents strewn over the table.
-
-**Vertin**：Madam Z, we saw Irinei and Pedra at the door.
-
-**Z**：Let's not talk about them for now.
-
-**Vertin**：Understood. So, the "Storm" investigation team has returned?
-
-**Z**：Correct. Thanks to the Field Agent Squad and our investigators, we've collected enough proof to verify your hypothesis. History has changed.
-
-**Z**：The tenth "Storm" has brought us to an entirely different 1920 than we knew, one with a war still raging that should have long been over.
-
-**Vertin**：Do we understand why history has changed?
-
-**Z**：Laplace has two hypotheses.
-
-**Z**：The first centers on the ritual held in the Antarctic—despite being interrupted—its "Flood" might have changed the "Storm's" nature ...
-
-**Z**：Which has resulted in an even greater deviation from history as we knew it. Don't look so discouraged; that would be much better than the other theory—
-
-**Z**：After her "revival," Arcana may have obtained the power to use the "Storm" to alter the course of history.
-
-**Sonetto**：If that is the case, in all likelihood, that means this war ...
-
-**Constantine**：—Is likely a result of intentional manipulation by Arcana. Manus Vindictae is trying to bring more chaos to the world.
-
-The solemn room welcomes its master.
-
-**Constantine**：It's been a long time since we last met in this room, Timekeeper.
-
-**Vertin**：It seems like nothing has changed.
-
-**Constantine**：Heh heh. But there's no time to dwell on that. I have some critical updates for you.
-
-**Constantine**：This war may be close to its end. Though the fighting continues, we've begun engaging each side's leaders, and we believe a truce is possible.
-
-**Constantine**：There will be a peace talk, and the Committee has decided to act as its mediator. Peace is always the Foundation's top priority.
-
-**Constantine**：After this situation is stabilized, we'll pool our resources and focus on the Manus.
-
-**Vertin**：I see. How's the progress so far?
-
-The chief of staff answers on her behalf for this minor detail.
-
-**Z**：Our branch leaders have built lines of communication, and we have reached an agreement on some of the terms with their respective governments.
-
-**Z**：Pedra will go to meet the commanders on behalf of the Foundation, with the aim to reach a lasting truce by the end of the month.
-
-**Z**：If everything goes well, we may be able to restore peace before the new year.
-
-Now is the time to ask the question that's been lingering in her mind.
-
-**Vertin**：As we arrived, I heard Irinei call Pedra a "Pacifist." Does Irinei disagree with the Foundation's policy regarding the war?
-
-**Constantine**：It isn't a matter of the policy, but the means by which we achieve it, to be precise.
-
-**Vertin**：How do you mean?
-
-**Constantine**：He and a few others believe all attempts to restore peace are bound to fail unless we destroy the Manus first.
-
-**Constantine**：In short, he wants to do things the tough way.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Yet Another War
 
@@ -676,7 +383,6 @@ Yet Another War
 
 ???: Go on. Savor the war. There'll be another after this. No need to worry about things going exactly as you'd like.
 
-
 ---
 
 <a id="episode-11102"></a>
@@ -687,233 +393,229 @@ Yet Another War
 <!-- reader-body:start -->
 Trenches
 
+<em>Soldiers lay a corpse on a dry wooden plank, making an effort to place their fallen comrade in something resembling a peaceful pose.</em>
 
+<em>The plank, formed from dismantled ammo crates, has been formed into a makeshift sledge complete with a small set of wheels.</em>
 
-> **Title card：** Old Boots
+<strong>Charon:</strong> ...
 
-Soldiers lay a corpse on a dry wooden plank, making an effort to place their fallen comrade in something resembling a peaceful pose.
+<em>The handler stands resolutely by the body at the edge of the trench, his tattered cloak making him look the part of a grim reaper.</em>
 
-The plank, formed from dismantled ammo crates, has been formed into a makeshift sledge complete with a small set of wheels.
+<em>He kneels, prying off the soldier's dog tag, and pockets the bottom half.</em>
 
-**Charon:** ...
+<em>Franz Schreyer.</em>
 
-The handler stands resolutely by the body at the edge of the trench, his tattered cloak making him look the part of a grim reaper.
+<strong>Wilhelm:</strong> This is all we could find. Can you take care of him, Charon?
 
-He kneels, prying off the soldier's dog tag, and pockets the bottom half.
+<strong>Charon:</strong> Naturally. He will be given a proper burial.
 
-Franz Schreyer.
+<strong>Rudolph:</strong> I thought they said this war would end before the winter came.
 
-**Wilhelm:** This is all we could find. Can you take care of him, Charon?
+<em>A now familiar gloom seeps out from behind Rudolph's thick glasses, like tears.</em>
 
-**Charon:** Naturally. He will be given a proper burial.
+<em>Franz lies still, indifferent to the scene.</em>
 
-**Rudolph:** I thought they said this war would end before the winter came.
+<strong>Erich:</strong> Heh ...
 
-A now familiar gloom seeps out from behind Rudolph's thick glasses, like tears.
+<em>Another soldier shoves his way through their small crowd, puffing with frustration, places another leg on the board, completing the set.</em>
 
-Franz lies still, indifferent to the scene.
+<em>Then without a word, he removes the boot from the corpse's other leg—matching it with another.</em>
 
-**Erich:** Heh ...
+<strong>Erich:</strong> Now he'll be ready for the march home.
 
-Another soldier shoves his way through their small crowd, puffing with frustration, places another leg on the board, completing the set.
+<strong>Wilhelm:</strong> You sure that was Franz's leg?
 
-Then without a word, he removes the boot from the corpse's other leg—matching it with another.
+<em>The kind-hearted Captain Wilhelm looks at his soldier in horror.</em>
 
-**Erich:** Now he'll be ready for the march home.
+<strong>Erich:</strong> Better be. I risked my life up there grabbing it. He promised I could have his boots if he got scraped off.
 
-**Wilhelm:** You sure that was Franz's leg?
+<strong>Wilhelm:</strong> My God. I remember when he said that.
 
-The kind-hearted Captain Wilhelm looks at his soldier in horror.
+<em>He starts to say something but swallows it back.</em>
 
-**Erich:** Better be. I risked my life up there grabbing it. He promised I could have his boots if he got scraped off.
+<em>The soldiers huddle together in the narrow bend of the trench.</em>
 
-**Wilhelm:** My God. I remember when he said that.
+<strong>Charon:</strong> But ...
 
-He starts to say something but swallows it back.
+<em>Charon's words come out in a slow drip, seemingly unaware of the conversation around him.</em>
 
-The soldiers huddle together in the narrow bend of the trench.
+<strong>Charon:</strong> Andreas went missing in the last attack. The body will be impossible to move off the frontlines without him.
 
-**Charon:** But ...
+<strong>Erich:</strong> Eh, your pony? Good bet it's worm food.
 
-Charon's words come out in a slow drip, seemingly unaware of the conversation around him.
+<strong>Wilhelm:</strong> Shut up, Erich!
 
-**Charon:** Andreas went missing in the last attack. The body will be impossible to move off the frontlines without him.
+<strong>Charon:</strong> Please, don't worry. There will be somewhere quiet nearby, but it may take a while to find it.
 
-**Erich:** Eh, your pony? Good bet it's worm food.
+<strong>Wilhelm:</strong> Take your time, Charon. The weather's cool these days.
 
-**Wilhelm:** Shut up, Erich!
+<em>Wilhelm attempts a pat on Charon's shoulder.</em>
 
-**Charon:** Please, don't worry. There will be somewhere quiet nearby, but it may take a while to find it.
+<em>Not far away, Major Eberhard Braun, the company commander, sits on an empty water drum. His eyes fixed coldly on the trench wall ahead.</em>
 
-**Wilhelm:** Take your time, Charon. The weather's cool these days.
+<em>He drops a cigarette butt and stands.</em>
 
-Wilhelm attempts a pat on Charon's shoulder.
+<strong>Major Braun:</strong> Charon, come here.
 
-Not far away, Major Eberhard Braun, the company commander, sits on an empty water drum. His eyes fixed coldly on the trench wall ahead.
+<strong>Charon:</strong> Yes, sir.
 
-He drops a cigarette butt and stands.
+<em>He responds to his superior.</em>
 
-**Major Braun:** Charon, come here.
+<strong>Major Braun:</strong> You remember Montpaix? The town near our rear?
 
-**Charon:** Yes, sir.
+<strong>Charon:</strong> Certainly. We fought there in the warmth of summer. Our Lieutenant Colonel died in that battle.
 
-He responds to his superior.
+<strong>Charon:</strong> You were in charge of a company, until you were injured and sent to recover. There were many graves to be dug, but the days were warm and dry.
 
-**Major Braun:** You remember Montpaix? The town near our rear?
+<strong>Major Braun:</strong> It was a hard fight to drive our enemy from that town, a damn good one. Even if our lines have only moved a short distance past it since.
 
-**Charon:** Certainly. We fought there in the warmth of summer. Our Lieutenant Colonel died in that battle.
+<strong>Charon:</strong> But why this talk of Montpaix all of a sudden?
 
-**Charon:** You were in charge of a company, until you were injured and sent to recover. There were many graves to be dug, but the days were warm and dry.
+<strong>Major Braun:</strong> Army Command has decided to attend a parley held by the Foundation in Montpaix. Colonel Hirschfelder will be present on behalf of our nation.
 
-**Major Braun:** It was a hard fight to drive our enemy from that town, a damn good one. Even if our lines have only moved a short distance past it since.
+<strong>Major Braun:</strong> We've handed it over to the Foundation. Pfft, they're calling it a "safe zone."
 
-**Charon:** But why this talk of Montpaix all of a sudden?
+<strong>Charon:</strong> Many hope that peace will come before the winter.
 
-**Major Braun:** Army Command has decided to attend a parley held by the Foundation in Montpaix. Colonel Hirschfelder will be present on behalf of our nation.
+<em>The major's response is blunt.</em>
 
-**Major Braun:** We've handed it over to the Foundation. Pfft, they're calling it a "safe zone."
+<strong>Major Braun:</strong> The only end to this war I can accept is victory—total victory over our enemies.
 
-**Charon:** Many hope that peace will come before the winter.
+<strong>Major Braun:</strong> They say we've broken through on the eastern front; we only need to push our advantage, and they'll collapse. Once we've freed up all that manpower and material, we'll be able to crush our enemies here too.
 
-The major's response is blunt.
+<strong>Charon:</strong> We may run ourselves dry of ammo and blood before then, sir. No cries of victory are loud enough to wake the dead.
 
-**Major Braun:** The only end to this war I can accept is victory—total victory over our enemies.
+<strong>Major Braun:</strong> Winning here is a part of something far bigger than you could understand.
 
-**Major Braun:** They say we've broken through on the eastern front; we only need to push our advantage, and they'll collapse. Once we've freed up all that manpower and material, we'll be able to crush our enemies here too.
+<strong>Charon:</strong> Is it? When you returned to the front after your injury, you came with eyes red as a furnace. You wore an old face, a mask of war.
 
-**Charon:** We may run ourselves dry of ammo and blood before then, sir. No cries of victory are loud enough to wake the dead.
+<strong>Charon:</strong> You haven't worn that mask in many years, since before our first taste of battle and blood.
 
-**Major Braun:** Winning here is a part of something far bigger than you could understand.
+<strong>Charon:</strong> A whole class volunteered. Nothing more than schoolboys, we marched obliviously into the killing field. You should rest.
 
-**Charon:** Is it? When you returned to the front after your injury, you came with eyes red as a furnace. You wore an old face, a mask of war.
+<em>The major's already-thin lips press together into a sharp, blade-like line.</em>
 
-**Charon:** You haven't worn that mask in many years, since before our first taste of battle and blood.
+<strong>Major Braun:</strong> Enough with the poems, soldier. I called you with an order. You must go to Montpaix.
 
-**Charon:** A whole class volunteered. Nothing more than schoolboys, we marched obliviously into the killing field. You should rest.
+<strong>Major Braun:</strong> Mr. Mühlenberge sent us a package, and I need someone to fetch it for me.
 
-The major's already-thin lips press together into a sharp, blade-like line.
+<strong>Major Braun:</strong> I know you'll do your duty for the fatherland, my friend. Take as many bodies with you as you can; we can't leave them rotting in the trenches.
 
-**Major Braun:** Enough with the poems, soldier. I called you with an order. You must go to Montpaix.
+<strong>Major Braun:</strong> Dismissed.
 
-**Major Braun:** Mr. Mühlenberge sent us a package, and I need someone to fetch it for me.
+<em>The major gets up and moves down the trench.</em>
 
-**Major Braun:** I know you'll do your duty for the fatherland, my friend. Take as many bodies with you as you can; we can't leave them rotting in the trenches.
+<em>"Montpaix looks like it had been a nice little town before the war. Now, its old streets and laneways are pocked with craters and crumbling buildings—cruel reminders of the brutal battles that raged through it."</em>
 
-**Major Braun:** Dismissed.
-
-The major gets up and moves down the trench.
-
-"Montpaix looks like it had been a nice little town before the war. Now, its old streets and laneways are pocked with craters and crumbling buildings—cruel reminders of the brutal battles that raged through it."
-
-"Silent screams still echo to me from its laneways, a reminder that a man who has seen war will only find peace when he is dead and buried."
+<em>"Silent screams still echo to me from its laneways, a reminder that a man who has seen war will only find peace when he is dead and buried."</em>
 
 Foundation Safe Zone
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-The town has seen the worst of the war, but with the sudden influx of traffic and activity, it seems to breathe new life.
+<em>The town has seen the worst of the war, but with the sudden influx of traffic and activity, it seems to breathe new life.</em>
 
-The streets, barely cleared, are swarming with uniforms, some military, and others checkered gray-and-white.
+<em>The streets, barely cleared, are swarming with uniforms, some military, and others checkered gray-and-white.</em>
 
-**???:** Are you looking for help, sir?
+<strong>???:</strong> Are you looking for help, sir?
 
-**Charon:** ...?
+<strong>Charon:</strong> ...?
 
-His head creaks in the direction of the voice, finding a young woman, likely a medic.
+<em>His head creaks in the direction of the voice, finding a young woman, likely a medic.</em>
 
-Her golden badge marks her as the Foundation's employee, but even more striking is the armor layered over her coat.
+<em>Her golden badge marks her as the Foundation's employee, but even more striking is the armor layered over her coat.</em>
 
-**Marsha:** Hold on, soldier. I'm Nurse Marsha. Please show your face so I can verify your identity.
+<strong>Marsha:</strong> Hold on, soldier. I'm Nurse Marsha. Please show your face so I can verify your identity.
 
-**Charon:** Good day, sister. What lies beneath this mask will not give you the answer you seek. Here, let this serve for identification.
+<strong>Charon:</strong> Good day, sister. What lies beneath this mask will not give you the answer you seek. Here, let this serve for identification.
 
-He rummages out a notebook from his coat, retrieving a folded ID card from within.
+<em>He rummages out a notebook from his coat, retrieving a folded ID card from within.</em>
 
-**Charon:** Major Eberhard Braun is waiting on a package from Montpaix. He sends his NCO to collect it. He did not say from whom.
+<strong>Charon:</strong> Major Eberhard Braun is waiting on a package from Montpaix. He sends his NCO to collect it. He did not say from whom.
 
-She receives it, studying the card.
+<em>She receives it, studying the card.</em>
 
-**Marsha:** I see. Your name is Paul ...
+<strong>Marsha:</strong> I see. Your name is Paul ...
 
-**Charon:** Charon. That is the name the soldiers use, and the one you should use as well. The name you see there doesn't belong to this war any longer.
+<strong>Charon:</strong> Charon. That is the name the soldiers use, and the one you should use as well. The name you see there doesn't belong to this war any longer.
 
-**Marsha:** I've heard your name before.
+<strong>Marsha:</strong> I've heard your name before.
 
-She returns the document, then scans around as she wrings her hands.
+<em>She returns the document, then scans around as she wrings her hands.</em>
 
-**Marsha:** You'll find plenty of packages here. Go ahead and look for whichever one belongs to your Major Braun, but there'll be more paperwork to sign before you can leave with it.
+<strong>Marsha:</strong> You'll find plenty of packages here. Go ahead and look for whichever one belongs to your Major Braun, but there'll be more paperwork to sign before you can leave with it.
 
-**Marsha:** If you're willing to wait, things will get moving again once the parley has finished.
+<strong>Marsha:</strong> If you're willing to wait, things will get moving again once the parley has finished.
 
-**Charon:** Time is a resource the dead have in abundance.
+<strong>Charon:</strong> Time is a resource the dead have in abundance.
 
-He looks back at her, his body seeming almost rooted to the spot.
+<em>He looks back at her, his body seeming almost rooted to the spot.</em>
 
-**Marsha:** Are you certain you're alright, soldier?
+<strong>Marsha:</strong> Are you certain you're alright, soldier?
 
-**Charon:** The war has taken its toll, but there is nothing you can do to fix these old wounds.
+<strong>Charon:</strong> The war has taken its toll, but there is nothing you can do to fix these old wounds.
 
-**Charon:** You said that you are a medic, Sister Marsha. Is that why you ask?
+<strong>Charon:</strong> You said that you are a medic, Sister Marsha. Is that why you ask?
 
-**Marsha:** Yes, of course. Ordinarily I would be at the clinic, but I was asked to lend a hand here.
+<strong>Marsha:</strong> Yes, of course. Ordinarily I would be at the clinic, but I was asked to lend a hand here.
 
-**Charon:** Where are the dead from your clinic laid to rest?
+<strong>Charon:</strong> Where are the dead from your clinic laid to rest?
 
-She reflects on his words.
+<em>She reflects on his words.</em>
 
-**Marsha:** We don't have any yet, by the grace of God. Though, I don't expect that to remain the case.
+<strong>Marsha:</strong> We don't have any yet, by the grace of God. Though, I don't expect that to remain the case.
 
-**Marsha:** There is a bare slope just outside of town; I noticed it when we first arrived here. It could serve that purpose were someone to die ...
+<strong>Marsha:</strong> There is a bare slope just outside of town; I noticed it when we first arrived here. It could serve that purpose were someone to die ...
 
-**Charon:** That is good to hear.
+<strong>Charon:</strong> That is good to hear.
 
-**Marsha:** That someone might die?
+<strong>Marsha:</strong> That someone might die?
 
-The delayed reply leads to misunderstanding.
+<em>The delayed reply leads to misunderstanding.</em>
 
-**Charon:** Ah, no. The slope.
+<strong>Charon:</strong> Ah, no. The slope.
 
-**Charon:** A quiet place is needed. Many of us from the frontlines could find rest there.
+<strong>Charon:</strong> A quiet place is needed. Many of us from the frontlines could find rest there.
 
-**Marsha:** You mean your brothers in arms?
+<strong>Marsha:</strong> You mean your brothers in arms?
 
-**Charon:** All who need burial are my brothers in arms. Though they may have once fought on different sides.
+<strong>Charon:</strong> All who need burial are my brothers in arms. Though they may have once fought on different sides.
 
-**Charon:** Should there be any in your clinic that need it, they will find rest there too. In a coffin under a marker to remember their place, as is fitting. If you will allow it.
+<strong>Charon:</strong> Should there be any in your clinic that need it, they will find rest there too. In a coffin under a marker to remember their place, as is fitting. If you will allow it.
 
-**Marsha:** So be it. You're offering them more decency than most others would. I'll show you the spot.
+<strong>Marsha:</strong> So be it. You're offering them more decency than most others would. I'll show you the spot.
 
 Forest Outside the Safe Zone
 
-The outskirts of Montpaix.
+<em>The outskirts of Montpaix.</em>
 
-Dense woods conceal most obvious traces, yet small sounds are amplified.
+<em>Dense woods conceal most obvious traces, yet small sounds are amplified.</em>
 
-**Soldier?:** Who's there?
+<strong>Soldier?:</strong> Who's there?
 
-**???:** You've run late.
+<strong>???:</strong> You've run late.
 
-**Soldier?:** I barely made it. This whole area is under heavy guard.
+<strong>Soldier?:</strong> I barely made it. This whole area is under heavy guard.
 
-The soldier squints, eyes narrowing at the gray-blue uniformed figure ahead.
+<em>The soldier squints, eyes narrowing at the gray-blue uniformed figure ahead.</em>
 
-**Soldier?:** Where's Hector? He never mentioned you. Give me the countersign.
+<strong>Soldier?:</strong> Where's Hector? He never mentioned you. Give me the countersign.
 
-He raises his weapon, framing the stranger in his sights.
+<em>He raises his weapon, framing the stranger in his sights.</em>
 
-**Soldier?:** You hear me? Who the hell are you?
+<strong>Soldier?:</strong> You hear me? Who the hell are you?
 
-Yet his target is unfazed.
+<em>Yet his target is unfazed.</em>
 
-**???:** Two paths lie ahead for you.
+<strong>???:</strong> Two paths lie ahead for you.
 
-**Soldier?:** W-What are you talking about?
+<strong>Soldier?:</strong> W-What are you talking about?
 
-**???:** In one, you lead me to your commander. In the other ...
+<strong>???:</strong> In one, you lead me to your commander. In the other ...
 
-She lowers her rifle and bows her head in a motion almost like prayer. It stuns the soldier for a moment.
+<em>She lowers her rifle and bows her head in a motion almost like prayer. It stuns the soldier for a moment.</em>
 
-**???:** You are led into perdition.
+<strong>???:</strong> You are led into perdition.
 
 ***
 
@@ -921,20 +623,18 @@ COMBAT:
 
 ***
 
-The final gunshot rings through the thick forest, then fades away.
+<em>The final gunshot rings through the thick forest, then fades away.</em>
 
-She crouches, retrieving a pouch from the fallen enemy.
+<em>She crouches, retrieving a pouch from the fallen enemy.</em>
 
-In the mess of documents and maps, she finds the note she needs.
+<em>In the mess of documents and maps, she finds the note she needs.</em>
 
-**???:** Foundation, parley, Hirschfelder ...
+<strong>???:</strong> Foundation, parley, Hirschfelder ...
 
-After reading it, she looks northeast. Beyond the treeline lie the ruins of Montpaix.
+<em>After reading it, she looks northeast. Beyond the treeline lie the ruins of Montpaix.</em>
 
-**???:** Today.
+<strong>???:</strong> Today.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Best Wishes
 
@@ -946,9 +646,15 @@ After reading it, she looks northeast. Beyond the treeline lie the ruins of Mont
 
 The Soldier "Back from the Dead"
 
-████, Being stuck in recovery is boring, but at least it keeps you from getting shot on the battlefield. By the time your knee gets better, this damned war might finally be over! Assuming I make it—which is a strange thing to say—my first stop would be to come see you. Maybe, if we're lucky, we could even go home together. Let me share the recent news. There's a soldier that everyone claims "came back from the dead"—whether that's true or people invented the story doesn't really matter to the officers—he has been reassigned to the front as a sergeant under Major Braun. Why would he accept such a posting? Why even go back to the front at all? I know your mind would be swimming with these questions, but nobody can figure out his motives. He turned down a safe position with the press bureau but has refused to ever pick up a rifle again. He's only interested in retrieving the bodies of the fallen from the field. Can you believe that? Personally, I'd rather be a dressed-up press puppet over ducking artillery shells any day of the week, even if it meant encouraging young men to march to their deaths ... ... Mein Gott, ████, as I write this, it finally dawns on me: I've always known why he refused them after all. I just never thought anyone would have the courage to make that choice.
+████,
 
+Being stuck in recovery is boring, but at least it keeps you from getting shot on the battlefield. By the time your knee gets better, this damned war might finally be over! Assuming I make it—which is a strange thing to say—my first stop would be to come see you. Maybe, if we're lucky, we could even go home together.
 
+Let me share the recent news. There's a soldier that everyone claims "came back from the dead"—whether that's true or people invented the story doesn't really matter to the officers—he has been reassigned to the front as a sergeant under Major Braun.
+
+Why would he accept such a posting? Why even go back to the front at all? I know your mind would be swimming with these questions, but nobody can figure out his motives. He turned down a safe position with the press bureau but has refused to ever pick up a rifle again. He's only interested in retrieving the bodies of the fallen from the field. Can you believe that? Personally, I'd rather be a dressed-up press puppet over ducking artillery shells any day of the week, even if it meant encouraging young men to march to their deaths ...
+
+... Mein Gott, ████, as I write this, it finally dawns on me: I've always known why he refused them after all. I just never thought anyone would have the courage to make that choice.
 
 ---
 
@@ -960,551 +666,272 @@ The Soldier "Back from the Dead"
 <!-- reader-body:start -->
 Preparation Area
 
-**Lilya:** Are you sure you won't come with me, Captain?
+<strong>Lilya:</strong> Are you sure you won't come with me, Captain?
 
-After a long rest, Lilya readies up for her next mission.
+<em>After a long rest, Lilya readies up for her next mission.</em>
 
-**Vertin:** Admiral Somme assigned this mission to you personally, not the whole team. Besides, Madam Z asked me to stay in the headquarters.
+<strong>Vertin:</strong> Admiral Somme assigned this mission to you personally, not the whole team. Besides, Madam Z asked me to stay in the headquarters.
 
-**Lilya:** \*sigh\* Isn't it going to be boring waiting around here? The Storm Reformation directives said Team Timekeeper isn't subject to the Foundation's orders. We can go wherever we want.
+<strong>Lilya:</strong> \*sigh\* Isn't it going to be boring waiting around here? The Storm Reformation directives said Team Timekeeper isn't subject to the Foundation's orders. We can go wherever we want.
 
-**Sonetto:** Yet it also says the Timekeeper is still bound by Madam Z's orders, Lilya.
+<strong>Sonetto:</strong> Yet it also says the Timekeeper is still bound by Madam Z's orders, Lilya.
 
-**Lilya:** Ugh, soooo frustrating.
+<strong>Lilya:</strong> Ugh, soooo frustrating.
 
-Reality slams up against her freedom-loving impulses.
+<em>Reality slams up against her freedom-loving impulses.</em>
 
-**Lilya:** I thought I'd finally be able to show you what things are really like out on the steppe. It's going to be a view to remember.
+<strong>Lilya:</strong> I thought I'd finally be able to show you what things are really like out on the steppe. It's going to be a view to remember.
 
-**Vertin:** We'll have other chances.
+<strong>Vertin:</strong> We'll have other chances.
 
-**Lilya:** Yeah. I suppose a view like that doesn't change much no matter what era it is. Anyway, any idea when they're going to set you loose again?
+<strong>Lilya:</strong> Yeah. I suppose a view like that doesn't change much no matter what era it is. Anyway, any idea when they're going to set you loose again?
 
-**Vertin:** I think it will have to wait until after the tension clears.
+<strong>Vertin:</strong> I think it will have to wait until after the tension clears.
 
-**Lilya:** What are you talking about?
+<strong>Lilya:</strong> What are you talking about?
 
-**Sonetto:** Haven't you heard about the Doves and the Hawks?
+<strong>Sonetto:</strong> Haven't you heard about the Doves and the Hawks?
 
-**Lilya:** We got birds now? Nah. I just got back from vacation.
+<strong>Lilya:</strong> We got birds now? Nah. I just got back from vacation.
 
-**Lilya:** Let me guess, same thing as ever: politics. Go on, just tell me enough so I know who to blast if someone kidnaps Vertin again.
+<strong>Lilya:</strong> Let me guess, same thing as ever: politics. Go on, just tell me enough so I know who to blast if someone kidnaps Vertin again.
 
-**Sonetto:** Simply put, the Committee has split into two factions on the Foundation's course of action: the Doves and the Hawks.
+<strong>Sonetto:</strong> Simply put, the Committee has split into two factions on the Foundation's course of action: the Doves and the Hawks.
 
-**Sonetto:** The Doves insist on seeking peace through diplomacy, hoping to secure advantages in the post-war political landscape.
+<strong>Sonetto:</strong> The Doves insist on seeking peace through diplomacy, hoping to secure advantages in the post-war political landscape.
 
-**Lilya:** Uh-huh, and the Hawks?
+<strong>Lilya:</strong> Uh-huh, and the Hawks?
 
-**Sonetto:** They believe that the governments we're dealing with have been infiltrated too deeply by Manus Vindictae, so diplomacy is off the table.
+<strong>Sonetto:</strong> They believe that the governments we're dealing with have been infiltrated too deeply by Manus Vindictae, so diplomacy is off the table.
 
-**Sonetto:** They want to take more direct action, by arresting any high-ranking military and political figures suspected of collaborating with the Manus.
+<strong>Sonetto:</strong> They want to take more direct action, by arresting any high-ranking military and political figures suspected of collaborating with the Manus.
 
-**Lilya:** Really? I would have never thought we'd do something like that. Efficient, the kind of plan I like, but also like it could be the mother of all messes.
+<strong>Lilya:</strong> Really? I would have never thought we'd do something like that. Efficient, the kind of plan I like, but also like it could be the mother of all messes.
 
-**Vertin:** Precisely. That's why the Doves prevailed, at least for now.
+<strong>Vertin:</strong> Precisely. That's why the Doves prevailed, at least for now.
 
-Lilya shakes her head. She's had enough of politics for one day.
+<em>Lilya shakes her head. She's had enough of politics for one day.</em>
 
-**Lilya:** Complicated. So, what side you on, Captain?
+<strong>Lilya:</strong> Complicated. So, what side you on, Captain?
 
-**Vertin:** I'm not on any side.
+<strong>Vertin:</strong> I'm not on any side.
 
-Departure time. She mounts her Su-01ве.
+<em>Departure time. She mounts her Su-01ве.</em>
 
-**Lilya:** No matter then. I am on your side.
+<strong>Lilya:</strong> No matter then. I am on your side.
 
-**Lilya:** See you later!
+<strong>Lilya:</strong> See you later!
 
-With a sharp roar, the flying broom shoots out a blast of air, and soon enough the seasoned pilot vanishes into the clouds.
+<em>With a sharp roar, the flying broom shoots out a blast of air, and soon enough the seasoned pilot vanishes into the clouds.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Constantine:** People are dying out there. We have to reduce the number of decision-makers. We can't afford any delays.
+<strong>Constantine:</strong> People are dying out there. We have to reduce the number of decision-makers. We can't afford any delays.
 
-**Constantine:** I need all the faction leaders to reach an agreement before the Committee meeting starts.
+<strong>Constantine:</strong> I need all the faction leaders to reach an agreement before the Committee meeting starts.
 
-**Vertin:** That's why Pedra and Irinei were here.
+<strong>Vertin:</strong> That's why Pedra and Irinei were here.
 
-**Constantine:** Yes. It was not an easy task to persuade Irinei, but we did it.
+<strong>Constantine:</strong> Yes. It was not an easy task to persuade Irinei, but we did it.
 
-**Vertin:** Good. But I'm not on either side. It seems like there's no need for me to stay. Why are you keeping me around?
+<strong>Vertin:</strong> Good. But I'm not on either side. It seems like there's no need for me to stay. Why are you keeping me around?
 
-**Constantine:** I have my reasons, as I'm sure you expect.
+<strong>Constantine:</strong> I have my reasons, as I'm sure you expect.
 
-**Constantine:** The Storm Reformation Act won't keep you and your team secure forever, Vertin. The final result of this meeting, whatever it is, will change many things.
+<strong>Constantine:</strong> The Storm Reformation Act won't keep you and your team secure forever, Vertin. The final result of this meeting, whatever it is, will change many things.
 
-**Constantine:** That may mean more latitude and resources for your team. Then again, it could mean the exact opposite.
+<strong>Constantine:</strong> That may mean more latitude and resources for your team. Then again, it could mean the exact opposite.
 
-**Constantine:** Anyway, if you intend to seize anything from this opportunity, you'll need to stay until the meeting's over.
+<strong>Constantine:</strong> Anyway, if you intend to seize anything from this opportunity, you'll need to stay until the meeting's over.
 
-**Vertin:** Time to go, Sonetto.
+<strong>Vertin:</strong> Time to go, Sonetto.
 
-**???:** Quite the take-off. That must've been Lieutenant Lilya, wasn't it?
+<strong>???:</strong> Quite the take-off. That must've been Lieutenant Lilya, wasn't it?
 
-**Vertin:** ...?
+<strong>Vertin:</strong> ...?
 
-She turns, and a red-haired man enters the frame.
+<em>She turns, and a red-haired man enters the frame.</em>
 
-**Creius:** Have I got it right, Timekeeper?
+<strong>Creius:</strong> Have I got it right, Timekeeper?
 
-**Vertin:** You have.
+<strong>Vertin:</strong> You have.
 
-**Sonetto:** You must be Mr. Creius, the captain of the "XII."
+<strong>Sonetto:</strong> You must be Mr. Creius, the captain of the "XII."
 
-**Creius:** Seems you're already acquainted then.
+<strong>Creius:</strong> Seems you're already acquainted then.
 
-**Sonetto:** I've read the report on the Antarctic operation; your name was mentioned.
+<strong>Sonetto:</strong> I've read the report on the Antarctic operation; your name was mentioned.
 
-Creius nods to Sonetto in thanks before adopting a more guarded expression.
+<em>Creius nods to Sonetto in thanks before adopting a more guarded expression.</em>
 
-**Creius:** I've been reading up on you. Just a few choice selections from your after-action reports before our Antarctic expedition.
+<strong>Creius:</strong> I've been reading up on you. Just a few choice selections from your after-action reports before our Antarctic expedition.
 
-**Creius:** Seems we have you and your team to thank for thwarting many a wicked scheme hatched by Manus Vindictae in previous "Storms."
+<strong>Creius:</strong> Seems we have you and your team to thank for thwarting many a wicked scheme hatched by Manus Vindictae in previous "Storms."
 
-**Creius:** Shame we couldn't put a stop to Arcana's revival too. Now look at the dog's breakfast of an era we stepped into ...
+<strong>Creius:</strong> Shame we couldn't put a stop to Arcana's revival too. Now look at the dog's breakfast of an era we stepped into ...
 
-"beep—beep—"
+<em>"beep—beep—"</em>
 
-A communication request comes through at that exact moment.
+<em>A communication request comes through at that exact moment.</em>
 
-Creius is about to speak again but lets it go.
+<em>Creius is about to speak again but lets it go.</em>
 
-**Creius:** I do hope we'll have the chance to cooperate more closely in the future. Feel free to call on me if you find yourself in need, Timekeeper.
+<strong>Creius:</strong> I do hope we'll have the chance to cooperate more closely in the future. Feel free to call on me if you find yourself in need, Timekeeper.
 
-**Vertin:** Thank you, Mr. Creius. I'm afraid further introductions will have to wait; we're called elsewhere.
+<strong>Vertin:</strong> Thank you, Mr. Creius. I'm afraid further introductions will have to wait; we're called elsewhere.
 
-The brief encounter ends.
+<em>The brief encounter ends.</em>
 
-Creius remains where he is, pressing his communicator.
+<em>Creius remains where he is, pressing his communicator.</em>
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-**Creius:** Speak.
+<strong>Creius:</strong> Speak.
 
-**???:** I passed along our intel about Manus Vindictae's possible infiltration of the safe zone; anyone's guess if they're gonna do a damned thing about it.
+<strong>???:</strong> I passed along our intel about Manus Vindictae's possible infiltration of the safe zone; anyone's guess if they're gonna do a damned thing about it.
 
-**???:** And Marsha was seen leaving the safe zone with an odd-looking German soldier.
+<strong>???:</strong> And Marsha was seen leaving the safe zone with an odd-looking German soldier.
 
-**Creius:** Any idea where she's heading?
+<strong>Creius:</strong> Any idea where she's heading?
 
-**???:** I kept my distance. Didn't wanna risk exposure.
+<strong>???:</strong> I kept my distance. Didn't wanna risk exposure.
 
-**Creius:** Should I have any concerns about it?
+<strong>Creius:</strong> Should I have any concerns about it?
 
-**???:** Whatever he is, I don't get the impression he's with the Manus.
+<strong>???:</strong> Whatever he is, I don't get the impression he's with the Manus.
 
-**???:** He came up from the lines, started a conversation, and just like that, they started walking away.
+<strong>???:</strong> He came up from the lines, started a conversation, and just like that, they started walking away.
 
-**???:** You're jumping at shadows, Creius. Ever since Antarctica, it seems like you've been imagining phantom oil stains on everyone we meet.
+<strong>???:</strong> You're jumping at shadows, Creius. Ever since Antarctica, it seems like you've been imagining phantom oil stains on everyone we meet.
 
-He leaves the remarks unanswered. On the other end is a clear directive.
+<em>He leaves the remarks unanswered. On the other end is a clear directive.</em>
 
-**Creius:** All the same, keep an eye on her.
+<strong>Creius:</strong> All the same, keep an eye on her.
 
-**???:** And take my eyes off the town? What about searching for those infiltrators?
+<strong>???:</strong> And take my eyes off the town? What about searching for those infiltrators?
 
-**Creius:** The Foundation has enough security on-site to keep things in check.
+<strong>Creius:</strong> The Foundation has enough security on-site to keep things in check.
 
-**???:** Yeah, right, let's just hope those hay-for-brains can do their job. Haven't Merel and Paravyan been transferred to HQ?
+<strong>???:</strong> Yeah, right, let's just hope those hay-for-brains can do their job. Haven't Merel and Paravyan been transferred to HQ?
 
-**Creius:** I hope you weren't expecting a hand. I need them for my field mission as soon as our application is approved.
+<strong>Creius:</strong> I hope you weren't expecting a hand. I need them for my field mission as soon as our application is approved.
 
-**???:** Hah, still waiting for that—they haven't learned to trust you yet?
+<strong>???:</strong> Hah, still waiting for that—they haven't learned to trust you yet?
 
-**Creius:** Focus on your mission, Yermolai.
+<strong>Creius:</strong> Focus on your mission, Yermolai.
 
-"Not many of us have any real idea what it's like to view the trenches from above. But in my haunted dreams and flashes of imagination, I picture them as claw marks."
+<em>"Not many of us have any real idea what it's like to view the trenches from above. But in my haunted dreams and flashes of imagination, I picture them as claw marks."</em>
 
-"I keep returning to that thought over and over again: the image of some terrible monster ripping the earth apart with its claws, then we hide, trembling like maggots in the wounds it leaves behind."
+<em>"I keep returning to that thought over and over again: the image of some terrible monster ripping the earth apart with its claws, then we hide, trembling like maggots in the wounds it leaves behind."</em>
 
 Graveyard
 
-**Marsha:** Here.
+<strong>Marsha:</strong> Here.
 
-Charon stops, staring out over the woods, only just beginning to advance on a slope that bears the scars of trench work and artillery.
+<em>Charon stops, staring out over the woods, only just beginning to advance on a slope that bears the scars of trench work and artillery.</em>
 
-**Charon:** It is quiet enough, but the dead may come to outnumber the empty lodgings below.
+<strong>Charon:</strong> It is quiet enough, but the dead may come to outnumber the empty lodgings below.
 
-**Marsha:** I wouldn't have thought the dead mind having neighbors. The real trouble is how far it is from the clinic.
+<strong>Marsha:</strong> I wouldn't have thought the dead mind having neighbors. The real trouble is how far it is from the clinic.
 
-He lets his gaze drift from the hills to Marsha, settling on her armor.
+<em>He lets his gaze drift from the hills to Marsha, settling on her armor.</em>
 
-**Charon:** There is something about you—a contradiction lying under cloth and steel.
+<strong>Charon:</strong> There is something about you—a contradiction lying under cloth and steel.
 
-**Marsha:** I know what you want to ask. Yes, I was a knight once.
+<strong>Marsha:</strong> I know what you want to ask. Yes, I was a knight once.
 
-She preempts the question, one she's learned to expect.
+<em>She preempts the question, one she's learned to expect.</em>
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-**Marsha:** Like other arcanists, I was enlisted in a special unit and sent to the front as soon as the war started.
+<strong>Marsha:</strong> Like other arcanists, I was enlisted in a special unit and sent to the front as soon as the war started.
 
-**Marsha:** This armor is only a habit. I'm a medic now.
+<strong>Marsha:</strong> This armor is only a habit. I'm a medic now.
 
-**Marsha:** It's not much for protection; modern bullets go through steel this thin like paper. But I want to remember.
+<strong>Marsha:</strong> It's not much for protection; modern bullets go through steel this thin like paper. But I want to remember.
 
-**Charon:** Only in death does duty end. Yet, you live again with the Foundation.
+<strong>Charon:</strong> Only in death does duty end. Yet, you live again with the Foundation.
 
-**Marsha:** ...
+<strong>Marsha:</strong> ...
 
-**Marsha:** Another of your questions? This time I won't give you an answer.
+<strong>Marsha:</strong> Another of your questions? This time I won't give you an answer.
 
-He stumbles at her retort, like a clumsy soldier stuck in mud.
+<em>He stumbles at her retort, like a clumsy soldier stuck in mud.</em>
 
-**Charon:** There was no ill intent. The ways of this war do not fall upon your shoulders.
+<strong>Charon:</strong> There was no ill intent. The ways of this war do not fall upon your shoulders.
 
-**Charon:** Our path is not chosen, nor can it be escaped. The end to our war is found in the grave.
+<strong>Charon:</strong> Our path is not chosen, nor can it be escaped. The end to our war is found in the grave.
 
-**Marsha:** I know.
+<strong>Marsha:</strong> I know.
 
-**Marsha:** Death shouldn't be the only way a soldier like you can find peace.
+<strong>Marsha:</strong> Death shouldn't be the only way a soldier like you can find peace.
 
-Marsha glances back. The view of Montpaix is blocked by a dense forest.
+<em>Marsha glances back. The view of Montpaix is blocked by a dense forest.</em>
 
-**Marsha:** I'm needed back at the clinic.
+<strong>Marsha:</strong> I'm needed back at the clinic.
 
-**Charon:** And there is work to be done here.
+<strong>Charon:</strong> And there is work to be done here.
 
-**Charon:** Please hear this apology. You have chosen a noble path.
+<strong>Charon:</strong> Please hear this apology. You have chosen a noble path.
 
-Inside the safe zone, the first round of talks has concluded.
+<em>Inside the safe zone, the first round of talks has concluded.</em>
 
-Colonel Hirschfelder exits the building draped in Foundation banners. Adjutant officers flank him tightly, like remoras swimming beside a shark.
+<em>Colonel Hirschfelder exits the building draped in Foundation banners. Adjutant officers flank him tightly, like remoras swimming beside a shark.</em>
 
-**Colonel:** This meeting is over.
+<strong>Colonel:</strong> This meeting is over.
 
-His aide drapes a coat over his shoulders. The colonel's mood is sour. His eagerness to end the talks is obvious.
+<em>His aide drapes a coat over his shoulders. The colonel's mood is sour. His eagerness to end the talks is obvious.</em>
 
-Commissioner Pedra follows at a respectful distance, maintaining proper decorum.
+<em>Commissioner Pedra follows at a respectful distance, maintaining proper decorum.</em>
 
-**Pedra:** Our proposal really is in everyone's best interest. Please give it a bit more thought, Colonel.
+<strong>Pedra:</strong> Our proposal really is in everyone's best interest. Please give it a bit more thought, Colonel.
 
-**Colonel:** Our best interest, yes? You have failed to convince me. All I see is the insistence that we pretend this war is not going in our favor.
+<strong>Colonel:</strong> Our best interest, yes? You have failed to convince me. All I see is the insistence that we pretend this war is not going in our favor.
 
-**Colonel:** And I will have no more of these ridiculous conspiracies concerning Manus Vindictae.
+<strong>Colonel:</strong> And I will have no more of these ridiculous conspiracies concerning Manus Vindictae.
 
-**Colonel:** Our war and our victory have nothing to do with this terrorist organization—or cult, as it may be. The decisions of His Imperial Majesty's government will only align with a rational assessment of the facts at hand.
+<strong>Colonel:</strong> Our war and our victory have nothing to do with this terrorist organization—or cult, as it may be. The decisions of His Imperial Majesty's government will only align with a rational assessment of the facts at hand.
 
-**Pedra:** We fully understand your concerns.
+<strong>Pedra:</strong> We fully understand your concerns.
 
-**Colonel:** Words without action.
+<strong>Colonel:</strong> Words without action.
 
-**Pedra:** Would you at least consider a temporary truce? Keep your forces at the front, but halt all active military operations?
+<strong>Pedra:</strong> Would you at least consider a temporary truce? Keep your forces at the front, but halt all active military operations?
 
-The military delegates enter the car idling roadside.
+<em>The military delegates enter the car idling roadside.</em>
 
-**Colonel:** There are two sides to every truce, Mr. Negotiator. Our enemy has yet to show any hint of sincerity.
+<strong>Colonel:</strong> There are two sides to every truce, Mr. Negotiator. Our enemy has yet to show any hint of sincerity.
 
-**Pedra:** You're referring to the assassinations?
+<strong>Pedra:</strong> You're referring to the assassinations?
 
-**Colonel:** Do these bastards have any honor? Sending their snipers after our high-ranking ...
+<strong>Colonel:</strong> Do these bastards have any honor? Sending their snipers after our high-ranking ...
 
-Time freezes.
+<em>Time freezes.</em>
 
-A bloom of crimson explodes out from the colonel's neck. Staccato heartbeats thump in a rising crescendo to meet the distant booming crack of a rifle.
+<em>A bloom of crimson explodes out from the colonel's neck. Staccato heartbeats thump in a rising crescendo to meet the distant booming crack of a rifle.</em>
 
-**Pedra:** ...!
+<strong>Pedra:</strong> ...!
 
-**Pedra:** What the ...
+<strong>Pedra:</strong> What the ...
 
-Time melts back into motion. Shouts erupt, feet thunder, weapons fire off at shadows ...
+<em>Time melts back into motion. Shouts erupt, feet thunder, weapons fire off at shadows ...</em>
 
-Pedra feels someone yanking at his collar, the pull growing stronger.
+<em>Pedra feels someone yanking at his collar, the pull growing stronger.</em>
 
-**Foundation Security Staff :** Take cover, Mr. Pedra!
+<strong>Foundation Security Staff :</strong> Take cover, Mr. Pedra!
 
-**Pedra:** Ugh ...
+<strong>Pedra:</strong> Ugh ...
 
-Soldiers dive toward their fallen officer.
+<em>Soldiers dive toward their fallen officer.</em>
 
-**Security Guard:** Sniper!
+<strong>Security Guard:</strong> Sniper!
 
-Chaos drowns out all else.
+<em>Chaos drowns out all else.</em>
 
-**Security Guard:** Medic! The colonel has been hit! We need a medic!
+<strong>Security Guard:</strong> Medic! The colonel has been hit! We need a medic!
 
-**Security Guard:** Move! Get the colonel to the clinic!
+<strong>Security Guard:</strong> Move! Get the colonel to the clinic!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Those who claim the pen is mightier than the sword rarely seem to live by their words.
-
-> **Title card：** Battle of the Birds
-
-> **Title card：** Preparation Area
-
-**Lilya**：Are you sure you won't come with me, Captain?
-
-After a long rest, Lilya readies up for her next mission.
-
-**Vertin**：Admiral Somme assigned this mission to you personally, not the whole team. Besides, Madam Z asked me to stay in the headquarters.
-
-**Lilya**：*sigh* Isn't it going to be boring waiting around here? The Storm Reformation directives said Team Timekeeper isn't subject to the Foundation's orders. We can go wherever we want.
-
-**Sonetto**：Yet it also says the Timekeeper is still bound by Madam Z's orders, Lilya.
-
-**Lilya**：Ugh, soooo frustrating.
-
-Reality slams up against her freedom-loving impulses.
-
-**Lilya**：I thought I'd finally be able to show you what things are really like out on the steppe. It's going to be a view to remember.
-
-**Vertin**：We'll have other chances.
-
-**Lilya**：Yeah. I suppose a view like that doesn't change much no matter what era it is. Anyway, any idea when they're going to set you loose again?
-
-**Vertin**：I think it will have to wait until after the tension clears.
-
-**Lilya**：What are you talking about?
-
-**Sonetto**：Haven't you heard about the Doves and the Hawks?
-
-**Lilya**：We got birds now? Nah. I just got back from vacation.
-
-**Lilya**：Let me guess, same thing as ever: politics. Go on, just tell me enough so I know who to blast if someone kidnaps Vertin again.
-
-**Sonetto**：Simply put, the Committee has split into two factions on the Foundation's course of action: the Doves and the Hawks.
-
-**Sonetto**：The Doves insist on seeking peace through diplomacy, hoping to secure advantages in the post-war political landscape.
-
-**Lilya**：Uh-huh, and the Hawks?
-
-**Sonetto**：They believe that the governments we're dealing with have been infiltrated too deeply by Manus Vindictae, so diplomacy is off the table.
-
-**Sonetto**：They want to take more direct action, by arresting any high-ranking military and political figures suspected of collaborating with the Manus.
-
-**Lilya**：Really? I would have never thought we'd do something like that. Efficient, the kind of plan I like, but also like it could be the mother of all messes.
-
-**Vertin**：Precisely. That's why the Doves prevailed, at least for now.
-
-Lilya shakes her head. She's had enough of politics for one day.
-
-**Lilya**：Complicated. So, what side you on, Captain?
-
-**Vertin**：I'm not on any side.
-
-Departure time. She mounts her Su-01ве.
-
-**Lilya**：No matter then. I am on your side.
-
-**Lilya**：See you later!
-
-With a sharp roar, the flying broom shoots out a blast of air, and soon enough the seasoned pilot vanishes into the clouds.
-
-**Vertin**：...
-
-**Constantine**：People are dying out there. We have to reduce the number of decision-makers. We can't afford any delays.
-
-**Constantine**：I need all the faction leaders to reach an agreement before the Committee meeting starts.
-
-**Vertin**：That's why Pedra and Irinei were here.
-
-**Constantine**：Yes. It was not an easy task to persuade Irinei, but we did it.
-
-**Vertin**：Good. But I'm not on either side. It seems like there's no need for me to stay. Why are you keeping me around?
-
-**Constantine**：I have my reasons, as I'm sure you expect.
-
-**Constantine**：The Storm Reformation Act won't keep you and your team secure forever, Vertin. The final result of this meeting, whatever it is, will change many things.
-
-**Constantine**：That may mean more latitude and resources for your team. Then again, it could mean the exact opposite.
-
-**Constantine**：Anyway, if you intend to seize anything from this opportunity, you'll need to stay until the meeting's over.
-
-**Vertin**：Time to go, Sonetto.
-
-**???**：Quite the take-off. That must've been Lieutenant Lilya, wasn't it?
-
-**Vertin**：...?
-
-She turns, and a red-haired man enters the frame.
-
-**Creius**：Have I got it right, Timekeeper?
-
-**Vertin**：You have.
-
-**Sonetto**：You must be Mr. Creius, the captain of the "XII."
-
-**Creius**：Seems you're already acquainted then.
-
-**Sonetto**：I've read the report on the Antarctic operation; your name was mentioned.
-
-Creius nods to Sonetto in thanks before adopting a more guarded expression.
-
-**Creius**：I've been reading up on you. Just a few choice selections from your after-action reports before our Antarctic expedition.
-
-**Creius**：Seems we have you and your team to thank for thwarting many a wicked scheme hatched by Manus Vindictae in previous "Storms."
-
-**Creius**：Shame we couldn't put a stop to Arcana's revival too. Now look at the dog's breakfast of an era we stepped into ...
-
-"beep—beep—"
-
-A communication request comes through at that exact moment.
-
-Creius is about to speak again but lets it go.
-
-**Creius**：I do hope we'll have the chance to cooperate more closely in the future. Feel free to call on me if you find yourself in need, Timekeeper.
-
-**Vertin**：Thank you, Mr. Creius. I'm afraid further introductions will have to wait; we're called elsewhere.
-
-The brief encounter ends.
-
-Creius remains where he is, pressing his communicator.
-
-**Creius**：...
-
-**Creius**：Speak.
-
-**???**：I passed along our intel about Manus Vindictae's possible infiltration of the safe zone; anyone's guess if they're gonna do a damned thing about it.
-
-**???**：And Marsha was seen leaving the safe zone with an odd-looking German soldier.
-
-**Creius**：Any idea where she's heading?
-
-**???**：I kept my distance. Didn't wanna risk exposure.
-
-**Creius**：Should I have any concerns about it?
-
-**???**：Whatever he is, I don't get the impression he's with the Manus.
-
-**???**：He came up from the lines, started a conversation, and just like that, they started walking away.
-
-**???**：You're jumping at shadows, Creius. Ever since Antarctica, it seems like you've been imagining phantom oil stains on everyone we meet.
-
-He leaves the remarks unanswered. On the other end is a clear directive.
-
-**Creius**：All the same, keep an eye on her.
-
-**???**：And take my eyes off the town? What about searching for those infiltrators?
-
-**Creius**：The Foundation has enough security on-site to keep things in check.
-
-**???**：Yeah, right, let's just hope those hay-for-brains can do their job. Haven't Merel and Paravyan been transferred to HQ?
-
-**Creius**：I hope you weren't expecting a hand. I need them for my field mission as soon as our application is approved.
-
-**???**：Hah, still waiting for that—they haven't learned to trust you yet?
-
-**Creius**：Focus on your mission, Yermolai.
-
-"Not many of us have any real idea what it's like to view the trenches from above. But in my haunted dreams and flashes of imagination, I picture them as claw marks."
-
-"I keep returning to that thought over and over again: the image of some terrible monster ripping the earth apart with its claws, then we hide, trembling like maggots in the wounds it leaves behind."
-
-> **Title card：** Graveyard
-
-**Marsha**：Here.
-
-Charon stops, staring out over the woods, only just beginning to advance on a slope that bears the scars of trench work and artillery.
-
-**Charon**：It is quiet enough, but the dead may come to outnumber the empty lodgings below.
-
-**Marsha**：I wouldn't have thought the dead mind having neighbors. The real trouble is how far it is from the clinic.
-
-He lets his gaze drift from the hills to Marsha, settling on her armor.
-
-**Charon**：There is something about you—a contradiction lying under cloth and steel.
-
-**Marsha**：I know what you want to ask. Yes, I was a knight once.
-
-She preempts the question, one she's learned to expect.
-
-**Charon**：...
-
-**Marsha**：Like other arcanists, I was enlisted in a special unit and sent to the front as soon as the war started.
-
-**Marsha**：This armor is only a habit. I'm a medic now.
-
-**Marsha**：It's not much for protection; modern bullets go through steel this thin like paper. But I want to remember.
-
-**Charon**：Only in death does duty end. Yet, you live again with the Foundation.
-
-**Marsha**：...
-
-**Marsha**：Another of your questions? This time I won't give you an answer.
-
-He stumbles at her retort, like a clumsy soldier stuck in mud.
-
-**Charon**：There was no ill intent. The ways of this war do not fall upon your shoulders.
-
-**Charon**：Our path is not chosen, nor can it be escaped. The end to our war is found in the grave.
-
-**Marsha**：I know.
-
-**Marsha**：Death shouldn't be the only way a soldier like you can find peace.
-
-Marsha glances back. The view of Montpaix is blocked by a dense forest.
-
-**Marsha**：I'm needed back at the clinic.
-
-**Charon**：And there is work to be done here.
-
-**Charon**：Please hear this apology. You have chosen a noble path.
-
-Inside the safe zone, the first round of talks has concluded.
-
-Colonel Hirschfelder exits the building draped in Foundation banners. Adjutant officers flank him tightly, like remoras swimming beside a shark.
-
-**Colonel**：This meeting is over.
-
-His aide drapes a coat over his shoulders. The colonel's mood is sour. His eagerness to end the talks is obvious.
-
-Commissioner Pedra follows at a respectful distance, maintaining proper decorum.
-
-**Pedra**：Our proposal really is in everyone's best interest. Please give it a bit more thought, Colonel.
-
-**Colonel**：Our best interest, yes? You have failed to convince me. All I see is the insistence that we pretend this war is not going in our favor.
-
-**Colonel**：And I will have no more of these ridiculous conspiracies concerning Manus Vindictae.
-
-**Colonel**：Our war and our victory have nothing to do with this terrorist organization—or cult, as it may be. The decisions of His Imperial Majesty's government will only align with a rational assessment of the facts at hand.
-
-**Pedra**：We fully understand your concerns.
-
-**Colonel**：Words without action.
-
-**Pedra**：Would you at least consider a temporary truce? Keep your forces at the front, but halt all active military operations?
-
-The military delegates enter the car idling roadside.
-
-**Colonel**：There are two sides to every truce, Mr. Negotiator. Our enemy has yet to show any hint of sincerity.
-
-**Pedra**：You're referring to the assassinations?
-
-**Colonel**：Do these bastards have any honor? Sending their snipers after our high-ranking ...
-
-Time freezes.
-
-A bloom of crimson explodes out from the colonel's neck. Staccato heartbeats thump in a rising crescendo to meet the distant booming crack of a rifle.
-
-**Pedra**：...!
-
-**Pedra**：What the ...
-
-Time melts back into motion. Shouts erupt, feet thunder, weapons fire off at shadows ...
-
-Pedra feels someone yanking at his collar, the pull growing stronger.
-
-**Foundation Security Staff**：Take cover, Mr. Pedra!
-
-**Pedra**：Ugh ...
-
-Soldiers dive toward their fallen officer.
-
-**Security Guard**：Sniper!
-
-Chaos drowns out all else.
-
-**Security Guard**：Medic! The colonel has been hit! We need a medic!
-
-**Security Guard**：Move! Get the colonel to the clinic!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Background Check
 
@@ -1516,8 +943,37 @@ Chaos drowns out all else.
 
 "XII" Squad Roster (Copy)
 
-Paravyan​​ - "Beagle" Age: 19 Race: Human Background: Graduated from Zeno Arms Academy, served as a Vigil Officer within the Vigiles Bureau under the direct command of Creius, and contributed to the resolution of multiple critical cases. Later transferred to "XII" Squad. The most devoted member of Creius's circle. He combines passion and bravery with a concerning level of idealism. This squad's morale would undoubtedly suffer if that loyalty were betrayed. Yermolai​​ - "Hound" Age: 37 Race: Human Background: Civilian, previously brought into Vigiles Bureau via Creius's personal recommendation, served as a Vigil Officer and participated in several classified operations. Later transferred to "XII" Squad. He has an extensive criminal background. It's no surprise that Creius keeps him on a tight leash. I wouldn't want to be the one who decided on his callsign. Merel - "Blackbird" Age: 16 Race: Arcanist Background: A "Storm" orphan taken in by the Foundation, educated at SPDM, and upon graduation, invited by Creius to intern at Vigiles Bureau. Later transferred to "XII" Squad. SPDM? He's never had much patience for rule-followers. Seems even Creius knows "XII" needs arcane talents. Though judging by her grades ... his standards aren't exactly demanding. P.S. Leave a few recruitment slots open for "XII."
+Paravyan​​ - "Beagle"
 
+Age: 19
+
+Race: Human
+
+Background: Graduated from Zeno Arms Academy, served as a Vigil Officer within the Vigiles Bureau under the direct command of Creius, and contributed to the resolution of multiple critical cases. Later transferred to "XII" Squad.
+
+<em>The most devoted member of Creius's circle. He combines passion and bravery with a concerning level of idealism. This squad's morale would undoubtedly suffer if that loyalty were betrayed.</em>
+
+Yermolai​​ - "Hound"
+
+Age: 37
+
+Race: Human
+
+Background: Civilian, previously brought into Vigiles Bureau via Creius's personal recommendation, served as a Vigil Officer and participated in several classified operations. Later transferred to "XII" Squad.
+
+<em>He has an extensive criminal background. It's no surprise that Creius keeps him on a tight leash. I wouldn't want to be the one who decided on his callsign.</em>
+
+Merel - "Blackbird"
+
+Age: 16
+
+Race: Arcanist
+
+Background: A "Storm" orphan taken in by the Foundation, educated at SPDM, and upon graduation, invited by Creius to intern at Vigiles Bureau. Later transferred to "XII" Squad.
+
+<em>SPDM? He's never had much patience for rule-followers. Seems even Creius knows "XII" needs arcane talents. Though judging by her grades ... his standards aren't exactly demanding.</em>
+
+<em>P.S. Leave a few recruitment slots open for "XII."</em>
 
 ### Trail · Flexible Review
 
@@ -1529,9 +985,33 @@ Paravyan​​ - "Beagle" Age: 19 Race: Human Background: Graduated from Zeno Ar
 
 Internal Review Report​​
 
-Lieutenant Lilya's escape during the São Paulo incident was facilitated by Moldir, a key figure among the rebel forces. \* For full details, see the appendix containing the report submitted by Lieutenant Lilya. ... Following the completion of Zeno Arms Academy's internal restructuring, we have initiated a thorough review of its special personnel to clarify the circumstances surrounding the rebellion and to prevent other "incidents." Under these circumstances, it is advised that Lieutenant Lilya remain at Foundation headquarters for further investigation rather than joining Team Timekeeper's Australian deployment. ... \* This month's interrogation transcripts are included as attachments. This month's interrogations show Lieutenant Lilya's growing impatience with the process, though she continues to provide necessary cooperation. When comparing statements from Zeno's special personnel files with the interrogation records, there are still multiple inconsistencies that require further verification. ... \* This month's interrogation transcripts are included as attachments. Conclusion: No further action recommended on Lieutenant Lilya's file. Summary: None. ------------------------------------------------------------------ This review has been terminated unexpectedly, and I must emphasize that no additional explanations will be provided regarding this decision. I append this note solely to remind all reviewing officers that our responsibility ends with following the directives—nothing else matters. Your dedication during this two-month process is appreciated. This document will be securely disposed of following initial internal distribution.
+Lieutenant Lilya's escape during the São Paulo incident was facilitated by Moldir, a key figure among the rebel forces.
 
+<em>\* For full details, see the appendix containing the report submitted by Lieutenant Lilya.</em>
 
+...
+
+Following the completion of Zeno Arms Academy's internal restructuring, we have initiated a thorough review of its special personnel to clarify the circumstances surrounding the rebellion and to prevent other "incidents." Under these circumstances, it is advised that Lieutenant Lilya remain at Foundation headquarters for further investigation rather than joining Team Timekeeper's Australian deployment.
+
+...
+
+<em>\* This month's interrogation transcripts are included as attachments.</em>
+
+This month's interrogations show Lieutenant Lilya's growing impatience with the process, though she continues to provide necessary cooperation. When comparing statements from Zeno's special personnel files with the interrogation records, there are still multiple inconsistencies that require further verification.
+
+...
+
+<em>\* This month's interrogation transcripts are included as attachments.</em>
+
+Conclusion: No further action recommended on Lieutenant Lilya's file.
+
+Summary: None.
+
+\------------------------------------------------------------------
+
+<em>This review has been terminated unexpectedly, and I must emphasize that no additional explanations will be provided regarding this decision. I append this note solely to remind all reviewing officers that our responsibility ends with following the directives—nothing else matters.</em>
+
+<em>Your dedication during this two-month process is appreciated. This document will be securely disposed of following initial internal distribution.</em>
 
 ---
 
@@ -1541,97 +1021,97 @@ Lieutenant Lilya's escape during the São Paulo incident was facilitated by Mold
 > Shrouded in shadows and fog.
 
 <!-- reader-body:start -->
-Having parted ways with the curious gravedigger, the knight continues back to the Foundation's safe zone.
+<em>Having parted ways with the curious gravedigger, the knight continues back to the Foundation's safe zone.</em>
 
-Tangled branches rustle, sharpening her mind into alarm. But as her hand twitches to her sidearm, a small and timid creature hops out.
+<em>Tangled branches rustle, sharpening her mind into alarm. But as her hand twitches to her sidearm, a small and timid creature hops out.</em>
 
-**Marsha:** \*sigh\* Just a hare.
+<strong>Marsha:</strong> \*sigh\* Just a hare.
 
-**Marsha:** Good to know they've returned.
+<strong>Marsha:</strong> Good to know they've returned.
 
-It feels in some way hopeful. If the hares can return, perhaps too people, flowers, life.
+<em>It feels in some way hopeful. If the hares can return, perhaps too people, flowers, life.</em>
 
-\*bang\*
+<em>\*bang\*</em>
 
-The sound is unmistakable, and yet she questions herself.
+<em>The sound is unmistakable, and yet she questions herself.</em>
 
-**Marsha:** Was that a gunshot?
+<strong>Marsha:</strong> Was that a gunshot?
 
-She drops low, seeking its source—scanning—placing the sound.
+<em>She drops low, seeking its source—scanning—placing the sound.</em>
 
-**Marsha:** From the safe zone.
+<strong>Marsha:</strong> From the safe zone.
 
-Battle-honed senses strain to pick out the smallest detail.
+<em>Battle-honed senses strain to pick out the smallest detail.</em>
 
-\*beep—beep—\*
+<em>\*beep—beep—\*</em>
 
-**Marsha:** ...!
+<strong>Marsha:</strong> ...!
 
-The abrupt alert tone startles her upright and out of cover.
+<em>The abrupt alert tone startles her upright and out of cover.</em>
 
-**Marsha:** No ID, but it has to have come from someone in the Foundation.
+<strong>Marsha:</strong> No ID, but it has to have come from someone in the Foundation.
 
-She hits the connect button.
+<em>She hits the connect button.</em>
 
-**???:** Marsha, right?
+<strong>???:</strong> Marsha, right?
 
-**Marsha:** Who are you?
+<strong>Marsha:</strong> Who are you?
 
-**???:** No time to explain. Just listen.
+<strong>???:</strong> No time to explain. Just listen.
 
-**???:** Colonel Hirschfelder was just assassinated getting into his car right after the parley. The shot went clean through his neck, severed the carotid artery.
+<strong>???:</strong> Colonel Hirschfelder was just assassinated getting into his car right after the parley. The shot went clean through his neck, severed the carotid artery.
 
-**Marsha:** The colonel's dead?
+<strong>Marsha:</strong> The colonel's dead?
 
-**???:** Yeah, but the important thing is that the shot came from the forest, somewhere near your location.
+<strong>???:</strong> Yeah, but the important thing is that the shot came from the forest, somewhere near your location.
 
-**Marsha:** How do you know where I am?
+<strong>Marsha:</strong> How do you know where I am?
 
-**???:** Just take cover. I'll call again when it's safe.
+<strong>???:</strong> Just take cover. I'll call again when it's safe.
 
-**Marsha:** Who on earth are ...
+<strong>Marsha:</strong> Who on earth are ...
 
-The call is cut. Marsha switches the device to silent and tucks it away, stunned.
+<em>The call is cut. Marsha switches the device to silent and tucks it away, stunned.</em>
 
-**Marsha:** With the colonel dead, there isn't much hope for the peace talks.
+<strong>Marsha:</strong> With the colonel dead, there isn't much hope for the peace talks.
 
-She repeats the message under her breath, her mouth dry.
+<em>She repeats the message under her breath, her mouth dry.</em>
 
-**Marsha:** Can't worry about that now. The sniper may still be here.
+<strong>Marsha:</strong> Can't worry about that now. The sniper may still be here.
 
-She siphons the shock into willpower. The Order's training has taught her how to manipulate her emotions, controlling them right down to the flow of hormones.
+<em>She siphons the shock into willpower. The Order's training has taught her how to manipulate her emotions, controlling them right down to the flow of hormones.</em>
 
-They've also taught her not to sit and wait for death.
+<em>They've also taught her not to sit and wait for death.</em>
 
-**Marsha:** All I have is this pistol. Still, a bullet is a bullet. I'll just need to get close.
+<strong>Marsha:</strong> All I have is this pistol. Still, a bullet is a bullet. I'll just need to get close.
 
-Retrieving her weapon, she weaves tactically between thick tree trunks and dense shrubs that offer concealment, inching her way back to Montpaix.
+<em>Retrieving her weapon, she weaves tactically between thick tree trunks and dense shrubs that offer concealment, inching her way back to Montpaix.</em>
 
-Between the brambles and foliage, she spies armed figures in the distance.
+<em>Between the brambles and foliage, she spies armed figures in the distance.</em>
 
-**Marsha:** Over there.
+<strong>Marsha:</strong> Over there.
 
-**???:** Who's there?
+<strong>???:</strong> Who's there?
 
-Evidently, she has been spotted too.
+<em>Evidently, she has been spotted too.</em>
 
-**Marsha:** ...!
+<strong>Marsha:</strong> ...!
 
-On instinct, she slumps downward, and a bullet scrapes a long gash across her metal armor.
+<em>On instinct, she slumps downward, and a bullet scrapes a long gash across her metal armor.</em>
 
-**Marsha:** Small caliber.
+<strong>Marsha:</strong> Small caliber.
 
-**Marsha:** Five of them, two with machine pistols. Their uniforms, unclear in origin.
+<strong>Marsha:</strong> Five of them, two with machine pistols. Their uniforms, unclear in origin.
 
-**???:** Come out!
+<strong>???:</strong> Come out!
 
-A flurry of follow-up shots shreds bark and skin, painting her armor with splashes of blood.
+<em>A flurry of follow-up shots shreds bark and skin, painting her armor with splashes of blood.</em>
 
-**Marsha:** ...!
+<strong>Marsha:</strong> ...!
 
-But she leans on her training, slowing her heartbeat to limit her bleeding and maintain focus.
+<em>But she leans on her training, slowing her heartbeat to limit her bleeding and maintain focus.</em>
 
-**Marsha:** Need to leave one alive. Now, to get a little closer ...
+<strong>Marsha:</strong> Need to leave one alive. Now, to get a little closer ...
 
 ***
 
@@ -1639,346 +1119,132 @@ COMBAT:
 
 ***
 
-(Are they the snipers?)
+<em>(Are they the snipers?)</em>
 
-There! A white robe! Looks like ... a medic?
+<em>There! A white robe! Looks like ... a medic?</em>
 
-She's alone! Take her out!
+<em>She's alone! Take her out!</em>
 
-Never underestimate your enemy, gentlemen.
-
-***
-
-Daniel? ... F\*\*k, he's down, boss!
-
-\*spit\* I should've known the b\*\*\*h would be a distraction!
-
-(Who made that shot?)
-
-—Retreat!
+<em>Never underestimate your enemy, gentlemen.</em>
 
 ***
 
-Her ambushers fall one by one. Marsha peeks out from cover, unable to identify their uniforms.
+<em>Daniel? ... F\*\*k, he's down, boss!</em>
 
-**Marsha:** Black uniforms ... Can't tell who they might be. Perhaps the Manus?
+<em>\*spit\* I should've known the b\*\*\*h would be a distraction!</em>
 
-**Marsha:** Never mind. Who is it that helped me? Could you—
+<em>(Who made that shot?)</em>
 
-While Marsha is pondering this, a few dry leaves land on top of her head.
+<em>—Retreat!</em>
 
-**???:** Cast your eyes up.
+***
 
-**Marsha:** Huh?
+<em>Her ambushers fall one by one. Marsha peeks out from cover, unable to identify their uniforms.</em>
 
-She looks up to behold a cloaked figure hidden among the branches.
+<strong>Marsha:</strong> Black uniforms ... Can't tell who they might be. Perhaps the Manus?
 
-**Marsha:** ...!
+<strong>Marsha:</strong> Never mind. Who is it that helped me? Could you—
 
-Her rescuer bears a rifle, heavy caliber, scoped, with distinct markings—the weapon of a sniper.
+<em>While Marsha is pondering this, a few dry leaves land on top of her head.</em>
 
-A dangerous inference is drawn in her mind. Yet Marsha begins tentatively.
+<strong>???:</strong> Cast your eyes up.
 
-**Marsha:** Was it you who shot these men? Do you know who they are?
+<strong>Marsha:</strong> Huh?
 
-She feels as if the questions are only pebbles lobbed too lightly to reach the perched stranger.
+<em>She looks up to behold a cloaked figure hidden among the branches.</em>
 
-**Marsha:** You must have something more to say. Why bother showing yourself otherwise?
+<strong>Marsha:</strong> ...!
 
-**???:** Tell me, what is it that the Foundation concerns itself with here?
+<em>Her rescuer bears a rifle, heavy caliber, scoped, with distinct markings—the weapon of a sniper.</em>
 
-**Marsha:** That's no secret. We're working on a parley to end this war, but one of the representatives has just been assassinated.
+<em>A dangerous inference is drawn in her mind. Yet Marsha begins tentatively.</em>
 
-**Marsha:** These soldiers dressed in black could be our culprits.
+<strong>Marsha:</strong> Was it you who shot these men? Do you know who they are?
 
-**???:** No. They were sent forth to protect Hirschfelder. Though they tarried too late.
+<em>She feels as if the questions are only pebbles lobbed too lightly to reach the perched stranger.</em>
 
-**Marsha:** Wait, you know Hirschfelder? Do you have any idea who shot him?
+<strong>Marsha:</strong> You must have something more to say. Why bother showing yourself otherwise?
 
-**???:** I did.
+<strong>???:</strong> Tell me, what is it that the Foundation concerns itself with here?
 
-**Marsha:** You! \*cough\* You ...
+<strong>Marsha:</strong> That's no secret. We're working on a parley to end this war, but one of the representatives has just been assassinated.
 
-Acrid smoke stings her eyes, blinding her vision.
+<strong>Marsha:</strong> These soldiers dressed in black could be our culprits.
 
-**Marsha:** Why ... \*cough\*
+<strong>???:</strong> No. They were sent forth to protect Hirschfelder. Though they tarried too late.
 
-**Marsha:** \*cough\*
+<strong>Marsha:</strong> Wait, you know Hirschfelder? Do you have any idea who shot him?
 
-**Army Commander:** Manus Vindictae? No. The Field Marshal will not entertain such a thing.
+<strong>???:</strong> I did.
 
-**Army Commander:** You've simply conjured up some invisible enemy to achieve your goals.
+<strong>Marsha:</strong> You! \*cough\* You ...
 
-**Army Commander:** We can conclude only this: that our enemy agreeing to this parley was only a ruse and that the assassination of our colonel was meant to sow fear in our ranks.
+<em>Acrid smoke stings her eyes, blinding her vision.</em>
 
-**Army Commander:** We will not yield to such a contemptible tactic. They have chosen war, and we will answer in kind.
+<strong>Marsha:</strong> Why ... \*cough\*
 
-The line is cut abruptly, leaving no room for negotiation.
+<strong>Marsha:</strong> \*cough\*
 
-Confusion and tension ripple through the office, simmering like a pot ready to boil.
+<strong>Army Commander:</strong> Manus Vindictae? No. The Field Marshal will not entertain such a thing.
 
-...
+<strong>Army Commander:</strong> You've simply conjured up some invisible enemy to achieve your goals.
 
-**Z:** The assassination in Montpaix has been a serious blow to our global efforts. Many nations have withdrawn from our peace talks in response.
+<strong>Army Commander:</strong> We can conclude only this: that our enemy agreeing to this parley was only a ruse and that the assassination of our colonel was meant to sow fear in our ranks.
 
-**Constantine:** Did we lose anyone?
+<strong>Army Commander:</strong> We will not yield to such a contemptible tactic. They have chosen war, and we will answer in kind.
 
-**Z:** No. Our investigators on the scene confirmed they heard just a single gunshot at the time.
+<em>The line is cut abruptly, leaving no room for negotiation.</em>
 
-**Z:** We do have a confirmed sighting of the shooter.
+<em>Confusion and tension ripple through the office, simmering like a pot ready to boil.</em>
 
-**Constantine:** Yes. I heard. Yet they didn't fire on her, which means our shooter isn't likely to be with the Manus.
+<em>...</em>
 
-The chief of staff nods in agreement, then lays out the situation at hand.
+<strong>Z:</strong> The assassination in Montpaix has been a serious blow to our global efforts. Many nations have withdrawn from our peace talks in response.
 
-**Z:** The Hawks have reacted strongly to this incident; they're calling for the Foundation to enter a state of war readiness again.
+<strong>Constantine:</strong> Did we lose anyone?
 
-**Z:** Irinei gave quite the speech at our last meeting. It's clear the moderates are wavering over to his side.
+<strong>Z:</strong> No. Our investigators on the scene confirmed they heard just a single gunshot at the time.
 
-**Constantine:** ...
+<strong>Z:</strong> We do have a confirmed sighting of the shooter.
 
-The Vice President sets a chess piece on the desk and flicks it. It rolls in a slow arc.
+<strong>Constantine:</strong> Yes. I heard. Yet they didn't fire on her, which means our shooter isn't likely to be with the Manus.
 
-**Constantine:** True, but there are still things we can do to maintain the balance. We must consider violence our last resort.
+<em>The chief of staff nods in agreement, then lays out the situation at hand.</em>
 
-**Constantine:** Send a special unit to Montpaix. I need to figure out what really happened.
+<strong>Z:</strong> The Hawks have reacted strongly to this incident; they're calling for the Foundation to enter a state of war readiness again.
 
-**Z:** "Razor" is on a mission at the eastern front; they won't be back in contact for several days.
+<strong>Z:</strong> Irinei gave quite the speech at our last meeting. It's clear the moderates are wavering over to his side.
 
-**Z:** There are three squads presently available for deployment: codenames "Metaphor," "Omen," and "Minerva." But I don't believe any of them are suitable for this mission.
+<strong>Constantine:</strong> ...
 
-**Z:** We're left with only one option: the newly founded "XII."
+<em>The Vice President sets a chess piece on the desk and flicks it. It rolls in a slow arc.</em>
 
-**Constantine:** That's Creius's team. I'm sure he'd be eager to buff up his resume with this mission; he's eager to prove himself.
+<strong>Constantine:</strong> True, but there are still things we can do to maintain the balance. We must consider violence our last resort.
 
-**Z:** All the members of the "XII" used to work for Creius at the Vigiles Bureau. Their experience could be useful for this mission.
+<strong>Constantine:</strong> Send a special unit to Montpaix. I need to figure out what really happened.
 
-**Z:** Many of the arcane crime cases they cracked involved the Manus.
+<strong>Z:</strong> "Razor" is on a mission at the eastern front; they won't be back in contact for several days.
 
-**Constantine:** I understand he's been seen in the company of several prominent Hawks. He even spoke with Irinei several times.
+<strong>Z:</strong> There are three squads presently available for deployment: codenames "Metaphor," "Omen," and "Minerva." But I don't believe any of them are suitable for this mission.
 
-**Z:** Are you suggesting his policy leanings could pose a problem?
+<strong>Z:</strong> We're left with only one option: the newly founded "XII."
 
-**Constantine:** On the contrary, he'll make a fine choice precisely because his appearance at the front line will calm the Hawks' nerves.
+<strong>Constantine:</strong> That's Creius's team. I'm sure he'd be eager to buff up his resume with this mission; he's eager to prove himself.
 
-**Z:** Understood.
+<strong>Z:</strong> All the members of the "XII" used to work for Creius at the Vigiles Bureau. Their experience could be useful for this mission.
 
-**Constantine:** Tell Creius he and his team will set off in two hours.
+<strong>Z:</strong> Many of the arcane crime cases they cracked involved the Manus.
+
+<strong>Constantine:</strong> I understand he's been seen in the company of several prominent Hawks. He even spoke with Irinei several times.
+
+<strong>Z:</strong> Are you suggesting his policy leanings could pose a problem?
+
+<strong>Constantine:</strong> On the contrary, he'll make a fine choice precisely because his appearance at the front line will calm the Hawks' nerves.
+
+<strong>Z:</strong> Understood.
+
+<strong>Constantine:</strong> Tell Creius he and his team will set off in two hours.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Shrouded in shadows and fog.
-
-### Segment 1 · `script 101105`
-
-> **Title card：** Grayish Blue
-
-Having parted ways with the curious gravedigger, the knight continues back to the Foundation's safe zone.
-
-Tangled branches rustle, sharpening her mind into alarm. But as her hand twitches to her sidearm, a small and timid creature hops out.
-
-**Marsha**：*sigh* Just a hare.
-
-**Marsha**：Good to know they've returned.
-
-It feels in some way hopeful. If the hares can return, perhaps too people, flowers, life.
-
-*bang*
-
-The sound is unmistakable, and yet she questions herself.
-
-**Marsha**：Was that a gunshot?
-
-She drops low, seeking its source—scanning—placing the sound.
-
-**Marsha**：From the safe zone.
-
-Battle-honed senses strain to pick out the smallest detail.
-
-*beep—beep—*
-
-**Marsha**：...!
-
-The abrupt alert tone startles her upright and out of cover.
-
-**Marsha**：No ID, but it has to have come from someone in the Foundation.
-
-She hits the connect button.
-
-**???**：Marsha, right?
-
-**Marsha**：Who are you?
-
-**???**：No time to explain. Just listen.
-
-**???**：Colonel Hirschfelder was just assassinated getting into his car right after the parley. The shot went clean through his neck, severed the carotid artery.
-
-**Marsha**：The colonel's dead?
-
-**???**：Yeah, but the important thing is that the shot came from the forest, somewhere near your location.
-
-**Marsha**：How do you know where I am?
-
-**???**：Just take cover. I'll call again when it's safe.
-
-**Marsha**：Who on earth are ...
-
-The call is cut. Marsha switches the device to silent and tucks it away, stunned.
-
-**Marsha**：With the colonel dead, there isn't much hope for the peace talks.
-
-She repeats the message under her breath, her mouth dry.
-
-**Marsha**：Can't worry about that now. The sniper may still be here.
-
-She siphons the shock into willpower. The Order's training has taught her how to manipulate her emotions, controlling them right down to the flow of hormones.
-
-They've also taught her not to sit and wait for death.
-
-**Marsha**：All I have is this pistol. Still, a bullet is a bullet. I'll just need to get close.
-
-Retrieving her weapon, she weaves tactically between thick tree trunks and dense shrubs that offer concealment, inching her way back to Montpaix.
-
-Between the brambles and foliage, she spies armed figures in the distance.
-
-**Marsha**：Over there.
-
-**???**：Who's there?
-
-Evidently, she has been spotted too.
-
-**Marsha**：...!
-
-On instinct, she slumps downward, and a bullet scrapes a long gash across her metal armor.
-
-**Marsha**：Small caliber.
-
-**Marsha**：Five of them, two with machine pistols. Their uniforms, unclear in origin.
-
-**???**：Come out!
-
-A flurry of follow-up shots shreds bark and skin, painting her armor with splashes of blood.
-
-**Marsha**：...!
-
-But she leans on her training, slowing her heartbeat to limit her bleeding and maintain focus.
-
-**Marsha**：Need to leave one alive. Now, to get a little closer ...
-
-### Segment 2 · `script 101106`
-
-Her ambushers fall one by one. Marsha peeks out from cover, unable to identify their uniforms.
-
-**Marsha**：Black uniforms ... Can't tell who they might be. Perhaps the Manus?
-
-**Marsha**：Never mind. Who is it that helped me? Could you—
-
-While Marsha is pondering this, a few dry leaves land on top of her head.
-
-**???**：Cast your eyes up.
-
-**Marsha**：Huh?
-
-She looks up to behold a cloaked figure hidden among the branches.
-
-**Marsha**：...!
-
-Her rescuer bears a rifle, heavy caliber, scoped, with distinct markings—the weapon of a sniper.
-
-A dangerous inference is drawn in her mind. Yet Marsha begins tentatively.
-
-**Marsha**：Was it you who shot these men? Do you know who they are?
-
-She feels as if the questions are only pebbles lobbed too lightly to reach the perched stranger.
-
-**Marsha**：You must have something more to say. Why bother showing yourself otherwise?
-
-**???**：Tell me, what is it that the Foundation concerns itself with here?
-
-**Marsha**：That's no secret. We're working on a parley to end this war, but one of the representatives has just been assassinated.
-
-**Marsha**：These soldiers dressed in black could be our culprits.
-
-**???**：No. They were sent forth to protect Hirschfelder. Though they tarried too late.
-
-**Marsha**：Wait, you know Hirschfelder? Do you have any idea who shot him?
-
-**???**：I did.
-
-**Marsha**：You! *cough* You ...
-
-Acrid smoke stings her eyes, blinding her vision.
-
-**Marsha**：Why ... *cough*
-
-**Marsha**：*cough*
-
-**Army Commander**：Manus Vindictae? No. The Field Marshal will not entertain such a thing.
-
-**Army Commander**：You've simply conjured up some invisible enemy to achieve your goals.
-
-**Army Commander**：We can conclude only this: that our enemy agreeing to this parley was only a ruse and that the assassination of our colonel was meant to sow fear in our ranks.
-
-**Army Commander**：We will not yield to such a contemptible tactic. They have chosen war, and we will answer in kind.
-
-The line is cut abruptly, leaving no room for negotiation.
-
-Confusion and tension ripple through the office, simmering like a pot ready to boil.
-
-...
-
-**Z**：The assassination in Montpaix has been a serious blow to our global efforts. Many nations have withdrawn from our peace talks in response.
-
-**Constantine**：Did we lose anyone?
-
-**Z**：No. Our investigators on the scene confirmed they heard just a single gunshot at the time.
-
-**Z**：We do have a confirmed sighting of the shooter.
-
-**Constantine**：Yes. I heard. Yet they didn't fire on her, which means our shooter isn't likely to be with the Manus.
-
-The chief of staff nods in agreement, then lays out the situation at hand.
-
-**Z**：The Hawks have reacted strongly to this incident; they're calling for the Foundation to enter a state of war readiness again.
-
-**Z**：Irinei gave quite the speech at our last meeting. It's clear the moderates are wavering over to his side.
-
-**Constantine**：...
-
-The Vice President sets a chess piece on the desk and flicks it. It rolls in a slow arc.
-
-**Constantine**：True, but there are still things we can do to maintain the balance. We must consider violence our last resort.
-
-**Constantine**：Send a special unit to Montpaix. I need to figure out what really happened.
-
-**Z**："Razor" is on a mission at the eastern front; they won't be back in contact for several days.
-
-**Z**：There are three squads presently available for deployment: codenames "Metaphor," "Omen," and "Minerva." But I don't believe any of them are suitable for this mission.
-
-**Z**：We're left with only one option: the newly founded "XII."
-
-**Constantine**：That's Creius's team. I'm sure he'd be eager to buff up his resume with this mission; he's eager to prove himself.
-
-**Z**：All the members of the "XII" used to work for Creius at the Vigiles Bureau. Their experience could be useful for this mission.
-
-**Z**：Many of the arcane crime cases they cracked involved the Manus.
-
-**Constantine**：I understand he's been seen in the company of several prominent Hawks. He even spoke with Irinei several times.
-
-**Z**：Are you suggesting his policy leanings could pose a problem?
-
-**Constantine**：On the contrary, he'll make a fine choice precisely because his appearance at the front line will calm the Hawks' nerves.
-
-**Z**：Understood.
-
-**Constantine**：Tell Creius he and his team will set off in two hours.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -1988,103 +1254,103 @@ The Vice President sets a chess piece on the desk and flicks it. It rolls in a s
 > Hollow brass tubes stack into mountains beyond counting.
 
 <!-- reader-body:start -->
-"Since the first grenade exploded in our trench, we've been dreaming of the moment when the guns fall silent and our commander calls out 'The war is over.'"
+<em>"Since the first grenade exploded in our trench, we've been dreaming of the moment when the guns fall silent and our commander calls out 'The war is over.'"</em>
 
-"The marshals will attend the victory banquet in His Majesty's palace, the officers will pin shiny medals on their chests, and we will get to go home."
+<em>"The marshals will attend the victory banquet in His Majesty's palace, the officers will pin shiny medals on their chests, and we will get to go home."</em>
 
-**Major Braun:** Out of my way, soldiers! I said make way!
+<strong>Major Braun:</strong> Out of my way, soldiers! I said make way!
 
-His call to arms is passed through the winding trenches, passing over veterans slumped against the walls with indifference.
+<em>His call to arms is passed through the winding trenches, passing over veterans slumped against the walls with indifference.</em>
 
-**Erich:** What's wrong?
+<strong>Erich:</strong> What's wrong?
 
-Major Braun, the battalion commander, storms around a corner, followed by a long line of recruits with heads bowed.
+<em>Major Braun, the battalion commander, storms around a corner, followed by a long line of recruits with heads bowed.</em>
 
-**Major Braun:** Wilhelm, 2nd Company.
+<strong>Major Braun:</strong> Wilhelm, 2nd Company.
 
-**Wilhelm:** Yes, Major.
+<strong>Wilhelm:</strong> Yes, Major.
 
-Wilhelm straightens up, meeting the eyes of his commander.
+<em>Wilhelm straightens up, meeting the eyes of his commander.</em>
 
-Major Braun points to the line of recruits behind him, their faces blank and strangely foreign.
+<em>Major Braun points to the line of recruits behind him, their faces blank and strangely foreign.</em>
 
-**Major Braun:** You'll be in charge of these runts from now on, and I'll need you to choose the pick of this litter to join the stormtroopers.
+<strong>Major Braun:</strong> You'll be in charge of these runts from now on, and I'll need you to choose the pick of this litter to join the stormtroopers.
 
-**Wilhelm:** Yes, Major.
+<strong>Wilhelm:</strong> Yes, Major.
 
-The major claps Wilhelm on his shoulder and boldly steps up to a firing position.
+<em>The major claps Wilhelm on his shoulder and boldly steps up to a firing position.</em>
 
-He clears his throat.
+<em>He clears his throat.</em>
 
-**Major Braun:** Soldiers, I have some bad news.
+<strong>Major Braun:</strong> Soldiers, I have some bad news.
 
-**Major Braun:** Half an hour ago in Montpaix, at the site of this so-called parley, our representative, Colonel Hirschfelder, was assassinated by a French sniper.
+<strong>Major Braun:</strong> Half an hour ago in Montpaix, at the site of this so-called parley, our representative, Colonel Hirschfelder, was assassinated by a French sniper.
 
-**Rudolph:** Wh-What?
+<strong>Rudolph:</strong> Wh-What?
 
-Helmets swivel, voices turn from sharp whispers to despair.
+<em>Helmets swivel, voices turn from sharp whispers to despair.</em>
 
-**Erich:** Nonsense! What the devil is he talking about?! How could a sniper have made it so far behind our lines!
+<strong>Erich:</strong> Nonsense! What the devil is he talking about?! How could a sniper have made it so far behind our lines!
 
-**Wilhelm:** Shh!
+<strong>Wilhelm:</strong> Shh!
 
-The major stands above the murmurs.
+<em>The major stands above the murmurs.</em>
 
-**Major Braun:** Soldiers! We can't let our enemies sow fear within our ranks!
+<strong>Major Braun:</strong> Soldiers! We can't let our enemies sow fear within our ranks!
 
-**Major Braun:** Let their desperate attack bring us together and give us the strength to destroy them once and for all! They will pay in blood for what they've done!
+<strong>Major Braun:</strong> Let their desperate attack bring us together and give us the strength to destroy them once and for all! They will pay in blood for what they've done!
 
-The mingling of voices churns into an ominous hum within the trench.
+<em>The mingling of voices churns into an ominous hum within the trench.</em>
 
-**Erich:** What the hell! I thought this was finally going to end.
+<strong>Erich:</strong> What the hell! I thought this was finally going to end.
 
-**Rudolph:** I can't. I can't even force myself to care.
+<strong>Rudolph:</strong> I can't. I can't even force myself to care.
 
-**Major Braun:** With hate and rage, they scheme to destroy our fatherland! But we march against them with the strength and cunning of wolves! Will you stand with me, soldiers? Will you stand for the Kaiser and for victory?!
+<strong>Major Braun:</strong> With hate and rage, they scheme to destroy our fatherland! But we march against them with the strength and cunning of wolves! Will you stand with me, soldiers? Will you stand for the Kaiser and for victory?!
 
-**Soldiers:** Yes, Major!
+<strong>Soldiers:</strong> Yes, Major!
 
-**Major Braun:** Very good!
+<strong>Major Braun:</strong> Very good!
 
-**Major Braun:** You've shown me your steel, soldiers! You are the pride of the fatherland!
+<strong>Major Braun:</strong> You've shown me your steel, soldiers! You are the pride of the fatherland!
 
-**Major Braun:** Victory lies ahead, ready for the taking! Now, take up your rifle and get back to your positions!
+<strong>Major Braun:</strong> Victory lies ahead, ready for the taking! Now, take up your rifle and get back to your positions!
 
-With his impromptu speech over, he drops down from the firing platform and leads a further cadre down the line.
+<em>With his impromptu speech over, he drops down from the firing platform and leads a further cadre down the line.</em>
 
-Second Company's new recruits tote bags so heavy they look liable to sink into the mud.
+<em>Second Company's new recruits tote bags so heavy they look liable to sink into the mud.</em>
 
-The company's vets close in to offer relief.
+<em>The company's vets close in to offer relief.</em>
 
-**Erich:** Hey, boy, what's that you're holding? You got a fresh tin? Verbena? Sausages?
+<strong>Erich:</strong> Hey, boy, what's that you're holding? You got a fresh tin? Verbena? Sausages?
 
-Their questions slide off the recruits, slipping down through the cracks of the boards at their feet.
+<em>Their questions slide off the recruits, slipping down through the cracks of the boards at their feet.</em>
 
-Some glance up from under oversized helmets, wide eyes locking with the tattered vets.
+<em>Some glance up from under oversized helmets, wide eyes locking with the tattered vets.</em>
 
-**Erich:** God! Did you see the way they looked at us? It was like there was nothing behind their eyes.
+<strong>Erich:</strong> God! Did you see the way they looked at us? It was like there was nothing behind their eyes.
 
-**Rudolph:** Erich, did you notice ... I don't think they understood a word you said.
+<strong>Rudolph:</strong> Erich, did you notice ... I don't think they understood a word you said.
 
-**Erich:** Shameful.
+<strong>Erich:</strong> Shameful.
 
-Erich throws a hand in the air, shaking his head as he walks off.
+<em>Erich throws a hand in the air, shaking his head as he walks off.</em>
 
-But Wilhelm musters up his sense of obligation as company commander, patting a recruit's helmet enthusiastically.
+<em>But Wilhelm musters up his sense of obligation as company commander, patting a recruit's helmet enthusiastically.</em>
 
-**Wilhelm:** Come on, boys, follow me. I'll show you to your dugout.
+<strong>Wilhelm:</strong> Come on, boys, follow me. I'll show you to your dugout.
 
-**Wilhelm:** Mind the gaps on the duckboards.
+<strong>Wilhelm:</strong> Mind the gaps on the duckboards.
 
-**Rudolph:** Wil—er, Mr. Hauptmann, perhaps first we should drill them on keeping their heads down and avoiding artillery. Remember how many comrades we lost in our first days?
+<strong>Rudolph:</strong> Wil—er, Mr. Hauptmann, perhaps first we should drill them on keeping their heads down and avoiding artillery. Remember how many comrades we lost in our first days?
 
-**Wilhelm:** Not now. First we need to ...
+<strong>Wilhelm:</strong> Not now. First we need to ...
 
-**Rudolph:** ...!
+<strong>Rudolph:</strong> ...!
 
-**Wilhelm:** Take cover!
+<strong>Wilhelm:</strong> Take cover!
 
-**Wilhelm:** Get in there! Move!
+<strong>Wilhelm:</strong> Get in there! Move!
 
 ***
 
@@ -2092,339 +1358,124 @@ COMBAT:
 
 ***
 
-Take cover, boys!
+<em>Take cover, boys!</em>
 
-Come on, don't just stand there! Follow me!
+<em>Come on, don't just stand there! Follow me!</em>
 
-Everyone's panicked—
+<em>Everyone's panicked—</em>
 
-Rudolph, give me a hand! We need to get them moving!
-
-***
-
-Move, move, move! For god's sake—you're not bulletproof!
-
-Watch my hand! I'll signal you where to run! Understood?!
+<em>Rudolph, give me a hand! We need to get them moving!</em>
 
 ***
 
-Another body slumps to the ground. A shovel bites into the earth beside it.
+<em>Move, move, move! For god's sake—you're not bulletproof!</em>
 
-The sound of artillery rumbles through the woods like a distant storm.
+<em>Watch my hand! I'll signal you where to run! Understood?!</em>
 
-**Charon:** It seems peace lies beyond our grasp.
+***
 
-He crouches and brushes aside some caked mud from a half-rotten arm.
+<em>Another body slumps to the ground. A shovel bites into the earth beside it.</em>
 
-He doesn't notice, or pays no heed to, the soft scrape of metal ascending up the hill.
+<em>The sound of artillery rumbles through the woods like a distant storm.</em>
 
-**Marsha:** Charon?
+<strong>Charon:</strong> It seems peace lies beyond our grasp.
 
-His hands go still. Then he rises.
+<em>He crouches and brushes aside some caked mud from a half-rotten arm.</em>
 
-**Charon:** ...
+<em>He doesn't notice, or pays no heed to, the soft scrape of metal ascending up the hill.</em>
 
-He lingers wordlessly on the face that greets him.
+<strong>Marsha:</strong> Charon?
 
-**Marsha:** You don't remember who I am?
+<em>His hands go still. Then he rises.</em>
 
-**Charon:** Your presence is familiar, but faces and names come slowly. There are so many memories here. It can be difficult to tell what is ... from what was.
+<strong>Charon:</strong> ...
 
-**Marsha:** I'll wait a little longer next time.
+<em>He lingers wordlessly on the face that greets him.</em>
 
-Marsha turns her eyes to a stone monument placed at the base of the hill.
+<strong>Marsha:</strong> You don't remember who I am?
 
-A slanted slab, laid flat on the ground, etched with elegant carvings.
+<strong>Charon:</strong> Your presence is familiar, but faces and names come slowly. There are so many memories here. It can be difficult to tell what is ... from what was.
 
-**Marsha:** The Patriots? Did you make this cenotaph?
+<strong>Marsha:</strong> I'll wait a little longer next time.
 
-**Charon:** A stranger brought it here. A gift for the dead.
+<em>Marsha turns her eyes to a stone monument placed at the base of the hill.</em>
 
-**Marsha:** I see ...
+<em>A slanted slab, laid flat on the ground, etched with elegant carvings.</em>
 
-**Marsha:** I found your major's package. Here.
+<strong>Marsha:</strong> The Patriots? Did you make this cenotaph?
 
-She hands the figure a thin envelope—along with it, a handwritten note.
+<strong>Charon:</strong> A stranger brought it here. A gift for the dead.
 
-**Marsha:** A message came for you, I think. From the front. It seems your major needs you to report back immediately.
+<strong>Marsha:</strong> I see ...
 
-Charon unfolds the note.
+<strong>Marsha:</strong> I found your major's package. Here.
 
-**Charon:** Yes. Soldiers must go where they are ordered.
+<em>She hands the figure a thin envelope—along with it, a handwritten note.</em>
 
-**Marsha:** Another thing. They're sending a new head of security to oversee the safe zone.
+<strong>Marsha:</strong> A message came for you, I think. From the front. It seems your major needs you to report back immediately.
 
-**Marsha:** His name is Creius, a tall man with red hair. He'll be responsible for investigating the assassination. You can contact him if you need anything.
+<em>Charon unfolds the note.</em>
 
-**Marsha:** The Foundation has already tightened security on every road to the town. I don't think you'll run into ...
+<strong>Charon:</strong> Yes. Soldiers must go where they are ordered.
 
-**???:** ...
+<strong>Marsha:</strong> Another thing. They're sending a new head of security to oversee the safe zone.
 
-She appears once again on a weed-choked dirt path.
+<strong>Marsha:</strong> His name is Creius, a tall man with red hair. He'll be responsible for investigating the assassination. You can contact him if you need anything.
 
-**Marsha:** ... any danger on your way back.
+<strong>Marsha:</strong> The Foundation has already tightened security on every road to the town. I don't think you'll run into ...
 
-Raincloak, rifle, that distinctive headpiece—Marsha could never mistake her.
+<strong>???:</strong> ...
 
-**Marsha:** You're ...
+<em>She appears once again on a weed-choked dirt path.</em>
 
-Marsha steps forward, only to be blocked by the gravekeeper.
+<strong>Marsha:</strong> ... any danger on your way back.
 
-**Charon:** The dead rest here. They have seen enough violence.
+<em>Raincloak, rifle, that distinctive headpiece—Marsha could never mistake her.</em>
 
-**Marsha:** You don't know what she did. She ...
+<strong>Marsha:</strong> You're ...
 
-A burst of breathy air rushes out behind clenched teeth. Though she tries to restrain herself, her hand climbs up to the sidearm at her waist.
+<em>Marsha steps forward, only to be blocked by the gravekeeper.</em>
 
-**Marsha:** Do you know her?
+<strong>Charon:</strong> The dead rest here. They have seen enough violence.
 
-**Charon:** She brought the cenotaph to honor the dead.
+<strong>Marsha:</strong> You don't know what she did. She ...
 
-**???:** ...
+<em>A burst of breathy air rushes out behind clenched teeth. Though she tries to restrain herself, her hand climbs up to the sidearm at her waist.</em>
 
-The stranger walks to the monument, standing perfectly still before it and paying no heed to either of them.
+<strong>Marsha:</strong> Do you know her?
 
-She pulls a single white wild chrysanthemum from her cloak.
+<strong>Charon:</strong> She brought the cenotaph to honor the dead.
 
-Her stone-like skin stands out against the soft petals.
+<strong>???:</strong> ...
 
-**Marsha:** Her skin ... It looks as if it were made of stone. And that headwear, I feel I've seen it elsewhere.
+<em>The stranger walks to the monument, standing perfectly still before it and paying no heed to either of them.</em>
 
-**Marsha:** Could you possibly be ...
+<em>She pulls a single white wild chrysanthemum from her cloak.</em>
 
-Then a soft rumble, grumbling chanting. Even without hearing the words, she understands what it is: prayer.
+<em>Her stone-like skin stands out against the soft petals.</em>
 
-**???:** The broken shell is abandoned, granting an end to endless penance.
+<strong>Marsha:</strong> Her skin ... It looks as if it were made of stone. And that headwear, I feel I've seen it elsewhere.
 
-**???:** May thy souls travel through the arches from darkness to peace.
+<strong>Marsha:</strong> Could you possibly be ...
 
-**???:** May thy path be unfettered by eyes of red as you reach for paradise.
+<em>Then a soft rumble, grumbling chanting. Even without hearing the words, she understands what it is: prayer.</em>
 
-The white flower is left at the foot of the stone.
+<strong>???:</strong> The broken shell is abandoned, granting an end to endless penance.
 
-**???:** ...
+<strong>???:</strong> May thy souls travel through the arches from darkness to peace.
 
-She pauses in thought, then traces a strange shape in the air.
+<strong>???:</strong> May thy path be unfettered by eyes of red as you reach for paradise.
 
-The ritual is over. The mourner turns and meets Marsha's guarded eyes.
+<em>The white flower is left at the foot of the stone.</em>
 
-**???:** We meet again, young knight.
+<strong>???:</strong> ...
+
+<em>She pauses in thought, then traces a strange shape in the air.</em>
+
+<em>The ritual is over. The mourner turns and meets Marsha's guarded eyes.</em>
+
+<strong>???:</strong> We meet again, young knight.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Hollow brass tubes stack into mountains beyond counting.
-
-### Segment 1 · `script 101107`
-
-> **Title card：** Chrysanthemum
-
-"Since the first grenade exploded in our trench, <br>we've been dreaming of the moment when the guns fall silent and our commander calls out 'The war is over.'"
-
-"The marshals will attend the victory banquet in His Majesty's palace, <br>the officers will pin shiny medals on their chests, and we will get to go home."
-
-**Major Braun**：Out of my way, soldiers! I said make way!
-
-His call to arms is passed through the winding trenches, passing over veterans slumped against the walls with indifference.
-
-**Erich**：What's wrong?
-
-Major Braun, the battalion commander, storms around a corner, followed by a long line of recruits with heads bowed.
-
-**Major Braun**：Wilhelm, 2nd Company.
-
-**Wilhelm**：Yes, Major.
-
-Wilhelm straightens up, meeting the eyes of his commander.
-
-Major Braun points to the line of recruits behind him, their faces blank and strangely foreign.
-
-**Major Braun**：You'll be in charge of these runts from now on, and I'll need you to choose the pick of this litter to join the stormtroopers.
-
-**Wilhelm**：Yes, Major.
-
-The major claps Wilhelm on his shoulder and boldly steps up to a firing position.
-
-He clears his throat.
-
-**Major Braun**：Soldiers, I have some bad news.
-
-**Major Braun**：Half an hour ago in Montpaix, at the site of this so-called parley, our representative, Colonel Hirschfelder, was assassinated by a French sniper.
-
-**Rudolph**：Wh-What?
-
-Helmets swivel, voices turn from sharp whispers to despair.
-
-**Erich**：Nonsense! What the devil is he talking about?! How could a sniper have made it so far behind our lines!
-
-**Wilhelm**：Shh!
-
-The major stands above the murmurs.
-
-**Major Braun**：Soldiers! We can't let our enemies sow fear within our ranks!
-
-**Major Braun**：Let their desperate attack bring us together and give us the strength to destroy them once and for all! They will pay in blood for what they've done!
-
-The mingling of voices churns into an ominous hum within the trench.
-
-**Erich**：What the hell! I thought this was finally going to end.
-
-**Rudolph**：I can't. I can't even force myself to care.
-
-**Major Braun**：With hate and rage, they scheme to destroy our fatherland! But we march against them with the strength and cunning of wolves! Will you stand with me, soldiers? Will you stand for the Kaiser and for victory?!
-
-**Soldiers**：Yes, Major!
-
-**Major Braun**：Very good!
-
-**Major Braun**：You've shown me your steel, soldiers! You are the pride of the fatherland!
-
-**Major Braun**：Victory lies ahead, ready for the taking! Now, take up your rifle and get back to your positions!
-
-With his impromptu speech over, he drops down from the firing platform and leads a further cadre down the line.
-
-Second Company's new recruits tote bags so heavy they look liable to sink into the mud.
-
-The company's vets close in to offer relief.
-
-**Erich**：Hey, boy, what's that you're holding? You got a fresh tin? Verbena? Sausages?
-
-Their questions slide off the recruits, slipping down through the cracks of the boards at their feet.
-
-Some glance up from under oversized helmets, wide eyes locking with the tattered vets.
-
-**Erich**：God! Did you see the way they looked at us? It was like there was nothing behind their eyes.
-
-**Rudolph**：Erich, did you notice ... I don't think they understood a word you said.
-
-**Erich**：Shameful.
-
-Erich throws a hand in the air, shaking his head as he walks off.
-
-But Wilhelm musters up his sense of obligation as company commander, patting a recruit's helmet enthusiastically.
-
-**Wilhelm**：Come on, boys, follow me. I'll show you to your dugout.
-
-**Wilhelm**：Mind the gaps on the duckboards.
-
-**Rudolph**：Wil—er, Mr. Hauptmann, perhaps first we should drill them on keeping their heads down and avoiding artillery. Remember how many comrades we lost in our first days?
-
-**Wilhelm**：Not now. First we need to ...
-
-**Rudolph**：...!
-
-**Wilhelm**：Take cover!
-
-**Wilhelm**：Get in there! Move!
-
-### Segment 2 · `script 101108`
-
-Another body slumps to the ground. A shovel bites into the earth beside it.
-
-The sound of artillery rumbles through the woods like a distant storm.
-
-**Charon**：It seems peace lies beyond our grasp.
-
-He crouches and brushes aside some caked mud from a half-rotten arm.
-
-He doesn't notice, or pays no heed to, the soft scrape of metal ascending up the hill.
-
-**Marsha**：Charon?
-
-His hands go still. Then he rises.
-
-**Charon**：...
-
-He lingers wordlessly on the face that greets him.
-
-**Marsha**：You don't remember who I am?
-
-**Charon**：Your presence is familiar, but faces and names come slowly. There are so many memories here. It can be difficult to tell what is ... from what was.
-
-**Marsha**：I'll wait a little longer next time.
-
-Marsha turns her eyes to a stone monument placed at the base of the hill.
-
-A slanted slab, laid flat on the ground, etched with elegant carvings.
-
-**Marsha**：The Patriots? Did you make this cenotaph?
-
-**Charon**：A stranger brought it here. A gift for the dead.
-
-**Marsha**：I see ...
-
-**Marsha**：I found your major's package. Here.
-
-She hands the figure a thin envelope—along with it, a handwritten note.
-
-**Marsha**：A message came for you, I think. From the front. It seems your major needs you to report back immediately.
-
-Charon unfolds the note.
-
-**Charon**：Yes. Soldiers must go where they are ordered.
-
-**Marsha**：Another thing. They're sending a new head of security to oversee the safe zone.
-
-**Marsha**：His name is Creius, a tall man with red hair. He'll be responsible for investigating the assassination. You can contact him if you need anything.
-
-**Marsha**：The Foundation has already tightened security on every road to the town. I don't think you'll run into ...
-
-**???**：...
-
-**Marianne**：She appears once again on a weed-choked dirt path.
-
-**Marsha**：... any danger on your way back.
-
-Raincloak, rifle, that distinctive headpiece—Marsha could never mistake her.
-
-**Marsha**：You're ...
-
-Marsha steps forward, only to be blocked by the gravekeeper.
-
-**Charon**：The dead rest here. They have seen enough violence.
-
-**Marsha**：You don't know what she did. She ...
-
-A burst of breathy air rushes out behind clenched teeth. Though she tries to restrain herself, her hand climbs up to the sidearm at her waist.
-
-**Marsha**：Do you know her?
-
-**Charon**：She brought the cenotaph to honor the dead.
-
-**???**：...
-
-The stranger walks to the monument, standing perfectly still before it and paying no heed to either of them.
-
-She pulls a single white wild chrysanthemum from her cloak.
-
-Her stone-like skin stands out against the soft petals.
-
-**Marsha**：Her skin ... It looks as if it were made of stone. And that headwear, I feel I've seen it elsewhere.
-
-**Marsha**：Could you possibly be ...
-
-Then a soft rumble, grumbling chanting. Even without hearing the words, she understands what it is: prayer.
-
-**???**：The broken shell is abandoned, granting an end to endless penance.
-
-**???**：May thy souls travel through the arches from darkness to peace.
-
-**???**：May thy path be unfettered by eyes of red as you reach for paradise.
-
-The white flower is left at the foot of the stone.
-
-**???**：...
-
-She pauses in thought, then traces a strange shape in the air.
-
-The ritual is over. The mourner turns and meets Marsha's guarded eyes.
-
-**???**：We meet again, young knight.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Cloak and Statue
 
@@ -2436,9 +1487,29 @@ The ritual is over. The mourner turns and meets Marsha's guarded eyes.
 
 Field Hospital Conversations​​
 
-"Have you heard about the 'Sentinel'? I saw her that night. Before anyone could react, old Noah was already down. The shot was unbelievable!" "Did you get a clear look at her?" "It was too dark to see much, just a figure wearing a cloak. But I'm almost certain she was carrying a Lebel rifle; she's probably on our side!" "I wouldn't be so sure. They say she's the one that took out General Mathis two weeks ago. Might be someone playing both sides." "Either way, having that warmonger gone is good for us all—ow! That hurts!" "Bear with it, I'm almost finished." Marsha soaks a towel in cold water and wrings it out. The wounded soldier's fever still hasn't broken. Her eyes move from one amputee to the next, checking each stump for signs of infection. "Listen," another soldier cuts in, his face wrapped in bandages with only one eye visible. "The 'Sentinel' doesn't take sides because she isn't human. That's no rifle; it's a javelin or a spear. And she's got wings, silent as a bat. During the day, she turns into a stone statue. You could walk right past without noticing. But at night, she comes alive and hunts. Ever seen those church Gargoyles? That's exactly what she looks like." "Maybe those wings were just her cloak," the first soldier insists. "It's more than that. My comrade saw bullets hit her, but she didn't even flinch, like they were hitting a solid rock. Hey, Johnny, isn't that right? Johnny?" Marsha pauses before looking up. "Johnny died just after dawn this morning."
+"Have you heard about the 'Sentinel'? I saw her that night. Before anyone could react, old Noah was already down. The shot was unbelievable!"
 
+"Did you get a clear look at her?"
 
+"It was too dark to see much, just a figure wearing a cloak. But I'm almost certain she was carrying a Lebel rifle; she's probably on our side!"
+
+"I wouldn't be so sure. They say she's the one that took out General Mathis two weeks ago. Might be someone playing both sides."
+
+"Either way, having that warmonger gone is good for us all—ow! That hurts!"
+
+"Bear with it, I'm almost finished."
+
+Marsha soaks a towel in cold water and wrings it out. The wounded soldier's fever still hasn't broken. Her eyes move from one amputee to the next, checking each stump for signs of infection.
+
+"Listen," another soldier cuts in, his face wrapped in bandages with only one eye visible. "The 'Sentinel' doesn't take sides because she isn't human. That's no rifle; it's a javelin or a spear. And she's got wings, silent as a bat. During the day, she turns into a stone statue. You could walk right past without noticing. But at night, she comes alive and hunts. Ever seen those church Gargoyles? That's exactly what she looks like."
+
+"Maybe those wings were just her cloak," the first soldier insists.
+
+"It's more than that. My comrade saw bullets hit her, but she didn't even flinch, like they were hitting a solid rock. Hey, Johnny, isn't that right? Johnny?"
+
+Marsha pauses before looking up.
+
+"Johnny died just after dawn this morning."
 
 ---
 
@@ -2448,430 +1519,212 @@ Field Hospital Conversations​​
 > Inside the briefcase lies irrefutable evidence that peace is possible.
 
 <!-- reader-body:start -->
-The stranger studies Marsha again.
+<em>The stranger studies Marsha again.</em>
 
-**Sentinel:** He that is slow to anger is better than the mighty, and he that ruleth his spirit than he that taketh a city.
+<strong>Sentinel:</strong> He that is slow to anger is better than the mighty, and he that ruleth his spirit than he that taketh a city.
 
-**Marsha:** Pardon?
+<strong>Marsha:</strong> Pardon?
 
-**Sentinel:** You possess remarkable self-control. A trait seldom seen.
+<strong>Sentinel:</strong> You possess remarkable self-control. A trait seldom seen.
 
-A hint of approval, odd and unspoken, leaves Marsha unsure how to react.
+<em>A hint of approval, odd and unspoken, leaves Marsha unsure how to react.</em>
 
-**Marsha:** My thanks. But I have a question.
+<strong>Marsha:</strong> My thanks. But I have a question.
 
-**Sentinel:** As I have one for you.
+<strong>Sentinel:</strong> As I have one for you.
 
-**Marsha:** Why did you kill the colonel?
+<strong>Marsha:</strong> Why did you kill the colonel?
 
-**Sentinel:** Answer me likewise: why did you protect him?
+<strong>Sentinel:</strong> Answer me likewise: why did you protect him?
 
-Marsha gestures toward the slope to the row of crude headstones filling the ridge.
+<em>Marsha gestures toward the slope to the row of crude headstones filling the ridge.</em>
 
-**Marsha:** We're trying to end the war.
+<strong>Marsha:</strong> We're trying to end the war.
 
-**Sentinel:** And I, as well.
+<strong>Sentinel:</strong> And I, as well.
 
-**Marsha:** You seem to mourn the dead, but you don't realize how far you've set us back? We were nearing a ceasefire.
+<strong>Marsha:</strong> You seem to mourn the dead, but you don't realize how far you've set us back? We were nearing a ceasefire.
 
-Petals from pale flowers tumble by in the dry wind.
+<em>Petals from pale flowers tumble by in the dry wind.</em>
 
-Sentinel leans forward, gently shielding the flowers from the wind with her cloak.
+<em>Sentinel leans forward, gently shielding the flowers from the wind with her cloak.</em>
 
-**Sentinel:** Six years, and the war rages still. Do you think ending bloodshed is as simple as to say: 'tis done? Have you any mind of the mission the Foundation pursues here?
+<strong>Sentinel:</strong> Six years, and the war rages still. Do you think ending bloodshed is as simple as to say: 'tis done? Have you any mind of the mission the Foundation pursues here?
 
-**Marsha:** We know it won't be simple.
+<strong>Marsha:</strong> We know it won't be simple.
 
-**Marsha:** Yet each side was open to negotiation. That's why they sent ...
+<strong>Marsha:</strong> Yet each side was open to negotiation. That's why they sent ...
 
-**Sentinel:** Heh.
+<strong>Sentinel:</strong> Heh.
 
-The chuckle is wry and dark.
+<em>The chuckle is wry and dark.</em>
 
-**Sentinel:** You placed false hope on Hirschfelder. You invited a wolf into a bed of lambs.
+<strong>Sentinel:</strong> You placed false hope on Hirschfelder. You invited a wolf into a bed of lambs.
 
-**Sentinel:** You think his death to be the spark of a reignited war, but, even if I had stayed my hand from him, your plans would have been for naught.
+<strong>Sentinel:</strong> You think his death to be the spark of a reignited war, but, even if I had stayed my hand from him, your plans would have been for naught.
 
-**Sentinel:** The Manus scheme and the wicked prosper.
+<strong>Sentinel:</strong> The Manus scheme and the wicked prosper.
 
-**Marsha:** ...!
+<strong>Marsha:</strong> ...!
 
-**Marsha:** Manus Vindictae. You know of their plans? Then, you're claiming that Hirschfelder was a Manus?
+<strong>Marsha:</strong> Manus Vindictae. You know of their plans? Then, you're claiming that Hirschfelder was a Manus?
 
-She lets the question linger long enough to feel unanswered, then the sniper begins.
+<em>She lets the question linger long enough to feel unanswered, then the sniper begins.</em>
 
-**Sentinel:** He is not one of those devils. He is only one tool of many.
+<strong>Sentinel:</strong> He is not one of those devils. He is only one tool of many.
 
-**Sentinel:** The Manus offer the gifts of Mammon and Asmodeus: greed and destruction. Hirschfelder was tempted by their technologies and became a willing servant in their schemes.
+<strong>Sentinel:</strong> The Manus offer the gifts of Mammon and Asmodeus: greed and destruction. Hirschfelder was tempted by their technologies and became a willing servant in their schemes.
 
-A groan rises up from the horizon, the sound of distant artillery drumming, throbbing like the heartbeat of a wounded beast.
+<em>A groan rises up from the horizon, the sound of distant artillery drumming, throbbing like the heartbeat of a wounded beast.</em>
 
-She raises a second finger.
+<em>She raises a second finger.</em>
 
-**Sentinel:** But others serve them unknowing, affected by an arcane skill which clouds their eyes in red mists, driven to blood and glory as a starving dog is to the hunt.
+<strong>Sentinel:</strong> But others serve them unknowing, affected by an arcane skill which clouds their eyes in red mists, driven to blood and glory as a starving dog is to the hunt.
 
-Her eyes shift to the stiff outline of a soldier she knows as Charon.
+<em>Her eyes shift to the stiff outline of a soldier she knows as Charon.</em>
 
-**Sentinel:** Your commander, Eberhard Braun, bears that mist.
+<strong>Sentinel:</strong> Your commander, Eberhard Braun, bears that mist.
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-It takes a moment for the words to find some impact. When he speaks again, there seems to be a change in his voice.
+<em>It takes a moment for the words to find some impact. When he speaks again, there seems to be a change in his voice.</em>
 
-**Charon:** Then will you see that death comes to him, as you did Hirschfelder?
+<strong>Charon:</strong> Then will you see that death comes to him, as you did Hirschfelder?
 
-**Sentinel:** That is not yet certain. I do not kill without purpose.
+<strong>Sentinel:</strong> That is not yet certain. I do not kill without purpose.
 
-Charon does not seem to find a reply, his mask concealing any trace of emotion.
+<em>Charon does not seem to find a reply, his mask concealing any trace of emotion.</em>
 
-**Marsha:** What you just said about the Manus ... Can you confirm any of it?
+<strong>Marsha:</strong> What you just said about the Manus ... Can you confirm any of it?
 
-**Marsha:** The Foundation could make use of any intelligence you have. We may be able to save these peace talks.
+<strong>Marsha:</strong> The Foundation could make use of any intelligence you have. We may be able to save these peace talks.
 
-**Marsha:** But we will need proof.
+<strong>Marsha:</strong> But we will need proof.
 
-**Sentinel:** All is vain. There is nothing new under the sun.
+<strong>Sentinel:</strong> All is vain. There is nothing new under the sun.
 
-**Sentinel:** When I told my commander about the Manus, all I received for my effort was scorn. Their eyes were not satisfied with seeing, nor their ears with hearing. Kings and generals yet still turn a blind eye to the suffering.
+<strong>Sentinel:</strong> When I told my commander about the Manus, all I received for my effort was scorn. Their eyes were not satisfied with seeing, nor their ears with hearing. Kings and generals yet still turn a blind eye to the suffering.
 
-**Sentinel:** If they had a shred of the light of God within them, they would never have pursued this war.
+<strong>Sentinel:</strong> If they had a shred of the light of God within them, they would never have pursued this war.
 
-**Sentinel:** As for the Foundation ... That which is crooked cannot be made straight, and what is wanting cannot be numbered. I have no faith in them.
+<strong>Sentinel:</strong> As for the Foundation ... That which is crooked cannot be made straight, and what is wanting cannot be numbered. I have no faith in them.
 
-She looks away, pulling her cloak tighter.
+<em>She looks away, pulling her cloak tighter.</em>
 
-**Sentinel:** That is all I have to say.
+<strong>Sentinel:</strong> That is all I have to say.
 
-**Charon:** Spare him.
+<strong>Charon:</strong> Spare him.
 
-Charon speaks, the change in his voice now more acute, more vivid, and more personal.
+<em>Charon speaks, the change in his voice now more acute, more vivid, and more personal.</em>
 
-**Charon:** Eberhard Braun. I need you to spare his life.
+<strong>Charon:</strong> Eberhard Braun. I need you to spare his life.
 
-**Sentinel:** Neither mercy nor vengeance is mine to give.
+<strong>Sentinel:</strong> Neither mercy nor vengeance is mine to give.
 
-"It is officially 1920. I wonder at other people's impressions of this war; from what I've seen, there are two contrasting views—though in various forms—one of heroism and the other, sadness."
+<em>"It is officially 1920. I wonder at other people's impressions of this war; from what I've seen, there are two contrasting views—though in various forms—one of heroism and the other, sadness."</em>
 
-"There is one truth which I have found bridges both of these visions, despite how cruel it may sound—'This war is the prelude of a new era.'"
+<em>"There is one truth which I have found bridges both of these visions, despite how cruel it may sound—'This war is the prelude of a new era.'"</em>
 
-"I have to believe that ... Because if this death and destruction so unparalleled in history does not herald change, then there is no hope for humanity."
+<em>"I have to believe that ... Because if this death and destruction so unparalleled in history does not herald change, then there is no hope for humanity."</em>
 
-**Creius:** How bleak.
+<strong>Creius:</strong> How bleak.
 
-The leader of the "XII" stands on the streets of Montpaix, looking over where Colonel Hirschfelder was killed.
+<em>The leader of the "XII" stands on the streets of Montpaix, looking over where Colonel Hirschfelder was killed.</em>
 
-By the time he arrives, all other military forces have withdrawn. Only the Foundation remains on site to guard the ruins of the town.
+<em>By the time he arrives, all other military forces have withdrawn. Only the Foundation remains on site to guard the ruins of the town.</em>
 
-**"Officer":** Blackbird, give me a hand.
+<strong>"Officer":</strong> Blackbird, give me a hand.
 
-**Merel:** As soon as I finish my bread, Beagle.
+<strong>Merel:</strong> As soon as I finish my bread, Beagle.
 
-His team has already begun shoring up the town's defenses. Their line pulled back to just a corner of the street.
+<em>His team has already begun shoring up the town's defenses. Their line pulled back to just a corner of the street.</em>
 
-**Foundation Security Staff :** There are 122 armed personnel available at your disposal, sir. 23 of them are arcanists.
+<strong>Foundation Security Staff :</strong> There are 122 armed personnel available at your disposal, sir. 23 of them are arcanists.
 
-**Foundation Security Staff :** I've brought you their profiles.
+<strong>Foundation Security Staff :</strong> I've brought you their profiles.
 
-He takes the personnel file from the security staff member, eyes shifting toward the makeshift HQ flying the Foundation flag.
+<em>He takes the personnel file from the security staff member, eyes shifting toward the makeshift HQ flying the Foundation flag.</em>
 
-**Creius:** Right then. I'll read through these. Now get back to your position. I need eyes on our command post.
+<strong>Creius:</strong> Right then. I'll read through these. Now get back to your position. I need eyes on our command post.
 
-**Foundation Security Staff :** Yes, sir.
+<strong>Foundation Security Staff :</strong> Yes, sir.
 
-The staff member walks away. And in the same moment, a curiously armored field medic approaches.
+<em>The staff member walks away. And in the same moment, a curiously armored field medic approaches.</em>
 
-**Creius:** Marsha, is it?
+<strong>Creius:</strong> Marsha, is it?
 
-**Marsha:** You recognize me, Mr. Creius?
+<strong>Marsha:</strong> You recognize me, Mr. Creius?
 
-**Creius:** I read your report on my way here. You're the one that encountered our sniper. Twice now, I hear.
+<strong>Creius:</strong> I read your report on my way here. You're the one that encountered our sniper. Twice now, I hear.
 
-**Marsha:** Correct. I have some additional details about my encounters. The first is that I appear to have been followed out into the forest the first time. I was warned on my device just after the shooting.
+<strong>Marsha:</strong> Correct. I have some additional details about my encounters. The first is that I appear to have been followed out into the forest the first time. I was warned on my device just after the shooting.
 
-**Creius:** Never mind that. What about the other thing?
+<strong>Creius:</strong> Never mind that. What about the other thing?
 
-**Marsha:** That doesn't concern you? Fine. The other thing is that I have reason to believe our sniper is a Gargoyle.
+<strong>Marsha:</strong> That doesn't concern you? Fine. The other thing is that I have reason to believe our sniper is a Gargoyle.
 
-**Creius:** A Gargoyle?
+<strong>Creius:</strong> A Gargoyle?
 
-**Marsha:** There are records of Gargoyles participating in this war as part of arcane skill response units.
+<strong>Marsha:</strong> There are records of Gargoyles participating in this war as part of arcane skill response units.
 
-**Marsha:** They're able to petrify their bodies at will, making them immune to small-caliber arms, and I believe they're able to render themselves undetectable.
+<strong>Marsha:</strong> They're able to petrify their bodies at will, making them immune to small-caliber arms, and I believe they're able to render themselves undetectable.
 
-**Creius:** Sounds as if you've fought them before.
+<strong>Creius:</strong> Sounds as if you've fought them before.
 
-The assumption pierces her more cleanly than any bullet, but she forces the emotion down, giving an answer as truthful as she can bear.
+<em>The assumption pierces her more cleanly than any bullet, but she forces the emotion down, giving an answer as truthful as she can bear.</em>
 
-**Marsha:** You could say that.
+<strong>Marsha:</strong> You could say that.
 
-**Creius:** It would go far to explain how she managed to enter Montpaix without being noticed. I'll have to ask HQ to send us a counter-arcanum device.
+<strong>Creius:</strong> It would go far to explain how she managed to enter Montpaix without being noticed. I'll have to ask HQ to send us a counter-arcanum device.
 
-**Creius:** She shot the colonel, but then slipped out, leaving our own agents unharmed. We can't be sure of anything, but we can't rule out that she may possess reliable intel about the Manus.
+<strong>Creius:</strong> She shot the colonel, but then slipped out, leaving our own agents unharmed. We can't be sure of anything, but we can't rule out that she may possess reliable intel about the Manus.
 
-Rushed footsteps interrupt Creius's thoughts.
+<em>Rushed footsteps interrupt Creius's thoughts.</em>
 
-**???:** Mr. Creius?
+<strong>???:</strong> Mr. Creius?
 
-The newcomer is obviously out of place—the sort of well-dressed that usually comes with fanfare.
+<em>The newcomer is obviously out of place—the sort of well-dressed that usually comes with fanfare.</em>
 
-**Georg:** I am Georg Kramer from the Inter-Factional Committee. I've come on behalf of the parliament to start another round of negotiation with the Foundation.
+<strong>Georg:</strong> I am Georg Kramer from the Inter-Factional Committee. I've come on behalf of the parliament to start another round of negotiation with the Foundation.
 
-**Creius:** Didn't you get the message? The parley has been canceled, Mr. Kramer. Seems there's no more room for negotiations.
+<strong>Creius:</strong> Didn't you get the message? The parley has been canceled, Mr. Kramer. Seems there's no more room for negotiations.
 
-**Creius:** My job now is to investigate the possible involvement of Manus Vindictae.
+<strong>Creius:</strong> My job now is to investigate the possible involvement of Manus Vindictae.
 
-The visitor steps forward. Though he lowers his voice, a trace of urgency and excitement leaks through.
+<em>The visitor steps forward. Though he lowers his voice, a trace of urgency and excitement leaks through.</em>
 
-**Georg:** Precisely what I'm here for, sir.
+<strong>Georg:</strong> Precisely what I'm here for, sir.
 
-**Georg:** We received a warning from the Foundation that Manus Vindictae has infiltrated our armed forces and is attempting to usurp our rightful authority. I am worried this may be true.
+<strong>Georg:</strong> We received a warning from the Foundation that Manus Vindictae has infiltrated our armed forces and is attempting to usurp our rightful authority. I am worried this may be true.
 
-**Georg:** I do not intend to lie, sir; Germany lies on the verge of total collapse. Both politically and rationally speaking, we have no reason to continue this war.
+<strong>Georg:</strong> I do not intend to lie, sir; Germany lies on the verge of total collapse. Both politically and rationally speaking, we have no reason to continue this war.
 
-**Georg:** Yet it seems our army command is out of control; they are determined to drive this war to its bitter end regardless of the misery and death they're causing. And I have reason to believe the Manus are behind it.
+<strong>Georg:</strong> Yet it seems our army command is out of control; they are determined to drive this war to its bitter end regardless of the misery and death they're causing. And I have reason to believe the Manus are behind it.
 
-**Creius:** I take it Army Command is not aware of your visit then, Mr. Kramer.
+<strong>Creius:</strong> I take it Army Command is not aware of your visit then, Mr. Kramer.
 
-The observation is sharp, to the point, and, quite obviously, correct.
+<em>The observation is sharp, to the point, and, quite obviously, correct.</em>
 
-Perhaps to reassert some authority, the man arches his shoulders back, adopting an almost regal pose.
+<em>Perhaps to reassert some authority, the man arches his shoulders back, adopting an almost regal pose.</em>
 
-**Georg:** I represent the majority of the parliament, sir, as well as the office of the Imperial Chancellor.
+<strong>Georg:</strong> I represent the majority of the parliament, sir, as well as the office of the Imperial Chancellor.
 
-**Georg:** We are united now. All we need is some hard evidence.
+<strong>Georg:</strong> We are united now. All we need is some hard evidence.
 
-**Georg:** If it can be proven to His Imperial Majesty and to the chancellor that Army Command has been infiltrated by this Manus cult, I am certain we will have the authority to end this.
+<strong>Georg:</strong> If it can be proven to His Imperial Majesty and to the chancellor that Army Command has been infiltrated by this Manus cult, I am certain we will have the authority to end this.
 
-**Creius:** So, you're asking me to share the result of my investigation to root out the rotten apples in your army.
+<strong>Creius:</strong> So, you're asking me to share the result of my investigation to root out the rotten apples in your army.
 
-**Georg:** I am, sir. We'll do everything we can to restart the parley once we take control.
+<strong>Georg:</strong> I am, sir. We'll do everything we can to restart the parley once we take control.
 
-His head bows deep and serious, though the sudden winter wind tosses his hair and collar out of place.
+<em>His head bows deep and serious, though the sudden winter wind tosses his hair and collar out of place.</em>
 
-He pulls in a deep breath.
+<em>He pulls in a deep breath.</em>
 
-**Georg:** And we're willing to reach a ceasefire on certain conditions. I assure you I'm not just saying this because of my stance ...
+<strong>Georg:</strong> And we're willing to reach a ceasefire on certain conditions. I assure you I'm not just saying this because of my stance ...
 
-**Georg:** For the sake of my country and its people, this war must be stopped.
+<strong>Georg:</strong> For the sake of my country and its people, this war must be stopped.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Inside the briefcase lies irrefutable evidence that peace is possible.
-
-> **Title card：** A Push for Peace
-
-The stranger studies Marsha again.
-
-**Sentinel**：He that is slow to anger is better than the mighty, and he that ruleth his spirit than he that taketh a city.
-
-**Marsha**：Pardon?
-
-**Sentinel**：You possess remarkable self-control. A trait seldom seen.
-
-A hint of approval, odd and unspoken, leaves Marsha unsure how to react.
-
-**Marsha**：My thanks. But I have a question.
-
-**Sentinel**：As I have one for you.
-
-**Marsha**：Why did you kill the colonel?
-
-**Sentinel**：Answer me likewise: why did you protect him?
-
-Marsha gestures toward the slope to the row of crude headstones filling the ridge.
-
-**Marsha**：We're trying to end the war.
-
-**Sentinel**：And I, as well.
-
-**Marsha**：You seem to mourn the dead, but you don't realize how far you've set us back? We were nearing a ceasefire.
-
-Petals from pale flowers tumble by in the dry wind.
-
-Sentinel leans forward, gently shielding the flowers from the wind with her cloak.
-
-**Sentinel**：Six years, and the war rages still. Do you think ending bloodshed is as simple as to say: 'tis done? Have you any mind of the mission the Foundation pursues here?
-
-**Marsha**：We know it won't be simple.
-
-**Marsha**：Yet each side was open to negotiation. That's why they sent ...
-
-**Sentinel**：Heh.
-
-The chuckle is wry and dark.
-
-**Sentinel**：You placed false hope on Hirschfelder. You invited a wolf into a bed of lambs.
-
-**Sentinel**：You think his death to be the spark of a reignited war, but, even if I had stayed my hand from him, your plans would have been for naught.
-
-**Sentinel**：The Manus scheme and the wicked prosper.
-
-**Marsha**：...!
-
-**Marsha**：Manus Vindictae. You know of their plans? Then, you're claiming that Hirschfelder was a Manus?
-
-She lets the question linger long enough to feel unanswered, then the sniper begins.
-
-**Sentinel**：He is not one of those devils. He is only one tool of many.
-
-**Sentinel**：The Manus offer the gifts of Mammon and Asmodeus: greed and destruction. Hirschfelder was tempted by their technologies and became a willing servant in their schemes.
-
-A groan rises up from the horizon, the sound of distant artillery drumming, throbbing like the heartbeat of a wounded beast.
-
-She raises a second finger.
-
-**Sentinel**：But others serve them unknowing, affected by an arcane skill which clouds their eyes in red mists, driven to blood and glory as a starving dog is to the hunt.
-
-Her eyes shift to the stiff outline of a soldier she knows as Charon.
-
-**Sentinel**：Your commander, Eberhard Braun, bears that mist.
-
-**Charon**：...
-
-It takes a moment for the words to find some impact. When he speaks again, there seems to be a change in his voice.
-
-**Charon**：Then will you see that death comes to him, as you did Hirschfelder?
-
-**Sentinel**：That is not yet certain. I do not kill without purpose.
-
-Charon does not seem to find a reply, his mask concealing any trace of emotion.
-
-**Marsha**：What you just said about the Manus ... Can you confirm any of it?
-
-**Marsha**：The Foundation could make use of any intelligence you have. We may be able to save these peace talks.
-
-**Marsha**：But we will need proof.
-
-**Sentinel**：All is vain. There is nothing new under the sun.
-
-**Sentinel**：When I told my commander about the Manus, all I received for my effort was scorn. Their eyes were not satisfied with seeing, nor their ears with hearing. Kings and generals yet still turn a blind eye to the suffering.
-
-**Sentinel**：If they had a shred of the light of God within them, they would never have pursued this war.
-
-**Sentinel**：As for the Foundation ... That which is crooked cannot be made straight, and what is wanting cannot be numbered. I have no faith in them.
-
-She looks away, pulling her cloak tighter.
-
-**Sentinel**：That is all I have to say.
-
-**Charon**：Spare him.
-
-Charon speaks, the change in his voice now more acute, more vivid, and more personal.
-
-**Charon**：Eberhard Braun. I need you to spare his life.
-
-**Sentinel**：Neither mercy nor vengeance is mine to give.
-
-"It is officially 1920. I wonder at other people's impressions of this war; from what I've seen, <br>there are two contrasting views—though in various forms—one of heroism and the other, sadness."
-
-"There is one truth which I have found bridges both of these visions, <br>despite how cruel it may sound—'This war is the prelude of a new era.'"
-
-"I have to believe that ... Because if this death and destruction so unparalleled in history does not herald change, <br>then there is no hope for humanity."
-
-**Creius**：How bleak.
-
-The leader of the "XII" stands on the streets of Montpaix, looking over where Colonel Hirschfelder was killed.
-
-By the time he arrives, all other military forces have withdrawn. Only the Foundation remains on site to guard the ruins of the town.
-
-**"Officer"**：Blackbird, give me a hand.
-
-**Merel**：As soon as I finish my bread, Beagle.
-
-His team has already begun shoring up the town's defenses. Their line pulled back to just a corner of the street.
-
-**Foundation Security Staff**：There are 122 armed personnel available at your disposal, sir. 23 of them are arcanists.
-
-**Foundation Security Staff**：I've brought you their profiles.
-
-He takes the personnel file from the security staff member, eyes shifting toward the makeshift HQ flying the Foundation flag.
-
-**Creius**：Right then. I'll read through these. Now get back to your position. I need eyes on our command post.
-
-**Foundation Security Staff**：Yes, sir.
-
-The staff member walks away. And in the same moment, a curiously armored field medic approaches.
-
-**Creius**：Marsha, is it?
-
-**Marsha**：You recognize me, Mr. Creius?
-
-**Creius**：I read your report on my way here. You're the one that encountered our sniper. Twice now, I hear.
-
-**Marsha**：Correct. I have some additional details about my encounters. The first is that I appear to have been followed out into the forest the first time. I was warned on my device just after the shooting.
-
-**Creius**：Never mind that. What about the other thing?
-
-**Marsha**：That doesn't concern you? Fine. The other thing is that I have reason to believe our sniper is a Gargoyle.
-
-**Creius**：A Gargoyle?
-
-**Marsha**：There are records of Gargoyles participating in this war as part of arcane skill response units.
-
-**Marsha**：They're able to petrify their bodies at will, making them immune to small-caliber arms, and I believe they're able to render themselves undetectable.
-
-**Creius**：Sounds as if you've fought them before.
-
-The assumption pierces her more cleanly than any bullet, but she forces the emotion down, giving an answer as truthful as she can bear.
-
-**Marsha**：You could say that.
-
-**Creius**：It would go far to explain how she managed to enter Montpaix without being noticed. I'll have to ask HQ to send us a counter-arcanum device.
-
-**Creius**：She shot the colonel, but then slipped out, leaving our own agents unharmed. We can't be sure of anything, but we can't rule out that she may possess reliable intel about the Manus.
-
-Rushed footsteps interrupt Creius's thoughts.
-
-**???**：Mr. Creius?
-
-The newcomer is obviously out of place—the sort of well-dressed that usually comes with fanfare.
-
-**Georg**：I am Georg Kramer from the Inter-Factional Committee. I've come on behalf of the parliament to start another round of negotiation with the Foundation.
-
-**Creius**：Didn't you get the message? The parley has been canceled, Mr. Kramer. Seems there's no more room for negotiations.
-
-**Creius**：My job now is to investigate the possible involvement of Manus Vindictae.
-
-The visitor steps forward. Though he lowers his voice, a trace of urgency and excitement leaks through.
-
-**Georg**：Precisely what I'm here for, sir.
-
-**Georg**：We received a warning from the Foundation that Manus Vindictae has infiltrated our armed forces and is attempting to usurp our rightful authority. I am worried this may be true.
-
-**Georg**：I do not intend to lie, sir; Germany lies on the verge of total collapse. Both politically and rationally speaking, we have no reason to continue this war.
-
-**Georg**：Yet it seems our army command is out of control; they are determined to drive this war to its bitter end regardless of the misery and death they're causing. And I have reason to believe the Manus are behind it.
-
-**Creius**：I take it Army Command is not aware of your visit then, Mr. Kramer.
-
-The observation is sharp, to the point, and, quite obviously, correct.
-
-Perhaps to reassert some authority, the man arches his shoulders back, adopting an almost regal pose.
-
-**Georg**：I represent the majority of the parliament, sir, as well as the office of the Imperial Chancellor.
-
-**Georg**：We are united now. All we need is some hard evidence.
-
-**Georg**：If it can be proven to His Imperial Majesty and to the chancellor that Army Command has been infiltrated by this Manus cult, I am certain we will have the authority to end this.
-
-**Creius**：So, you're asking me to share the result of my investigation to root out the rotten apples in your army.
-
-**Georg**：I am, sir. We'll do everything we can to restart the parley once we take control.
-
-His head bows deep and serious, though the sudden winter wind tosses his hair and collar out of place.
-
-He pulls in a deep breath.
-
-**Georg**：And we're willing to reach a ceasefire on certain conditions. I assure you I'm not just saying this because of my stance ...
-
-**Georg**：For the sake of my country and its people, this war must be stopped.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -2881,573 +1734,284 @@ He pulls in a deep breath.
 > The bullet spares neither the kind nor the cruel; all are caught in the same tragic fate.
 
 <!-- reader-body:start -->
-"In the first three months, I had no idea who I was fighting or what lay on the other side of the trenches. It was as if there were a black wall standing between us and our enemy."
+<em>"In the first three months, I had no idea who I was fighting or what lay on the other side of the trenches. It was as if there were a black wall standing between us and our enemy."</em>
 
-"They could attack at any time. I can't sleep. I don't want to die. I don't want to see their faces. I don't want to know what our enemy looks like. And worst of all, I don't know why."
+<em>"They could attack at any time. I can't sleep. I don't want to die. I don't want to see their faces. I don't want to know what our enemy looks like. And worst of all, I don't know why."</em>
 
-By the time Charon returns to the trenches, the most recent bombardment has already ended. A trench can never really be called calm, but the rattle of machine guns and the crack of rifles slow and fade into the background.
+<em>By the time Charon returns to the trenches, the most recent bombardment has already ended. A trench can never really be called calm, but the rattle of machine guns and the crack of rifles slow and fade into the background.</em>
 
-The shelling hasn't changed much—a few new craters to replace the old ones.
+<em>The shelling hasn't changed much—a few new craters to replace the old ones.</em>
 
-**Erich:** Ah so, you're back, mailman. Tell us, where did you take little Franz?
+<strong>Erich:</strong> Ah so, you're back, mailman. Tell us, where did you take little Franz?
 
-**Charon:** He lies beneath stone in a silent wood and marches no more.
+<strong>Charon:</strong> He lies beneath stone in a silent wood and marches no more.
 
-Erich grunts out a reply. He's standing in Franz's boots—freshly shined.
+<em>Erich grunts out a reply. He's standing in Franz's boots—freshly shined.</em>
 
-**Erich:** Hmph. I bet Mr. Willi you'd take the opportunity to keep walking and never come back. Lucky me.
+<strong>Erich:</strong> Hmph. I bet Mr. Willi you'd take the opportunity to keep walking and never come back. Lucky me.
 
-**Charon:** Where is he?
+<strong>Charon:</strong> Where is he?
 
-**Erich:** He's dead. I guess you'll call me "Mr. Captain" now.
+<strong>Erich:</strong> He's dead. I guess you'll call me "Mr. Captain" now.
 
-Erich casts his eyes to a new crater decorating their trench.
+<em>Erich casts his eyes to a new crater decorating their trench.</em>
 
-**Erich:** He caught a shell. Just like that.
+<strong>Erich:</strong> He caught a shell. Just like that.
 
-Erich's face pales and then runs flush red, throbbing veins straining out along his forehead.
+<em>Erich's face pales and then runs flush red, throbbing veins straining out along his forehead.</em>
 
-**Erich:** Lucky me. Unlucky him. That bastard!
+<strong>Erich:</strong> Lucky me. Unlucky him. That bastard!
 
-He rushes to Charon, grabbing him by the collar.
+<em>He rushes to Charon, grabbing him by the collar.</em>
 
-**Erich:** He died, and now who do I pay up to? Why'd you even bother coming back? We have enough ghosts in this goddamn trench!
+<strong>Erich:</strong> He died, and now who do I pay up to? Why'd you even bother coming back? We have enough ghosts in this goddamn trench!
 
-Erich pulls Charon up and tosses him against the trench wall.
+<em>Erich pulls Charon up and tosses him against the trench wall.</em>
 
-**Erich:** You waltz through here whenever you like just to take away our brothers. You bury them. Why? Why do you get to return and they stay dead? Are you mocking us?
+<strong>Erich:</strong> You waltz through here whenever you like just to take away our brothers. You bury them. Why? Why do you get to return and they stay dead? Are you mocking us?
 
-Charon slumps but does not fall, making no effort to fight against Erich's strength.
+<em>Charon slumps but does not fall, making no effort to fight against Erich's strength.</em>
 
-**Charon:** Death does not mock. Nor can it stop its return. It is as helpless as any other soldier to do his duty.
+<strong>Charon:</strong> Death does not mock. Nor can it stop its return. It is as helpless as any other soldier to do his duty.
 
-**Charon:** What fate lies ahead of us is unknown; its winding path cannot be seen until we step through it. None choose the hour when death finds us.
+<strong>Charon:</strong> What fate lies ahead of us is unknown; its winding path cannot be seen until we step through it. None choose the hour when death finds us.
 
-**Erich:** S\*\*t!
+<strong>Erich:</strong> S\*\*t!
 
-A curse, flat and empty, and just like that, the fire and fury are gone from him.
+<em>A curse, flat and empty, and just like that, the fire and fury are gone from him.</em>
 
-Soldiers walk by, look away, and continue their work. A hundred pairs of eyes, and each of them numb to the chaotic scene.
+<em>Soldiers walk by, look away, and continue their work. A hundred pairs of eyes, and each of them numb to the chaotic scene.</em>
 
-**Erich:** I just want to keep myself in one piece when my time comes. Better make sure I look good for my funeral, alright? Now, off you go.
+<strong>Erich:</strong> I just want to keep myself in one piece when my time comes. Better make sure I look good for my funeral, alright? Now, off you go.
 
-**Spotter:** Sir, there's movement coming from no man's land.
+<strong>Spotter:</strong> Sir, there's movement coming from no man's land.
 
-The spotter interrupts their standoff, handing Erich a trench periscope.
+<em>The spotter interrupts their standoff, handing Erich a trench periscope.</em>
 
-**Erich:** What?
+<strong>Erich:</strong> What?
 
-Erich grabs the scope and crouches up to a nearby parapet.
+<em>Erich grabs the scope and crouches up to a nearby parapet.</em>
 
-**Erich:** Hmm, that's just two soldiers. Could it be a trench raid?
+<strong>Erich:</strong> Hmm, that's just two soldiers. Could it be a trench raid?
 
-**Spotter:** I don't think so, Mr. Captain. Why would they go over the top in broad daylight? Look, they're waving their arms.
+<strong>Spotter:</strong> I don't think so, Mr. Captain. Why would they go over the top in broad daylight? Look, they're waving their arms.
 
-**Erich:** Huh? What are they doing? Wait, their hands are wrapped in bandages.
+<strong>Erich:</strong> Huh? What are they doing? Wait, their hands are wrapped in bandages.
 
-**Spotter:** Is that a problem?
+<strong>Spotter:</strong> Is that a problem?
 
-Erich returns the periscope to the spotter.
+<em>Erich returns the periscope to the spotter.</em>
 
-**Erich:** Keep your eye on them, soldier. I think I know what's going on.
+<strong>Erich:</strong> Keep your eye on them, soldier. I think I know what's going on.
 
-**Charon:** The living walk over dead men's ground.
+<strong>Charon:</strong> The living walk over dead men's ground.
 
-**Erich:** Deserters, I'll bet. I heard some soldiers used to shoot their own palms so they could be sent back to the rear. But they reward that kind of cowardice with bullets nowadays.
+<strong>Erich:</strong> Deserters, I'll bet. I heard some soldiers used to shoot their own palms so they could be sent back to the rear. But they reward that kind of cowardice with bullets nowadays.
 
-**Charon:** Do they come seeking death or life?
+<strong>Charon:</strong> Do they come seeking death or life?
 
-**Erich:** With all the officers keeping their heads low, maybe they decided they don't want to do the punishing themselves? Just kick these poor bastards out of the trench and tell them to walk till they drop.
+<strong>Erich:</strong> With all the officers keeping their heads low, maybe they decided they don't want to do the punishing themselves? Just kick these poor bastards out of the trench and tell them to walk till they drop.
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-Old and new memories intertwine in Charon's mind, forming an incomplete but certain thought.
+<em>Old and new memories intertwine in Charon's mind, forming an incomplete but certain thought.</em>
 
-**Charon:** They do not march to us as warriors but as broken men.
+<strong>Charon:</strong> They do not march to us as warriors but as broken men.
 
-**Erich:** You're right. Pass it down the line. Does anyone here speak French?
+<strong>Erich:</strong> You're right. Pass it down the line. Does anyone here speak French?
 
-**Spotter:** Yes. A little. I took some French back in school.
+<strong>Spotter:</strong> Yes. A little. I took some French back in school.
 
-**Erich:** Hurry, hurry! Say something!
+<strong>Erich:</strong> Hurry, hurry! Say something!
 
-**Spotter:** Yes, Mr. Captain.
+<strong>Spotter:</strong> Yes, Mr. Captain.
 
-The spotter presses his head against the sandbags, trying to project his voice through the firing slit.
+<em>The spotter presses his head against the sandbags, trying to project his voice through the firing slit.</em>
 
-**Spotter:** Hey, you, over there!
+<strong>Spotter:</strong> Hey, you, over there!
 
-**Deserter:** …?!
+<strong>Deserter:</strong> …?!
 
-**Spotter:** Let go of your—er—weapons and ... ah—just come here!
+<strong>Spotter:</strong> Let go of your—er—weapons and ... ah—just come here!
 
-**Spotter:** We ...
+<strong>Spotter:</strong> We ...
 
-**Spotter:** What the ...!
+<strong>Spotter:</strong> What the ...!
 
-**Erich:** Goddamn! Who the hell shot him?
+<strong>Erich:</strong> Goddamn! Who the hell shot him?
 
-Voices carry from around the trench line.
+<em>Voices carry from around the trench line.</em>
 
-**Major Braun:** What are you waiting for, soldier?
+<strong>Major Braun:</strong> What are you waiting for, soldier?
 
-The major's face is ashen and stiff.
+<em>The major's face is ashen and stiff.</em>
 
-**Rudolph:** I killed him.
+<strong>Rudolph:</strong> I killed him.
 
-Rudolph stammers out the words, lying propped up against a sandbag, wisps of gray smoke lingering out from his shaking rifle.
+<em>Rudolph stammers out the words, lying propped up against a sandbag, wisps of gray smoke lingering out from his shaking rifle.</em>
 
-His glasses are thick as a church window, and still he's the best marksman in the company.
+<em>His glasses are thick as a church window, and still he's the best marksman in the company.</em>
 
-**Major Braun:** And the other bastard's still standing! Are you blind?
+<strong>Major Braun:</strong> And the other bastard's still standing! Are you blind?
 
-**Rudolph:** But Mr. Major, he's surrendered. He ... dropped his weapon.
+<strong>Rudolph:</strong> But Mr. Major, he's surrendered. He ... dropped his weapon.
 
-**Major Braun:** It's a trap, you idiot! They have a bomb or some kind of infectious disease!
+<strong>Major Braun:</strong> It's a trap, you idiot! They have a bomb or some kind of infectious disease!
 
-**Major Braun:** Do you want to keep him, soldier? You going to share your rations with him?
+<strong>Major Braun:</strong> Do you want to keep him, soldier? You going to share your rations with him?
 
-**Rudolph:** Mr. Major, we're supposed to accept all prisoners. There are camps to send them to ... or even the safe zone.
+<strong>Rudolph:</strong> Mr. Major, we're supposed to accept all prisoners. There are camps to send them to ... or even the safe zone.
 
-**Rudolph:** ...!
+<strong>Rudolph:</strong> ...!
 
-He pulls his pistol and points it at the marksman's chest.
+<em>He pulls his pistol and points it at the marksman's chest.</em>
 
-**Major Braun:** That was an order, soldier. You are to shoot that foreign devil, or I'll send you out to test if their snipers are as spineless as you are.
+<strong>Major Braun:</strong> That was an order, soldier. You are to shoot that foreign devil, or I'll send you out to test if their snipers are as spineless as you are.
 
-**Rudolph:** I-I ...
+<strong>Rudolph:</strong> I-I ...
 
-**Charon:** Major.
+<strong>Charon:</strong> Major.
 
-Rasping voices ripple down the trench as bodies make way for a figure moving like a charge in slow motion.
+<em>Rasping voices ripple down the trench as bodies make way for a figure moving like a charge in slow motion.</em>
 
-Major Braun turns toward the sound.
+<em>Major Braun turns toward the sound.</em>
 
-**Major Braun:** Charon? What took you so long? Don't you know I could have you shot for dereliction of duty?
+<strong>Major Braun:</strong> Charon? What took you so long? Don't you know I could have you shot for dereliction of duty?
 
-**Charon:** Punish the guilty then, but the man that stands alone is innocent. Spare him.
+<strong>Charon:</strong> Punish the guilty then, but the man that stands alone is innocent. Spare him.
 
-The statement is stunning in its sharpness. Defiance is not a trait Major Braun has come to expect from him.
+<em>The statement is stunning in its sharpness. Defiance is not a trait Major Braun has come to expect from him.</em>
 
-**Major Braun:** You are not entitled to challenge my authority, sergeant.
+<strong>Major Braun:</strong> You are not entitled to challenge my authority, sergeant.
 
-**Charon:** His war is over. His blood should not water these fields.
+<strong>Charon:</strong> His war is over. His blood should not water these fields.
 
-**Major Braun:** Cowards!
+<strong>Major Braun:</strong> Cowards!
 
-Major Braun strides forward in a single step, boots thudding against the trench's wooden planks.
+<em>Major Braun strides forward in a single step, boots thudding against the trench's wooden planks.</em>
 
-**Erich:** Bastard!
+<strong>Erich:</strong> Bastard!
 
-**Major Braun:** You're just like those foreigners, poisoning the hearts of our youth with feckless sentimentality—your weakness, this fatalism—is a plague spreading through our ranks!
+<strong>Major Braun:</strong> You're just like those foreigners, poisoning the hearts of our youth with feckless sentimentality—your weakness, this fatalism—is a plague spreading through our ranks!
 
-**Major Braun:** That man over there is a threat to our fatherland, yet you plead for his life!
+<strong>Major Braun:</strong> That man over there is a threat to our fatherland, yet you plead for his life!
 
-A single unblinking stare sweeps over the gathered soldiers, cowing each man into silence.
+<em>A single unblinking stare sweeps over the gathered soldiers, cowing each man into silence.</em>
 
-**Major Braun:** I won't let this cowardice ruin our nation! We will keep fighting until no man alive stands against us! Only through their blood and our tireless sacrifice will we grow fearless and retrieve the glory of our birthright!
+<strong>Major Braun:</strong> I won't let this cowardice ruin our nation! We will keep fighting until no man alive stands against us! Only through their blood and our tireless sacrifice will we grow fearless and retrieve the glory of our birthright!
 
-**Charon:** There is no glory for the dead, Eberhard. Only suffering, guilt, and regret for those that remain.
+<strong>Charon:</strong> There is no glory for the dead, Eberhard. Only suffering, guilt, and regret for those that remain.
 
-**Charon:** No courage is found in the blood of the innocent, only stains that can never be washed out.
+<strong>Charon:</strong> No courage is found in the blood of the innocent, only stains that can never be washed out.
 
-**Major Braun:** Nonsense!
+<strong>Major Braun:</strong> Nonsense!
 
-**Charon:** I remember, you, Major Braun, my old friend, would never say these things.
+<strong>Charon:</strong> I remember, you, Major Braun, my old friend, would never say these things.
 
-**Charon:** What lies were whispered in your ears by Manus Vindictae?
+<strong>Charon:</strong> What lies were whispered in your ears by Manus Vindictae?
 
-**Major Braun:** Shut up! That's slander! Who told you that?
+<strong>Major Braun:</strong> Shut up! That's slander! Who told you that?
 
-**Charon:** I ... do not slander you, Mr. Major.
+<strong>Charon:</strong> I ... do not slander you, Mr. Major.
 
-**Major Braun:** Explain yourself. Explain all of this!
+<strong>Major Braun:</strong> Explain yourself. Explain all of this!
 
-The man roars, and for a second time, Charon is slammed against the trench wall.
+<em>The man roars, and for a second time, Charon is slammed against the trench wall.</em>
 
-**Major Braun:** Lies—Manus Vindictae—what do you mean?
+<strong>Major Braun:</strong> Lies—Manus Vindictae—what do you mean?
 
-**Charon:** These are not your eyes.
+<strong>Charon:</strong> These are not your eyes.
 
-**Major Braun:** Answer me!
+<strong>Major Braun:</strong> Answer me!
 
-But this man's fire does not temper. It bursts.
+<em>But this man's fire does not temper. It bursts.</em>
 
-Charon reacts too slowly to evade the pistol as it is smashed across his head.
+<em>Charon reacts too slowly to evade the pistol as it is smashed across his head.</em>
 
-**Major Braun:** ...!
+<strong>Major Braun:</strong> ...!
 
-Major Braun's eyes are fixed on the pistol in his hand, anger replaced with shock.
+<em>Major Braun's eyes are fixed on the pistol in his hand, anger replaced with shock.</em>
 
-Charon, now wounded, raises his hand to meet his bowed head. Beneath the "curtain," something seems to crack.
+<em>Charon, now wounded, raises his hand to meet his bowed head. Beneath the "curtain," something seems to crack.</em>
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-**Major Braun:** Raise your head, sergeant.
+<strong>Major Braun:</strong> Raise your head, sergeant.
 
-**Charon:** Eberhard ...
+<strong>Charon:</strong> Eberhard ...
 
-**Major Braun:** Do not call me that! I am your superior officer. Damn! Obey my orders!
+<strong>Major Braun:</strong> Do not call me that! I am your superior officer. Damn! Obey my orders!
 
-**Charon:** It should not have been this way.
+<strong>Charon:</strong> It should not have been this way.
 
-He raises his head. The movement is heavy and labored.
+<em>He raises his head. The movement is heavy and labored.</em>
 
-A hollow and foreboding presence seems to fill the trench around them.
+<em>A hollow and foreboding presence seems to fill the trench around them.</em>
 
-**Major Braun:** Good heavens ...
+<strong>Major Braun:</strong> Good heavens ...
 
-**Charon:** This is not a sight fit for the living, Eberhard.
+<strong>Charon:</strong> This is not a sight fit for the living, Eberhard.
 
-**Charon:** But perhaps you must be reminded.
+<strong>Charon:</strong> But perhaps you must be reminded.
 
-**Major Braun:** No! Your face. Cover it now!
+<strong>Major Braun:</strong> No! Your face. Cover it now!
 
-**Charon:** Do you remember the fear as bombs exploded by our sides, the pain when our brothers moaned out their last breaths? Have you forgotten, or have you only hardened your heart?
+<strong>Charon:</strong> Do you remember the fear as bombs exploded by our sides, the pain when our brothers moaned out their last breaths? Have you forgotten, or have you only hardened your heart?
 
-**Major Braun:** This war is ... \*cough\* sacrifice is necessary for a nation to make progress.
+<strong>Major Braun:</strong> This war is ... \*cough\* sacrifice is necessary for a nation to make progress.
 
-**Major Braun:** Every soldier who has died for the fatherland should feel honored for their sacrifice! You should have been honored, Paul—
+<strong>Major Braun:</strong> Every soldier who has died for the fatherland should feel honored for their sacrifice! You should have been honored, Paul—
 
-**Charon:** We do not speak of sacrifice now.
+<strong>Charon:</strong> We do not speak of sacrifice now.
 
-**Major Braun:** ...!
+<strong>Major Braun:</strong> ...!
 
-**Charon:** Death is not honored—death knows no ceremony, it holds no virtues, it is emptiness and void.
+<strong>Charon:</strong> Death is not honored—death knows no ceremony, it holds no virtues, it is emptiness and void.
 
-**Charon:** You have become so numb to death that you laugh as it walks among us. It is so close to you that you have mistaken it for life, Eberhard.
+<strong>Charon:</strong> You have become so numb to death that you laugh as it walks among us. It is so close to you that you have mistaken it for life, Eberhard.
 
-**Charon:** There is nothing to be gained from this war that will pay for what we have already lost.
+<strong>Charon:</strong> There is nothing to be gained from this war that will pay for what we have already lost.
 
-**Major Braun:** You ... want me dead ... then kill me ... do it.
+<strong>Major Braun:</strong> You ... want me dead ... then kill me ... do it.
 
-**Charon:** Death will not save you, old friend.
+<strong>Charon:</strong> Death will not save you, old friend.
 
-**Charon:** I want you to save yourself.
+<strong>Charon:</strong> I want you to save yourself.
 
-**Major Braun:** I ... Ugh ...
+<strong>Major Braun:</strong> I ... Ugh ...
 
-The other soldiers huddle to the side.
+<em>The other soldiers huddle to the side.</em>
 
-Major Braun collapses to the ground. His eyes swirl and then go blank, looking up and nowhere at the same time. His face is bone white and stiff as a corpse.
+<em>Major Braun collapses to the ground. His eyes swirl and then go blank, looking up and nowhere at the same time. His face is bone white and stiff as a corpse.</em>
 
-Charon kneels over him and closes his eyes. A motion all too familiar to those watching.
+<em>Charon kneels over him and closes his eyes. A motion all too familiar to those watching.</em>
 
-**Erich:** S\*\*t! What the hell just happened?
+<strong>Erich:</strong> S\*\*t! What the hell just happened?
 
-Rudolph peeks out from the crowd, managing a question both timid and brave.
+<em>Rudolph peeks out from the crowd, managing a question both timid and brave.</em>
 
-**Rudolph:** Is Major Braun dead? Charon, you didn't ...
+<strong>Rudolph:</strong> Is Major Braun dead? Charon, you didn't ...
 
-**Erich:** Did you?
+<strong>Erich:</strong> Did you?
 
-Charon stands, deliberately facing away from the crowd, replacing his mask and hood with careful precision.
+<em>Charon stands, deliberately facing away from the crowd, replacing his mask and hood with careful precision.</em>
 
-**Charon:** He will live. We will leave here together.
+<strong>Charon:</strong> He will live. We will leave here together.
 
-**Charon:** You have command, Erich. Make the right choices.
+<strong>Charon:</strong> You have command, Erich. Make the right choices.
 
-**Charon:** I don't want you to see what lies beneath. Please, look away.
+<strong>Charon:</strong> I don't want you to see what lies beneath. Please, look away.
 
-Words bulge at the edge of Erich's lips, but he swallows them back.
+<em>Words bulge at the edge of Erich's lips, but he swallows them back.</em>
 
-All others stand stunned and silent as Charon departs with Major Braun in tow.
+<em>All others stand stunned and silent as Charon departs with Major Braun in tow.</em>
 
-**Erich:** \*tut\*
+<strong>Erich:</strong> \*tut\*
 
-**Erich:** Alright. Someone grab that deserter. I'll search him.
+<strong>Erich:</strong> Alright. Someone grab that deserter. I'll search him.
 
-**Erich:** Show's over. Move it, soldiers! That poor sap is still waiting. Get moving!
+<strong>Erich:</strong> Show's over. Move it, soldiers! That poor sap is still waiting. Get moving!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** The bullet spares neither the kind nor the cruel; all are caught in the same tragic fate.
-
-> **Title card：** Under the Veil
-
-"In the first three months, I had no idea who I was fighting or what lay on the other side of the trenches. <br>It was as if there were a black wall standing between us and our enemy."
-
-"They could attack at any time. I can't sleep. I don't want to die. I don't want to see their faces. I don't want to know what our enemy looks like. And worst of all, I don't know why."
-
-By the time Charon returns to the trenches, the most recent bombardment has already ended. A trench can never really be called calm, but the rattle of machine guns and the crack of rifles slow and fade into the background.
-
-The shelling hasn't changed much—a few new craters to replace the old ones.
-
-**Erich**：Ah so, you're back, mailman. Tell us, where did you take little Franz?
-
-**Charon**：He lies beneath stone in a silent wood and marches no more.
-
-Erich grunts out a reply. He's standing in Franz's boots—freshly shined.
-
-**Erich**：Hmph. I bet Mr. Willi you'd take the opportunity to keep walking and never come back. Lucky me.
-
-**Charon**：Where is he?
-
-**Erich**：He's dead. I guess you'll call me "Mr. Captain" now.
-
-Erich casts his eyes to a new crater decorating their trench.
-
-**Erich**：He caught a shell. Just like that.
-
-Erich's face pales and then runs flush red, throbbing veins straining out along his forehead.
-
-**Erich**：Lucky me. Unlucky him. That bastard!
-
-He rushes to Charon, grabbing him by the collar.
-
-**Erich**：He died, and now who do I pay up to? Why'd you even bother coming back? We have enough ghosts in this goddamn trench!
-
-Erich pulls Charon up and tosses him against the trench wall.
-
-**Erich**：You waltz through here whenever you like just to take away our brothers. You bury them. Why? Why do you get to return and they stay dead? Are you mocking us?
-
-Charon slumps but does not fall, making no effort to fight against Erich's strength.
-
-**Charon**：Death does not mock. Nor can it stop its return. It is as helpless as any other soldier to do his duty.
-
-**Charon**：What fate lies ahead of us is unknown; its winding path cannot be seen until we step through it. None choose the hour when death finds us.
-
-**Erich**：S**t!
-
-A curse, flat and empty, and just like that, the fire and fury are gone from him.
-
-Soldiers walk by, look away, and continue their work. A hundred pairs of eyes, and each of them numb to the chaotic scene.
-
-**Erich**：I just want to keep myself in one piece when my time comes. Better make sure I look good for my funeral, alright? Now, off you go.
-
-**Spotter**：Sir, there's movement coming from no man's land.
-
-The spotter interrupts their standoff, handing Erich a trench periscope.
-
-**Erich**：What?
-
-Erich grabs the scope and crouches up to a nearby parapet.
-
-**Erich**：Hmm, that's just two soldiers. Could it be a trench raid?
-
-**Spotter**：I don't think so, Mr. Captain. Why would they go over the top in broad daylight? Look, they're waving their arms.
-
-**Erich**：Huh? What are they doing? Wait, their hands are wrapped in bandages.
-
-**Spotter**：Is that a problem?
-
-Erich returns the periscope to the spotter.
-
-**Erich**：Keep your eye on them, soldier. I think I know what's going on.
-
-**Charon**：The living walk over dead men's ground.
-
-**Erich**：Deserters, I'll bet. I heard some soldiers used to shoot their own palms so they could be sent back to the rear. But they reward that kind of cowardice with bullets nowadays.
-
-**Charon**：Do they come seeking death or life?
-
-**Erich**：With all the officers keeping their heads low, maybe they decided they don't want to do the punishing themselves? Just kick these poor bastards out of the trench and tell them to walk till they drop.
-
-**Charon**：...
-
-Old and new memories intertwine in Charon's mind, forming an incomplete but certain thought.
-
-**Charon**：They do not march to us as warriors but as broken men.
-
-**Erich**：You're right. Pass it down the line. Does anyone here speak French?
-
-**Spotter**：Yes. A little. I took some French back in school.
-
-**Erich**：Hurry, hurry! Say something!
-
-**Spotter**：Yes, Mr. Captain.
-
-The spotter presses his head against the sandbags, trying to project his voice through the firing slit.
-
-**Spotter**：Hey, you, over there!
-
-**Deserter**：…?!
-
-**Spotter**：Let go of your—er—weapons and ... ah—just come here!
-
-**Spotter**：We ...
-
-**Spotter**：What the ...!
-
-**Erich**：Goddamn! Who the hell shot him?
-
-Voices carry from around the trench line.
-
-**Major Braun**：What are you waiting for, soldier?
-
-The major's face is ashen and stiff.
-
-**Rudolph**：I killed him.
-
-Rudolph stammers out the words, lying propped up against a sandbag, wisps of gray smoke lingering out from his shaking rifle.
-
-His glasses are thick as a church window, and still he's the best marksman in the company.
-
-**Major Braun**：And the other bastard's still standing! Are you blind?
-
-**Rudolph**：But Mr. Major, he's surrendered. He ... dropped his weapon.
-
-**Major Braun**：It's a trap, you idiot! They have a bomb or some kind of infectious disease!
-
-**Major Braun**：Do you want to keep him, soldier? You going to share your rations with him?
-
-**Rudolph**：Mr. Major, we're supposed to accept all prisoners. There are camps to send them to ... or even the safe zone.
-
-**Rudolph**：...!
-
-He pulls his pistol and points it at the marksman's chest.
-
-**Major Braun**：That was an order, soldier. You are to shoot that foreign devil, or I'll send you out to test if their snipers are as spineless as you are.
-
-**Rudolph**：I-I ...
-
-**Charon**：Major.
-
-Rasping voices ripple down the trench as bodies make way for a figure moving like a charge in slow motion.
-
-Major Braun turns toward the sound.
-
-**Major Braun**：Charon? What took you so long? Don't you know I could have you shot for dereliction of duty?
-
-**Charon**：Punish the guilty then, but the man that stands alone is innocent. Spare him.
-
-The statement is stunning in its sharpness. Defiance is not a trait Major Braun has come to expect from him.
-
-**Major Braun**：You are not entitled to challenge my authority, sergeant.
-
-**Charon**：His war is over. His blood should not water these fields.
-
-**Major Braun**：Cowards!
-
-Major Braun strides forward in a single step, boots thudding against the trench's wooden planks.
-
-**Erich**：Bastard!
-
-**Major Braun**：You're just like those foreigners, poisoning the hearts of our youth with feckless sentimentality—your weakness, this fatalism—is a plague spreading through our ranks!
-
-**Major Braun**：That man over there is a threat to our fatherland, yet you plead for his life!
-
-A single unblinking stare sweeps over the gathered soldiers, cowing each man into silence.
-
-**Major Braun**：I won't let this cowardice ruin our nation! We will keep fighting until no man alive stands against us! Only through their blood and our tireless sacrifice will we grow fearless and retrieve the glory of our birthright!
-
-**Charon**：There is no glory for the dead, Eberhard. Only suffering, guilt, and regret for those that remain.
-
-**Charon**：No courage is found in the blood of the innocent, only stains that can never be washed out.
-
-**Major Braun**：Nonsense!
-
-**Charon**：I remember, you, Major Braun, my old friend, would never say these things.
-
-**Charon**：What lies were whispered in your ears by Manus Vindictae?
-
-**Major Braun**：Shut up! That's slander! Who told you that?
-
-**Charon**：I ... do not slander you, Mr. Major.
-
-**Major Braun**：Explain yourself. Explain all of this!
-
-The man roars, and for a second time, Charon is slammed against the trench wall.
-
-**Major Braun**：Lies—Manus Vindictae—what do you mean?
-
-**Charon**：These are not your eyes.
-
-**Major Braun**：Answer me!
-
-But this man's fire does not temper. It bursts.
-
-Charon reacts too slowly to evade the pistol as it is smashed across his head.
-
-**Major Braun**：...!
-
-Major Braun's eyes are fixed on the pistol in his hand, anger replaced with shock.
-
-Charon, now wounded, raises his hand to meet his bowed head. Beneath the "curtain," something seems to crack.
-
-**Charon**：...
-
-**Major Braun**：Raise your head, sergeant.
-
-**Charon**：Eberhard ...
-
-**Major Braun**：Do not call me that! I am your superior officer. Damn! Obey my orders!
-
-**Charon**：It should not have been this way.
-
-He raises his head. The movement is heavy and labored.
-
-A hollow and foreboding presence seems to fill the trench around them.
-
-**Major Braun**：Good heavens ...
-
-**Charon**：This is not a sight fit for the living, Eberhard.
-
-**Charon**：But perhaps you must be reminded.
-
-**Major Braun**：No! Your face. Cover it now!
-
-**Charon**：Do you remember the fear as bombs exploded by our sides, the pain when our brothers moaned out their last breaths? Have you forgotten, or have you only hardened your heart?
-
-**Major Braun**：This war is ... *cough* sacrifice is necessary for a nation to make progress.
-
-**Major Braun**：Every soldier who has died for the fatherland should feel honored for their sacrifice! You should have been honored, Paul—
-
-**Charon**：We do not speak of sacrifice now.
-
-**Major Braun**：...!
-
-**Charon**：Death is not honored—death knows no ceremony, it holds no virtues, it is emptiness and void.
-
-**Charon**：You have become so numb to death that you laugh as it walks among us. It is so close to you that you have mistaken it for life, Eberhard.
-
-**Charon**：There is nothing to be gained from this war that will pay for what we have already lost.
-
-**Major Braun**：You ... want me dead ... then kill me ... do it.
-
-**Charon**：Death will not save you, old friend.
-
-**Charon**：I want you to save yourself.
-
-**Major Braun**：I ... Ugh ...
-
-The other soldiers huddle to the side.
-
-Major Braun collapses to the ground. His eyes swirl and then go blank, looking up and nowhere at the same time. His face is bone white and stiff as a corpse.
-
-Charon kneels over him and closes his eyes. A motion all too familiar to those watching.
-
-**Erich**：S**t! What the hell just happened?
-
-Rudolph peeks out from the crowd, managing a question both timid and brave.
-
-**Rudolph**：Is Major Braun dead? Charon, you didn't ...
-
-**Erich**：Did you?
-
-Charon stands, deliberately facing away from the crowd, replacing his mask and hood with careful precision.
-
-**Charon**：He will live. We will leave here together.
-
-**Charon**：You have command, Erich. Make the right choices.
-
-**Charon**：I don't want you to see what lies beneath. Please, look away.
-
-Words bulge at the edge of Erich's lips, but he swallows them back.
-
-All others stand stunned and silent as Charon departs with Major Braun in tow.
-
-**Erich**：*tut*
-
-**Erich**：Alright. Someone grab that deserter. I'll search him.
-
-**Erich**：Show's over. Move it, soldiers! That poor sap is still waiting. Get moving!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · A Mother's Rage
 
@@ -3491,7 +2055,6 @@ A Mother's Rage
 
 ???: So tell me—please, tell me—to whom this rage should go, and I will take this kitchen knife and plunge it into their heart!
 
-
 ---
 
 <a id="episode-11108"></a>
@@ -3500,482 +2063,238 @@ A Mother's Rage
 > Both life and death are equally insignificant.
 
 <!-- reader-body:start -->
-Heh. Don't worry so much, Paul! We'll find glory on the battlefield! No man can stop us as long as we stick together!
+<em>Heh. Don't worry so much, Paul! We'll find glory on the battlefield! No man can stop us as long as we stick together!</em>
 
-Come on, let's join the war and prove ourselves to Mr. Mühlenberge. Think how proud your parents will be—their son, a war hero!
+<em>Come on, let's join the war and prove ourselves to Mr. Mühlenberge. Think how proud your parents will be—their son, a war hero!</em>
 
-**Paul:** Eberhard!
+<strong>Paul:</strong> Eberhard!
 
-Goddamn! Where's Dieterich?
+<em>Goddamn! Where's Dieterich?</em>
 
-**Paul:** He and Baethke are dead! Grab that gun. We need to go! Move!
+<strong>Paul:</strong> He and Baethke are dead! Grab that gun. We need to go! Move!
 
-Do you think we'll win, Paul?
+<em>Do you think we'll win, Paul?</em>
 
-**Paul:** I don't know, my friend. I think I just want to go home.
+<strong>Paul:</strong> I don't know, my friend. I think I just want to go home.
 
-Dieterich, Baethke, and Elvin ... What did they die for if we just give up?
+<em>Dieterich, Baethke, and Elvin ... What did they die for if we just give up?</em>
 
-Hang in there, Paul! The only way to make their sacrifice count is to win!
+<em>Hang in there, Paul! The only way to make their sacrifice count is to win!</em>
 
-We promised we'd go home together! Paul ... Paul!
+<em>We promised we'd go home together! Paul ... Paul!</em>
 
-**???:** Major, the past is in the past. You can't change anything by letting yourself be overcome by sorrow.
+<strong>???:</strong> Major, the past is in the past. You can't change anything by letting yourself be overcome by sorrow.
 
-**???:** Don't forget that victory is the only thing that matters, and we can give it to you.
+<strong>???:</strong> Don't forget that victory is the only thing that matters, and we can give it to you.
 
-Give it to me? How?
+<em>Give it to me? How?</em>
 
-**???:** I'll make you a true hero, one without fear or hesitation.
+<strong>???:</strong> I'll make you a true hero, one without fear or hesitation.
 
-Smoke and blood fade into the distance.
+<em>Smoke and blood fade into the distance.</em>
 
-Eberhard lies on a wooden board dragged by some unseen force.
+<em>Eberhard lies on a wooden board dragged by some unseen force.</em>
 
-**Eberhard:** \*cough\*
+<strong>Eberhard:</strong> \*cough\*
 
-He swallows air like a drowning man, and immediately the foul stench of decay fills his lungs.
+<em>He swallows air like a drowning man, and immediately the foul stench of decay fills his lungs.</em>
 
-The dragging stops.
+<em>The dragging stops.</em>
 
-**Paul:** You're awake.
+<strong>Paul:</strong> You're awake.
 
-**Eberhard:** Paul?
+<strong>Eberhard:</strong> Paul?
 
-But the man behind the mask says nothing. He only offers a hand.
+<em>But the man behind the mask says nothing. He only offers a hand.</em>
 
-**Eberhard:** Ah. My head ... It hurts.
+<strong>Eberhard:</strong> Ah. My head ... It hurts.
 
-Eberhard struggles to adjust to his surroundings, taking a long time to find focus.
+<em>Eberhard struggles to adjust to his surroundings, taking a long time to find focus.</em>
 
-**Eberhard:** Where are you taking me?
+<strong>Eberhard:</strong> Where are you taking me?
 
-**Paul:** Montpaix. The Foundation may have some cure for the spell you have fallen under.
+<strong>Paul:</strong> Montpaix. The Foundation may have some cure for the spell you have fallen under.
 
-**Eberhard:** No ... No ...
+<strong>Eberhard:</strong> No ... No ...
 
-Still dazed after the ordeal, he can only mutter in denial.
+<em>Still dazed after the ordeal, he can only mutter in denial.</em>
 
-He looks around, searching for something to brace against, eventually finding the ground. He takes off his hat and scratches at his straw-like golden hair.
+<em>He looks around, searching for something to brace against, eventually finding the ground. He takes off his hat and scratches at his straw-like golden hair.</em>
 
-**Eberhard:** I ... Good heavens. What did I do?
+<strong>Eberhard:</strong> I ... Good heavens. What did I do?
 
-He still can't find his breath, each gasp of air only making the choking sensation worse.
+<em>He still can't find his breath, each gasp of air only making the choking sensation worse.</em>
 
-**Eberhard:** That deserter ... I ordered Rudolph to pull the trigger. But I was the one who killed him.
+<strong>Eberhard:</strong> That deserter ... I ordered Rudolph to pull the trigger. But I was the one who killed him.
 
-**Paul:** The other lives. Erich saw to that.
+<strong>Paul:</strong> The other lives. Erich saw to that.
 
-**Eberhard:** He wasn't the only one. So many have died, and I was the one that sent them to their deaths.
+<strong>Eberhard:</strong> He wasn't the only one. So many have died, and I was the one that sent them to their deaths.
 
-Eberhard lowers his head, holding his gaze at a small patch of soil beneath him.
+<em>Eberhard lowers his head, holding his gaze at a small patch of soil beneath him.</em>
 
-Charon watches him, adjusting his dark cloak.
+<em>Charon watches him, adjusting his dark cloak.</em>
 
-**Eberhard:** Do you remember, Paul? There was a poem by Goethe, no, Schiller maybe? Ah, those days at school feel like a fairy tale now.
+<strong>Eberhard:</strong> Do you remember, Paul? There was a poem by Goethe, no, Schiller maybe? Ah, those days at school feel like a fairy tale now.
 
-**Eberhard:** Mr. Mühlenberge asked you and Dieterich to write it out on the blackboard. You two didn't even know where to start. I remember I thought he was going to snap you both in two.
+<strong>Eberhard:</strong> Mr. Mühlenberge asked you and Dieterich to write it out on the blackboard. You two didn't even know where to start. I remember I thought he was going to snap you both in two.
 
-**Eberhard:** Just a few months later, we were here. Dieterich died that very first day.
+<strong>Eberhard:</strong> Just a few months later, we were here. Dieterich died that very first day.
 
-**Eberhard:** ...
+<strong>Eberhard:</strong> ...
 
-**Eberhard:** Do you remember how we cried that night? We thought it would be the saddest day of our lives.
+<strong>Eberhard:</strong> Do you remember how we cried that night? We thought it would be the saddest day of our lives.
 
-**Eberhard:** ...
+<strong>Eberhard:</strong> ...
 
-**Eberhard:** We ran out of tears before anything else.
+<strong>Eberhard:</strong> We ran out of tears before anything else.
 
-**Eberhard:** ...
+<strong>Eberhard:</strong> ...
 
-**Eberhard:** I'm cold, Paul.
+<strong>Eberhard:</strong> I'm cold, Paul.
 
-**Paul:** A fear long absent is growing inside you again. Hold on to it. You'll warm up.
+<strong>Paul:</strong> A fear long absent is growing inside you again. Hold on to it. You'll warm up.
 
-**Eberhard:** ...
+<strong>Eberhard:</strong> ...
 
-Eberhard clenches his teeth and braces himself.
+<em>Eberhard clenches his teeth and braces himself.</em>
 
-**Eberhard:** This is the place you found, isn't it? Where Franz was buried.
+<strong>Eberhard:</strong> This is the place you found, isn't it? Where Franz was buried.
 
-**Paul:** He lies below us.
+<strong>Paul:</strong> He lies below us.
 
-**Eberhard:** There are so many graves, but I'm still alive. Why, Paul, why am I not lying among them?
+<strong>Eberhard:</strong> There are so many graves, but I'm still alive. Why, Paul, why am I not lying among them?
 
-**Paul:** The living speak of luck. The rest are silent.
+<strong>Paul:</strong> The living speak of luck. The rest are silent.
 
-The answer doesn't satisfy, but the lone survivor cannot find a new question. After a long silence, he speaks again.
+<em>The answer doesn't satisfy, but the lone survivor cannot find a new question. After a long silence, he speaks again.</em>
 
-**Eberhard:** I wish I could forget it all now. If I didn't know what happened, I wouldn't—No, no, it's, it's not right for me to ask that ...
+<strong>Eberhard:</strong> I wish I could forget it all now. If I didn't know what happened, I wouldn't—No, no, it's, it's not right for me to ask that ...
 
-**Eberhard:** But I am still alive. Is there anything I can do for them?
+<strong>Eberhard:</strong> But I am still alive. Is there anything I can do for them?
 
-**Paul:** That isn't a question for the dead. I can't tell you what to do, Eberhard.
+<strong>Paul:</strong> That isn't a question for the dead. I can't tell you what to do, Eberhard.
 
-Eberhard reaches into his coat pocket but finds it empty. He stifles a helpless grunt.
+<em>Eberhard reaches into his coat pocket but finds it empty. He stifles a helpless grunt.</em>
 
-**Eberhard:** You mentioned Manus Vindictae.
+<strong>Eberhard:</strong> You mentioned Manus Vindictae.
 
-**Paul:** You remember.
+<strong>Paul:</strong> You remember.
 
-**Eberhard:** ...
+<strong>Eberhard:</strong> ...
 
-**Eberhard:** What about the Foundation? You talked to them too, right? Do you really think they can stop this war?
+<strong>Eberhard:</strong> What about the Foundation? You talked to them too, right? Do you really think they can stop this war?
 
-**Paul:** They pursue peace, but it cannot be found by their efforts alone.
+<strong>Paul:</strong> They pursue peace, but it cannot be found by their efforts alone.
 
-He turns from the hill to the woods. Through the thicket and further lies the town of Montpaix.
+<em>He turns from the hill to the woods. Through the thicket and further lies the town of Montpaix.</em>
 
-Eberhard closes his eyes and waits for his thoughts to settle.
+<em>Eberhard closes his eyes and waits for his thoughts to settle.</em>
 
-**Eberhard:** Come on. Let's go see Montpaix again.
+<strong>Eberhard:</strong> Come on. Let's go see Montpaix again.
 
-**Eberhard:** I was about to pay a visit to Mr. Mühlenberge when someone from Army Command said the colonel wanted to see me.
+<strong>Eberhard:</strong> I was about to pay a visit to Mr. Mühlenberge when someone from Army Command said the colonel wanted to see me.
 
-**Eberhard:** I was taken to a meeting room with many other officers. I recognized them. I knew many had just been promoted like me.
+<strong>Eberhard:</strong> I was taken to a meeting room with many other officers. I recognized them. I knew many had just been promoted like me.
 
-**Eberhard:** Colonel Hirschfelder showed up to give us a speech—yes, yes, the same colonel who was assassinated after the parley.
+<strong>Eberhard:</strong> Colonel Hirschfelder showed up to give us a speech—yes, yes, the same colonel who was assassinated after the parley.
 
-**Eberhard:** "The time has come when our nation calls for heroes," he said, "with our foremost goal to create a prosperous new world for our children."
+<strong>Eberhard:</strong> "The time has come when our nation calls for heroes," he said, "with our foremost goal to create a prosperous new world for our children."
 
-**Eberhard:** "We have fought valiantly, and now the war turns in our favor. We stand but one step away from total victory, yet it is at this very moment that our soldiers have lost their courage."
+<strong>Eberhard:</strong> "We have fought valiantly, and now the war turns in our favor. We stand but one step away from total victory, yet it is at this very moment that our soldiers have lost their courage."
 
-**Eberhard:** "They waste their time looting every barn, cellar, and shed in search of treasure and drink to numb their fears, delaying our operations."
+<strong>Eberhard:</strong> "They waste their time looting every barn, cellar, and shed in search of treasure and drink to numb their fears, delaying our operations."
 
-**Eberhard:** "Their greed and cowardice have spread through our army like a malignant tumor. Fortunately, we have found a cure."
+<strong>Eberhard:</strong> "Their greed and cowardice have spread through our army like a malignant tumor. Fortunately, we have found a cure."
 
-**Eberhard:** "An organization that believes in the promise of our victory has provided us with an extraordinary development ..."
+<strong>Eberhard:</strong> "An organization that believes in the promise of our victory has provided us with an extraordinary development ..."
 
-**Eberhard:** That's all I remember. I don't have a mind for technology, but it just washed the fear off me.
+<strong>Eberhard:</strong> That's all I remember. I don't have a mind for technology, but it just washed the fear off me.
 
-**Eberhard:** Thinking about it now, we must have been like lab rats to them. As soon as they finished their ritual, we became so sure of our victory that we began yelling and singing as one. We were just fresh-faced boys again, thirsty for a war we'd forgotten.
+<strong>Eberhard:</strong> Thinking about it now, we must have been like lab rats to them. As soon as they finished their ritual, we became so sure of our victory that we began yelling and singing as one. We were just fresh-faced boys again, thirsty for a war we'd forgotten.
 
-The hiss of static echoes through the spacious room, then fades.
+<em>The hiss of static echoes through the spacious room, then fades.</em>
 
-**Creius:** I think that's enough for now. That was a recording from a German major we encountered in Montpaix.
+<strong>Creius:</strong> I think that's enough for now. That was a recording from a German major we encountered in Montpaix.
 
-**Creius:** I intend to submit a report with full details, including his entire statement and an explanation for our inquiries.
+<strong>Creius:</strong> I intend to submit a report with full details, including his entire statement and an explanation for our inquiries.
 
-The head of the frontline investigation quiets, awaiting further instructions from the decision makers at the rear.
+<em>The head of the frontline investigation quiets, awaiting further instructions from the decision makers at the rear.</em>
 
-**Z:** Manus Vindictae is moving quicker than any of us could've imagined.
+<strong>Z:</strong> Manus Vindictae is moving quicker than any of us could've imagined.
 
-**Pedra:** But none of these makes sense.
+<strong>Pedra:</strong> But none of these makes sense.
 
-Pedra has returned from the front, still shaken from the assassination attempt.
+<em>Pedra has returned from the front, still shaken from the assassination attempt.</em>
 
-**Pedra:** If they came to this era at the same time as we did, how could they have already infiltrated the military higher-ups in such a short time?
+<strong>Pedra:</strong> If they came to this era at the same time as we did, how could they have already infiltrated the military higher-ups in such a short time?
 
-**Z:** We've already theorized that Arcana may now possess the power to rewrite history.
+<strong>Z:</strong> We've already theorized that Arcana may now possess the power to rewrite history.
 
-**Z:** Which means going forward. Any records from history as we once knew it will be unreliable for estimating their strength.
+<strong>Z:</strong> Which means going forward. Any records from history as we once knew it will be unreliable for estimating their strength.
 
-**Pedra:** ...
+<strong>Pedra:</strong> ...
 
-Pedra falls into heavy silence.
+<em>Pedra falls into heavy silence.</em>
 
-**Constantine:** Pedra, what were the other representatives' opinions concerning Manus Vindictae?
+<strong>Constantine:</strong> Pedra, what were the other representatives' opinions concerning Manus Vindictae?
 
-**Pedra:** They all denied its existence.
+<strong>Pedra:</strong> They all denied its existence.
 
-**Constantine:** I see. It seems as though we're left with no other option but to change policies.
+<strong>Constantine:</strong> I see. It seems as though we're left with no other option but to change policies.
 
-**Pedra:** No. We can't resort to such radical measures.
+<strong>Pedra:</strong> No. We can't resort to such radical measures.
 
-The Doves' representative states his position in advance.
+<em>The Doves' representative states his position in advance.</em>
 
-**Pedra:** The Foundation risks alienating any potential allies if we act too aggressively now. This war will not be the end of our fight. We will need to rely on their cooperation in the future.
+<strong>Pedra:</strong> The Foundation risks alienating any potential allies if we act too aggressively now. This war will not be the end of our fight. We will need to rely on their cooperation in the future.
 
-**Pedra:** And that requires trust and a sense of security.
+<strong>Pedra:</strong> And that requires trust and a sense of security.
 
-**Creius:** On the subject of governments, I have some news to report.
+<strong>Creius:</strong> On the subject of governments, I have some news to report.
 
-Creius's voice resurfaces in the conference hall.
+<em>Creius's voice resurfaces in the conference hall.</em>
 
-**Creius:** A man of the Inter-Factional Committee paid a secret visit to Montpaix, hoping to obtain intel about the Manus.
+<strong>Creius:</strong> A man of the Inter-Factional Committee paid a secret visit to Montpaix, hoping to obtain intel about the Manus.
 
-**Pedra:** A secret visit?
+<strong>Pedra:</strong> A secret visit?
 
-As a fellow politician, Pedra immediately grasps the true intent behind their visit.
+<em>As a fellow politician, Pedra immediately grasps the true intent behind their visit.</em>
 
-**Pedra:** What did they say? Do they intend to use our intel against the heads of their Army Command?
+<strong>Pedra:</strong> What did they say? Do they intend to use our intel against the heads of their Army Command?
 
-**Creius:** You've guessed it. If their government manages to rein in the army, it'll be much easier to reach a ceasefire.
+<strong>Creius:</strong> You've guessed it. If their government manages to rein in the army, it'll be much easier to reach a ceasefire.
 
-**Pedra:** But if anyone were to find out, we might be accused of interfering in their internal affairs. Have you considered that, Creius?
+<strong>Pedra:</strong> But if anyone were to find out, we might be accused of interfering in their internal affairs. Have you considered that, Creius?
 
-**Creius:** Officially, the Foundation never made any contact with their government. All I did was have a candid conversation with a man about my concerns for his people.
+<strong>Creius:</strong> Officially, the Foundation never made any contact with their government. All I did was have a candid conversation with a man about my concerns for his people.
 
-He stresses one key detail.
+<em>He stresses one key detail.</em>
 
-**Creius:** At any rate, they haven't any reason to expose their cooperation with us.
+<strong>Creius:</strong> At any rate, they haven't any reason to expose their cooperation with us.
 
-**Pedra:** There are simply too many uncertainties to consider.
+<strong>Pedra:</strong> There are simply too many uncertainties to consider.
 
-The politician, accustomed to checks and balances, catches the implication of a factional dispute.
+<em>The politician, accustomed to checks and balances, catches the implication of a factional dispute.</em>
 
-**Constantine:** History will only be restored to its rightful track if the peaceful factions on each side can rise to power and stop this war. This has been our goal from the beginning.
+<strong>Constantine:</strong> History will only be restored to its rightful track if the peaceful factions on each side can rise to power and stop this war. This has been our goal from the beginning.
 
-**Constantine:** It doesn't matter which era we end up in. We always benefit from a political climate that is friendly to the Foundation. That's undeniable.
+<strong>Constantine:</strong> It doesn't matter which era we end up in. We always benefit from a political climate that is friendly to the Foundation. That's undeniable.
 
-**Constantine:** What do you think, Pedra?
+<strong>Constantine:</strong> What do you think, Pedra?
 
-**Pedra:** ...
+<strong>Pedra:</strong> ...
 
-He removes his glasses and rubs his eyes.
+<em>He removes his glasses and rubs his eyes.</em>
 
-**Pedra:** I might be able to persuade some of the other Committee members to support this proposal. If we're certain of this course of action, then we'll have to provide intel to those seeking peace in all governments involved.
+<strong>Pedra:</strong> I might be able to persuade some of the other Committee members to support this proposal. If we're certain of this course of action, then we'll have to provide intel to those seeking peace in all governments involved.
 
-**Constantine:** Good. No faction should put their own goals above those of the Foundation's.
+<strong>Constantine:</strong> Good. No faction should put their own goals above those of the Foundation's.
 
-**Constantine:** We'll need more to verify that major's statement. Send investigators to search other regions and report everything they see. Creius, continue your investigation. Follow every possible lead.
+<strong>Constantine:</strong> We'll need more to verify that major's statement. Send investigators to search other regions and report everything they see. Creius, continue your investigation. Follow every possible lead.
 
-**Creius:** Understood. We'll dig up whatever they have buried.
+<strong>Creius:</strong> Understood. We'll dig up whatever they have buried.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Both life and death are equally insignificant.
-
-> **Title card：** Death of the Young
-
-**Eberhard**：Heh. Don't worry so much, Paul! We'll find glory on the battlefield! No man can stop us as long as we stick together!
-
-**Eberhard**：Come on, let's join the war and prove ourselves to Mr. Mühlenberge. Think how proud your parents will be—their son, <br>a war hero!
-
-**Paul**：Eberhard!
-
-**Eberhard**：Goddamn! Where's Dieterich?
-
-**Paul**：He and Baethke are dead! Grab that gun. We need to go! Move!
-
-**Eberhard**：Do you think we'll win, Paul?
-
-**Paul**：I don't know, my friend. I think I just want to go home.
-
-**Eberhard**：Dieterich, Baethke, and Elvin ... What did they die for if we just give up?
-
-**Eberhard**：Hang in there, Paul! The only way to make their sacrifice count is to win!
-
-**Eberhard**：We promised we'd go home together! Paul ... Paul!
-
-**???**：Major, the past is in the past. You can't change anything by letting yourself be overcome by sorrow.
-
-**???**：Don't forget that victory is the only thing that matters, and we can give it to you.
-
-**Eberhard**：Give it to me? How?
-
-**???**：I'll make you a true hero, one without fear or hesitation.
-
-Smoke and blood fade into the distance.
-
-Eberhard lies on a wooden board dragged by some unseen force.
-
-**Eberhard**：*cough*
-
-He swallows air like a drowning man, and immediately the foul stench of decay fills his lungs.
-
-The dragging stops.
-
-**Paul**：You're awake.
-
-**Eberhard**：Paul?
-
-But the man behind the mask says nothing. He only offers a hand.
-
-**Eberhard**：Ah. My head ... It hurts.
-
-Eberhard struggles to adjust to his surroundings, taking a long time to find focus.
-
-**Eberhard**：Where are you taking me?
-
-**Paul**：Montpaix. The Foundation may have some cure for the spell you have fallen under.
-
-**Eberhard**：No ... No ...
-
-Still dazed after the ordeal, he can only mutter in denial.
-
-He looks around, searching for something to brace against, eventually finding the ground. He takes off his hat and scratches at his straw-like golden hair.
-
-**Eberhard**：I ... Good heavens. What did I do?
-
-He still can't find his breath, each gasp of air only making the choking sensation worse.
-
-**Eberhard**：That deserter ... I ordered Rudolph to pull the trigger. But I was the one who killed him.
-
-**Paul**：The other lives. Erich saw to that.
-
-**Eberhard**：He wasn't the only one. So many have died, and I was the one that sent them to their deaths.
-
-Eberhard lowers his head, holding his gaze at a small patch of soil beneath him.
-
-Charon watches him, adjusting his dark cloak.
-
-**Eberhard**：Do you remember, Paul? There was a poem by Goethe, no, Schiller maybe? Ah, those days at school feel like a fairy tale now.
-
-**Eberhard**：Mr. Mühlenberge asked you and Dieterich to write it out on the blackboard. You two didn't even know where to start. I remember I thought he was going to snap you both in two.
-
-**Eberhard**：Just a few months later, we were here. Dieterich died that very first day.
-
-**Eberhard**：...
-
-**Eberhard**：Do you remember how we cried that night? We thought it would be the saddest day of our lives.
-
-**Eberhard**：...
-
-**Eberhard**：We ran out of tears before anything else.
-
-**Eberhard**：...
-
-**Eberhard**：I'm cold, Paul.
-
-**Paul**：A fear long absent is growing inside you again. Hold on to it. You'll warm up.
-
-**Eberhard**：...
-
-Eberhard clenches his teeth and braces himself.
-
-**Eberhard**：This is the place you found, isn't it? Where Franz was buried.
-
-**Paul**：He lies below us.
-
-**Eberhard**：There are so many graves, but I'm still alive. Why, Paul, why am I not lying among them?
-
-**Paul**：The living speak of luck. The rest are silent.
-
-The answer doesn't satisfy, but the lone survivor cannot find a new question. After a long silence, he speaks again.
-
-**Eberhard**：I wish I could forget it all now. If I didn't know what happened, I wouldn't—No, no, it's, it's not right for me to ask that ...
-
-**Eberhard**：But I am still alive. Is there anything I can do for them?
-
-**Paul**：That isn't a question for the dead. I can't tell you what to do, Eberhard.
-
-Eberhard reaches into his coat pocket but finds it empty. He stifles a helpless grunt.
-
-**Eberhard**：You mentioned Manus Vindictae.
-
-**Paul**：You remember.
-
-**Eberhard**：...
-
-**Eberhard**：What about the Foundation? You talked to them too, right? Do you really think they can stop this war?
-
-**Paul**：They pursue peace, but it cannot be found by their efforts alone.
-
-He turns from the hill to the woods. Through the thicket and further lies the town of Montpaix.
-
-Eberhard closes his eyes and waits for his thoughts to settle.
-
-**Eberhard**：Come on. Let's go see Montpaix again.
-
-**Eberhard**：I was about to pay a visit to Mr. Mühlenberge when someone from Army Command said the colonel wanted to see me.
-
-**Eberhard**：I was taken to a meeting room with many other officers. I recognized them. I knew many had just been promoted like me.
-
-**Eberhard**：Colonel Hirschfelder showed up to give us a speech—yes, yes, the same colonel who was assassinated after the parley.
-
-**Eberhard**："The time has come when our nation calls for heroes," he said, "with our foremost goal to create a prosperous new world for our children."
-
-**Eberhard**："We have fought valiantly, and now the war turns in our favor. We stand but one step away from total victory, yet it is at this very moment that our soldiers have lost their courage."
-
-**Eberhard**："They waste their time looting every barn, cellar, and shed in search of treasure and drink to numb their fears, delaying our operations."
-
-**Eberhard**："Their greed and cowardice have spread through our army like a malignant tumor. Fortunately, we have found a cure."
-
-**Eberhard**："An organization that believes in the promise of our victory has provided us with an extraordinary development ..."
-
-**Eberhard**：That's all I remember. I don't have a mind for technology, but it just washed the fear off me.
-
-**Eberhard**：Thinking about it now, we must have been like lab rats to them. As soon as they finished their ritual, we became so sure of our victory that we began yelling and singing as one. We were just fresh-faced boys again, thirsty for a war we'd forgotten.
-
-The hiss of static echoes through the spacious room, then fades.
-
-**Creius**：I think that's enough for now. That was a recording from a German major we encountered in Montpaix.
-
-**Creius**：I intend to submit a report with full details, including his entire statement and an explanation for our inquiries.
-
-The head of the frontline investigation quiets, awaiting further instructions from the decision makers at the rear.
-
-**Z**：Manus Vindictae is moving quicker than any of us could've imagined.
-
-**Pedra**：But none of these makes sense.
-
-Pedra has returned from the front, still shaken from the assassination attempt.
-
-**Pedra**：If they came to this era at the same time as we did, how could they have already infiltrated the military higher-ups in such a short time?
-
-**Z**：We've already theorized that Arcana may now possess the power to rewrite history.
-
-**Z**：Which means going forward. Any records from history as we once knew it will be unreliable for estimating their strength.
-
-**Pedra**：...
-
-Pedra falls into heavy silence.
-
-**Constantine**：Pedra, what were the other representatives' opinions concerning Manus Vindictae?
-
-**Pedra**：They all denied its existence.
-
-**Constantine**：I see. It seems as though we're left with no other option but to change policies.
-
-**Pedra**：No. We can't resort to such radical measures.
-
-The Doves' representative states his position in advance.
-
-**Pedra**：The Foundation risks alienating any potential allies if we act too aggressively now. This war will not be the end of our fight. We will need to rely on their cooperation in the future.
-
-**Pedra**：And that requires trust and a sense of security.
-
-**Creius**：On the subject of governments, I have some news to report.
-
-Creius's voice resurfaces in the conference hall.
-
-**Creius**：A man of the Inter-Factional Committee paid a secret visit to Montpaix, hoping to obtain intel about the Manus.
-
-**Pedra**：A secret visit?
-
-As a fellow politician, Pedra immediately grasps the true intent behind their visit.
-
-**Pedra**：What did they say? Do they intend to use our intel against the heads of their Army Command?
-
-**Creius**：You've guessed it. If their government manages to rein in the army, it'll be much easier to reach a ceasefire.
-
-**Pedra**：But if anyone were to find out, we might be accused of interfering in their internal affairs. Have you considered that, Creius?
-
-**Creius**：Officially, the Foundation never made any contact with their government. All I did was have a candid conversation with a man about my concerns for his people.
-
-He stresses one key detail.
-
-**Creius**：At any rate, they haven't any reason to expose their cooperation with us.
-
-**Pedra**：There are simply too many uncertainties to consider.
-
-The politician, accustomed to checks and balances, catches the implication of a factional dispute.
-
-**Constantine**：History will only be restored to its rightful track if the peaceful factions on each side can rise to power and stop this war. This has been our goal from the beginning.
-
-**Constantine**：It doesn't matter which era we end up in. We always benefit from a political climate that is friendly to the Foundation. That's undeniable.
-
-**Constantine**：What do you think, Pedra?
-
-**Pedra**：...
-
-He removes his glasses and rubs his eyes.
-
-**Pedra**：I might be able to persuade some of the other Committee members to support this proposal. If we're certain of this course of action, then we'll have to provide intel to those seeking peace in all governments involved.
-
-**Constantine**：Good. No faction should put their own goals above those of the Foundation's.
-
-**Constantine**：We'll need more to verify that major's statement. Send investigators to search other regions and report everything they see. Creius, continue your investigation. Follow every possible lead.
-
-**Creius**：Understood. We'll dig up whatever they have buried.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -3987,195 +2306,191 @@ He removes his glasses and rubs his eyes.
 <!-- reader-body:start -->
 Depths of the Forest
 
+<em>Night falls, and creatures stir.</em>
 
+<strong>Sentinel:</strong> ...
 
-> **Title card：** Paths Crossed
+<em>Not far away, there is another shadow hiding in the forest. Under the cover of night, perhaps he would be taken for a withered tree trunk.</em>
 
-Night falls, and creatures stir.
+<em>But Gargoyles belong to the night. They recognize one another with ease in the dimness.</em>
 
-**Sentinel:** ...
+<strong>???:</strong> A man is proclaimed guilty, and for this he is condemned to death, denied even the justice of a trial. His execution came as a wind, silencing him ere he might utter a word of repentance.
 
-Not far away, there is another shadow hiding in the forest. Under the cover of night, perhaps he would be taken for a withered tree trunk.
+<strong>???:</strong> And this thou wouldst call righteousness?
 
-But Gargoyles belong to the night. They recognize one another with ease in the dimness.
+<strong>Sentinel:</strong> Leave me be, Ladislas.
 
-**???:** A man is proclaimed guilty, and for this he is condemned to death, denied even the justice of a trial. His execution came as a wind, silencing him ere he might utter a word of repentance.
+<em>She shrugs the heavy question off.</em>
 
-**???:** And this thou wouldst call righteousness?
+<strong>Ladislas:</strong> Hast thou reflected on thine actions? Meeting eye for eye and tooth for tooth. Is it justice or vengeance still?
 
-**Sentinel:** Leave me be, Ladislas.
+<strong>Sentinel:</strong> Do you think so little of me? That I would call it "justice" even were it not so? Blame me then, cousin. Damn and condemn me. I care not.
 
-She shrugs the heavy question off.
+<strong>Ladislas:</strong> Never would I damn thee, cousin. For it is thy soul for which I am most concerned. I fear it doth wither with every act of malice.
 
-**Ladislas:** Hast thou reflected on thine actions? Meeting eye for eye and tooth for tooth. Is it justice or vengeance still?
+<strong>Ladislas:</strong> Hark and listen well. Dost thou forget the nature of our unholy ancestry? We art the kin of demons. A thousand years hence, and their malevolence yet floweth thickened in our veins, and their whispers pricketh still our ears in the silence.
 
-**Sentinel:** Do you think so little of me? That I would call it "justice" even were it not so? Blame me then, cousin. Damn and condemn me. I care not.
+<strong>Sentinel:</strong> Then answer me this question, dear cousin. You stand before the scales of a balance. On one pan, the lives of ten men, and on the other, a hundred. If you had the power to shift its weight to save the many, would you?
 
-**Ladislas:** Never would I damn thee, cousin. For it is thy soul for which I am most concerned. I fear it doth wither with every act of malice.
+<strong>Ladislas:</strong> A question that is heavy-laced with blasphemies. Hast thou already bent thine ear to the devils' lies?
 
-**Ladislas:** Hark and listen well. Dost thou forget the nature of our unholy ancestry? We art the kin of demons. A thousand years hence, and their malevolence yet floweth thickened in our veins, and their whispers pricketh still our ears in the silence.
+<strong>Sentinel:</strong> Answer me, cousin. Elsewise, there is nothing more that needs be said.
 
-**Sentinel:** Then answer me this question, dear cousin. You stand before the scales of a balance. On one pan, the lives of ten men, and on the other, a hundred. If you had the power to shift its weight to save the many, would you?
+<em>Ladislas furrows his brow and lowers his head, lips motioning the words of a prayer.</em>
 
-**Ladislas:** A question that is heavy-laced with blasphemies. Hast thou already bent thine ear to the devils' lies?
+<strong>Sentinel:</strong> Silence? Are you truly so naive? The scales are lain far heavier for those in the throes of war, yet you have not even the courage to answer a simple question. I'm afraid you have mistaken your weakness for virtue.
 
-**Sentinel:** Answer me, cousin. Elsewise, there is nothing more that needs be said.
+<strong>Sentinel:</strong> Go back to the monastery, Ladislas. This is war, red in tooth and claw, and your heart proves too quick to kindle.
 
-Ladislas furrows his brow and lowers his head, lips motioning the words of a prayer.
+<em>Ladislas vanishes into the dark with a sigh, his form melting into the night.</em>
 
-**Sentinel:** Silence? Are you truly so naive? The scales are lain far heavier for those in the throes of war, yet you have not even the courage to answer a simple question. I'm afraid you have mistaken your weakness for virtue.
+<em>The Gargoyle soldier leans against a tree for a brief rest. In the crook of its branches, she begins to slowly turn to stone.</em>
 
-**Sentinel:** Go back to the monastery, Ladislas. This is war, red in tooth and claw, and your heart proves too quick to kindle.
+<em>You are again at odds, it seems.</em>
 
-Ladislas vanishes into the dark with a sigh, his form melting into the night.
+<em>A voice rings in her ears. It speaks without a source, coming from neither place nor person.</em>
 
-The Gargoyle soldier leans against a tree for a brief rest. In the crook of its branches, she begins to slowly turn to stone.
+<strong>Sentinel:</strong> 'Twas not a battle I sought.
 
-You are again at odds, it seems.
+<em>Our cousin is more learned than either of we two, but he lacks in courage compared to thee—most daring of us all.</em>
 
-A voice rings in her ears. It speaks without a source, coming from neither place nor person.
+<strong>Sentinel:</strong> I do not deny his learnedness. But there are neither letters nor prose that might aid my mission.
 
-**Sentinel:** 'Twas not a battle I sought.
+<em>Thou burnest too short a wick, and the flames of perdition rise to meet thee. I fear for thee, Marie. That thou go forth to a battle that will consume thee, whether in defeat or in triumph.</em>
 
-Our cousin is more learned than either of we two, but he lacks in courage compared to thee—most daring of us all.
+<em>Massel, Anthoine, and Yvonne ... They once promised to return as thou didst. Yet they fell all the same, each after the last. Yvonne was taken before she had even tasted battle.</em>
 
-**Sentinel:** I do not deny his learnedness. But there are neither letters nor prose that might aid my mission.
+<strong>Sentinel:</strong> Let remorse consume me if it must. But God willing, I will see the end of this war first. Ere then, the fear of regret will not stay me.
 
-Thou burnest too short a wick, and the flames of perdition rise to meet thee. I fear for thee, Marie. That thou go forth to a battle that will consume thee, whether in defeat or in triumph.
+<strong>Sentinel:</strong> Not now.
 
-Massel, Anthoine, and Yvonne ... They once promised to return as thou didst. Yet they fell all the same, each after the last. Yvonne was taken before she had even tasted battle.
+<strong>Sentinel:</strong> And perhaps, on that day when peace finally comes, you will return to us?
 
-**Sentinel:** Let remorse consume me if it must. But God willing, I will see the end of this war first. Ere then, the fear of regret will not stay me.
+<em>The voice vanishes in the night's breeze. She would not hear it again this night.</em>
 
-**Sentinel:** Not now.
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** And perhaps, on that day when peace finally comes, you will return to us?
+<em>She shakes off the scales of stone and resumes the march toward her next lead.</em>
 
-The voice vanishes in the night's breeze. She would not hear it again this night.
+<em>Paravyan lays out a local strategic map over the table.</em>
 
-**Sentinel:** ...
+<em>Creius picks up a handful of bullets, placing the first on Montpaix.</em>
 
-She shakes off the scales of stone and resumes the march toward her next lead.
+<strong>Creius:</strong> Major Braun was able to recall some of the locations that may have been used by the Manus. His coordinates aren't what anyone would call precise, so we'd best start searching ASAP.
 
-Paravyan lays out a local strategic map over the table.
+<strong>Creius:</strong> Chester, you'll take the forest. Caspa will be expecting you on the edge.
 
-Creius picks up a handful of bullets, placing the first on Montpaix.
+<em>One bullet stands upright on a spot marked as forest.</em>
 
-**Creius:** Major Braun was able to recall some of the locations that may have been used by the Manus. His coordinates aren't what anyone would call precise, so we'd best start searching ASAP.
+<strong>Investigator I:</strong> On it.
 
-**Creius:** Chester, you'll take the forest. Caspa will be expecting you on the edge.
+<strong>Creius:</strong> Camila, Lee, you'll search from here and move along the river.
 
-One bullet stands upright on a spot marked as forest.
+<strong>Investigator II:</strong> Will get it done, sir.
 
-**Investigator I:** On it.
+<em>Each new order is marked by another round placed upright on the table.</em>
 
-**Creius:** Camila, Lee, you'll search from here and move along the river.
+<strong>Creius:</strong> Charles, Amanda, you're on Hill 299. You'll need to cross no man's land to get there. Make sure you establish your identity with both sides in advance to avoid friendly fire.
 
-**Investigator II:** Will get it done, sir.
+<strong>Investigators:</strong> Understood.
 
-Each new order is marked by another round placed upright on the table.
+<em>...</em>
 
-**Creius:** Charles, Amanda, you're on Hill 299. You'll need to cross no man's land to get there. Make sure you establish your identity with both sides in advance to avoid friendly fire.
+<em>The crowded room empties order by order, bullet by bullet, until only the last round remains.</em>
 
-**Investigators:** Understood.
+<strong>Creius:</strong> Paravyan.
 
-...
+<strong>"Officer":</strong> Yes, sir.
 
-The crowded room empties order by order, bullet by bullet, until only the last round remains.
+<strong>Creius:</strong> I want you on this village. Take Marsha with you. She's a skilled combatant as well as a medic. You can count on each other.
 
-**Creius:** Paravyan.
+<strong>"Officer":</strong> Yes, sir.
 
-**"Officer":** Yes, sir.
+<em>Paravyan exits, leaving one person remaining without orders.</em>
 
-**Creius:** I want you on this village. Take Marsha with you. She's a skilled combatant as well as a medic. You can count on each other.
+<em>The young soldier locks eyes with her superior, an unspoken relief written on her face.</em>
 
-**"Officer":** Yes, sir.
+<strong>Merel:</strong> So, does that mean I'll remain on standby in Montpaix?
 
-Paravyan exits, leaving one person remaining without orders.
+<strong>Creius:</strong> Yes. I need someone coordinating the defense of this town should the Manus attack.
 
-The young soldier locks eyes with her superior, an unspoken relief written on her face.
+<strong>Merel:</strong> Oh. Uhm ...
 
-**Merel:** So, does that mean I'll remain on standby in Montpaix?
-
-**Creius:** Yes. I need someone coordinating the defense of this town should the Manus attack.
-
-**Merel:** Oh. Uhm ...
-
-Relief turns into dread.
+<em>Relief turns into dread.</em>
 
 Abandoned Village
 
-**"Officer":** Is this it?
+<strong>"Officer":</strong> Is this it?
 
-**Marsha:** I believe so. Let's get on with it.
+<strong>Marsha:</strong> I believe so. Let's get on with it.
 
-The village around them still carries the signs of lush wilderness and gentle fields. A place of abundance and safety, once.
+<em>The village around them still carries the signs of lush wilderness and gentle fields. A place of abundance and safety, once.</em>
 
-**"Officer":** Watch my six.
+<strong>"Officer":</strong> Watch my six.
 
-The two draw weapons and enter from the side.
+<em>The two draw weapons and enter from the side.</em>
 
-The investigators are not stopped in any way, and if they hadn't been instructed to do so, they would have just treated this place as another forgotten remnant of better days.
+<em>The investigators are not stopped in any way, and if they hadn't been instructed to do so, they would have just treated this place as another forgotten remnant of better days.</em>
 
-**Marsha:** This place is empty. It's heartbreaking to see it so quiet.
+<strong>Marsha:</strong> This place is empty. It's heartbreaking to see it so quiet.
 
-**"Officer":** We're ahead of schedule. Let's start by checking the houses one by one.
+<strong>"Officer":</strong> We're ahead of schedule. Let's start by checking the houses one by one.
 
-**Marsha:** Good.
+<strong>Marsha:</strong> Good.
 
-**Marsha:** Find anything?
+<strong>Marsha:</strong> Find anything?
 
-**"Officer":** Only some letters I can't read. I guess they didn't have time to post them before they left.
+<strong>"Officer":</strong> Only some letters I can't read. I guess they didn't have time to post them before they left.
 
-**Marsha:** There were some small arms in the basement, all of them older models and rusty. The ammo was damp.
+<strong>Marsha:</strong> There were some small arms in the basement, all of them older models and rusty. The ammo was damp.
 
-Marsha holds her gaze on an empty warehouse.
+<em>Marsha holds her gaze on an empty warehouse.</em>
 
-**Marsha:** This place had to have been looted more than a few times. The only valuables left are the ones too heavy to move.
+<strong>Marsha:</strong> This place had to have been looted more than a few times. The only valuables left are the ones too heavy to move.
 
-**"Officer":** So, basically, there's nothing here. What do the Manus want it for?
+<strong>"Officer":</strong> So, basically, there's nothing here. What do the Manus want it for?
 
-She shakes her head in frustration.
+<em>She shakes her head in frustration.</em>
 
-**Marsha:** I was rushed through the investigator training before being sent to Montpaix.
+<strong>Marsha:</strong> I was rushed through the investigator training before being sent to Montpaix.
 
-**Marsha:** It's possible I missed something.
+<strong>Marsha:</strong> It's possible I missed something.
 
-The young man tries to console her, but his smile is stiff.
+<em>The young man tries to console her, but his smile is stiff.</em>
 
-**"Officer":** Don't worry. You're doing fine. Mr. Creius always says training is no match for experience.
+<strong>"Officer":</strong> Don't worry. You're doing fine. Mr. Creius always says training is no match for experience.
 
-**"Officer":** Blackbird is a prime example, I mean Merel. You met her back in Montpaix.
+<strong>"Officer":</strong> Blackbird is a prime example, I mean Merel. You met her back in Montpaix.
 
-**"Officer":** She's been through all the training the Foundation could throw at her, but she still isn't ready for the battlefield. I probably shouldn't say, but she nearly went mental during the Antarctic operation.
+<strong>"Officer":</strong> She's been through all the training the Foundation could throw at her, but she still isn't ready for the battlefield. I probably shouldn't say, but she nearly went mental during the Antarctic operation.
 
-**Marsha:** The battlefield is crueler than ordinary people can imagine. A few weeks of military training just isn't enough.
+<strong>Marsha:</strong> The battlefield is crueler than ordinary people can imagine. A few weeks of military training just isn't enough.
 
-Paravyan follows the topic and broaches a question he's long been holding back.
+<em>Paravyan follows the topic and broaches a question he's long been holding back.</em>
 
-**"Officer":** So, what's your deal? I know you came from some Order with special arcane training.
+<strong>"Officer":</strong> So, what's your deal? I know you came from some Order with special arcane training.
 
-**"Officer":** You can "freeze" your fear and pain—emotional stuff—during battle until you feel safe?
+<strong>"Officer":</strong> You can "freeze" your fear and pain—emotional stuff—during battle until you feel safe?
 
-**"Officer":** I only skimmed through the briefing. Is that right?
+<strong>"Officer":</strong> I only skimmed through the briefing. Is that right?
 
-**Marsha:** It's more complicated than that. But I'm not sure I'd like to get into it now.
+<strong>Marsha:</strong> It's more complicated than that. But I'm not sure I'd like to get into it now.
 
-**"Officer":** Yeah, sure. Sorry.
+<strong>"Officer":</strong> Yeah, sure. Sorry.
 
-**Marsha:** No need to apologize. Just ... do you think we missed anything?
+<strong>Marsha:</strong> No need to apologize. Just ... do you think we missed anything?
 
-**"Officer":** Well, let's take a minute.
+<strong>"Officer":</strong> Well, let's take a minute.
 
-**"Officer":** What could they even possibly hide here? Arms, chemical weapons, secret files, or gear smuggled back from the future?
+<strong>"Officer":</strong> What could they even possibly hide here? Arms, chemical weapons, secret files, or gear smuggled back from the future?
 
-**Marsha:** I don't know much about Manus Vindictae or the future.
+<strong>Marsha:</strong> I don't know much about Manus Vindictae or the future.
 
-There's a sudden ear-splitting pop, followed by a thundering explosion as rocks spatter across her armor.
+<em>There's a sudden ear-splitting pop, followed by a thundering explosion as rocks spatter across her armor.</em>
 
-**Marsha:** Incoming!
+<strong>Marsha:</strong> Incoming!
 
-**"Officer":** Armored vehicle, 200 meters northwest of the village! Take cover!
+<strong>"Officer":</strong> Armored vehicle, 200 meters northwest of the village! Take cover!
 
 ***
 
@@ -4183,28 +2498,26 @@ COMBAT:
 
 ***
 
-The armor's too thick—we need a higher caliber weapon!
+<em>The armor's too thick—we need a higher caliber weapon!</em>
 
-You retreat. At least one of us needs to make it back to report this.
+<em>You retreat. At least one of us needs to make it back to report this.</em>
 
-On my signal, you run. I'll cover you.
+<em>On my signal, you run. I'll cover you.</em>
 
-\*deafening gunshot\*
+<em>\*deafening gunshot\*</em>
 
-Look out!
+<em>Look out!</em>
 
 ***
 
-Wait ... That wasn't enemy fire.
+<em>Wait ... That wasn't enemy fire.</em>
 
-There's a breach in the armor, see? It's slowing down.
+<em>There's a breach in the armor, see? It's slowing down.</em>
 
-This might be our only chance, Marsha!
+<em>This might be our only chance, Marsha!</em>
 
 ***
 <!-- reader-body:end -->
-
-
 
 ### Trail · The Last Turnip Stew
 
@@ -4240,7 +2553,6 @@ The Last Turnip Stew
 
 ???: With any luck, this place will become your grave by the time the next farce ends.
 
-
 ---
 
 <a id="episode-11110"></a>
@@ -4249,227 +2561,226 @@ The Last Turnip Stew
 > Sounds both gentle and harsh—the whispering wind and rustling grass.
 
 <!-- reader-body:start -->
-Thick, acrid smoke billows from the wreckage of the armored vehicle.
+<em>Thick, acrid smoke billows from the wreckage of the armored vehicle.</em>
 
-**Marsha:** \*cough\*
+<strong>Marsha:</strong> \*cough\*
 
-Marsha braces herself on a pile of debris, all at once letting herself feel the sharp tearing pain in her shoulder.
+<em>Marsha braces herself on a pile of debris, all at once letting herself feel the sharp tearing pain in her shoulder.</em>
 
-**Marsha:** It's over. Someone helped us.
+<strong>Marsha:</strong> It's over. Someone helped us.
 
-**Marsha:** Pa ... Paravyan, are you alright?
+<strong>Marsha:</strong> Pa ... Paravyan, are you alright?
 
-She looks across the road. Just ahead, the young man is pinned under a heavy beam.
+<em>She looks across the road. Just ahead, the young man is pinned under a heavy beam.</em>
 
-**"Officer":** Stay put, Marsha. You're bleeding.
+<strong>"Officer":</strong> Stay put, Marsha. You're bleeding.
 
-**"Officer":** I can ... I can get myself out.
+<strong>"Officer":</strong> I can ... I can get myself out.
 
-Paravyan strains with all his strength but can't move the timber an inch.
+<em>Paravyan strains with all his strength but can't move the timber an inch.</em>
 
-**Marsha:** We're all clear. Let me help you.
+<strong>Marsha:</strong> We're all clear. Let me help you.
 
-**"Officer":** Don't fuss over me. It's just a bit of wood. You need to stay put. Your head and shoulder are bleeding!
+<strong>"Officer":</strong> Don't fuss over me. It's just a bit of wood. You need to stay put. Your head and shoulder are bleeding!
 
-**Marsha:** What? Am I hurt?
+<strong>Marsha:</strong> What? Am I hurt?
 
-Marsha staggers to her feet.
+<em>Marsha staggers to her feet.</em>
 
-**Marsha:** Ugh, I'm feeling faint.
+<strong>Marsha:</strong> Ugh, I'm feeling faint.
 
-She reaches for the top of her head.
+<em>She reaches for the top of her head.</em>
 
-**Marsha:** It seems you're right. I'm bleeding profusely from several wounds. That's what I get for suppressing all my pain.
+<strong>Marsha:</strong> It seems you're right. I'm bleeding profusely from several wounds. That's what I get for suppressing all my pain.
 
-**Marsha:** Ah so, just a little shrapnel. Nothing too serious.
+<strong>Marsha:</strong> Ah so, just a little shrapnel. Nothing too serious.
 
-**"Officer":** Treat your wounds first, Marsha.
+<strong>"Officer":</strong> Treat your wounds first, Marsha.
 
-**Marsha:** Understood.
+<strong>Marsha:</strong> Understood.
 
-She leans back on a pile of fallen bricks, her head swaying until it slumps.
+<em>She leans back on a pile of fallen bricks, her head swaying until it slumps.</em>
 
-**Marsha:** I'll be alright. I just need a little rest.
+<strong>Marsha:</strong> I'll be alright. I just need a little rest.
 
-...
+<em>...</em>
 
-**Marsha:** ...?
+<strong>Marsha:</strong> ...?
 
-Her gaze lifts up to a pair of boots.
+<em>Her gaze lifts up to a pair of boots.</em>
 
-Then, the sizeable barrel of an anti-tank rifle.
+<em>Then, the sizeable barrel of an anti-tank rifle.</em>
 
-**Marsha:** Who ...
+<strong>Marsha:</strong> Who ...
 
-She looks up.
+<em>She looks up.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-**Marsha:** You again ...
+<strong>Marsha:</strong> You again ...
 
-She struggles to her feet.
+<em>She struggles to her feet.</em>
 
-**Sentinel:** Sit.
+<strong>Sentinel:</strong> Sit.
 
-**Marsha:** Um ...
+<strong>Marsha:</strong> Um ...
 
-Her legs buckle, leaving her braced up against the debris.
+<em>Her legs buckle, leaving her braced up against the debris.</em>
 
-**Marsha:** You saved us. Thank you.
+<strong>Marsha:</strong> You saved us. Thank you.
 
-**Sentinel:** What brought you here?
+<strong>Sentinel:</strong> What brought you here?
 
-**Marsha:** Collecting intel on Manus Vindictae.
+<strong>Marsha:</strong> Collecting intel on Manus Vindictae.
 
-**Sentinel:** Have you no reckoning on the danger in this place?
+<strong>Sentinel:</strong> Have you no reckoning on the danger in this place?
 
-**Marsha:** ...
+<strong>Marsha:</strong> ...
 
-Marsha shakes her head.
+<em>Marsha shakes her head.</em>
 
-**Sentinel:** Idiot. You might well have breathed your last in that battle.
+<strong>Sentinel:</strong> Idiot. You might well have breathed your last in that battle.
 
-**???:** Let go!
+<strong>???:</strong> Let go!
 
-**Sentinel:** ...?
+<strong>Sentinel:</strong> ...?
 
-**Marsha:** Who's out there?
+<strong>Marsha:</strong> Who's out there?
 
-Sentinel turns, spotting a figure emerging from the armored vehicle's smoking shell.
+<em>Sentinel turns, spotting a figure emerging from the armored vehicle's smoking shell.</em>
 
-**???:** Let me go! You're gonna get me killed!
+<strong>???:</strong> Let me go! You're gonna get me killed!
 
-At his feet lies a wounded soldier in the same black uniform.
+<em>At his feet lies a wounded soldier in the same black uniform.</em>
 
-**Wounded Soldier:** No! Sterling ... Please ...
+<strong>Wounded Soldier:</strong> No! Sterling ... Please ...
 
-**Wounded Soldier:** ...!
+<strong>Wounded Soldier:</strong> ...!
 
-The wounded man's cries are cut short. Sterling turns two manic bloodshot eyes toward the advancing sniper.
+<em>The wounded man's cries are cut short. Sterling turns two manic bloodshot eyes toward the advancing sniper.</em>
 
-**Sterling:** F\*\*k!
+<strong>Sterling:</strong> F\*\*k!
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-A bullet strikes the Gargoyle clean through her abdomen, but it draws no blood. Instead, chips of stony debris fall out from the wound.
+<em>A bullet strikes the Gargoyle clean through her abdomen, but it draws no blood. Instead, chips of stony debris fall out from the wound.</em>
 
-**Sterling:** What the hell? You goddamn monster!
+<strong>Sterling:</strong> What the hell? You goddamn monster!
 
-The man's eyes go wider still as he turns to flee.
+<em>The man's eyes go wider still as he turns to flee.</em>
 
-**Sentinel:** Heh.
+<strong>Sentinel:</strong> Heh.
 
-She does not give chase. She walks to Paravyan and lifts the beam from his body.
+<em>She does not give chase. She walks to Paravyan and lifts the beam from his body.</em>
 
-**"Officer":** \*cough\*
+<strong>"Officer":</strong> \*cough\*
 
-**"Officer":** Thanks. Who are you? Are you with the Foundation?
+<strong>"Officer":</strong> Thanks. Who are you? Are you with the Foundation?
 
-The young man finds his answer in her grim and stony face.
+<em>The young man finds his answer in her grim and stony face.</em>
 
-**Sentinel:** Stay here and tend to your comrade.
+<strong>Sentinel:</strong> Stay here and tend to your comrade.
 
-**Sentinel:** I will tend to our enemies.
+<strong>Sentinel:</strong> I will tend to our enemies.
 
 Windmill Plain
 
-**Sterling:** \*panting\*
+<strong>Sterling:</strong> \*panting\*
 
-**Eugen:** Are we the only ones left? Where's Kolten?
+<strong>Eugen:</strong> Are we the only ones left? Where's Kolten?
 
-**Sterling:** Dead! Now get the lead out and run!
+<strong>Sterling:</strong> Dead! Now get the lead out and run!
 
-**Sterling:** She's coming at us! She's coming! Shoot her, Eugen, shoot her!
+<strong>Sterling:</strong> She's coming at us! She's coming! Shoot her, Eugen, shoot her!
 
-**Eugen:** I ... I can't see her. Where are we running?
+<strong>Eugen:</strong> I ... I can't see her. Where are we running?
 
-**Sterling:** Look, there's an old mill ahead! We'll regroup there to intercept her—keep running, you idiot!
+<strong>Sterling:</strong> Look, there's an old mill ahead! We'll regroup there to intercept her—keep running, you idiot!
 
-**Eugen:** I see her now. She's there.
+<strong>Eugen:</strong> I see her now. She's there.
 
-**Eugen:** Die!
+<strong>Eugen:</strong> Die!
 
-**Eugen:** Ugh!
+<strong>Eugen:</strong> Ugh!
 
-**Sterling:** You idiot!
+<strong>Sterling:</strong> You idiot!
 
-**Sterling:** Ugh. Ahhhh! My hand!
+<strong>Sterling:</strong> Ugh. Ahhhh! My hand!
 
-An old windmill lies just ahead—refuge, in his panicked mind.
+<em>An old windmill lies just ahead—refuge, in his panicked mind.</em>
 
-**Sterling:** Urgh ... Huff ...
+<strong>Sterling:</strong> Urgh ... Huff ...
 
-**Sentinel:** For the wicked flee, and I pursueth.
+<strong>Sentinel:</strong> For the wicked flee, and I pursueth.
 
-**Sterling:** ...!
+<strong>Sterling:</strong> ...!
 
-Another bullet strikes her shoulder and glances off in another spray of stone.
+<em>Another bullet strikes her shoulder and glances off in another spray of stone.</em>
 
-**Sterling:** Why won't you die? You devil!
+<strong>Sterling:</strong> Why won't you die? You devil!
 
-**Sentinel:** A devil, you call me?
+<strong>Sentinel:</strong> A devil, you call me?
 
-**Sentinel:** What are you, then?
+<strong>Sentinel:</strong> What are you, then?
 
-What hast thou done? The voice of thy brother's blood crieth unto me from the ground.
+<em>What hast thou done? The voice of thy brother's blood crieth unto me from the ground.</em>
 
-**Sentinel:** You who discord between nations and plot schemes for the undoing of man. Who then is your master?
+<strong>Sentinel:</strong> You who discord between nations and plot schemes for the undoing of man. Who then is your master?
 
-She steps closer.
+<em>She steps closer.</em>
 
-**Sentinel:** For if you do the devil's work, are you not a devil like me? I pity you. Repent and you may yet find mercy in the judgment of the Lord.
+<strong>Sentinel:</strong> For if you do the devil's work, are you not a devil like me? I pity you. Repent and you may yet find mercy in the judgment of the Lord.
 
-And now art thou cursed from the earth,
+<em>And now art thou cursed from the earth,</em>
 
-**Sterling:** What the hell do you want? Back off!
+<strong>Sterling:</strong> What the hell do you want? Back off!
 
-**Sentinel:** Sterling, isn't it? You need not fear me. You still have time.
+<strong>Sentinel:</strong> Sterling, isn't it? You need not fear me. You still have time.
 
-**Sterling:** Ahhhhh!
+<strong>Sterling:</strong> Ahhhhh!
 
-Which hath opened her mouth to receive thy brother's blood from thy hand.
+<em>Which hath opened her mouth to receive thy brother's blood from thy hand.</em>
 
-**Sentinel:** Repent, and you may yet be saved. Speak.
+<strong>Sentinel:</strong> Repent, and you may yet be saved. Speak.
 
-**Sterling:** What are you talking about? What do you want from me?
+<strong>Sterling:</strong> What are you talking about? What do you want from me?
 
-When thou tillest the ground, it shall not henceforth yield unto thee her strength.
+<em>When thou tillest the ground, it shall not henceforth yield unto thee her strength.</em>
 
-**Sentinel:** \*coughing\*
+<strong>Sentinel:</strong> \*coughing\*
 
-**Sterling:** ...
+<strong>Sterling:</strong> ...
 
-The soldier tumbles to the ground; as he scrambles, he launches into a desperate prayer.
+<em>The soldier tumbles to the ground; as he scrambles, he launches into a desperate prayer.</em>
 
-**Sentinel:** Answer me. For what purpose does Manus Vindictae drive the world to war and ruin?
+<strong>Sentinel:</strong> Answer me. For what purpose does Manus Vindictae drive the world to war and ruin?
 
-**Sterling:** Mother of Resurrection, the Guiding One ...
+<strong>Sterling:</strong> Mother of Resurrection, the Guiding One ...
 
-**Sentinel:** ...?
+<strong>Sentinel:</strong> ...?
 
-The prayer follows a pattern she knows by heart, yet the name he speaks is strange.
+<em>The prayer follows a pattern she knows by heart, yet the name he speaks is strange.</em>
 
-**Sterling:** Please have mercy on your humble servant. I pray for a miracle—a ladder into your eternal kingdom.
+<strong>Sterling:</strong> Please have mercy on your humble servant. I pray for a miracle—a ladder into your eternal kingdom.
 
-**Sterling:** I hereby offer my life to you. Please save me from desperation and take me to the golden era.
+<strong>Sterling:</strong> I hereby offer my life to you. Please save me from desperation and take me to the golden era.
 
-A fugitive and a vagabond shalt thou be in the earth.
+<em>A fugitive and a vagabond shalt thou be in the earth.</em>
 
-He saves the last bullet for himself.
+<em>He saves the last bullet for himself.</em>
 
-**Sentinel:** ...!
+<strong>Sentinel:</strong> ...!
 
-...
+<em>...</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** A blasphemer to the end.
+<strong>Sentinel:</strong> A blasphemer to the end.
 
-**Marsha:** Ms. Sentinel.
+<strong>Marsha:</strong> Ms. Sentinel.
 
-**Marsha:** Ms. Sentinel!
+<strong>Marsha:</strong> Ms. Sentinel!
 <!-- reader-body:end -->
-
 
 ---
 
@@ -4479,17 +2790,17 @@ He saves the last bullet for himself.
 > No one can make sense of why this war drags on.
 
 <!-- reader-body:start -->
-**Captain:** Fix bayonets!
+<strong>Captain:</strong> Fix bayonets!
 
-**Captain:** For Victory!
+<strong>Captain:</strong> For Victory!
 
-**Captain:** Charge!
+<strong>Captain:</strong> Charge!
 
-**Captain:** Damn! Their cavalry's returned!
+<strong>Captain:</strong> Damn! Their cavalry's returned!
 
-**Captain:** Hold the line! I'll shoot any coward that runs!
+<strong>Captain:</strong> Hold the line! I'll shoot any coward that runs!
 
-**Captain:** You, you're from the Arcane Support Company? Go get that monster!
+<strong>Captain:</strong> You, you're from the Arcane Support Company? Go get that monster!
 
 ***
 
@@ -4497,439 +2808,214 @@ COMBAT:
 
 ***
 
-Damn it! Those accursed knights ...
+<em>Damn it! Those accursed knights ...</em>
 
-...
+<em>...</em>
 
-Calm yourself, Marianne. Steady your breathing ...
+<em>Calm yourself, Marianne. Steady your breathing ...</em>
 
-You need not panic. This will not be the end of you ...
+<em>You need not panic. This will not be the end of you ...</em>
 
 ***
 
-**Knight:** ...
+<strong>Knight:</strong> ...
 
-She can't remember how she did it—perhaps her enemies were as exhausted as she was, or perhaps it was just the devil's luck.
+<em>She can't remember how she did it—perhaps her enemies were as exhausted as she was, or perhaps it was just the devil's luck.</em>
 
-**Arcane Support Soldier:** Ugh!
+<strong>Arcane Support Soldier:</strong> Ugh!
 
-Struggling, fighting purely by instinct, she holds her heavily armored foe at bay.
+<em>Struggling, fighting purely by instinct, she holds her heavily armored foe at bay.</em>
 
-**Knight:** \*cough\*
+<strong>Knight:</strong> \*cough\*
 
-Time crawls to a standstill; her bayonet is stopped mere centimeters from her foe's throat by two armored fists.
+<em>Time crawls to a standstill; her bayonet is stopped mere centimeters from her foe's throat by two armored fists.</em>
 
-Dost thou recall when once, in our youth, we fought over an apple tree?
+<em>Dost thou recall when once, in our youth, we fought over an apple tree?</em>
 
-**Arcane Support Soldier:** Let go of me!
+<strong>Arcane Support Soldier:</strong> Let go of me!
 
-**Knight:** No, damn it!
+<strong>Knight:</strong> No, damn it!
 
-Thou wished to cut its wood and make us a fire to roast a chicken.
+<em>Thou wished to cut its wood and make us a fire to roast a chicken.</em>
 
-**Knight:** Umm ...
+<strong>Knight:</strong> Umm ...
 
-But I rebuked thee. For I believed the tree would bear fruit, and it would be the sweeter bounty of the two.
+<em>But I rebuked thee. For I believed the tree would bear fruit, and it would be the sweeter bounty of the two.</em>
 
-**Arcane Support Soldier:** \*panting\*
+<strong>Arcane Support Soldier:</strong> \*panting\*
 
-Thou didst find a bush with over-ripened berries and hurled them at me, crying that they should serve as my supper, while the chicken would be for thee alone. And I retaliated in kind.
+<em>Thou didst find a bush with over-ripened berries and hurled them at me, crying that they should serve as my supper, while the chicken would be for thee alone. And I retaliated in kind.</em>
 
-**Arcane Support Soldier:** But ...!
+<strong>Arcane Support Soldier:</strong> But ...!
 
-Ere long, we were painted red with juice.
+<em>Ere long, we were painted red with juice.</em>
 
-**Knight:** Ah!
+<strong>Knight:</strong> Ah!
 
-"What a bloody melee we fight!" We laughed as we laid down our arms. What fun we had that day.
+<em>"What a bloody melee we fight!" We laughed as we laid down our arms. What fun we had that day.</em>
 
-**Arcane Support Soldier:** No. I don't want to ...
+<strong>Arcane Support Soldier:</strong> No. I don't want to ...
 
-But the battle thou fightest now shall not end in the gentle smears of red berries. What drives humanity to war? Could it be so different from what drove us to it beneath that apple tree?
+<em>But the battle thou fightest now shall not end in the gentle smears of red berries. What drives humanity to war? Could it be so different from what drove us to it beneath that apple tree?</em>
 
-**Knight:** ...
+<strong>Knight:</strong> ...
 
-I dare not imagine how a slaughter that has claimed the lives of millions could be waged for so small a cause.
+<em>I dare not imagine how a slaughter that has claimed the lives of millions could be waged for so small a cause.</em>
 
-That we should be brought to bloodshed, driven only by the fear of those whom we were taught to despise.
+<em>That we should be brought to bloodshed, driven only by the fear of those whom we were taught to despise.</em>
 
-What immortal hand or eye could frame the cause behind these deadly ends?
+<em>What immortal hand or eye could frame the cause behind these deadly ends?</em>
 
-Thou art more courageous than I, Marie. Never hast thou doubted thy conviction. So tell me, I pray ...
+<em>Thou art more courageous than I, Marie. Never hast thou doubted thy conviction. So tell me, I pray ...</em>
 
-Is there some purpose in the war they now fight?
+<em>Is there some purpose in the war they now fight?</em>
 
-For I see no divine meaning to be found in this killing and dying.
+<em>For I see no divine meaning to be found in this killing and dying.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Small-caliber rounds pose no real threat to her rocky exterior, but that does little to reduce the pain.
+<em>Small-caliber rounds pose no real threat to her rocky exterior, but that does little to reduce the pain.</em>
 
-And healing comes slowly.
+<em>And healing comes slowly.</em>
 
-**Sentinel:** Agnès?
+<strong>Sentinel:</strong> Agnès?
 
-No response. That was expected. But what she had not expected was the next voice.
+<em>No response. That was expected. But what she had not expected was the next voice.</em>
 
-**Marsha:** Who's Agnès?
+<strong>Marsha:</strong> Who's Agnès?
 
-**Sentinel:** She ... Matters not. But what brings you here?
+<strong>Sentinel:</strong> She ... Matters not. But what brings you here?
 
-**Marsha:** I'm taking you somewhere safe. Paravyan—that young man who came with me—is back at the village. He'll continue with our search.
+<strong>Marsha:</strong> I'm taking you somewhere safe. Paravyan—that young man who came with me—is back at the village. He'll continue with our search.
 
-**Marsha:** Before you ask, I'm doing fine. Like you, I'm made of sterner stuff.
+<strong>Marsha:</strong> Before you ask, I'm doing fine. Like you, I'm made of sterner stuff.
 
-She rotates her arm, looking as if her wounds had all but disappeared.
+<em>She rotates her arm, looking as if her wounds had all but disappeared.</em>
 
-**Marsha:** I checked over your wounds, but I have no earthly idea what to do with this gravel. I know how to treat flesh, not stone.
+<strong>Marsha:</strong> I checked over your wounds, but I have no earthly idea what to do with this gravel. I know how to treat flesh, not stone.
 
-**Marsha:** But that wound won't be a problem for you, will it?
+<strong>Marsha:</strong> But that wound won't be a problem for you, will it?
 
-**Sentinel:** No. Ugh ...
+<strong>Sentinel:</strong> No. Ugh ...
 
-Her physical pain is bearable. But the lingering echoes of her nightmare cause her to grit her teeth.
+<em>Her physical pain is bearable. But the lingering echoes of her nightmare cause her to grit her teeth.</em>
 
-**Marsha:** Were you dreaming? It seemed like a nightmare.
+<strong>Marsha:</strong> Were you dreaming? It seemed like a nightmare.
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-She locks her stare forward and away. There's field dressing for the wounds that truly pain her.
+<em>She locks her stare forward and away. There's field dressing for the wounds that truly pain her.</em>
 
-**Marsha:** I don't know if this will help.
+<strong>Marsha:</strong> I don't know if this will help.
 
-She removes her gloves. It's a brisk and almost tender motion,
+<em>She removes her gloves. It's a brisk and almost tender motion,</em>
 
-revealing deep slashing cuts across her palms.
+<em>revealing deep slashing cuts across her palms.</em>
 
-**Sentinel:** ...!
+<strong>Sentinel:</strong> ...!
 
-**Sentinel:** Could it be ... Are you ...
+<strong>Sentinel:</strong> Could it be ... Are you ...
 
-**Marsha:** I am. But that battle is long over. You and I are no longer enemies.
+<strong>Marsha:</strong> I am. But that battle is long over. You and I are no longer enemies.
 
-The howls of their deadly melee still ring in her ears.
+<em>The howls of their deadly melee still ring in her ears.</em>
 
-**Sentinel:** It was a senseless fight. I hurt you.
+<strong>Sentinel:</strong> It was a senseless fight. I hurt you.
 
-**Marsha:** It wasn't your fault.
+<strong>Marsha:</strong> It wasn't your fault.
 
-**Marsha:** In fact, I thank you for it. They thought I died fighting you—I used that as my opportunity to leave.
+<strong>Marsha:</strong> In fact, I thank you for it. They thought I died fighting you—I used that as my opportunity to leave.
 
-**Marsha:** For some time after that, I was with an international rescue team. We came under attack by the Manus for our efforts, but the Foundation intervened.
+<strong>Marsha:</strong> For some time after that, I was with an international rescue team. We came under attack by the Manus for our efforts, but the Foundation intervened.
 
-**Sentinel:** Wait, then you remember me?
+<strong>Sentinel:</strong> Wait, then you remember me?
 
-Marsha nods, a gentle, graceful motion, carrying the reassurance of a doctor at her patient's bedside.
+<em>Marsha nods, a gentle, graceful motion, carrying the reassurance of a doctor at her patient's bedside.</em>
 
-**Marsha:** And you didn't. I was wearing a helmet. But you don't have a face one forgets.
+<strong>Marsha:</strong> And you didn't. I was wearing a helmet. But you don't have a face one forgets.
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** Marianne.
+<strong>Sentinel:</strong> Marianne.
 
-**Marsha:** Hm?
+<strong>Marsha:</strong> Hm?
 
-**Marsha:** Oh, that's your name?
+<strong>Marsha:</strong> Oh, that's your name?
 
-**Marsha:** Marianne. It's lovely.
+<strong>Marsha:</strong> Marianne. It's lovely.
 
-She repeats it, stressing the syllables as if to remember it.
+<em>She repeats it, stressing the syllables as if to remember it.</em>
 
-**Sentinel:** Tell me, then, what do you know about Manus Vindictae?
+<strong>Sentinel:</strong> Tell me, then, what do you know about Manus Vindictae?
 
-**Marsha:** They are a secret organization open to only pure-blooded arcanists. Simply put, their goal is to cause as much chaos as possible and eventually destroy all of human society.
+<strong>Marsha:</strong> They are a secret organization open to only pure-blooded arcanists. Simply put, their goal is to cause as much chaos as possible and eventually destroy all of human society.
 
-**Sentinel:** And this "Mother of Resurrection" is like a god to them?
+<strong>Sentinel:</strong> And this "Mother of Resurrection" is like a god to them?
 
-**Marsha:** Something like that, yes. She died once, but they managed to resurrect her through some awful ritual.
+<strong>Marsha:</strong> Something like that, yes. She died once, but they managed to resurrect her through some awful ritual.
 
-**Sentinel:** A resurrected madwoman?
+<strong>Sentinel:</strong> A resurrected madwoman?
 
-Her disdain curdles into hatred. Fingers clench, like she's trying to crush something in midair.
+<em>Her disdain curdles into hatred. Fingers clench, like she's trying to crush something in midair.</em>
 
-**Sentinel:** Then she is a false prophet, an imposter of the true resurrection.
+<strong>Sentinel:</strong> Then she is a false prophet, an imposter of the true resurrection.
 
-Marsha seizes the opportunity to move to her side.
+<em>Marsha seizes the opportunity to move to her side.</em>
 
-**Marsha:** The war between the Foundation and Manus Vindictae has lasted ages—longer, even, than this war.
+<strong>Marsha:</strong> The war between the Foundation and Manus Vindictae has lasted ages—longer, even, than this war.
 
-**Marsha:** You and the Foundation share the same goals, and the intelligence you gathered may prove crucial for us.
+<strong>Marsha:</strong> You and the Foundation share the same goals, and the intelligence you gathered may prove crucial for us.
 
-**Marsha:** If you would be willing to share it, we may be able to reach a truce sooner. So, please mull it over.
+<strong>Marsha:</strong> If you would be willing to share it, we may be able to reach a truce sooner. So, please mull it over.
 
-Sentinel bows her head, giving her rifle a rough once-over.
+<em>Sentinel bows her head, giving her rifle a rough once-over.</em>
 
-She wipes away some of the blood and dirt that cakes the receiver, then one by one slots new rounds into its magazine.
+<em>She wipes away some of the blood and dirt that cakes the receiver, then one by one slots new rounds into its magazine.</em>
 
-**Sentinel:** My search into Manus Vindictae began at the turn of 1918. Their documents, personal belongings, letters ... I sought and scrounged for every clue that might be found.
+<strong>Sentinel:</strong> My search into Manus Vindictae began at the turn of 1918. Their documents, personal belongings, letters ... I sought and scrounged for every clue that might be found.
 
-**Sentinel:** From these, I learned of their mission to prolong this bloodshed, supplying both sides with arms of dreadful artifice. Then as now, I still do not understand why.
+<strong>Sentinel:</strong> From these, I learned of their mission to prolong this bloodshed, supplying both sides with arms of dreadful artifice. Then as now, I still do not understand why.
 
-**Sentinel:** I brought my evidence before the powers of my nation, but they cared not. So, I spoke out against them, still hoping they might awaken to this madness.
+<strong>Sentinel:</strong> I brought my evidence before the powers of my nation, but they cared not. So, I spoke out against them, still hoping they might awaken to this madness.
 
-**Sentinel:** But my words went unheeded. Worse, they turned against me, hiding even the very name of Manus Vindicate from all their publications and letters.
+<strong>Sentinel:</strong> But my words went unheeded. Worse, they turned against me, hiding even the very name of Manus Vindicate from all their publications and letters.
 
-**Sentinel:** There is no longer any truth in the words they print; only lies meant to stir the pride of youth to deadly, pointless slaughter ... youths who were but children when the war began.
+<strong>Sentinel:</strong> There is no longer any truth in the words they print; only lies meant to stir the pride of youth to deadly, pointless slaughter ... youths who were but children when the war began.
 
-**Sentinel:** That is why I have turned to this—to killing the ones who incited this war. It was the only choice I had left.
+<strong>Sentinel:</strong> That is why I have turned to this—to killing the ones who incited this war. It was the only choice I had left.
 
-**Sentinel:** Perhaps it has all been for naught, but at least I have put deeds to words. What has the Foundation done?
+<strong>Sentinel:</strong> Perhaps it has all been for naught, but at least I have put deeds to words. What has the Foundation done?
 
-The accusation forces her into a stammering defense.
+<em>The accusation forces her into a stammering defense.</em>
 
-**Marsha:** We have done more than you know. But I'm not authorized to tell you.
+<strong>Marsha:</strong> We have done more than you know. But I'm not authorized to tell you.
 
-**Sentinel:** You expect me to offer all I know to you, yet still withhold your trust.
+<strong>Sentinel:</strong> You expect me to offer all I know to you, yet still withhold your trust.
 
-**Marsha:** I'm sorry. No, I suppose that isn't fair of us. If there is anything we can offer in exchange to make a deal, I'll ...
+<strong>Marsha:</strong> I'm sorry. No, I suppose that isn't fair of us. If there is anything we can offer in exchange to make a deal, I'll ...
 
-But her efforts lose steam.
+<em>But her efforts lose steam.</em>
 
-**Marsha:** I'll try my best to honor it. But I can't guarantee anything.
+<strong>Marsha:</strong> I'll try my best to honor it. But I can't guarantee anything.
 
-A cold breeze cuts the stillness between them.
+<em>A cold breeze cuts the stillness between them.</em>
 
-Sentinel lets out a slow and labored breath.
+<em>Sentinel lets out a slow and labored breath.</em>
 
-**Sentinel:** I will give nothing to the Foundation, neither freely nor for any bargain.
+<strong>Sentinel:</strong> I will give nothing to the Foundation, neither freely nor for any bargain.
 
-**Marsha:** ...
+<strong>Marsha:</strong> ...
 
-**Sentinel:** But you, Marsha—you have my trust.
+<strong>Sentinel:</strong> But you, Marsha—you have my trust.
 
-**Marsha:** ...!
+<strong>Marsha:</strong> ...!
 
-Marsha lights up at her patient's declaration.
+<em>Marsha lights up at her patient's declaration.</em>
 
-**Sentinel:** Follow me.
+<strong>Sentinel:</strong> Follow me.
 
-**Marsha:** Oh. Of course!
+<strong>Marsha:</strong> Oh. Of course!
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** No one can make sense of why this war drags on.
-
-### Segment 1 · `script 101114`
-
-> **Title card：** Wounds and Scars
-
-**Captain**：Fix bayonets!
-
-**Captain**：For Victory!
-
-**Captain**：Charge!
-
-**Captain**：Damn! Their cavalry's returned!
-
-**Captain**：Hold the line! I'll shoot any coward that runs!
-
-**Captain**：You, you're from the Arcane Support Company? Go get that monster!
-
-### Segment 2 · `script 101115`
-
-**Knight**：...
-
-She can't remember how she did it—perhaps her enemies were as exhausted as she was, or perhaps it was just the devil's luck.
-
-**Arcane Support Soldier**：Ugh!
-
-Struggling, fighting purely by instinct, she holds her heavily armored foe at bay.
-
-**Knight**：*cough*
-
-Time crawls to a standstill; her bayonet is stopped mere centimeters from her foe's throat by two armored fists.
-
-Dost thou recall when once, in our youth, we fought over an apple tree?
-
-**Arcane Support Soldier**：Let go of me!
-
-**Knight**：No, damn it!
-
-Thou wished to cut its wood and make us a fire to roast a chicken.
-
-**Knight**：Umm ...
-
-But I rebuked thee. For I believed the tree would bear fruit, and it would be the sweeter bounty of the two.
-
-**Arcane Support Soldier**：*panting*
-
-Thou didst find a bush with over-ripened berries and hurled them at me, crying that they should serve as my supper, while the chicken would be for thee alone. And I retaliated in kind.
-
-**Arcane Support Soldier**：But ...!
-
-Ere long, we were painted red with juice.
-
-**Knight**：Ah!
-
-"What a bloody melee we fight!" We laughed as we laid down our arms. What fun we had that day.
-
-**Arcane Support Soldier**：No. I don't want to ...
-
-But the battle thou fightest now shall not end in the gentle smears of red berries. What drives humanity to war? <br>Could it be so different from what drove us to it beneath that apple tree?
-
-**Knight**：...
-
-I dare not imagine how a slaughter that has claimed the lives of millions could be waged for so small a cause.
-
-That we should be brought to bloodshed, driven only by the fear of those whom we were taught to despise.
-
-What immortal hand or eye could frame the cause behind these deadly ends?
-
-Thou art more courageous than I, Marie. Never hast thou doubted thy conviction. So tell me, I pray ...
-
-Is there some purpose in the war they now fight?
-
-For I see no divine meaning to be found in this killing and dying.
-
-**Sentinel**：...
-
-Small-caliber rounds pose no real threat to her rocky exterior, but that does little to reduce the pain.
-
-And healing comes slowly.
-
-**Sentinel**：Agnès?
-
-No response. That was expected. But what she had not expected was the next voice.
-
-**Marsha**：Who's Agnès?
-
-**Sentinel**：She ... Matters not. But what brings you here?
-
-**Marsha**：I'm taking you somewhere safe. Paravyan—that young man who came with me—is back at the village. He'll continue with our search.
-
-**Marsha**：Before you ask, I'm doing fine. Like you, I'm made of sterner stuff.
-
-She rotates her arm, looking as if her wounds had all but disappeared.
-
-**Marsha**：I checked over your wounds, but I have no earthly idea what to do with this gravel. I know how to treat flesh, not stone.
-
-**Marsha**：But that wound won't be a problem for you, will it?
-
-**Sentinel**：No. Ugh ...
-
-Her physical pain is bearable. But the lingering echoes of her nightmare cause her to grit her teeth.
-
-**Marsha**：Were you dreaming? It seemed like a nightmare.
-
-**Sentinel**：...
-
-She locks her stare forward and away. There's field dressing for the wounds that truly pain her.
-
-**Marsha**：I don't know if this will help.
-
-She removes her gloves. It's a brisk and almost tender motion,
-
-revealing deep slashing cuts across her palms.
-
-**Sentinel**：...!
-
-**Sentinel**：Could it be ... Are you ...
-
-**Marsha**：I am. But that battle is long over. You and I are no longer enemies.
-
-The howls of their deadly melee still ring in her ears.
-
-**Sentinel**：It was a senseless fight. I hurt you.
-
-**Marsha**：It wasn't your fault.
-
-**Marsha**：In fact, I thank you for it. They thought I died fighting you—I used that as my opportunity to leave.
-
-**Marsha**：For some time after that, I was with an international rescue team. We came under attack by the Manus for our efforts, but the Foundation intervened.
-
-**Sentinel**：Wait, then you remember me?
-
-Marsha nods, a gentle, graceful motion, carrying the reassurance of a doctor at her patient's bedside.
-
-**Marsha**：And you didn't. I was wearing a helmet. But you don't have a face one forgets.
-
-**Sentinel**：...
-
-**Sentinel**：Marianne.
-
-**Marsha**：Hm?
-
-**Marsha**：Oh, that's your name?
-
-**Marsha**：Marianne. It's lovely.
-
-She repeats it, stressing the syllables as if to remember it.
-
-**Sentinel**：Tell me, then, what do you know about Manus Vindictae?
-
-**Marsha**：They are a secret organization open to only pure-blooded arcanists. Simply put, their goal is to cause as much chaos as possible and eventually destroy all of human society.
-
-**Sentinel**：And this "Mother of Resurrection" is like a god to them?
-
-**Marsha**：Something like that, yes. She died once, but they managed to resurrect her through some awful ritual.
-
-**Sentinel**：A resurrected madwoman?
-
-Her disdain curdles into hatred. Fingers clench, like she's trying to crush something in midair.
-
-**Sentinel**：Then she is a false prophet, an imposter of the true resurrection.
-
-Marsha seizes the opportunity to move to her side.
-
-**Marsha**：The war between the Foundation and Manus Vindictae has lasted ages—longer, even, than this war.
-
-**Marsha**：You and the Foundation share the same goals, and the intelligence you gathered may prove crucial for us.
-
-**Marsha**：If you would be willing to share it, we may be able to reach a truce sooner. So, please mull it over.
-
-Sentinel bows her head, giving her rifle a rough once-over.
-
-She wipes away some of the blood and dirt that cakes the receiver, then one by one slots new rounds into its magazine.
-
-**Sentinel**：My search into Manus Vindictae began at the turn of 1918. Their documents, personal belongings, letters ... I sought and scrounged for every clue that might be found.
-
-**Sentinel**：From these, I learned of their mission to prolong this bloodshed, supplying both sides with arms of dreadful artifice. Then as now, I still do not understand why.
-
-**Sentinel**：I brought my evidence before the powers of my nation, but they cared not. So, I spoke out against them, still hoping they might awaken to this madness.
-
-**Sentinel**：But my words went unheeded. Worse, they turned against me, hiding even the very name of Manus Vindicate from all their publications and letters.
-
-**Sentinel**：There is no longer any truth in the words they print; only lies meant to stir the pride of youth to deadly, pointless slaughter ... youths who were but children when the war began.
-
-**Sentinel**：That is why I have turned to this—to killing the ones who incited this war. It was the only choice I had left.
-
-**Sentinel**：Perhaps it has all been for naught, but at least I have put deeds to words. What has the Foundation done?
-
-The accusation forces her into a stammering defense.
-
-**Marsha**：We have done more than you know. But I'm not authorized to tell you.
-
-**Sentinel**：You expect me to offer all I know to you, yet still withhold your trust.
-
-**Marsha**：I'm sorry. No, I suppose that isn't fair of us. If there is anything we can offer in exchange to make a deal, I'll ...
-
-But her efforts lose steam.
-
-**Marsha**：I'll try my best to honor it. But I can't guarantee anything.
-
-A cold breeze cuts the stillness between them.
-
-Sentinel lets out a slow and labored breath.
-
-**Sentinel**：I will give nothing to the Foundation, neither freely nor for any bargain.
-
-**Marsha**：...
-
-**Sentinel**：But you, Marsha—you have my trust.
-
-**Marsha**：...!
-
-Marsha lights up at her patient's declaration.
-
-**Sentinel**：Follow me.
-
-**Marsha**：Oh. Of course!
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Discipline and Regulations
 
@@ -4941,9 +3027,25 @@ Marsha lights up at her patient's declaration.
 
 Arcane Support Company Special Regulations
 
-1. Respect all comrades equally, regardless of classification. 2. Execute orders exactly; no changes based on divination. 3. Do not neglect conventional science; bullets often outkill arcane powers. 4. You are fully accountable for entities you summon. 5. No mental surveillance, influence, or manipulation of personnel without authorization. 6. No arcane modification of issued equipment without authorization. 7. Conduct spirit contact only with another member present; limit to three minutes. 8. Know the alternative forms of your comrades. 9. Report and secure approval before using large rituals or high-level incantations. 10. Expect enemy arcanists and other supernatural threats during operations.
+1. Respect all comrades equally, regardless of classification.
 
+2. Execute orders exactly; no changes based on divination.
 
+3. Do not neglect conventional science; bullets often outkill arcane powers.
+
+4. You are fully accountable for entities you summon.
+
+5. No mental surveillance, influence, or manipulation of personnel without authorization.
+
+6. No arcane modification of issued equipment without authorization.
+
+7. Conduct spirit contact only with another member present; limit to three minutes.
+
+8. Know the alternative forms of your comrades.
+
+9. Report and secure approval before using large rituals or high-level incantations.
+
+10. Expect enemy arcanists and other supernatural threats during operations.
 
 ---
 
@@ -4955,591 +3057,292 @@ Arcane Support Company Special Regulations
 <!-- reader-body:start -->
 Office, Safe Zone
 
-**Pedra:** An armored vehicle?
+<strong>Pedra:</strong> An armored vehicle?
 
-**Creius:** The driver was a Manus. They're not just supplying the war anymore.
+<strong>Creius:</strong> The driver was a Manus. They're not just supplying the war anymore.
 
-There's a pause before the Hawks' leader speaks through the receiver.
+<em>There's a pause before the Hawks' leader speaks through the receiver.</em>
 
-**Irinei:** What do you think that means, Creius?
+<strong>Irinei:</strong> What do you think that means, Creius?
 
-Both sides are gathered in the same room, listening to the reports from the front lines.
+<em>Both sides are gathered in the same room, listening to the reports from the front lines.</em>
 
-Creius lets out a soft, rueful chuckle, though he does not let it betray the seriousness of his words.
+<em>Creius lets out a soft, rueful chuckle, though he does not let it betray the seriousness of his words.</em>
 
-**Creius:** That the Manus have decided to build themselves an army.
+<strong>Creius:</strong> That the Manus have decided to build themselves an army.
 
-**Irinei:** That seems likely.
+<strong>Irinei:</strong> That seems likely.
 
-**Irinei:** In that case, we must prepare immediately for a response. Zeno's main force is still at the eastern front. They won't be able to reinforce us if anything happens here.
+<strong>Irinei:</strong> In that case, we must prepare immediately for a response. Zeno's main force is still at the eastern front. They won't be able to reinforce us if anything happens here.
 
-**Irinei:** The Foundation will need an army of its own.
+<strong>Irinei:</strong> The Foundation will need an army of its own.
 
-**Pedra:** That's completely irresponsible.
+<strong>Pedra:</strong> That's completely irresponsible.
 
-A calm voice cuts through the speculation.
+<em>A calm voice cuts through the speculation.</em>
 
-**Pedra:** It will only increase the tension on this front, and it directly violates our peace policy.
+<strong>Pedra:</strong> It will only increase the tension on this front, and it directly violates our peace policy.
 
-**Pedra:** Manus Vindictae takes in only pure-blooded arcanists. That doesn't make for a large recruitment pool. It won't be much of an army, really.
+<strong>Pedra:</strong> Manus Vindictae takes in only pure-blooded arcanists. That doesn't make for a large recruitment pool. It won't be much of an army, really.
 
-**Pedra:** To say nothing of the fact that they lack the organization or discipline that is needed for a true large-scale military operation. Armies need human leadership.
+<strong>Pedra:</strong> To say nothing of the fact that they lack the organization or discipline that is needed for a true large-scale military operation. Armies need human leadership.
 
-**Irinei:** You forgot to take Arcana into consideration, Pedra. You don't know what she can do to her followers with her new power.
+<strong>Irinei:</strong> You forgot to take Arcana into consideration, Pedra. You don't know what she can do to her followers with her new power.
 
-**Irinei:** Whatever the case, we cannot take anything for granted. The Foundation will need the strength to defend itself from future attacks by the Manus. If we act quickly, we may even get ahead of things.
+<strong>Irinei:</strong> Whatever the case, we cannot take anything for granted. The Foundation will need the strength to defend itself from future attacks by the Manus. If we act quickly, we may even get ahead of things.
 
-**Pedra:** I'd like to see what the Committee will think of this plan. I hope they'll have a better grasp of the consequences.
+<strong>Pedra:</strong> I'd like to see what the Committee will think of this plan. I hope they'll have a better grasp of the consequences.
 
-**Irinei:** You're not seeing the board, Pedra.
+<strong>Irinei:</strong> You're not seeing the board, Pedra.
 
-The communicator struggles to transmit the two leaders' heated exchange.
+<em>The communicator struggles to transmit the two leaders' heated exchange.</em>
 
-Creius, on the other end, stays quiet, professional, obedient.
+<em>Creius, on the other end, stays quiet, professional, obedient.</em>
 
-Before long, the mediator takes over the line.
+<em>Before long, the mediator takes over the line.</em>
 
-**Constantine:** We can't rule out the possibility of a large-scale conflict. However, the Committee will maintain its peace policy until we have reliable evidence.
+<strong>Constantine:</strong> We can't rule out the possibility of a large-scale conflict. However, the Committee will maintain its peace policy until we have reliable evidence.
 
-**Creius:** And if the worst happens?
+<strong>Creius:</strong> And if the worst happens?
 
-**Constantine:** Then we'll do what we must to survive, even if that means igniting a worldwide war.
+<strong>Constantine:</strong> Then we'll do what we must to survive, even if that means igniting a worldwide war.
 
-**Sentinel:** We have arrived.
+<strong>Sentinel:</strong> We have arrived.
 
 Gargoyle Monastery
 
-**Marsha:** I see ...
+<strong>Marsha:</strong> I see ...
 
-The glow of arcane skills fades as they approach, revealing their hidden sanctuary.
+<em>The glow of arcane skills fades as they approach, revealing their hidden sanctuary.</em>
 
-It is or was an abbey, appropriately gothic, with ornate stone walls rising up to meet the air—its dome long collapsed.
+<em>It is or was an abbey, appropriately gothic, with ornate stone walls rising up to meet the air—its dome long collapsed.</em>
 
-**Marsha:** This monastery ... It's not an arcane creation, is it?
+<strong>Marsha:</strong> This monastery ... It's not an arcane creation, is it?
 
-**Sentinel:** No. It has only been enchanted with our arcane skill "Carthusians."
+<strong>Sentinel:</strong> No. It has only been enchanted with our arcane skill "Carthusians."
 
-**Sentinel:** Beneath its protection, those that dwell here will go unnoticed by any who pass near.
+<strong>Sentinel:</strong> Beneath its protection, those that dwell here will go unnoticed by any who pass near.
 
-**Gargoyle Friar:** ...
+<strong>Gargoyle Friar:</strong> ...
 
-A Gargoyle dressed in friar's robes walks barefoot on the grass. He looks up from his book to meet the new arrivals.
+<em>A Gargoyle dressed in friar's robes walks barefoot on the grass. He looks up from his book to meet the new arrivals.</em>
 
-**Marsha:** Greetings. I'm Marsha, Investigator of the St. Pavlov Foundation.
+<strong>Marsha:</strong> Greetings. I'm Marsha, Investigator of the St. Pavlov Foundation.
 
-The friar nods, offering a smile soft and friendly, then extends a finger and presses it to his lips.
+<em>The friar nods, offering a smile soft and friendly, then extends a finger and presses it to his lips.</em>
 
-**Marsha:** Oh, I see. Have you made a vow of silence?
+<strong>Marsha:</strong> Oh, I see. Have you made a vow of silence?
 
-"Kra-ka—"
+<em>"Kra-ka—"</em>
 
-The sound of breaking rock draws her eyes away.
+<em>The sound of breaking rock draws her eyes away.</em>
 
-**Marsha:** ...?
+<strong>Marsha:</strong> ...?
 
-Beneath a broken narrow window, a stone statue of a woman begins to stir, its surface softening into flesh.
+<em>Beneath a broken narrow window, a stone statue of a woman begins to stir, its surface softening into flesh.</em>
 
-Her face is marked by twisted sorrow as she walks toward Sentinel with an exaggerated gait.
+<em>Her face is marked by twisted sorrow as she walks toward Sentinel with an exaggerated gait.</em>
 
-**Female Gargoyle:** Marie, my sweetie, thou hast returned to us again! But oh! Child, thou needest rest.
+<strong>Female Gargoyle:</strong> Marie, my sweetie, thou hast returned to us again! But oh! Child, thou needest rest.
 
-She just pulls Marianne into a tight embrace and plants a series of deep kisses on her cheeks.
+<em>She just pulls Marianne into a tight embrace and plants a series of deep kisses on her cheeks.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Sentinel endures the affection with as much grit as she did the bullets.
+<em>Sentinel endures the affection with as much grit as she did the bullets.</em>
 
-**Female Gargoyle:** And this is a friend?
+<strong>Female Gargoyle:</strong> And this is a friend?
 
-The woman turns to Marsha, her eyes now pooling with greater sadness.
+<em>The woman turns to Marsha, her eyes now pooling with greater sadness.</em>
 
-**Female Gargoyle:** Oh, poor child.
+<strong>Female Gargoyle:</strong> Oh, poor child.
 
-The hug comes too quick to dodge and too sturdy to resist, pulling Marsha into a breathtaking embrace.
+<em>The hug comes too quick to dodge and too sturdy to resist, pulling Marsha into a breathtaking embrace.</em>
 
-**Marsha:** Ugh ...
+<strong>Marsha:</strong> Ugh ...
 
-One second. Two seconds. Three seconds—
+<em>One second. Two seconds. Three seconds—</em>
 
-The smothering hospitality at last abates, and Marsha takes a deep breath of fresh air, taking in the pleasant scent of grass and wildflowers.
+<em>The smothering hospitality at last abates, and Marsha takes a deep breath of fresh air, taking in the pleasant scent of grass and wildflowers.</em>
 
-**Marsha:** \*panting\*
+<strong>Marsha:</strong> \*panting\*
 
-**Female Gargoyle:** Our Marie hast ever been tireless in her toils. 'Tis a shame that she never permits us to aid her. Am I truly too aged to be of service?
+<strong>Female Gargoyle:</strong> Our Marie hast ever been tireless in her toils. 'Tis a shame that she never permits us to aid her. Am I truly too aged to be of service?
 
-**Female Gargoyle:** Oh, but perhaps my age hath eclipsed my wisdom. For I have thus far been an unwelcoming host. Allow me to brew you some tea.
+<strong>Female Gargoyle:</strong> Oh, but perhaps my age hath eclipsed my wisdom. For I have thus far been an unwelcoming host. Allow me to brew you some tea.
 
-She leaves with singular purpose and surprising speed.
+<em>She leaves with singular purpose and surprising speed.</em>
 
-**Sentinel:** My aunt is a gentle soul. She came by here one year ago, not fearing the danger, saying she must take care of everyone left in the family.
+<strong>Sentinel:</strong> My aunt is a gentle soul. She came by here one year ago, not fearing the danger, saying she must take care of everyone left in the family.
 
-**Sentinel:** That old lump of stone that greeted us came here to take refuge with his brother after they were injured last year.
+<strong>Sentinel:</strong> That old lump of stone that greeted us came here to take refuge with his brother after they were injured last year.
 
-She hangs her head with resignation.
+<em>She hangs her head with resignation.</em>
 
-**Sentinel:** Only a small number of my kind dwell here. Many of us remain divided by the war.
+<strong>Sentinel:</strong> Only a small number of my kind dwell here. Many of us remain divided by the war.
 
-**Sentinel:** Enjoy my aunt's hospitality. I shall go now to collect what you seek.
+<strong>Sentinel:</strong> Enjoy my aunt's hospitality. I shall go now to collect what you seek.
 
-**Marsha:** I'll be here then.
+<strong>Marsha:</strong> I'll be here then.
 
-**Marsha:** ...
+<strong>Marsha:</strong> ...
 
-**Marsha:** Hold on.
+<strong>Marsha:</strong> Hold on.
 
-She lets herself relax only a moment before noticing the stone-faced Gargoyles that look down at her from a dozen perches.
+<em>She lets herself relax only a moment before noticing the stone-faced Gargoyles that look down at her from a dozen perches.</em>
 
-A thought crawls under her skin.
+<em>A thought crawls under her skin.</em>
 
-**Marsha:** Hello?
+<strong>Marsha:</strong> Hello?
 
-She spins around in place, meeting the unblinking eyes of each statue, stopping on the figure of a young girl.
+<em>She spins around in place, meeting the unblinking eyes of each statue, stopping on the figure of a young girl.</em>
 
-The girl's hands cover her face in a mournful pose—the silent tragedy of an endless moment of loss.
+<em>The girl's hands cover her face in a mournful pose—the silent tragedy of an endless moment of loss.</em>
 
-**Marsha:** This is ...
+<strong>Marsha:</strong> This is ...
 
-**???:** Why hath my cousin brought you here?
+<strong>???:</strong> Why hath my cousin brought you here?
 
-A voice calls out behind her, rigid and almost rude.
+<em>A voice calls out behind her, rigid and almost rude.</em>
 
-**Marsha:** Huh?
+<strong>Marsha:</strong> Huh?
 
-A tall, gaunt monk stands in the courtyard.
+<em>A tall, gaunt monk stands in the courtyard.</em>
 
-**???:** You are not one of us. You are a bringer of war in our house of peace. What dost your Foundation seek from our quiet halls?
+<strong>???:</strong> You are not one of us. You are a bringer of war in our house of peace. What dost your Foundation seek from our quiet halls?
 
-There's accusation in the gravelly tone of his voice.
+<em>There's accusation in the gravelly tone of his voice.</em>
 
-**Marsha:** You misunderstand. The Foundation isn't bringing war. We're trying to end it.
+<strong>Marsha:</strong> You misunderstand. The Foundation isn't bringing war. We're trying to end it.
 
-**???:** This war is neither yours nor ours to end.
+<strong>???:</strong> This war is neither yours nor ours to end.
 
-**Marsha:** What are you saying?
+<strong>Marsha:</strong> What are you saying?
 
-**???:** ...
+<strong>???:</strong> ...
 
-The monk falls silent, as if debating whether his next words are worth the effort.
+<em>The monk falls silent, as if debating whether his next words are worth the effort.</em>
 
-His face contorts, becoming an exaggeration of self-righteousness.
+<em>His face contorts, becoming an exaggeration of self-righteousness.</em>
 
-**???:** It has come as a divine punishment for the faithless who have turned from God. Its end will come only with the extinction of civilization.
+<strong>???:</strong> It has come as a divine punishment for the faithless who have turned from God. Its end will come only with the extinction of civilization.
 
-**Marsha:** Sounds like you want everyone—humans and arcanists alike—to suffer and die.
+<strong>Marsha:</strong> Sounds like you want everyone—humans and arcanists alike—to suffer and die.
 
-**???:** You twist my words, knight. I do not seek this end—this path of suffering—out of hatred for humanity. No, I do so because I pray fervently for their deliverance.
+<strong>???:</strong> You twist my words, knight. I do not seek this end—this path of suffering—out of hatred for humanity. No, I do so because I pray fervently for their deliverance.
 
-**???:** But deliverance waits for the last edifices of this sinful world to crumble. When the faithless nations, as a fire consuming its last embers, burn themselves to ash.
+<strong>???:</strong> But deliverance waits for the last edifices of this sinful world to crumble. When the faithless nations, as a fire consuming its last embers, burn themselves to ash.
 
-**???:** Soon the artifices of modernity, their factories of war and death, will crumble, as Babel before them had; their lies of "advancement" and "revolution" dying with them.
+<strong>???:</strong> Soon the artifices of modernity, their factories of war and death, will crumble, as Babel before them had; their lies of "advancement" and "revolution" dying with them.
 
-**???:** We must return to the innocence of the past, as Nineveh did, heeding the word of God.
+<strong>???:</strong> We must return to the innocence of the past, as Nineveh did, heeding the word of God.
 
-**Sentinel:** Enough, cousin.
+<strong>Sentinel:</strong> Enough, cousin.
 
-**Ladislas:** ...!
+<strong>Ladislas:</strong> ...!
 
-The rebuke breaks his rhythm.
+<em>The rebuke breaks his rhythm.</em>
 
-Sentinel steps between Marsha and Ladislas, forcing her cousin to take a step away.
+<em>Sentinel steps between Marsha and Ladislas, forcing her cousin to take a step away.</em>
 
-**Sentinel:** Your prophecies have kept our guest from her tea.
+<strong>Sentinel:</strong> Your prophecies have kept our guest from her tea.
 
-**Ladislas:** ...
+<strong>Ladislas:</strong> ...
 
-Sentinel turns and hands Marsha a heavy canvas military bag.
+<em>Sentinel turns and hands Marsha a heavy canvas military bag.</em>
 
-**Marsha:** Um!
+<strong>Marsha:</strong> Um!
 
-**Sentinel:** Are you able to lift it?
+<strong>Sentinel:</strong> Are you able to lift it?
 
-**Marsha:** No problem. I can handle it.
+<strong>Marsha:</strong> No problem. I can handle it.
 
-Ladislas watches the exchange with abject curiosity.
+<em>Ladislas watches the exchange with abject curiosity.</em>
 
-**Ladislas:** Marianne, is she not of the very Foundation thou sayest lacketh the will to end this war? What fruitless endeavor dost thou now pursue?
+<strong>Ladislas:</strong> Marianne, is she not of the very Foundation thou sayest lacketh the will to end this war? What fruitless endeavor dost thou now pursue?
 
-**Sentinel:** She's my friend, Ladislas. I shall grant her the freedom to come and go from here as she wills.
+<strong>Sentinel:</strong> She's my friend, Ladislas. I shall grant her the freedom to come and go from here as she wills.
 
-**Ladislas:** But she is not a ...
+<strong>Ladislas:</strong> But she is not a ...
 
-**Sentinel:** It is my right to do this, is it not?
+<strong>Sentinel:</strong> It is my right to do this, is it not?
 
-**Ladislas:** Yes.
+<strong>Ladislas:</strong> Yes.
 
-He lowers his head without protest.
+<em>He lowers his head without protest.</em>
 
-Sentinel turns from her kin back to Marsha, who has by now taken several steps away.
+<em>Sentinel turns from her kin back to Marsha, who has by now taken several steps away.</em>
 
-**Sentinel:** You will find here all that I've collected since 1918; most useful to you may be a list of those in each military who have made contact with the Manus.
+<strong>Sentinel:</strong> You will find here all that I've collected since 1918; most useful to you may be a list of those in each military who have made contact with the Manus.
 
-**Sentinel:** Take them from here to your Foundation and make of them what you will. I hope they will serve you better than they did me.
+<strong>Sentinel:</strong> Take them from here to your Foundation and make of them what you will. I hope they will serve you better than they did me.
 
-**Marsha:** I will. Thank you.
+<strong>Marsha:</strong> I will. Thank you.
 
-Marsha seems more than eager to retreat.
+<em>Marsha seems more than eager to retreat.</em>
 
-Aunt Madeleine stands at the foot of a stone pillar, tea in her hand, and nods in self-reproach.
+<em>Aunt Madeleine stands at the foot of a stone pillar, tea in her hand, and nods in self-reproach.</em>
 
-**Female Gargoyle:** ...
+<strong>Female Gargoyle:</strong> ...
 
-The courtyard falls still.
+<em>The courtyard falls still.</em>
 
-Ladislas breaks his silence with a withering glare.
+<em>Ladislas breaks his silence with a withering glare.</em>
 
-**Ladislas:** Cousin, why hast thou concerned thyself with the affairs of this sinful world? We are involved now at our peril.
+<strong>Ladislas:</strong> Cousin, why hast thou concerned thyself with the affairs of this sinful world? We are involved now at our peril.
 
-**Sentinel:** Even if this war was, as you believe, a divine punishment, the people have suffered enough.
+<strong>Sentinel:</strong> Even if this war was, as you believe, a divine punishment, the people have suffered enough.
 
-**Ladislas:** Have they? I see no sackcloth, only ashes!
+<strong>Ladislas:</strong> Have they? I see no sackcloth, only ashes!
 
-He motions to the weeping girl tucked in the sanctuary niche.
+<em>He motions to the weeping girl tucked in the sanctuary niche.</em>
 
-**Ladislas:** Hast thou learned nothing from our dear Agnès?
+<strong>Ladislas:</strong> Hast thou learned nothing from our dear Agnès?
 
-**Sentinel:** Leave her out of this.
+<strong>Sentinel:</strong> Leave her out of this.
 
-**Ladislas:** It was she who prophesied this war ...
+<strong>Ladislas:</strong> It was she who prophesied this war ...
 
-He drags up the memory with sharp intention.
+<em>He drags up the memory with sharp intention.</em>
 
-**Ladislas:** And whose body turned to stone as it came to pass.
+<strong>Ladislas:</strong> And whose body turned to stone as it came to pass.
 
-**Ladislas:** Was she not the closest of us all to the ear of our Lord? Then I can see only one reason for her sacrifice. It is a warning to us.
+<strong>Ladislas:</strong> Was she not the closest of us all to the ear of our Lord? Then I can see only one reason for her sacrifice. It is a warning to us.
 
-**Sentinel:** Tell me, if that is so, why God would choose such a warning?
+<strong>Sentinel:</strong> Tell me, if that is so, why God would choose such a warning?
 
-**Ladislas:** Revelation and prophecy oft appear inscrutable to those that disbelieve them, until their truth is made manifest.
+<strong>Ladislas:</strong> Revelation and prophecy oft appear inscrutable to those that disbelieve them, until their truth is made manifest.
 
-Ladislas's voice trembles, a practiced tension of humility and pride.
+<em>Ladislas's voice trembles, a practiced tension of humility and pride.</em>
 
-**Ladislas:** But I do believe, and I see clearly what thou hast not—that our Lord bids us to neither fight nor end this war.
+<strong>Ladislas:</strong> But I do believe, and I see clearly what thou hast not—that our Lord bids us to neither fight nor end this war.
 
-**Ladislas:** Because it hath come as the next great deluge to sweep this sinful world away. Agnès will return to us again as our past innocence is found and rebuilt from their ruins.
+<strong>Ladislas:</strong> Because it hath come as the next great deluge to sweep this sinful world away. Agnès will return to us again as our past innocence is found and rebuilt from their ruins.
 
-**Ladislas:** But the faith must be preserved if it is to be rebuilt, and these labors will be the task of the faithful—of we, the Gargoyles.
+<strong>Ladislas:</strong> But the faith must be preserved if it is to be rebuilt, and these labors will be the task of the faithful—of we, the Gargoyles.
 
-**Ladislas:** I pray thee heed my words, cousin: Lay down thy sword of vengeance. Do not answer to the whispering demon in thy blood, nor stain thy soul already so burdened with sin!
+<strong>Ladislas:</strong> I pray thee heed my words, cousin: Lay down thy sword of vengeance. Do not answer to the whispering demon in thy blood, nor stain thy soul already so burdened with sin!
 
-He lets his words cling to his lips with solemn weight.
+<em>He lets his words cling to his lips with solemn weight.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-His cousin, however, has never been easy to preach to. She stiffens, sorrow and purpose welling in her eyes.
+<em>His cousin, however, has never been easy to preach to. She stiffens, sorrow and purpose welling in her eyes.</em>
 
-**Sentinel:** Guns, cannons, tanks, bombs ...
+<strong>Sentinel:</strong> Guns, cannons, tanks, bombs ...
 
-**Sentinel:** You do remember how these devices have destroyed our lives, do you not? Then surely you already know ...
+<strong>Sentinel:</strong> You do remember how these devices have destroyed our lives, do you not? Then surely you already know ...
 
-**Sentinel:** That the innocence of the past does not simply lie buried for us to rebuild. It is dead and gone.
+<strong>Sentinel:</strong> That the innocence of the past does not simply lie buried for us to rebuild. It is dead and gone.
 
-**Sentinel:** If a stain on my soul is what it takes to end this war, then I shall not hesitate to stain it so.
+<strong>Sentinel:</strong> If a stain on my soul is what it takes to end this war, then I shall not hesitate to stain it so.
 
-Ladislas is stunned. He fights back tears and turns to face the altar. The light from the stained glass windows wreathes him like a mourner's cloak.
+<em>Ladislas is stunned. He fights back tears and turns to face the altar. The light from the stained glass windows wreathes him like a mourner's cloak.</em>
 
-**Ladislas:** Hast thou forgotten our ancestral peril? Or the manifold names we have stricken from our line when they turned from the righteous path? The demon blood hath overtaken our kin before, as I fear it soon will overtake thee.
+<strong>Ladislas:</strong> Hast thou forgotten our ancestral peril? Or the manifold names we have stricken from our line when they turned from the righteous path? The demon blood hath overtaken our kin before, as I fear it soon will overtake thee.
 
-**Ladislas:** I do not wish to blot out thy name as well ... Marianne.
+<strong>Ladislas:</strong> I do not wish to blot out thy name as well ... Marianne.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Legends say those stone statues come to life at night.
-
-> **Title card：** A Fractured Sanctuary
-
-> **Title card：** Office, Safe Zone
-
-**Pedra**：An armored vehicle?
-
-**Creius**：The driver was a Manus. They're not just supplying the war anymore.
-
-There's a pause before the Hawks' leader speaks through the receiver.
-
-**Irinei**：What do you think that means, Creius?
-
-Both sides are gathered in the same room, listening to the reports from the front lines.
-
-Creius lets out a soft, rueful chuckle, though he does not let it betray the seriousness of his words.
-
-**Creius**：That the Manus have decided to build themselves an army.
-
-**Irinei**：That seems likely.
-
-**Irinei**：In that case, we must prepare immediately for a response. Zeno's main force is still at the eastern front. They won't be able to reinforce us if anything happens here.
-
-**Irinei**：The Foundation will need an army of its own.
-
-**Pedra**：That's completely irresponsible.
-
-A calm voice cuts through the speculation.
-
-**Pedra**：It will only increase the tension on this front, and it directly violates our peace policy.
-
-**Pedra**：Manus Vindictae takes in only pure-blooded arcanists. That doesn't make for a large recruitment pool. It won't be much of an army, really.
-
-**Pedra**：To say nothing of the fact that they lack the organization or discipline that is needed for a true large-scale military operation. Armies need human leadership.
-
-**Irinei**：You forgot to take Arcana into consideration, Pedra. You don't know what she can do to her followers with her new power.
-
-**Irinei**：Whatever the case, we cannot take anything for granted. The Foundation will need the strength to defend itself from future attacks by the Manus. If we act quickly, we may even get ahead of things.
-
-**Pedra**：I'd like to see what the Committee will think of this plan. I hope they'll have a better grasp of the consequences.
-
-**Irinei**：You're not seeing the board, Pedra.
-
-The communicator struggles to transmit the two leaders' heated exchange.
-
-Creius, on the other end, stays quiet, professional, obedient.
-
-Before long, the mediator takes over the line.
-
-**Constantine**：We can't rule out the possibility of a large-scale conflict. However, the Committee will maintain its peace policy until we have reliable evidence.
-
-**Creius**：And if the worst happens?
-
-**Constantine**：Then we'll do what we must to survive, even if that means igniting a worldwide war.
-
-**Sentinel**：We have arrived.
-
-> **Title card：** Gargoyle Monastery
-
-**Marsha**：I see ...
-
-The glow of arcane skills fades as they approach, revealing their hidden sanctuary.
-
-It is or was an abbey, appropriately gothic, with ornate stone walls rising up to meet the air—its dome long collapsed.
-
-**Marsha**：This monastery ... It's not an arcane creation, is it?
-
-**Sentinel**：No. It has only been enchanted with our arcane skill "Carthusians."
-
-**Sentinel**：Beneath its protection, those that dwell here will go unnoticed by any who pass near.
-
-**Gargoyle Friar**：...
-
-A Gargoyle dressed in friar's robes walks barefoot on the grass. He looks up from his book to meet the new arrivals.
-
-**Marsha**：Greetings. I'm Marsha, Investigator of the St. Pavlov Foundation.
-
-The friar nods, offering a smile soft and friendly, then extends a finger and presses it to his lips.
-
-**Marsha**：Oh, I see. Have you made a vow of silence?
-
-"Kra-ka—"
-
-The sound of breaking rock draws her eyes away.
-
-**Marsha**：...?
-
-Beneath a broken narrow window, a stone statue of a woman begins to stir, its surface softening into flesh.
-
-Her face is marked by twisted sorrow as she walks toward Sentinel with an exaggerated gait.
-
-**Female Gargoyle**：Marie, my sweetie, thou hast returned to us again! But oh! Child, thou needest rest.
-
-She just pulls Marianne into a tight embrace and plants a series of deep kisses on her cheeks.
-
-**Sentinel**：...
-
-Sentinel endures the affection with as much grit as she did the bullets.
-
-**Female Gargoyle**：And this is a friend?
-
-The woman turns to Marsha, her eyes now pooling with greater sadness.
-
-**Female Gargoyle**：Oh, poor child.
-
-The hug comes too quick to dodge and too sturdy to resist, pulling Marsha into a breathtaking embrace.
-
-**Marsha**：Ugh ...
-
-One second. Two seconds. Three seconds—
-
-The smothering hospitality at last abates, and Marsha takes a deep breath of fresh air, taking in the pleasant scent of grass and wildflowers.
-
-**Marsha**：*panting*
-
-**Female Gargoyle**：Our Marie hast ever been tireless in her toils. 'Tis a shame that she never permits us to aid her. Am I truly too aged to be of service?
-
-**Female Gargoyle**：Oh, but perhaps my age hath eclipsed my wisdom. For I have thus far been an unwelcoming host. Allow me to brew you some tea.
-
-She leaves with singular purpose and surprising speed.
-
-**Sentinel**：My aunt is a gentle soul. She came by here one year ago, not fearing the danger, saying she must take care of everyone left in the family.
-
-**Sentinel**：That old lump of stone that greeted us came here to take refuge with his brother after they were injured last year.
-
-She hangs her head with resignation.
-
-**Sentinel**：Only a small number of my kind dwell here. Many of us remain divided by the war.
-
-**Sentinel**：Enjoy my aunt's hospitality. I shall go now to collect what you seek.
-
-**Marsha**：I'll be here then.
-
-**Marsha**：...
-
-**Marsha**：Hold on.
-
-She lets herself relax only a moment before noticing the stone-faced Gargoyles that look down at her from a dozen perches.
-
-A thought crawls under her skin.
-
-**Marsha**：Hello?
-
-She spins around in place, meeting the unblinking eyes of each statue, stopping on the figure of a young girl.
-
-The girl's hands cover her face in a mournful pose—the silent tragedy of an endless moment of loss.
-
-**Marsha**：This is ...
-
-**???**：Why hath my cousin brought you here?
-
-A voice calls out behind her, rigid and almost rude.
-
-**Marsha**：Huh?
-
-A tall, gaunt monk stands in the courtyard.
-
-**???**：You are not one of us. You are a bringer of war in our house of peace. What dost your Foundation seek from our quiet halls?
-
-There's accusation in the gravelly tone of his voice.
-
-**Marsha**：You misunderstand. The Foundation isn't bringing war. We're trying to end it.
-
-**???**：This war is neither yours nor ours to end.
-
-**Marsha**：What are you saying?
-
-**???**：...
-
-The monk falls silent, as if debating whether his next words are worth the effort.
-
-His face contorts, becoming an exaggeration of self-righteousness.
-
-**???**：It has come as a divine punishment for the faithless who have turned from God. Its end will come only with the extinction of civilization.
-
-**Marsha**：Sounds like you want everyone—humans and arcanists alike—to suffer and die.
-
-**???**：You twist my words, knight. I do not seek this end—this path of suffering—out of hatred for humanity. No, I do so because I pray fervently for their deliverance.
-
-**???**：But deliverance waits for the last edifices of this sinful world to crumble. When the faithless nations, as a fire consuming its last embers, burn themselves to ash.
-
-**???**：Soon the artifices of modernity, their factories of war and death, will crumble, as Babel before them had; their lies of "advancement" and "revolution" dying with them.
-
-**???**：We must return to the innocence of the past, as Nineveh did, heeding the word of God.
-
-**Sentinel**：Enough, cousin.
-
-**Ladislas**：...!
-
-The rebuke breaks his rhythm.
-
-Sentinel steps between Marsha and Ladislas, forcing her cousin to take a step away.
-
-**Sentinel**：Your prophecies have kept our guest from her tea.
-
-**Ladislas**：...
-
-Sentinel turns and hands Marsha a heavy canvas military bag.
-
-**Marsha**：Um!
-
-**Sentinel**：Are you able to lift it?
-
-**Marsha**：No problem. I can handle it.
-
-Ladislas watches the exchange with abject curiosity.
-
-**Ladislas**：Marianne, is she not of the very Foundation thou sayest lacketh the will to end this war? What fruitless endeavor dost thou now pursue?
-
-**Sentinel**：She's my friend, Ladislas. I shall grant her the freedom to come and go from here as she wills.
-
-**Ladislas**：But she is not a ...
-
-**Sentinel**：It is my right to do this, is it not?
-
-**Ladislas**：Yes.
-
-He lowers his head without protest.
-
-Sentinel turns from her kin back to Marsha, who has by now taken several steps away.
-
-**Sentinel**：You will find here all that I've collected since 1918; most useful to you may be a list of those in each military who have made contact with the Manus.
-
-**Sentinel**：Take them from here to your Foundation and make of them what you will. I hope they will serve you better than they did me.
-
-**Marsha**：I will. Thank you.
-
-Marsha seems more than eager to retreat.
-
-Aunt Madeleine stands at the foot of a stone pillar, tea in her hand, and nods in self-reproach.
-
-**Female Gargoyle**：...
-
-The courtyard falls still.
-
-Ladislas breaks his silence with a withering glare.
-
-**Ladislas**：Cousin, why hast thou concerned thyself with the affairs of this sinful world? We are involved now at our peril.
-
-**Sentinel**：Even if this war was, as you believe, a divine punishment, the people have suffered enough.
-
-**Ladislas**：Have they? I see no sackcloth, only ashes!
-
-He motions to the weeping girl tucked in the sanctuary niche.
-
-**Ladislas**：Hast thou learned nothing from our dear Agnès?
-
-**Sentinel**：Leave her out of this.
-
-**Ladislas**：It was she who prophesied this war ...
-
-He drags up the memory with sharp intention.
-
-**Ladislas**：And whose body turned to stone as it came to pass.
-
-**Ladislas**：Was she not the closest of us all to the ear of our Lord? Then I can see only one reason for her sacrifice. It is a warning to us.
-
-**Sentinel**：Tell me, if that is so, why God would choose such a warning?
-
-**Ladislas**：Revelation and prophecy oft appear inscrutable to those that disbelieve them, until their truth is made manifest.
-
-Ladislas's voice trembles, a practiced tension of humility and pride.
-
-**Ladislas**：But I do believe, and I see clearly what thou hast not—that our Lord bids us to neither fight nor end this war.
-
-**Ladislas**：Because it hath come as the next great deluge to sweep this sinful world away. Agnès will return to us again as our past innocence is found and rebuilt from their ruins.
-
-**Ladislas**：But the faith must be preserved if it is to be rebuilt, and these labors will be the task of the faithful—of we, the Gargoyles.
-
-**Ladislas**：I pray thee heed my words, cousin: Lay down thy sword of vengeance. Do not answer to the whispering demon in thy blood, nor stain thy soul already so burdened with sin!
-
-He lets his words cling to his lips with solemn weight.
-
-**Sentinel**：...
-
-His cousin, however, has never been easy to preach to. She stiffens, sorrow and purpose welling in her eyes.
-
-**Sentinel**：Guns, cannons, tanks, bombs ...
-
-**Sentinel**：You do remember how these devices have destroyed our lives, do you not? Then surely you already know ...
-
-**Sentinel**：That the innocence of the past does not simply lie buried for us to rebuild. It is dead and gone.
-
-**Sentinel**：If a stain on my soul is what it takes to end this war, then I shall not hesitate to stain it so.
-
-Ladislas is stunned. He fights back tears and turns to face the altar. The light from the stained glass windows wreathes him like a mourner's cloak.
-
-**Ladislas**：Hast thou forgotten our ancestral peril? Or the manifold names we have stricken from our line when they turned from the righteous path? The demon blood hath overtaken our kin before, as I fear it soon will overtake thee.
-
-**Ladislas**：I do not wish to blot out thy name as well ... Marianne.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Researchers
 
@@ -5551,9 +3354,29 @@ Ladislas is stunned. He fights back tears and turns to face the altar. The light
 
 Gargoyle Research Notebook
 
-It was during the Merovingian dynasty that the Bishop of Rouen successfully subdued the first known Gargoyle. This Gargoyle and his descendants then formed a unique lineage devoted to protecting churches across generations. However, in recent times, many younger Gargoyles have chosen to abandon this ancient tradition, leaving their dark church perches for the light and glamour of the modern world. Based on my recent observations, this generational conflict continues to cause significant distress among elder Gargoyles. \* It's worth noting that the younger generation's departure also relates to modern churches being unable to provide adequate sustenance, reflecting broader societal changes. This aspect warrants further historical analysis. Gargoyles have some unique arcane skills. First, their arcane ability allows them to petrify their own body parts—a formidable defensive mechanism during the age of close-quarters combat with bayonets and spears, though considerably less effective against modern artillery bombardments. Additionally, Gargoyles possess exceptional visual capabilities, with particularly remarkable night vision. This trait complements their natural stealth abilities, enabling them to both detect hidden threats with ease and execute perfectly timed ambushes. \* I must admit, it's surprising such impressive combat abilities were historically limited to the protection of churches—though my lack of religious knowledge may explain this confusion. · Your theological ignorance is indeed astounding. Mandatory religious studies await you. \* While I object to you reading my research notes without permission, I'll concede that compared to your piety, I'm clearly the irreligious one—just a pure biologist. · Who said I'm not a "pure biologist"? Gargoyles carry a curse. While the origins of their curse remain shrouded in secrecy, people are open about its manifestations: excessive bloodshed appears to corrupt them. This corruption takes the form of mental instability, progressing from rejecting to completely abandoning their faith. · Well, my "pure biologist" friend, your Gargoyle research now necessitates the very religious study that you say you have no interest in. \* This notebook clearly requires a sturdier lock.
+It was during the Merovingian dynasty that the Bishop of Rouen successfully subdued the first known Gargoyle. This Gargoyle and his descendants then formed a unique lineage devoted to protecting churches across generations. However, in recent times, many younger Gargoyles have chosen to abandon this ancient tradition, leaving their dark church perches for the light and glamour of the modern world.
 
+Based on my recent observations, this generational conflict continues to cause significant distress among elder Gargoyles.
 
+<em>\* It's worth noting that the younger generation's departure also relates to modern churches being unable to provide adequate sustenance, reflecting broader societal changes. This aspect warrants further historical analysis.</em>
+
+Gargoyles have some unique arcane skills. First, their arcane ability allows them to petrify their own body parts—a formidable defensive mechanism during the age of close-quarters combat with bayonets and spears, though considerably less effective against modern artillery bombardments.
+
+Additionally, Gargoyles possess exceptional visual capabilities, with particularly remarkable night vision. This trait complements their natural stealth abilities, enabling them to both detect hidden threats with ease and execute perfectly timed ambushes.
+
+<em>\* I must admit, it's surprising such impressive combat abilities were historically limited to the protection of churches—though my lack of religious knowledge may explain this confusion.</em>
+
+<em>· Your theological ignorance is indeed astounding. Mandatory religious studies await you.</em>
+
+<em>\* While I object to you reading my research notes without permission, I'll concede that compared to your piety, I'm clearly the irreligious one—just a pure biologist.</em>
+
+<em>· Who said I'm not a "pure biologist"?</em>
+
+Gargoyles carry a curse. While the origins of their curse remain shrouded in secrecy, people are open about its manifestations: excessive bloodshed appears to corrupt them. This corruption takes the form of mental instability, progressing from rejecting to completely abandoning their faith.
+
+<em>· Well, my "pure biologist" friend, your Gargoyle research now necessitates the very religious study that you say you have no interest in.</em>
+
+<em>\* This notebook clearly requires a sturdier lock.</em>
 
 ---
 
@@ -5563,398 +3386,196 @@ It was during the Merovingian dynasty that the Bishop of Rouen successfully subd
 > Could any treasure on earth possibly fill the void our losses have left?
 
 <!-- reader-body:start -->
-**Merel:** \*sigh\*
+<strong>Merel:</strong> \*sigh\*
 
-The bored and idle remnant of Squad "XII" carries out her as yet tedious orders.
+<em>The bored and idle remnant of Squad "XII" carries out her as yet tedious orders.</em>
 
-She stops by a window, squinting inside.
+<em>She stops by a window, squinting inside.</em>
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-Broken furniture and cobwebs woven between cracked and forgotten china.
+<em>Broken furniture and cobwebs woven between cracked and forgotten china.</em>
 
-A uniquely shaped counter-arcanum monitoring device disrupts the decaying scene.
+<em>A uniquely shaped counter-arcanum monitoring device disrupts the decaying scene.</em>
 
-**Merel:** Clearly no one's bothered to do any cleanup, then.
+<strong>Merel:</strong> Clearly no one's bothered to do any cleanup, then.
 
-She opens the window and leans in, her mask blocking out the sudden puff of dust.
+<em>She opens the window and leans in, her mask blocking out the sudden puff of dust.</em>
 
-Following her officer's instructions, she pulls out a transparent strip of cloth and places it by the device.
+<em>Following her officer's instructions, she pulls out a transparent strip of cloth and places it by the device.</em>
 
-The cloth changes color rapidly, and a line of neat letters appears on its surface.
+<em>The cloth changes color rapidly, and a line of neat letters appears on its surface.</em>
 
-**Merel:** "Counter-arcanum device operating normally." Looks like I'm not needed here either.
+<strong>Merel:</strong> "Counter-arcanum device operating normally." Looks like I'm not needed here either.
 
-She climbs back out the window.
+<em>She climbs back out the window.</em>
 
-**Merel:** Hmph. Hmm? Aren't you ...?
+<strong>Merel:</strong> Hmph. Hmm? Aren't you ...?
 
-**Marsha:** Merel.
+<strong>Marsha:</strong> Merel.
 
-**Merel:** Marsha?
+<strong>Merel:</strong> Marsha?
 
-The young soldier springs up to greet her, visibly relieved.
+<em>The young soldier springs up to greet her, visibly relieved.</em>
 
-**Merel:** It really is you! You're back finally!
+<strong>Merel:</strong> It really is you! You're back finally!
 
-**Marsha:** Is Paravyan alright?
+<strong>Marsha:</strong> Is Paravyan alright?
 
-**Merel:** Oh, poor guy's had a hard time of it, but at least he's still in one piece. He's lying in a sickbed as we speak. He should recover soon.
+<strong>Merel:</strong> Oh, poor guy's had a hard time of it, but at least he's still in one piece. He's lying in a sickbed as we speak. He should recover soon.
 
-**Merel:** It's too bad he didn't find anything too useful in the village, well, aside from that armored vehicle.
+<strong>Merel:</strong> It's too bad he didn't find anything too useful in the village, well, aside from that armored vehicle.
 
-**Marsha:** Fortunately, Sentinel happened to be there at the same time.
+<strong>Marsha:</strong> Fortunately, Sentinel happened to be there at the same time.
 
-**Merel:** So it really was her, the one who assassinated Colonel Hirschfelder?
+<strong>Merel:</strong> So it really was her, the one who assassinated Colonel Hirschfelder?
 
-**Marsha:** Yes. She'd collected a wealth of evidence concerning Manus Vindictae. I've already delivered it to Commander Creius.
+<strong>Marsha:</strong> Yes. She'd collected a wealth of evidence concerning Manus Vindictae. I've already delivered it to Commander Creius.
 
-**Marsha:** As for the assassination, it turns out her actions weren't entirely unjustifiable. Let's just consider it a misunderstanding.
+<strong>Marsha:</strong> As for the assassination, it turns out her actions weren't entirely unjustifiable. Let's just consider it a misunderstanding.
 
-**Merel:** Misunderstanding? She literally killed a guy.
+<strong>Merel:</strong> Misunderstanding? She literally killed a guy.
 
-**Marsha:** She's not the only one.
+<strong>Marsha:</strong> She's not the only one.
 
-Marsha unconsciously rubs the old scars on her palms, feeling them itch like never before.
+<em>Marsha unconsciously rubs the old scars on her palms, feeling them itch like never before.</em>
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-Merel presses her lips together, creating a twisted crease in her mask.
+<em>Merel presses her lips together, creating a twisted crease in her mask.</em>
 
-**Merel:** Well, I ... Anyway, I was just worried that something bad might've happened to you, like what happened to ...
+<strong>Merel:</strong> Well, I ... Anyway, I was just worried that something bad might've happened to you, like what happened to ...
 
-**Marsha:** To whom?
+<strong>Marsha:</strong> To whom?
 
-**Merel:** Charles and Amanda. We haven't heard from them in over four hours now.
+<strong>Merel:</strong> Charles and Amanda. We haven't heard from them in over four hours now.
 
-**Marsha:** They were dispatched to investigate Hill 299, correct? Has any help been sent their way?
+<strong>Marsha:</strong> They were dispatched to investigate Hill 299, correct? Has any help been sent their way?
 
-**Merel:** Commander Creius sent some men to look for them. Hopefully, we'll hear some good news soon.
+<strong>Merel:</strong> Commander Creius sent some men to look for them. Hopefully, we'll hear some good news soon.
 
-**Merel:** Most of the other teams have finished their investigations. A few of them are already in the safe zone, actually. Apparently, they've found a lot of useful info.
+<strong>Merel:</strong> Most of the other teams have finished their investigations. A few of them are already in the safe zone, actually. Apparently, they've found a lot of useful info.
 
-**Merel:** So, we won't have to head back out again, right?
+<strong>Merel:</strong> So, we won't have to head back out again, right?
 
-Merel watches Marsha carefully, as if waiting for her to confirm something.
+<em>Merel watches Marsha carefully, as if waiting for her to confirm something.</em>
 
-**Merel:** The front's getting shelled to hell and back. I mean, chances are we'll ...
+<strong>Merel:</strong> The front's getting shelled to hell and back. I mean, chances are we'll ...
 
-Marsha pats her on the shoulder.
+<em>Marsha pats her on the shoulder.</em>
 
-**Marsha:** The evidence Sentinel provided is quite damning. Our job here will be over just as soon as we can get ahold of the team at Hill 299.
+<strong>Marsha:</strong> The evidence Sentinel provided is quite damning. Our job here will be over just as soon as we can get ahold of the team at Hill 299.
 
-**Marsha:** Don't worry.
+<strong>Marsha:</strong> Don't worry.
 
-Copies of the evidence Marsha submitted have been spread across the table.
+<em>Copies of the evidence Marsha submitted have been spread across the table.</em>
 
-Personal letters, marked military maps, battle plans, engineering blueprints, defaced and altered documents ...
+<em>Personal letters, marked military maps, battle plans, engineering blueprints, defaced and altered documents ...</em>
 
-**Georg:** ...
+<strong>Georg:</strong> ...
 
-Along with them on the table are exhibits recovered by other investigators from across the front line, arranged in rough chronological order starting from 1918.
+<em>Along with them on the table are exhibits recovered by other investigators from across the front line, arranged in rough chronological order starting from 1918.</em>
 
-**Georg:** This is unbelievable!
+<strong>Georg:</strong> This is unbelievable!
 
-He stares at the pile, the sheer flood of information overwhelming him.
+<em>He stares at the pile, the sheer flood of information overwhelming him.</em>
 
-**Georg:** These documents ... The evidence is undeniable. Every one of those absurd conspiracy theories was true. The 1918 peace negotiations really were sabotaged by Manus Vindictae!
+<strong>Georg:</strong> These documents ... The evidence is undeniable. Every one of those absurd conspiracy theories was true. The 1918 peace negotiations really were sabotaged by Manus Vindictae!
 
-**Georg:** The nations on both sides of this war have been under the deception of an invisible enemy. It is no wonder that even the victors of the 1919 offensive gained no real advantage.
+<strong>Georg:</strong> The nations on both sides of this war have been under the deception of an invisible enemy. It is no wonder that even the victors of the 1919 offensive gained no real advantage.
 
-**Georg:** My God. To think Manus Vindictae has been sharing war secrets with both sides to ensure neither can win this war.
+<strong>Georg:</strong> My God. To think Manus Vindictae has been sharing war secrets with both sides to ensure neither can win this war.
 
-**Georg:** That they have used our commanders as tools for their massacre. It is nigh on unimaginable!
+<strong>Georg:</strong> That they have used our commanders as tools for their massacre. It is nigh on unimaginable!
 
-He looks up with sudden realization.
+<em>He looks up with sudden realization.</em>
 
-**Georg:** This does not simply concern one nation. These documents could topple nearly all of Europe's military leaders.
+<strong>Georg:</strong> This does not simply concern one nation. These documents could topple nearly all of Europe's military leaders.
 
-**Georg:** With this list of Manus defectors in our hands, and if we act with haste, we may finally put every one of them behind bars.
+<strong>Georg:</strong> With this list of Manus defectors in our hands, and if we act with haste, we may finally put every one of them behind bars.
 
-Waiting for Georg's mood to stabilize, Creius adds a word of advice.
+<em>Waiting for Georg's mood to stabilize, Creius adds a word of advice.</em>
 
-**Creius:** Let me remind you that Laplace may be able to heal these so-called "defectors." Eberhard's case proved that the Manus's mental influence can be purged.
+<strong>Creius:</strong> Let me remind you that Laplace may be able to heal these so-called "defectors." Eberhard's case proved that the Manus's mental influence can be purged.
 
-**Georg:** Yes, yes, of course. Whatever the case, we must act as soon as possible. The chancellor and the parliament are prepared to strike.
+<strong>Georg:</strong> Yes, yes, of course. Whatever the case, we must act as soon as possible. The chancellor and the parliament are prepared to strike.
 
-Finding light in a once grim future, he starts to shake, sending ripples through the papers in his hands.
+<em>Finding light in a once grim future, he starts to shake, sending ripples through the papers in his hands.</em>
 
-**Creius:** Agreed. The evidence is sufficient. There is no need to delay.
+<strong>Creius:</strong> Agreed. The evidence is sufficient. There is no need to delay.
 
-**Georg:** Wonderful! Just think of the soldiers finally making their way home.
+<strong>Georg:</strong> Wonderful! Just think of the soldiers finally making their way home.
 
-**Georg:** This is the day we secure a century of peace for Europe!
+<strong>Georg:</strong> This is the day we secure a century of peace for Europe!
 
-**Creius:** Hmph. Sounds like a line for the history books.
+<strong>Creius:</strong> Hmph. Sounds like a line for the history books.
 
-He has no mind to react to Creius's parting jab. Stuffing all the documents into his briefcase, he rushes out.
+<em>He has no mind to react to Creius's parting jab. Stuffing all the documents into his briefcase, he rushes out.</em>
 
-Straightening the remaining mess on his desk, Creius retrieves a hidden communicator.
+<em>Straightening the remaining mess on his desk, Creius retrieves a hidden communicator.</em>
 
-It's been connected the entire time.
+<em>It's been connected the entire time.</em>
 
-**Creius:** Everything's going according to plan.
+<strong>Creius:</strong> Everything's going according to plan.
 
-**Constantine:** Good. The other teams have shared the same intelligence with the pacifist political leaders in their respective regions.
+<strong>Constantine:</strong> Good. The other teams have shared the same intelligence with the pacifist political leaders in their respective regions.
 
-**Constantine:** All the Foundation has to do now is watch for any interference from Manus Vindictae.
+<strong>Constantine:</strong> All the Foundation has to do now is watch for any interference from Manus Vindictae.
 
-**Vertin:** But, won't this approach cause even more turbulence?
+<strong>Vertin:</strong> But, won't this approach cause even more turbulence?
 
-**Creius:** Timekeeper?
+<strong>Creius:</strong> Timekeeper?
 
-He had been expecting the faction leaders, making this an unexpected relief.
+<em>He had been expecting the faction leaders, making this an unexpected relief.</em>
 
-**Vertin:** Oh, yes, Creius. I was just listening in.
+<strong>Vertin:</strong> Oh, yes, Creius. I was just listening in.
 
-**Creius:** I see. In any case, the outcome can't be worse than the war we're living through, Timekeeper.
+<strong>Creius:</strong> I see. In any case, the outcome can't be worse than the war we're living through, Timekeeper.
 
-**Creius:** As I'm sure you learned in your history studies, this war claimed tens of millions of soldiers' lives.
+<strong>Creius:</strong> As I'm sure you learned in your history studies, this war claimed tens of millions of soldiers' lives.
 
-**Creius:** Not to mention the equally massive number of civilian casualties, whether direct or otherwise.
+<strong>Creius:</strong> Not to mention the equally massive number of civilian casualties, whether direct or otherwise.
 
-**Creius:** We are now two years on from what should've been the end of this war. The death toll has already climbed much higher, and it will only continue to rise if we don't put an end to it soon.
+<strong>Creius:</strong> We are now two years on from what should've been the end of this war. The death toll has already climbed much higher, and it will only continue to rise if we don't put an end to it soon.
 
-**Creius:** At least our efforts have won us a marginally better outcome.
+<strong>Creius:</strong> At least our efforts have won us a marginally better outcome.
 
-**Vertin:** I see.
+<strong>Vertin:</strong> I see.
 
-**Constantine:** In short, the war is already over.
+<strong>Constantine:</strong> In short, the war is already over.
 
-**Constantine:** Once the pacifist political parties take power, an armistice will surely be signed in Montpaix.
+<strong>Constantine:</strong> Once the pacifist political parties take power, an armistice will surely be signed in Montpaix.
 
-**Creius:** This may not be the time, but I have a question to ask.
+<strong>Creius:</strong> This may not be the time, but I have a question to ask.
 
-**Creius:** Does the Foundation Committee have any contingency plans should things take a turn for the worse?
+<strong>Creius:</strong> Does the Foundation Committee have any contingency plans should things take a turn for the worse?
 
-The silence in the room confirms the suspicions of the voice on the other end.
+<em>The silence in the room confirms the suspicions of the voice on the other end.</em>
 
-**Vertin:** Did you notice something suspicious?
+<strong>Vertin:</strong> Did you notice something suspicious?
 
-The former vigil officer fishes out as many suspicious details from his memories as he can.
+<em>The former vigil officer fishes out as many suspicious details from his memories as he can.</em>
 
-**Creius:** It's about Hirschfelder's assassination ...
+<strong>Creius:</strong> It's about Hirschfelder's assassination ...
 
-**Creius:** Do you remember a certain detail from Marsha's report?
+<strong>Creius:</strong> Do you remember a certain detail from Marsha's report?
 
-**Sentinel:** You think his death to be the spark of a reignited war, but, even if I had stayed my hand from him, your plans would have been for naught.
+<strong>Sentinel:</strong> You think his death to be the spark of a reignited war, but, even if I had stayed my hand from him, your plans would have been for naught.
 
-**Creius:** If that were so, why would the Manus risk exposing Hirschfelder? Why would they allow him to meet with the Foundation in Montpaix?
+<strong>Creius:</strong> If that were so, why would the Manus risk exposing Hirschfelder? Why would they allow him to meet with the Foundation in Montpaix?
 
-**Creius:** If Hirschfelder hadn't been killed, would the negotiations have become a fruitless tug-of-war?
+<strong>Creius:</strong> If Hirschfelder hadn't been killed, would the negotiations have become a fruitless tug-of-war?
 
-**Vertin:** Manus Vindictae would only cooperate with the Foundation on something that was sure to fail.
+<strong>Vertin:</strong> Manus Vindictae would only cooperate with the Foundation on something that was sure to fail.
 
-An intuitive guess is assembled, drawing on the experience of prior contact with Manus Vindictae.
+<em>An intuitive guess is assembled, drawing on the experience of prior contact with Manus Vindictae.</em>
 
-**Vertin:** Could it be that they're purposely diverting our attention?
+<strong>Vertin:</strong> Could it be that they're purposely diverting our attention?
 
-**Creius:** My thoughts exactly, Timekeeper.
+<strong>Creius:</strong> My thoughts exactly, Timekeeper.
 
-**Creius:** That said, securing peace is our top priority at the moment.
+<strong>Creius:</strong> That said, securing peace is our top priority at the moment.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Could any treasure on earth possibly fill the void our losses have left?
-
-> **Title card：** Concessions for Peace
-
-**Merel**：*sigh*
-
-The bored and idle remnant of Squad "XII" carries out her as yet tedious orders.
-
-She stops by a window, squinting inside.
-
-**Merel**：...
-
-Broken furniture and cobwebs woven between cracked and forgotten china.
-
-A uniquely shaped counter-arcanum monitoring device disrupts the decaying scene.
-
-**Merel**：Clearly no one's bothered to do any cleanup, then.
-
-She opens the window and leans in, her mask blocking out the sudden puff of dust.
-
-Following her officer's instructions, she pulls out a transparent strip of cloth and places it by the device.
-
-The cloth changes color rapidly, and a line of neat letters appears on its surface.
-
-**Merel**："Counter-arcanum device operating normally." Looks like I'm not needed here either.
-
-She climbs back out the window.
-
-**Merel**：Hmph. Hmm? Aren't you ...?
-
-**Marsha**：Merel.
-
-**Merel**：Marsha?
-
-The young soldier springs up to greet her, visibly relieved.
-
-**Merel**：It really is you! You're back finally!
-
-**Marsha**：Is Paravyan alright?
-
-**Merel**：Oh, poor guy's had a hard time of it, but at least he's still in one piece. He's lying in a sickbed as we speak. He should recover soon.
-
-**Merel**：It's too bad he didn't find anything too useful in the village, well, aside from that armored vehicle.
-
-**Marsha**：Fortunately, Sentinel happened to be there at the same time.
-
-**Merel**：So it really was her, the one who assassinated Colonel Hirschfelder?
-
-**Marsha**：Yes. She'd collected a wealth of evidence concerning Manus Vindictae. I've already delivered it to Commander Creius.
-
-**Marsha**：As for the assassination, it turns out her actions weren't entirely unjustifiable. Let's just consider it a misunderstanding.
-
-**Merel**：Misunderstanding? She literally killed a guy.
-
-**Marsha**：She's not the only one.
-
-Marsha unconsciously rubs the old scars on her palms, feeling them itch like never before.
-
-**Merel**：...
-
-Merel presses her lips together, creating a twisted crease in her mask.
-
-**Merel**：Well, I ... Anyway, I was just worried that something bad might've happened to you, like what happened to ...
-
-**Marsha**：To whom?
-
-**Merel**：Charles and Amanda. We haven't heard from them in over four hours now.
-
-**Marsha**：They were dispatched to investigate Hill 299, correct? Has any help been sent their way?
-
-**Merel**：Commander Creius sent some men to look for them. Hopefully, we'll hear some good news soon.
-
-**Merel**：Most of the other teams have finished their investigations. A few of them are already in the safe zone, actually. Apparently, they've found a lot of useful info.
-
-**Merel**：So, we won't have to head back out again, right?
-
-Merel watches Marsha carefully, as if waiting for her to confirm something.
-
-**Merel**：The front's getting shelled to hell and back. I mean, chances are we'll ...
-
-Marsha pats her on the shoulder.
-
-**Marsha**：The evidence Sentinel provided is quite damning. Our job here will be over just as soon as we can get ahold of the team at Hill 299.
-
-**Marsha**：Don't worry.
-
-Copies of the evidence Marsha submitted have been spread across the table.
-
-Personal letters, marked military maps, battle plans, engineering blueprints, defaced and altered documents ...
-
-**Georg**：...
-
-Along with them on the table are exhibits recovered by other investigators from across the front line, arranged in rough chronological order starting from 1918.
-
-**Georg**：This is unbelievable!
-
-He stares at the pile, the sheer flood of information overwhelming him.
-
-**Georg**：These documents ... The evidence is undeniable. Every one of those absurd conspiracy theories was true. The 1918 peace negotiations really were sabotaged by Manus Vindictae!
-
-**Georg**：The nations on both sides of this war have been under the deception of an invisible enemy. It is no wonder that even the victors of the 1919 offensive gained no real advantage.
-
-**Georg**：My God. To think Manus Vindictae has been sharing war secrets with both sides to ensure neither can win this war.
-
-**Georg**：That they have used our commanders as tools for their massacre. It is nigh on unimaginable!
-
-He looks up with sudden realization.
-
-**Georg**：This does not simply concern one nation. These documents could topple nearly all of Europe's military leaders.
-
-**Georg**：With this list of Manus defectors in our hands, and if we act with haste, we may finally put every one of them behind bars.
-
-Waiting for Georg's mood to stabilize, Creius adds a word of advice.
-
-**Creius**：Let me remind you that Laplace may be able to heal these so-called "defectors." Eberhard's case proved that the Manus's mental influence can be purged.
-
-**Georg**：Yes, yes, of course. Whatever the case, we must act as soon as possible. The chancellor and the parliament are prepared to strike.
-
-Finding light in a once grim future, he starts to shake, sending ripples through the papers in his hands.
-
-**Creius**：Agreed. The evidence is sufficient. There is no need to delay.
-
-**Georg**：Wonderful! Just think of the soldiers finally making their way home.
-
-**Georg**：This is the day we secure a century of peace for Europe!
-
-**Creius**：Hmph. Sounds like a line for the history books.
-
-He has no mind to react to Creius's parting jab. Stuffing all the documents into his briefcase, he rushes out.
-
-Straightening the remaining mess on his desk, Creius retrieves a hidden communicator.
-
-It's been connected the entire time.
-
-**Creius**：Everything's going according to plan.
-
-**Constantine**：Good. The other teams have shared the same intelligence with the pacifist political leaders in their respective regions.
-
-**Constantine**：All the Foundation has to do now is watch for any interference from Manus Vindictae.
-
-**Vertin**：But, won't this approach cause even more turbulence?
-
-**Creius**：Timekeeper?
-
-He had been expecting the faction leaders, making this an unexpected relief.
-
-**Vertin**：Oh, yes, Creius. I was just listening in.
-
-**Creius**：I see. In any case, the outcome can't be worse than the war we're living through, Timekeeper.
-
-**Creius**：As I'm sure you learned in your history studies, this war claimed tens of millions of soldiers' lives.
-
-**Creius**：Not to mention the equally massive number of civilian casualties, whether direct or otherwise.
-
-**Creius**：We are now two years on from what should've been the end of this war. The death toll has already climbed much higher, and it will only continue to rise if we don't put an end to it soon.
-
-**Creius**：At least our efforts have won us a marginally better outcome.
-
-**Vertin**：I see.
-
-**Constantine**：In short, the war is already over.
-
-**Constantine**：Once the pacifist political parties take power, an armistice will surely be signed in Montpaix.
-
-**Creius**：This may not be the time, but I have a question to ask.
-
-**Creius**：Does the Foundation Committee have any contingency plans should things take a turn for the worse?
-
-The silence in the room confirms the suspicions of the voice on the other end.
-
-**Vertin**：Did you notice something suspicious?
-
-The former vigil officer fishes out as many suspicious details from his memories as he can.
-
-**Creius**：It's about Hirschfelder's assassination ...
-
-**Creius**：Do you remember a certain detail from Marsha's report?
-
-**Sentinel**：You think his death to be the spark of a reignited war, but, even if I had stayed my hand from him, your plans would have been for naught.
-
-**Creius**：If that were so, why would the Manus risk exposing Hirschfelder? Why would they allow him to meet with the Foundation in Montpaix?
-
-**Creius**：If Hirschfelder hadn't been killed, would the negotiations have become a fruitless tug-of-war?
-
-**Vertin**：Manus Vindictae would only cooperate with the Foundation on something that was sure to fail.
-
-An intuitive guess is assembled, drawing on the experience of prior contact with Manus Vindictae.
-
-**Vertin**：Could it be that they're purposely diverting our attention?
-
-**Creius**：My thoughts exactly, Timekeeper.
-
-**Creius**：That said, securing peace is our top priority at the moment.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -5964,606 +3585,300 @@ An intuitive guess is assembled, drawing on the experience of prior contact with
 > So long, hungry rats!
 
 <!-- reader-body:start -->
-**Georg:** Six years of war have deeply shaken the resolve and faith of our nation. It is clear to all that this war cannot continue any longer.
+<strong>Georg:</strong> Six years of war have deeply shaken the resolve and faith of our nation. It is clear to all that this war cannot continue any longer.
 
-**Georg:** Afraid of the loss of power that peace may bring to them, leaders across Europe elected to collaborate with the evil cult, Manus Vindictae, sacrificing countless young lives in meaningless carnage.
+<strong>Georg:</strong> Afraid of the loss of power that peace may bring to them, leaders across Europe elected to collaborate with the evil cult, Manus Vindictae, sacrificing countless young lives in meaningless carnage.
 
-**Georg:** But carnage is precisely what Manus Vindictae desires. Unseen by all, their wicked influence has long wormed its way into the leadership of every warring nation.
+<strong>Georg:</strong> But carnage is precisely what Manus Vindictae desires. Unseen by all, their wicked influence has long wormed its way into the leadership of every warring nation.
 
-**Georg:** But worry not. Their conspiracy has been thwarted. Every treasonous general has been arrested and will soon face a fair court-martial.
+<strong>Georg:</strong> But worry not. Their conspiracy has been thwarted. Every treasonous general has been arrested and will soon face a fair court-martial.
 
-**Georg:** The heroes who bled for the fatherland are finally returning home, where we will welcome them with smiles on our faces and gratitude in our hearts.
+<strong>Georg:</strong> The heroes who bled for the fatherland are finally returning home, where we will welcome them with smiles on our faces and gratitude in our hearts.
 
-**Georg:** On the eleventh hour of the eleventh day of the eleventh month of the year 1920, this war will come to an end.
+<strong>Georg:</strong> On the eleventh hour of the eleventh day of the eleventh month of the year 1920, this war will come to an end.
 
-Weeks have passed since the assassination, and the desolate streets of Montpaix have sprung to life again.
+<em>Weeks have passed since the assassination, and the desolate streets of Montpaix have sprung to life again.</em>
 
-Delegates from the belligerent nations gather on opposite sides of the road. Soft bowler hats and ties decorate the event, mixed with occasional peaked caps and military epaulettes, though now precious few.
+<em>Delegates from the belligerent nations gather on opposite sides of the road. Soft bowler hats and ties decorate the event, mixed with occasional peaked caps and military epaulettes, though now precious few.</em>
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-More dignitaries demand tighter security.
+<em>More dignitaries demand tighter security.</em>
 
-Each nation came with their own detail, but the operations commander insists on further reinforcements from the Foundation.
+<em>Each nation came with their own detail, but the operations commander insists on further reinforcements from the Foundation.</em>
 
-**Foundation Security Staff I:** Third routine patrol complete. No anomalies detected, sir.
+<strong>Foundation Security Staff I:</strong> Third routine patrol complete. No anomalies detected, sir.
 
-**Foundation Security Staff II:** No further warnings from the arcanum detection group. Should we lower the alert level?
+<strong>Foundation Security Staff II:</strong> No further warnings from the arcanum detection group. Should we lower the alert level?
 
-**Creius:** Maintain the current level. I need at least two squads on standby at the command post at all times.
+<strong>Creius:</strong> Maintain the current level. I need at least two squads on standby at the command post at all times.
 
-**Foundation Security Staff:** Yes, sir.
+<strong>Foundation Security Staff:</strong> Yes, sir.
 
-Clad in white, Foundation security diligently carry out their orders.
+<em>Clad in white, Foundation security diligently carry out their orders.</em>
 
-On the busy town road, the commander suddenly stops. Eyes shut, he focuses, trying to sift through the din of stuffy conversation.
+<em>On the busy town road, the commander suddenly stops. Eyes shut, he focuses, trying to sift through the din of stuffy conversation.</em>
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-He activates his communicator. The line sparks to life instantly.
+<em>He activates his communicator. The line sparks to life instantly.</em>
 
-**Creius:** Any response from Charles and Amanda?
+<strong>Creius:</strong> Any response from Charles and Amanda?
 
-**???:** Negative. They've been silent since they reached Hill 299. It's like we're calling into the abyss.
+<strong>???:</strong> Negative. They've been silent since they reached Hill 299. It's like we're calling into the abyss.
 
-**???:** Chances are, they got snuffed out by the Manus. Luck can't be on everyone's side.
+<strong>???:</strong> Chances are, they got snuffed out by the Manus. Luck can't be on everyone's side.
 
-**Creius:** Even so, we need to recover the bodies.
+<strong>Creius:</strong> Even so, we need to recover the bodies.
 
-**???:** What, so they can be buried with shiny medals? Tch.
+<strong>???:</strong> What, so they can be buried with shiny medals? Tch.
 
-The voice on the other end bites back with a sneer.
+<em>The voice on the other end bites back with a sneer.</em>
 
-**???:** A couple minutes' walk on the battlefield, and I'll find you a whole pile of that scrap metal.
+<strong>???:</strong> A couple minutes' walk on the battlefield, and I'll find you a whole pile of that scrap metal.
 
-**Creius:** Any other signs of enemy activity?
+<strong>Creius:</strong> Any other signs of enemy activity?
 
-**???:** Nope, not a single trace of the Manus scum. Maybe all this military and political turmoil messed up their plans after all.
+<strong>???:</strong> Nope, not a single trace of the Manus scum. Maybe all this military and political turmoil messed up their plans after all.
 
-**Creius:** Let's hope so.
+<strong>Creius:</strong> Let's hope so.
 
-**Creius:** Whatever the case, we need to get to the bottom of what happened at Hill 299. We can't afford to let any potential threats slip past us.
+<strong>Creius:</strong> Whatever the case, we need to get to the bottom of what happened at Hill 299. We can't afford to let any potential threats slip past us.
 
-**???:** Already on my way there.
+<strong>???:</strong> Already on my way there.
 
-**???:** How about seeing a psychologist when all this is all over, Creius? Maybe they'll finally cure your Manus Vindictae paranoia.
+<strong>???:</strong> How about seeing a psychologist when all this is all over, Creius? Maybe they'll finally cure your Manus Vindictae paranoia.
 
-**Creius:** Keep your eyes and ears open.
+<strong>Creius:</strong> Keep your eyes and ears open.
 
-He ends the call.
+<em>He ends the call.</em>
 
-In an unnoticed corner of the street, a grim figure walks alone.
+<em>In an unnoticed corner of the street, a grim figure walks alone.</em>
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-Charon's work in Montpaix is over, and even now, on the eve of a ceasefire, there are many corpses on the front line waiting for him.
+<em>Charon's work in Montpaix is over, and even now, on the eve of a ceasefire, there are many corpses on the front line waiting for him.</em>
 
-His disjointed thoughts dwell on the horse that once accompanied him.
+<em>His disjointed thoughts dwell on the horse that once accompanied him.</em>
 
-**Charon:** Will Andreas ever return?
+<strong>Charon:</strong> Will Andreas ever return?
 
-But loss has ever been his first companion. Resigned, he shuffles down the road away from Montpaix.
+<em>But loss has ever been his first companion. Resigned, he shuffles down the road away from Montpaix.</em>
 
-**Merel:** Hey, sir! Mr. Charon!
+<strong>Merel:</strong> Hey, sir! Mr. Charon!
 
-**Charon:** ...?
+<strong>Charon:</strong> ...?
 
-Merel runs up to him, arriving out of breath.
+<em>Merel runs up to him, arriving out of breath.</em>
 
-**Merel:** \*pant\* You leaving already? Marsha told me you're heading back to the front.
+<strong>Merel:</strong> \*pant\* You leaving already? Marsha told me you're heading back to the front.
 
-**Charon:** She speaks the truth. And you are ...?
+<strong>Charon:</strong> She speaks the truth. And you are ...?
 
-**Merel:** Oh right, you don't know me. But Marsha told me loads about you. You know Marsha, don't you?
+<strong>Merel:</strong> Oh right, you don't know me. But Marsha told me loads about you. You know Marsha, don't you?
 
-Charon struggles to remember, piecing together Marsha's appearance from his shattered memories.
+<em>Charon struggles to remember, piecing together Marsha's appearance from his shattered memories.</em>
 
-**Charon:** Yes. The knight. I ... remember.
+<strong>Charon:</strong> Yes. The knight. I ... remember.
 
-**Merel:** Great. I'm heading to the front as well. Do you want to, or, er, I mean, could you please join our convoy?
+<strong>Merel:</strong> Great. I'm heading to the front as well. Do you want to, or, er, I mean, could you please join our convoy?
 
-**Charon:** You wish for me to join you?
+<strong>Charon:</strong> You wish for me to join you?
 
-**Merel:** You know the front better than anyone.
+<strong>Merel:</strong> You know the front better than anyone.
 
-Merel digs into her pocket, fishing out half a bar of chocolate that has been carefully resealed and wrapped, and slips it into Charon's hand.
+<em>Merel digs into her pocket, fishing out half a bar of chocolate that has been carefully resealed and wrapped, and slips it into Charon's hand.</em>
 
-**Merel:** Please, Mr. Charon. Come with us. We could really use your help.
+<strong>Merel:</strong> Please, Mr. Charon. Come with us. We could really use your help.
 
-The front is still as death.
+<em>The front is still as death.</em>
 
-**Erich:** ...
+<strong>Erich:</strong> ...
 
-**Rudolph:** This quiet feels strange.
+<strong>Rudolph:</strong> This quiet feels strange.
 
-**Erich:** Shut up, Rudolph! Why, damn it.
+<strong>Erich:</strong> Shut up, Rudolph! Why, damn it.
 
-Soldiers in the trenches gaze up at the empty sky.
+<em>Soldiers in the trenches gaze up at the empty sky.</em>
 
-The ceasefire has not yet been signed, but all military activity on the front line has been suspended. Yet the soldiers still man their trenches, hoping desperately to go home.
+<em>The ceasefire has not yet been signed, but all military activity on the front line has been suspended. Yet the soldiers still man their trenches, hoping desperately to go home.</em>
 
-**Erich:** Ugh, why did Willi and Franz have to ...
+<strong>Erich:</strong> Ugh, why did Willi and Franz have to ...
 
-Erich rubs his face, his calloused fingers twisting his features with stress.
+<em>Erich rubs his face, his calloused fingers twisting his features with stress.</em>
 
-Six hours have now passed since the last time a shell exploded or a machine gun rattled.
+<em>Six hours have now passed since the last time a shell exploded or a machine gun rattled.</em>
 
-Yet the quiet has a strangeness of its own. The faint cold wind shivers the lines of barbed wire with audible tensile contractions.
+<em>Yet the quiet has a strangeness of its own. The faint cold wind shivers the lines of barbed wire with audible tensile contractions.</em>
 
-**Rudolph:** So, who won in the end?
+<strong>Rudolph:</strong> So, who won in the end?
 
-**Erich:** Does it matter?
+<strong>Erich:</strong> Does it matter?
 
-Rudolph's head sways between a nod and a shake.
+<em>Rudolph's head sways between a nod and a shake.</em>
 
-**Rudolph:** Then, uh, sh-should we start packing up?
+<strong>Rudolph:</strong> Then, uh, sh-should we start packing up?
 
-**Erich:** Sure. You can finally take all those notebooks of yours back home. Weren't you planning to turn them into a book?
+<strong>Erich:</strong> Sure. You can finally take all those notebooks of yours back home. Weren't you planning to turn them into a book?
 
-**Rudolph:** Yeah, but I don't know. Maybe once I stop being a soldier, my motivation to write will stop too. What about you, Erich? What will you do?
+<strong>Rudolph:</strong> Yeah, but I don't know. Maybe once I stop being a soldier, my motivation to write will stop too. What about you, Erich? What will you do?
 
-**Erich:** Make bread, I think. My family runs a bakery. I can already see it: my old man cracking open his finest bottle of Pinot Noir when I arrive.
+<strong>Erich:</strong> Make bread, I think. My family runs a bakery. I can already see it: my old man cracking open his finest bottle of Pinot Noir when I arrive.
 
-An idea crosses Erich's mind.
+<em>An idea crosses Erich's mind.</em>
 
-**Erich:** Speaking of which, I bet we can go and ask the boys on the other side for some food and drinks. They've got wine and soft white bread. At least, that's what POW said.
+<strong>Erich:</strong> Speaking of which, I bet we can go and ask the boys on the other side for some food and drinks. They've got wine and soft white bread. At least, that's what POW said.
 
-**Rudolph:** I wouldn't mind some canned peaches.
+<strong>Rudolph:</strong> I wouldn't mind some canned peaches.
 
-**Erich:** Fine, I'll get you your peaches. Hmph. I guess I really am your captain, huh?
+<strong>Erich:</strong> Fine, I'll get you your peaches. Hmph. I guess I really am your captain, huh?
 
-He scrounges around for a bit of scrap cloth, then ties it to his rifle, intending it to be a peace flag.
+<em>He scrounges around for a bit of scrap cloth, then ties it to his rifle, intending it to be a peace flag.</em>
 
-**Charon:** Erich, do not hurry to leave the trenches. Have patience.
+<strong>Charon:</strong> Erich, do not hurry to leave the trenches. Have patience.
 
-Charon slinks back into the trench without a word.
+<em>Charon slinks back into the trench without a word.</em>
 
-Erich drops his rifle for now and steps toward Charon.
+<em>Erich drops his rifle for now and steps toward Charon.</em>
 
-**Erich:** Oh, Charon, you're back. Any news?
+<strong>Erich:</strong> Oh, Charon, you're back. Any news?
 
-**Charon:** The delegations from various nations have arrived in Montpaix. The armistice will be signed in 48 hours. It is best to avoid any unnecessary danger until then.
+<strong>Charon:</strong> The delegations from various nations have arrived in Montpaix. The armistice will be signed in 48 hours. It is best to avoid any unnecessary danger until then.
 
-**Rudolph:** But I'm starving, Charon. You didn't bring any food, did you?
+<strong>Rudolph:</strong> But I'm starving, Charon. You didn't bring any food, did you?
 
-**Merel:** I did!
+<strong>Merel:</strong> I did!
 
-The new voice catches Erich off guard.
+<em>The new voice catches Erich off guard.</em>
 
-**Erich:** Who are you?
+<strong>Erich:</strong> Who are you?
 
-**Charon:** The Foundation has issued food and drinks to be brought to the soldiers on the front. She is responsible for distributing them.
+<strong>Charon:</strong> The Foundation has issued food and drinks to be brought to the soldiers on the front. She is responsible for distributing them.
 
-**Merel:** Yeah, more or less what he said.
+<strong>Merel:</strong> Yeah, more or less what he said.
 
-**Merel:** Right, I need a hand unloading these crates of beer. Any volunteers?
+<strong>Merel:</strong> Right, I need a hand unloading these crates of beer. Any volunteers?
 
-**Soldier:** There's beer?!
+<strong>Soldier:</strong> There's beer?!
 
-The troops all rise at once, climbing over themselves to get out from the dugouts below.
+<em>The troops all rise at once, climbing over themselves to get out from the dugouts below.</em>
 
-In an instant, the trench is packed wall to wall.
+<em>In an instant, the trench is packed wall to wall.</em>
 
-**Merel:** Hey, easy there! There's plenty to go around.
+<strong>Merel:</strong> Hey, easy there! There's plenty to go around.
 
-**Erich:** Boys, boys! You're humiliating yourselves! Get in line, and I'll choose a few of you to help out.
+<strong>Erich:</strong> Boys, boys! You're humiliating yourselves! Get in line, and I'll choose a few of you to help out.
 
-Erich calls out a few names, then turns to Charon.
+<em>Erich calls out a few names, then turns to Charon.</em>
 
-**Erich:** Where's Major Braun?
+<strong>Erich:</strong> Where's Major Braun?
 
-**Charon:** He is needed in Montpaix.
+<strong>Charon:</strong> He is needed in Montpaix.
 
-**Erich:** Ah, that's a shame.
+<strong>Erich:</strong> Ah, that's a shame.
 
-**Erich:** Yeah, he's got a slap-worthy face, but, ugh, who cares? The war's over. Forget it.
+<strong>Erich:</strong> Yeah, he's got a slap-worthy face, but, ugh, who cares? The war's over. Forget it.
 
-**Erich:** You, you, and you, come here and unload the crates for the nice Foundation girl.
+<strong>Erich:</strong> You, you, and you, come here and unload the crates for the nice Foundation girl.
 
-The food is passed from hand to hand until it reaches every soldier.
+<em>The food is passed from hand to hand until it reaches every soldier.</em>
 
-Rot and despair still hang over the trenches, but they do nothing to dampen their appetites.
+<em>Rot and despair still hang over the trenches, but they do nothing to dampen their appetites.</em>
 
-**Rudolph:** ...
+<strong>Rudolph:</strong> ...
 
-Rudolph cups a butter cake in his hands, desperately afraid of crumbling it. He hasn't seen such soft and bright food in a long time.
+<em>Rudolph cups a butter cake in his hands, desperately afraid of crumbling it. He hasn't seen such soft and bright food in a long time.</em>
 
-Then all at once, he stuffs it into his mouth.
+<em>Then all at once, he stuffs it into his mouth.</em>
 
-Erich hurries to his side, shoving a mug of golden lager into his hands.
+<em>Erich hurries to his side, shoving a mug of golden lager into his hands.</em>
 
-**Erich:** Come on, cheers.
+<strong>Erich:</strong> Come on, cheers.
 
-**Rudolph:** Fine.
+<strong>Rudolph:</strong> Fine.
 
-**Merel:** Count me in! Cheers!
+<strong>Merel:</strong> Count me in! Cheers!
 
-**Soldiers:** Cheers!
+<strong>Soldiers:</strong> Cheers!
 
-The metal cups tap rhythmically, shaping into a joyful and bright tune.
+<em>The metal cups tap rhythmically, shaping into a joyful and bright tune.</em>
 
-From far across the field, their clinking percussion is met with raucous singing voices.
+<em>From far across the field, their clinking percussion is met with raucous singing voices.</em>
 
-**Erich:** What's that? Do you boys hear singing?
+<strong>Erich:</strong> What's that? Do you boys hear singing?
 
-**Rudolph:** I hear it, too, from the other side. Why are they singing?
+<strong>Rudolph:</strong> I hear it, too, from the other side. Why are they singing?
 
-**Merel:** Oh right, these are humanitarian rations. They've been given to the other side too.
+<strong>Merel:</strong> Oh right, these are humanitarian rations. They've been given to the other side too.
 
-**Merel:** They're probably celebrating.
+<strong>Merel:</strong> They're probably celebrating.
 
-Erich jumps over the top, waving his whitish flag toward the other side.
+<em>Erich jumps over the top, waving his whitish flag toward the other side.</em>
 
-**Erich:** Hell yeah! Come on, boys, let's make some noise ourselves!
+<strong>Erich:</strong> Hell yeah! Come on, boys, let's make some noise ourselves!
 
-**Erich:** Cheers to you bastards over there! You understand what I'm saying? Cheers!
+<strong>Erich:</strong> Cheers to you bastards over there! You understand what I'm saying? Cheers!
 
-**Soldiers on the Other Side:** Cheers!
+<strong>Soldiers on the Other Side:</strong> Cheers!
 
-**Soldiers:** To peace!
+<strong>Soldiers:</strong> To peace!
 
-**Soldiers:** To life!
+<strong>Soldiers:</strong> To life!
 
-The ceasefire celebration stretches late into the night.
+<em>The ceasefire celebration stretches late into the night.</em>
 
-Charon watches the festivities crouched in a dim corner of the trench.
+<em>Charon watches the festivities crouched in a dim corner of the trench.</em>
 
-**Merel:** Hey, what are you doing holed up here alone?
+<strong>Merel:</strong> Hey, what are you doing holed up here alone?
 
-Despite his best efforts, he is noticed.
+<em>Despite his best efforts, he is noticed.</em>
 
-Charon lifts his head.
+<em>Charon lifts his head.</em>
 
-**Charon:** The presence of the dead is not fitting among such joy.
+<strong>Charon:</strong> The presence of the dead is not fitting among such joy.
 
-**Merel:** What are you talking about? You fit in perfectly.
+<strong>Merel:</strong> What are you talking about? You fit in perfectly.
 
-She waves a can of sausages and a paper-wrapped candy.
+<em>She waves a can of sausages and a paper-wrapped candy.</em>
 
-**Merel:** I mean, I know you don't exactly eat much, but you can still enjoy the taste of the stuff, right?
+<strong>Merel:</strong> I mean, I know you don't exactly eat much, but you can still enjoy the taste of the stuff, right?
 
-**Merel:** I even know a guy with a fish tank for a head who eats every once in a while.
+<strong>Merel:</strong> I even know a guy with a fish tank for a head who eats every once in a while.
 
-**Merel:** That said, I've never actually seen him do it. Hmm, does he just pour the coffee straight into his fish tank, or what?
+<strong>Merel:</strong> That said, I've never actually seen him do it. Hmm, does he just pour the coffee straight into his fish tank, or what?
 
-**Charon:** The offer is heard but refused. Such things have better use to you.
+<strong>Charon:</strong> The offer is heard but refused. Such things have better use to you.
 
-**Merel:** Seriously? Aren't you ever hungry?
+<strong>Merel:</strong> Seriously? Aren't you ever hungry?
 
-**Charon:** There is always hunger within me.
+<strong>Charon:</strong> There is always hunger within me.
 
-**Charon:** But food should be saved for the living. Eat well while you can. Stay alive.
+<strong>Charon:</strong> But food should be saved for the living. Eat well while you can. Stay alive.
 
-**Merel:** Well, you're not wrong, but I wouldn't exactly put it like that.
+<strong>Merel:</strong> Well, you're not wrong, but I wouldn't exactly put it like that.
 
-**Merel:** Come on, take it. Hound's always poking fun at me for eating too much anyway.
+<strong>Merel:</strong> Come on, take it. Hound's always poking fun at me for eating too much anyway.
 
-**Charon:** "Hound"?
+<strong>Charon:</strong> "Hound"?
 
-**Merel:** Oh, never mind. Just take it, alright? It's not like it's easy to get a decent meal out here on the front.
+<strong>Merel:</strong> Oh, never mind. Just take it, alright? It's not like it's easy to get a decent meal out here on the front.
 
-No longer insisting on soliciting Charon's opinion, Merel slips the cans into his coat pocket while touching the cold plastic wrapping of the chocolates.
+<em>No longer insisting on soliciting Charon's opinion, Merel slips the cans into his coat pocket while touching the cold plastic wrapping of the chocolates.</em>
 
-**Merel:** Oh! At least try the chocolate in your pocket! It'll melt if you leave it in there much longer anyway.
+<strong>Merel:</strong> Oh! At least try the chocolate in your pocket! It'll melt if you leave it in there much longer anyway.
 
-Charon doesn't resist. He nods and slowly rises to his feet.
+<em>Charon doesn't resist. He nods and slowly rises to his feet.</em>
 
-**Charon:** It is time I left.
+<strong>Charon:</strong> It is time I left.
 
-**Merel:** Alright, I still have some finishing up to do here.
+<strong>Merel:</strong> Alright, I still have some finishing up to do here.
 
-**Merel:** Won't be long. Just have to make sure everyone's got their supplies. Where are you heading anyway? If you wait a moment, I can come with you.
+<strong>Merel:</strong> Won't be long. Just have to make sure everyone's got their supplies. Where are you heading anyway? If you wait a moment, I can come with you.
 
-**Charon:** No. This must be done alone.
+<strong>Charon:</strong> No. This must be done alone.
 
-**Charon:** There is a message, one that must be sent off.
+<strong>Charon:</strong> There is a message, one that must be sent off.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** So long, hungry rats!
-
-> **Title card：** Two Pounds of Sugar
-
-**Georg**：Six years of war have deeply shaken the resolve and faith of our nation. It is clear to all that this war cannot continue any longer.
-
-**Georg**：Afraid of the loss of power that peace may bring to them, leaders across Europe elected to collaborate with the evil cult, Manus Vindictae, sacrificing countless young lives in meaningless carnage.
-
-**Georg**：But carnage is precisely what Manus Vindictae desires. Unseen by all, their wicked influence has long wormed its way into the leadership of every warring nation.
-
-**Georg**：But worry not. Their conspiracy has been thwarted. Every treasonous general has been arrested and will soon face a fair court-martial.
-
-**Georg**：The heroes who bled for the fatherland are finally returning home, where we will welcome them with smiles on our faces and gratitude in our hearts.
-
-**Georg**：On the eleventh hour of the eleventh day of the eleventh month of the year 1920, this war will come to an end.
-
-Weeks have passed since the assassination, and the desolate streets of Montpaix have sprung to life again.
-
-Delegates from the belligerent nations gather on opposite sides of the road. Soft bowler hats and ties decorate the event, mixed with occasional peaked caps and military epaulettes, though now precious few.
-
-**Creius**：...
-
-More dignitaries demand tighter security.
-
-Each nation came with their own detail, but the operations commander insists on further reinforcements from the Foundation.
-
-**Foundation Security Staff I**：Third routine patrol complete. No anomalies detected, sir.
-
-**Foundation Security Staff II**：No further warnings from the arcanum detection group. Should we lower the alert level?
-
-**Creius**：Maintain the current level. I need at least two squads on standby at the command post at all times.
-
-**Foundation Security Staff**：Yes, sir.
-
-Clad in white, Foundation security diligently carry out their orders.
-
-On the busy town road, the commander suddenly stops. Eyes shut, he focuses, trying to sift through the din of stuffy conversation.
-
-**Creius**：...
-
-He activates his communicator. The line sparks to life instantly.
-
-**Creius**：Any response from Charles and Amanda?
-
-**???**：Negative. They've been silent since they reached Hill 299. It's like we're calling into the abyss.
-
-**???**：Chances are, they got snuffed out by the Manus. Luck can't be on everyone's side.
-
-**Creius**：Even so, we need to recover the bodies.
-
-**???**：What, so they can be buried with shiny medals? Tch.
-
-The voice on the other end bites back with a sneer.
-
-**???**：A couple minutes' walk on the battlefield, and I'll find you a whole pile of that scrap metal.
-
-**Creius**：Any other signs of enemy activity?
-
-**???**：Nope, not a single trace of the Manus scum. Maybe all this military and political turmoil messed up their plans after all.
-
-**Creius**：Let's hope so.
-
-**Creius**：Whatever the case, we need to get to the bottom of what happened at Hill 299. We can't afford to let any potential threats slip past us.
-
-**???**：Already on my way there.
-
-**???**：How about seeing a psychologist when all this is all over, Creius? Maybe they'll finally cure your Manus Vindictae paranoia.
-
-**Creius**：Keep your eyes and ears open.
-
-He ends the call.
-
-In an unnoticed corner of the street, a grim figure walks alone.
-
-**Charon**：...
-
-Charon's work in Montpaix is over, and even now, on the eve of a ceasefire, there are many corpses on the front line waiting for him.
-
-His disjointed thoughts dwell on the horse that once accompanied him.
-
-**Charon**：Will Andreas ever return?
-
-But loss has ever been his first companion. Resigned, he shuffles down the road away from Montpaix.
-
-**Merel**：Hey, sir! Mr. Charon!
-
-**Charon**：...?
-
-Merel runs up to him, arriving out of breath.
-
-**Merel**：*pant* You leaving already? Marsha told me you're heading back to the front.
-
-**Charon**：She speaks the truth. And you are ...?
-
-**Merel**：Oh right, you don't know me. But Marsha told me loads about you. You know Marsha, don't you?
-
-Charon struggles to remember, piecing together Marsha's appearance from his shattered memories.
-
-**Charon**：Yes. The knight. I ... remember.
-
-**Merel**：Great. I'm heading to the front as well. Do you want to, or, er, I mean, could you please join our convoy?
-
-**Charon**：You wish for me to join you?
-
-**Merel**：You know the front better than anyone.
-
-Merel digs into her pocket, fishing out half a bar of chocolate that has been carefully resealed and wrapped, and slips it into Charon's hand.
-
-**Merel**：Please, Mr. Charon. Come with us. We could really use your help.
-
-The front is still as death.
-
-**Erich**：...
-
-**Rudolph**：This quiet feels strange.
-
-**Erich**：Shut up, Rudolph! Why, damn it.
-
-Soldiers in the trenches gaze up at the empty sky.
-
-The ceasefire has not yet been signed, but all military activity on the front line has been suspended. Yet the soldiers still man their trenches, hoping desperately to go home.
-
-**Erich**：Ugh, why did Willi and Franz have to ...
-
-Erich rubs his face, his calloused fingers twisting his features with stress.
-
-Six hours have now passed since the last time a shell exploded or a machine gun rattled.
-
-Yet the quiet has a strangeness of its own. The faint cold wind shivers the lines of barbed wire with audible tensile contractions.
-
-**Rudolph**：So, who won in the end?
-
-**Erich**：Does it matter?
-
-Rudolph's head sways between a nod and a shake.
-
-**Rudolph**：Then, uh, sh-should we start packing up?
-
-**Erich**：Sure. You can finally take all those notebooks of yours back home. Weren't you planning to turn them into a book?
-
-**Rudolph**：Yeah, but I don't know. Maybe once I stop being a soldier, my motivation to write will stop too. What about you, Erich? What will you do?
-
-**Erich**：Make bread, I think. My family runs a bakery. I can already see it: my old man cracking open his finest bottle of Pinot Noir when I arrive.
-
-An idea crosses Erich's mind.
-
-**Erich**：Speaking of which, I bet we can go and ask the boys on the other side for some food and drinks. They've got wine and soft white bread. At least, that's what POW said.
-
-**Rudolph**：I wouldn't mind some canned peaches.
-
-**Erich**：Fine, I'll get you your peaches. Hmph. I guess I really am your captain, huh?
-
-He scrounges around for a bit of scrap cloth, then ties it to his rifle, intending it to be a peace flag.
-
-**Charon**：Erich, do not hurry to leave the trenches. Have patience.
-
-Charon slinks back into the trench without a word.
-
-Erich drops his rifle for now and steps toward Charon.
-
-**Erich**：Oh, Charon, you're back. Any news?
-
-**Charon**：The delegations from various nations have arrived in Montpaix. The armistice will be signed in 48 hours. It is best to avoid any unnecessary danger until then.
-
-**Rudolph**：But I'm starving, Charon. You didn't bring any food, did you?
-
-**Merel**：I did!
-
-The new voice catches Erich off guard.
-
-**Erich**：Who are you?
-
-**Charon**：The Foundation has issued food and drinks to be brought to the soldiers on the front. She is responsible for distributing them.
-
-**Merel**：Yeah, more or less what he said.
-
-**Merel**：Right, I need a hand unloading these crates of beer. Any volunteers?
-
-**Soldier**：There's beer?!
-
-The troops all rise at once, climbing over themselves to get out from the dugouts below.
-
-In an instant, the trench is packed wall to wall.
-
-**Merel**：Hey, easy there! There's plenty to go around.
-
-**Erich**：Boys, boys! You're humiliating yourselves! Get in line, and I'll choose a few of you to help out.
-
-Erich calls out a few names, then turns to Charon.
-
-**Erich**：Where's Major Braun?
-
-**Charon**：He is needed in Montpaix.
-
-**Erich**：Ah, that's a shame.
-
-**Erich**：Yeah, he's got a slap-worthy face, but, ugh, who cares? The war's over. Forget it.
-
-**Erich**：You, you, and you, come here and unload the crates for the nice Foundation girl.
-
-The food is passed from hand to hand until it reaches every soldier.
-
-Rot and despair still hang over the trenches, but they do nothing to dampen their appetites.
-
-**Rudolph**：...
-
-Rudolph cups a butter cake in his hands, desperately afraid of crumbling it. He hasn't seen such soft and bright food in a long time.
-
-Then all at once, he stuffs it into his mouth.
-
-Erich hurries to his side, shoving a mug of golden lager into his hands.
-
-**Erich**：Come on, cheers.
-
-**Rudolph**：Fine.
-
-**Merel**：Count me in! Cheers!
-
-**Soldiers**：Cheers!
-
-The metal cups tap rhythmically, shaping into a joyful and bright tune.
-
-From far across the field, their clinking percussion is met with raucous singing voices.
-
-**Erich**：What's that? Do you boys hear singing?
-
-**Rudolph**：I hear it, too, from the other side. Why are they singing?
-
-**Merel**：Oh right, these are humanitarian rations. They've been given to the other side too.
-
-**Merel**：They're probably celebrating.
-
-Erich jumps over the top, waving his whitish flag toward the other side.
-
-**Erich**：Hell yeah! Come on, boys, let's make some noise ourselves!
-
-**Erich**：Cheers to you bastards over there! You understand what I'm saying? Cheers!
-
-**Soldiers on the Other Side**：Cheers!
-
-**Soldiers**：To peace!
-
-**Soldiers**：To life!
-
-The ceasefire celebration stretches late into the night.
-
-Charon watches the festivities crouched in a dim corner of the trench.
-
-**Merel**：Hey, what are you doing holed up here alone?
-
-Despite his best efforts, he is noticed.
-
-Charon lifts his head.
-
-**Charon**：The presence of the dead is not fitting among such joy.
-
-**Merel**：What are you talking about? You fit in perfectly.
-
-She waves a can of sausages and a paper-wrapped candy.
-
-**Merel**：I mean, I know you don't exactly eat much, but you can still enjoy the taste of the stuff, right?
-
-**Merel**：I even know a guy with a fish tank for a head who eats every once in a while.
-
-**Merel**：That said, I've never actually seen him do it. Hmm, does he just pour the coffee straight into his fish tank, or what?
-
-**Charon**：The offer is heard but refused. Such things have better use to you.
-
-**Merel**：Seriously? Aren't you ever hungry?
-
-**Charon**：There is always hunger within me.
-
-**Charon**：But food should be saved for the living. Eat well while you can. Stay alive.
-
-**Merel**：Well, you're not wrong, but I wouldn't exactly put it like that.
-
-**Merel**：Come on, take it. Hound's always poking fun at me for eating too much anyway.
-
-**Charon**："Hound"?
-
-**Merel**：Oh, never mind. Just take it, alright? It's not like it's easy to get a decent meal out here on the front.
-
-No longer insisting on soliciting Charon's opinion, Merel slips the cans into his coat pocket while touching the cold plastic wrapping of the chocolates.
-
-**Merel**：Oh! At least try the chocolate in your pocket! It'll melt if you leave it in there much longer anyway.
-
-Charon doesn't resist. He nods and slowly rises to his feet.
-
-**Charon**：It is time I left.
-
-**Merel**：Alright, I still have some finishing up to do here.
-
-**Merel**：Won't be long. Just have to make sure everyone's got their supplies. Where are you heading anyway? If you wait a moment, I can come with you.
-
-**Charon**：No. This must be done alone.
-
-**Charon**：There is a message, one that must be sent off.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -6575,307 +3890,150 @@ Charon doesn't resist. He nods and slowly rises to his feet.
 <!-- reader-body:start -->
 Graveyard
 
-**Paul:** Here you are, Eberhard.
+<strong>Paul:</strong> Here you are, Eberhard.
 
-**Eberhard:** Paul, it's good to see you, my friend. How's everyone holding up on the front?
+<strong>Eberhard:</strong> Paul, it's good to see you, my friend. How's everyone holding up on the front?
 
-**Paul:** They are celebrating this war's end, singing songs and drinking beer. It's peaceful.
+<strong>Paul:</strong> They are celebrating this war's end, singing songs and drinking beer. It's peaceful.
 
-**Eberhard:** Hm. Peaceful.
+<strong>Eberhard:</strong> Hm. Peaceful.
 
-He repeats the words with satisfaction. Eberhard's spirit has changed significantly from the last time they met.
+<em>He repeats the words with satisfaction. Eberhard's spirit has changed significantly from the last time they met.</em>
 
-**Paul:** It's unexpected that the Foundation would allow you to move so freely.
+<strong>Paul:</strong> It's unexpected that the Foundation would allow you to move so freely.
 
-**Eberhard:** Heh. No, my duty is done. I have no place in Montpaix—no place among suits and politics.
+<strong>Eberhard:</strong> Heh. No, my duty is done. I have no place in Montpaix—no place among suits and politics.
 
-He exhales, stretching in the crisp morning air.
+<em>He exhales, stretching in the crisp morning air.</em>
 
-**Eberhard:** That red-haired official agreed to let me go for a walk every once in a while. He said, "Someone will keep an eye on you." Hah, whatever.
+<strong>Eberhard:</strong> That red-haired official agreed to let me go for a walk every once in a while. He said, "Someone will keep an eye on you." Hah, whatever.
 
-**Eberhard:** It's getting cold, but I enjoy a crisp winter morning like this. It reminds me of our days as students.
+<strong>Eberhard:</strong> It's getting cold, but I enjoy a crisp winter morning like this. It reminds me of our days as students.
 
-**Eberhard:** Remember? We had to get up before dawn. I was lazier than you. I wouldn't wake up until you rode your bicycle to my window and shouted my name.
+<strong>Eberhard:</strong> Remember? We had to get up before dawn. I was lazier than you. I wouldn't wake up until you rode your bicycle to my window and shouted my name.
 
-**Paul:** Then, the two of us would miss Latin class. Just as Walter did.
+<strong>Paul:</strong> Then, the two of us would miss Latin class. Just as Walter did.
 
-**Eberhard:** Hahaha, I don't blame him. Latin class was hell.
+<strong>Eberhard:</strong> Hahaha, I don't blame him. Latin class was hell.
 
-**Eberhard:** Walter. He was a good lad.
+<strong>Eberhard:</strong> Walter. He was a good lad.
 
-Paul removes a crumpled envelope from inside his jacket.
+<em>Paul removes a crumpled envelope from inside his jacket.</em>
 
-**Paul:** This parcel is to be delivered to you. There's a letter within it from Mr. Mühlenberge, addressed to those of us in Class 3.
+<strong>Paul:</strong> This parcel is to be delivered to you. There's a letter within it from Mr. Mühlenberge, addressed to those of us in Class 3.
 
-**Eberhard:** Mr. Mühlenberge ... I was planning to visit him during my home leave, but, well, you know what happened back home.
+<strong>Eberhard:</strong> Mr. Mühlenberge ... I was planning to visit him during my home leave, but, well, you know what happened back home.
 
-**Eberhard:** But he doesn't have a clue about what happened out here. What use is this letter? You and I are the only two class members left since the fall of Montpaix.
+<strong>Eberhard:</strong> But he doesn't have a clue about what happened out here. What use is this letter? You and I are the only two class members left since the fall of Montpaix.
 
-**Eberhard:** \*sigh\* Alright, let's hear it, Paul.
+<strong>Eberhard:</strong> \*sigh\* Alright, let's hear it, Paul.
 
-Steadying his breath, Paul tears it open.
+<em>Steadying his breath, Paul tears it open.</em>
 
-He unfolds the letter.
+<em>He unfolds the letter.</em>
 
-**Paul:** "My dear students and honorable soldiers! The war has reached a critical point, and, as your teacher, it is my duty to boost your morale."
+<strong>Paul:</strong> "My dear students and honorable soldiers! The war has reached a critical point, and, as your teacher, it is my duty to boost your morale."
 
-**Paul:** "I am aware that the vision of the war from the front lines may be more limited than for those of us in the fatherland. So, allow me to make things clear: victory is within our grasp."
+<strong>Paul:</strong> "I am aware that the vision of the war from the front lines may be more limited than for those of us in the fatherland. So, allow me to make things clear: victory is within our grasp."
 
-**Paul:** "Though I'm certain life on the front is tough, remember, this is a sacrifice for a greater cause. Therefore, let your suffering be sweet!"
+<strong>Paul:</strong> "Though I'm certain life on the front is tough, remember, this is a sacrifice for a greater cause. Therefore, let your suffering be sweet!"
 
-**Paul:** ...
+<strong>Paul:</strong> ...
 
-**Paul:** "... This will be the most glorious moment of your lives. And, as I have taught you, perhaps it will please us one day to remember these things."
+<strong>Paul:</strong> "... This will be the most glorious moment of your lives. And, as I have taught you, perhaps it will please us one day to remember these things."
 
-**Eberhard:** "Please us"? Ha. Listen to him. He's even quoted Lucan's poem, or was it Virgil?
+<strong>Eberhard:</strong> "Please us"? Ha. Listen to him. He's even quoted Lucan's poem, or was it Virgil?
 
-**Paul:** It is most likely Virgil. He has quoted him below, "Fortune favors the bold."
+<strong>Paul:</strong> It is most likely Virgil. He has quoted him below, "Fortune favors the bold."
 
-**Eberhard:** The quote about remembering things, how do you say it in Latin again? Forsan ... haec ... and then what? Hmm ...
+<strong>Eberhard:</strong> The quote about remembering things, how do you say it in Latin again? Forsan ... haec ... and then what? Hmm ...
 
-**Paul:** The "et" is missing, Eberhard.
+<strong>Paul:</strong> The "et" is missing, Eberhard.
 
-**Paul:** "And perhaps it will please us one day to remember these things."
+<strong>Paul:</strong> "And perhaps it will please us one day to remember these things."
 
-**Eberhard:** Yes, that's it! Hah. That old fart ... He cheated. These aren't even his words.
+<strong>Eberhard:</strong> Yes, that's it! Hah. That old fart ... He cheated. These aren't even his words.
 
-**Eberhard:** What a fool. He doesn't know what he's talking about.
+<strong>Eberhard:</strong> What a fool. He doesn't know what he's talking about.
 
-**Paul:** Heh ...
+<strong>Paul:</strong> Heh ...
 
-After a bitter laugh, both are silent for a moment.
+<em>After a bitter laugh, both are silent for a moment.</em>
 
-**Eberhard:** Paul, I'll never be "pleased" looking back on any of this.
+<strong>Eberhard:</strong> Paul, I'll never be "pleased" looking back on any of this.
 
-**Eberhard:** If I have children one day, how will I tell them about all this?
+<strong>Eberhard:</strong> If I have children one day, how will I tell them about all this?
 
-**Eberhard:** I sent our fellow countrymen directly into the line of fire—a death trap—knowing full well that the enemy would retake the ground in mere hours.
+<strong>Eberhard:</strong> I sent our fellow countrymen directly into the line of fire—a death trap—knowing full well that the enemy would retake the ground in mere hours.
 
-**Eberhard:** Young lives, lost one after another, and for what? Some senseless orders?
+<strong>Eberhard:</strong> Young lives, lost one after another, and for what? Some senseless orders?
 
-**Eberhard:** I've heard enough. Put the letter away.
+<strong>Eberhard:</strong> I've heard enough. Put the letter away.
 
-Paul slowly folds up the letter. Eberhard, however, snatches up the letterhead, crumples it into a ball, and throws it into the weeds beside the monument.
+<em>Paul slowly folds up the letter. Eberhard, however, snatches up the letterhead, crumples it into a ball, and throws it into the weeds beside the monument.</em>
 
-There is no more fighting, and for the first time in a long time, the day passes without the thunder of artillery.
+<em>There is no more fighting, and for the first time in a long time, the day passes without the thunder of artillery.</em>
 
-The sunlight falls on blades of grass, tombstones, and birds in the air. Their songs finally can be heard once more.
+<em>The sunlight falls on blades of grass, tombstones, and birds in the air. Their songs finally can be heard once more.</em>
 
-**Eberhard:** This feeling ... I've never felt it before. It's as though, for this one moment, I can—no, I have already taken control of my future.
+<strong>Eberhard:</strong> This feeling ... I've never felt it before. It's as though, for this one moment, I can—no, I have already taken control of my future.
 
-**Eberhard:** Haheh. I'd forgotten how good it feels to be alive. Heh. For the first time in a very long while, my heart feels light, my friend.
+<strong>Eberhard:</strong> Haheh. I'd forgotten how good it feels to be alive. Heh. For the first time in a very long while, my heart feels light, my friend.
 
-**Eberhard:** The choices I've made may be irreversible, but I've made up my mind. There is only one path for me now.
+<strong>Eberhard:</strong> The choices I've made may be irreversible, but I've made up my mind. There is only one path for me now.
 
-He looks to the top of the hill and starts climbing.
+<em>He looks to the top of the hill and starts climbing.</em>
 
-**Paul:** Do you not wish to continue your studies? Your writings are surely safely stored in the school's archives.
+<strong>Paul:</strong> Do you not wish to continue your studies? Your writings are surely safely stored in the school's archives.
 
-**Eberhard:** Would you return to school, Paul?
+<strong>Eberhard:</strong> Would you return to school, Paul?
 
-**Paul:** It is unlikely, but you still may.
+<strong>Paul:</strong> It is unlikely, but you still may.
 
-**Eberhard:** For what? For knowledge? A diploma? That might've mattered to the old me.
+<strong>Eberhard:</strong> For what? For knowledge? A diploma? That might've mattered to the old me.
 
-**Eberhard:** But I'm no longer that boy.
+<strong>Eberhard:</strong> But I'm no longer that boy.
 
-**Paul:** Eberhard—
+<strong>Paul:</strong> Eberhard—
 
-**Eberhard:** It's too late, my friend. Far too late.
+<strong>Eberhard:</strong> It's too late, my friend. Far too late.
 
-**Eberhard:** I need some time alone. Please write the reply to Mr. Mühlenberge for both of us.
+<strong>Eberhard:</strong> I need some time alone. Please write the reply to Mr. Mühlenberge for both of us.
 
-The weather is unseasonably mild, and Eberhard begins to climb the hill like a student on a field trip.
+<em>The weather is unseasonably mild, and Eberhard begins to climb the hill like a student on a field trip.</em>
 
-The sunshine and brisk air make the world feel new.
+<em>The sunshine and brisk air make the world feel new.</em>
 
-**Eberhard:** The war is over, Paul. The sky is so blue.
+<strong>Eberhard:</strong> The war is over, Paul. The sky is so blue.
 
-**Paul:** Just as it always was.
+<strong>Paul:</strong> Just as it always was.
 
-**Eberhard:** Just as it always was, hmm. Well said. Farewell, my friend!
+<strong>Eberhard:</strong> Just as it always was, hmm. Well said. Farewell, my friend!
 
-He waves, turns, and walks away.
+<em>He waves, turns, and walks away.</em>
 
-Paul stands and opens his notebook.
+<em>Paul stands and opens his notebook.</em>
 
-**Paul:** "Dear Mr. Mühlenberge, your letter has been well received by your students."
+<strong>Paul:</strong> "Dear Mr. Mühlenberge, your letter has been well received by your students."
 
-**Paul:** "They have endured the darkest and hardest of times together. But now, the sorrow and pain have reached their end."
+<strong>Paul:</strong> "They have endured the darkest and hardest of times together. But now, the sorrow and pain have reached their end."
 
-**Paul:** "They showed courage and loyalty, yet these virtues became a burden—one far too heavy for their young shoulders to bear."
+<strong>Paul:</strong> "They showed courage and loyalty, yet these virtues became a burden—one far too heavy for their young shoulders to bear."
 
-**Paul:** "Therefore, I will not pile any more empty words upon them."
+<strong>Paul:</strong> "Therefore, I will not pile any more empty words upon them."
 
-**Paul:** "War has shaped these young men into something else entirely. The knowledge you imparted is of no use to them now, nor will they ever again hear your teachings."
+<strong>Paul:</strong> "War has shaped these young men into something else entirely. The knowledge you imparted is of no use to them now, nor will they ever again hear your teachings."
 
-**Paul:** "At this time, I must inform you with the heaviest of hearts that ..."
+<strong>Paul:</strong> "At this time, I must inform you with the heaviest of hearts that ..."
 
-**Paul:** ...
+<strong>Paul:</strong> ...
 
-**Paul:** "All of your students from Class 3 have fallen."
+<strong>Paul:</strong> "All of your students from Class 3 have fallen."
 
-**Paul:** "With best regards. A dead man."
+<strong>Paul:</strong> "With best regards. A dead man."
 
-This concludes the records of the soldier Paul Haumann.
+<em>This concludes the records of the soldier Paul Haumann.</em>
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** They remembered an ancient verse, with whose meaning is lost to history.
-
-> **Title card：** Send-off
-
-> **Title card：** Graveyard
-
-**Paul**：Here you are, Eberhard.
-
-**Eberhard**：Paul, it's good to see you, my friend. How's everyone holding up on the front?
-
-**Paul**：They are celebrating this war's end, singing songs and drinking beer. It's peaceful.
-
-**Eberhard**：Hm. Peaceful.
-
-He repeats the words with satisfaction. Eberhard's spirit has changed significantly from the last time they met.
-
-**Paul**：It's unexpected that the Foundation would allow you to move so freely.
-
-**Eberhard**：Heh. No, my duty is done. I have no place in Montpaix—no place among suits and politics.
-
-He exhales, stretching in the crisp morning air.
-
-**Eberhard**：That red-haired official agreed to let me go for a walk every once in a while. He said, "Someone will keep an eye on you." Hah, whatever.
-
-**Eberhard**：It's getting cold, but I enjoy a crisp winter morning like this. It reminds me of our days as students.
-
-**Eberhard**：Remember? We had to get up before dawn. I was lazier than you. I wouldn't wake up until you rode your bicycle to my window and shouted my name.
-
-**Paul**：Then, the two of us would miss Latin class. Just as Walter did.
-
-**Eberhard**：Hahaha, I don't blame him. Latin class was hell.
-
-**Eberhard**：Walter. He was a good lad.
-
-Paul removes a crumpled envelope from inside his jacket.
-
-**Paul**：This parcel is to be delivered to you. There's a letter within it from Mr. Mühlenberge, addressed to those of us in Class 3.
-
-**Eberhard**：Mr. Mühlenberge ... I was planning to visit him during my home leave, but, well, you know what happened back home.
-
-**Eberhard**：But he doesn't have a clue about what happened out here. What use is this letter? You and I are the only two class members left since the fall of Montpaix.
-
-**Eberhard**：*sigh* Alright, let's hear it, Paul.
-
-Steadying his breath, Paul tears it open.
-
-He unfolds the letter.
-
-**Paul**："My dear students and honorable soldiers! The war has reached a critical point, and, as your teacher, it is my duty to boost your morale."
-
-**Paul**："I am aware that the vision of the war from the front lines may be more limited than for those of us in the fatherland. So, allow me to make things clear: victory is within our grasp."
-
-**Paul**："Though I'm certain life on the front is tough, remember, this is a sacrifice for a greater cause. Therefore, let your suffering be sweet!"
-
-**Paul**：...
-
-**Paul**："... This will be the most glorious moment of your lives. And, as I have taught you, perhaps it will please us one day to remember these things."
-
-**Eberhard**："Please us"? Ha. Listen to him. He's even quoted Lucan's poem, or was it Virgil?
-
-**Paul**：It is most likely Virgil. He has quoted him below, "Fortune favors the bold."
-
-**Eberhard**：The quote about remembering things, how do you say it in Latin again? Forsan ... haec ... and then what? Hmm ...
-
-**Paul**：The "et" is missing, Eberhard.
-
-**Paul**："And perhaps it will please us one day to remember these things."
-
-**Eberhard**：Yes, that's it! Hah. That old fart ... He cheated. These aren't even his words.
-
-**Eberhard**：What a fool. He doesn't know what he's talking about.
-
-**Paul**：Heh ...
-
-After a bitter laugh, both are silent for a moment.
-
-**Eberhard**：Paul, I'll never be "pleased" looking back on any of this.
-
-**Eberhard**：If I have children one day, how will I tell them about all this?
-
-**Eberhard**：I sent our fellow countrymen directly into the line of fire—a death trap—knowing full well that the enemy would retake the ground in mere hours.
-
-**Eberhard**：Young lives, lost one after another, and for what? Some senseless orders?
-
-**Eberhard**：I've heard enough. Put the letter away.
-
-Paul slowly folds up the letter. Eberhard, however, snatches up the letterhead, crumples it into a ball, and throws it into the weeds beside the monument.
-
-There is no more fighting, and for the first time in a long time, the day passes without the thunder of artillery.
-
-The sunlight falls on blades of grass, tombstones, and birds in the air. Their songs finally can be heard once more.
-
-**Eberhard**：This feeling ... I've never felt it before. It's as though, for this one moment, I can—no, I have already taken control of my future.
-
-**Eberhard**：Haheh. I'd forgotten how good it feels to be alive. Heh. For the first time in a very long while, my heart feels light, my friend.
-
-**Eberhard**：The choices I've made may be irreversible, but I've made up my mind. There is only one path for me now.
-
-He looks to the top of the hill and starts climbing.
-
-**Paul**：Do you not wish to continue your studies? Your writings are surely safely stored in the school's archives.
-
-**Eberhard**：Would you return to school, Paul?
-
-**Paul**：It is unlikely, but you still may.
-
-**Eberhard**：For what? For knowledge? A diploma? That might've mattered to the old me.
-
-**Eberhard**：But I'm no longer that boy.
-
-**Paul**：Eberhard—
-
-**Eberhard**：It's too late, my friend. Far too late.
-
-**Eberhard**：I need some time alone. Please write the reply to Mr. Mühlenberge for both of us.
-
-The weather is unseasonably mild, and Eberhard begins to climb the hill like a student on a field trip.
-
-The sunshine and brisk air make the world feel new.
-
-**Eberhard**：The war is over, Paul. The sky is so blue.
-
-**Paul**：Just as it always was.
-
-**Eberhard**：Just as it always was, hmm. Well said. Farewell, my friend!
-
-He waves, turns, and walks away.
-
-Paul stands and opens his notebook.
-
-**Paul**："Dear Mr. Mühlenberge, your letter has been well received by your students."
-
-**Paul**："They have endured the darkest and hardest of times together. But now, the sorrow and pain have reached their end."
-
-**Paul**："They showed courage and loyalty, yet these virtues became a burden—one far too heavy for their young shoulders to bear."
-
-**Paul**："Therefore, I will not pile any more empty words upon them."
-
-**Paul**："War has shaped these young men into something else entirely. The knowledge you imparted is of no use to them now, nor will they ever again hear your teachings."
-
-**Paul**："At this time, I must inform you with the heaviest of hearts that ..."
-
-**Paul**：...
-
-**Paul**："All of your students from Class 3 have fallen."
-
-**Paul**："With best regards. A dead man."
-
-This concludes the records of the soldier Paul Haumann.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Lost to History
 
@@ -6887,9 +4045,37 @@ This concludes the records of the soldier Paul Haumann.
 
 Class 3 Students
 
-**Dieterich Becker** ​died from shelling on 1916/4/27. **Baethke Zimmermann** ​died from shelling on 1916/4/27. **Simon Miller** was reported missing on 1916/6/11, then was confirmed dead. Miller's tag has been found. **Friedrich Bauer**​ died from machine-gun fire on 1916/8/12. ... **Finn Wagner** died from infection on 1916/11/7. **Elvin Neumann** died of trench fever on 1916/11/8. **Felix Zimmermann** ​died from shelling on 1916/12/8. **Julian Kruger** ​died from infection after being shot on 1916/12/13. **Ben Becker** died on 1916/12/14. Cause unclear. ... **Walter Schmidt** died from shelling on 1918/1/12. **Paul Haumann** died on 1918/3/11. ... **Eberhard Braun** died on 1920/11/10.
+<strong>Dieterich Becker</strong> ​died from shelling on 1916/4/27.
 
+<strong>Baethke Zimmermann</strong> ​died from shelling on 1916/4/27.
 
+<strong>Simon Miller</strong> was reported <del>missing</del> on 1916/6/11, then was confirmed dead.
+
+<em>Miller's tag has been found.</em>
+
+<strong>Friedrich Bauer</strong>​ died from machine-gun fire on 1916/8/12.
+
+...
+
+<strong>Finn Wagner</strong> died from infection on 1916/11/7.
+
+<strong>Elvin Neumann</strong> died of trench fever on 1916/11/8.
+
+<strong>Felix Zimmermann</strong> ​died from shelling on 1916/12/8.
+
+<strong>Julian Kruger</strong> ​died from infection after being shot on 1916/12/13.
+
+<strong>Ben Becker</strong> died on 1916/12/14. Cause unclear.
+
+...
+
+<strong>Walter Schmidt</strong> died from shelling on 1918/1/12.
+
+<strong>Paul Haumann</strong> died on 1918/3/11.
+
+...
+
+<strong>Eberhard Braun</strong> died on 1920/11/10.
 
 ---
 
@@ -6899,429 +4085,212 @@ Class 3 Students
 > Even now, her tears remain.
 
 <!-- reader-body:start -->
-Ladislas hasn't spoken a word since news of the ceasefire reached their sanctuary.
+<em>Ladislas hasn't spoken a word since news of the ceasefire reached their sanctuary.</em>
 
-**Ladislas:** ...
+<strong>Ladislas:</strong> ...
 
-He's been kneeling at the altar for days, having eaten next to nothing. Always thin, he now looks more like a jagged stone obelisk than a man.
+<em>He's been kneeling at the altar for days, having eaten next to nothing. Always thin, he now looks more like a jagged stone obelisk than a man.</em>
 
-**Female Gargoyle:** What am I to do, my sweetie? He will not so much as touch the biscuits I baked for him. Never have I seen him in such a state.
+<strong>Female Gargoyle:</strong> What am I to do, my sweetie? He will not so much as touch the biscuits I baked for him. Never have I seen him in such a state.
 
-The woman clasps her hands to her chest, worried but helpless.
+<em>The woman clasps her hands to her chest, worried but helpless.</em>
 
-**Sentinel:** Ladislas.
+<strong>Sentinel:</strong> Ladislas.
 
-She gently calls out to him.
+<em>She gently calls out to him.</em>
 
-**Ladislas:** ...
+<strong>Ladislas:</strong> ...
 
-**Sentinel:** The war has ended not as he foretold.
+<strong>Sentinel:</strong> The war has ended not as he foretold.
 
-**Sentinel:** It may take some time ere he is able to free himself of his guilt.
+<strong>Sentinel:</strong> It may take some time ere he is able to free himself of his guilt.
 
-**Female Gargoyle:** Dear Ladislas, \*sigh\* keep thy heart in the Lord, for He shall forgive us, no matter how great our missteps.
+<strong>Female Gargoyle:</strong> Dear Ladislas, \*sigh\* keep thy heart in the Lord, for He shall forgive us, no matter how great our missteps.
 
-The good and pious woman stops herself from saying more. There's no line of reasoning sufficient to break him from his watch.
+<em>The good and pious woman stops herself from saying more. There's no line of reasoning sufficient to break him from his watch.</em>
 
-**Female Gargoyle:** Marie, I beg thee do something. One way or another, we all must return to Rouen in the coming days.
+<strong>Female Gargoyle:</strong> Marie, I beg thee do something. One way or another, we all must return to Rouen in the coming days.
 
-She leaves without another word.
+<em>She leaves without another word.</em>
 
-Sentinel comes to Ladislas's side but has no desire to interrupt his silent prayers. Her focus instead is on the statue of the crying girl.
+<em>Sentinel comes to Ladislas's side but has no desire to interrupt his silent prayers. Her focus instead is on the statue of the crying girl.</em>
 
-**Sentinel:** Ladislas, you foretold that Agnès would return to herself come the end of the war.
+<strong>Sentinel:</strong> Ladislas, you foretold that Agnès would return to herself come the end of the war.
 
-She pulls out a handkerchief to softly clean the stone's unmoving face.
+<em>She pulls out a handkerchief to softly clean the stone's unmoving face.</em>
 
-**Sentinel:** Yet she remains unchanged. Is there truly no way to revive our dear friend? Our family?
+<strong>Sentinel:</strong> Yet she remains unchanged. Is there truly no way to revive our dear friend? Our family?
 
-**Ladislas:** ...
+<strong>Ladislas:</strong> ...
 
-Once again, she receives only a humbling, guilt-ridden silence.
+<em>Once again, she receives only a humbling, guilt-ridden silence.</em>
 
-**Marsha:** Marie?
+<strong>Marsha:</strong> Marie?
 
-She turns to the voice, finding it belongs to the woman that has become a regular visitor to their sanctuary. As usual, she brought food—this time some salami and dried cheese.
+<em>She turns to the voice, finding it belongs to the woman that has become a regular visitor to their sanctuary. As usual, she brought food—this time some salami and dried cheese.</em>
 
-After handing off the supplies, Marsha marches straight toward her.
+<em>After handing off the supplies, Marsha marches straight toward her.</em>
 
-**Sentinel:** What news from the front?
+<strong>Sentinel:</strong> What news from the front?
 
-**Marsha:** Some troops have already withdrawn. The rest will follow suit once the armistice is officially signed.
+<strong>Marsha:</strong> Some troops have already withdrawn. The rest will follow suit once the armistice is officially signed.
 
-**Marsha:** Ladislas ... He still won't eat?
+<strong>Marsha:</strong> Ladislas ... He still won't eat?
 
-**Sentinel:** Just leave him be.
+<strong>Sentinel:</strong> Just leave him be.
 
-She doesn't let Marsha dwell on the matter, returning to her work dusting the statue.
+<em>She doesn't let Marsha dwell on the matter, returning to her work dusting the statue.</em>
 
-**Marsha:** If you don't mind me asking, is this statue real?
+<strong>Marsha:</strong> If you don't mind me asking, is this statue real?
 
-**Sentinel:** What do you mean?
+<strong>Sentinel:</strong> What do you mean?
 
-**Marsha:** I-I'm not sure how to put this into words properly. It's just that I've never seen her move.
+<strong>Marsha:</strong> I-I'm not sure how to put this into words properly. It's just that I've never seen her move.
 
-**Sentinel:** Ah, now your words are clear.
+<strong>Sentinel:</strong> Ah, now your words are clear.
 
-She gathers her handkerchief and takes a deep breath, the cold, wet morning mist filling her lungs.
+<em>She gathers her handkerchief and takes a deep breath, the cold, wet morning mist filling her lungs.</em>
 
-**Sentinel:** This is Agnès, a distant cousin of mine. We share a great-grandmother.
+<strong>Sentinel:</strong> This is Agnès, a distant cousin of mine. We share a great-grandmother.
 
-She places her hand on Agnès's stone knee.
+<em>She places her hand on Agnès's stone knee.</em>
 
-**Sentinel:** We took residence together until 1914—both at our clan estate in the suburbs of Rouen and in my rented apartment in Paris.
+<strong>Sentinel:</strong> We took residence together until 1914—both at our clan estate in the suburbs of Rouen and in my rented apartment in Paris.
 
-**Sentinel:** When the war broke out, I departed to join the army. Upon returning during my first leave, I found her in the cellar—it came to pass that, in my absence, she had turned herself to stone.
+<strong>Sentinel:</strong> When the war broke out, I departed to join the army. Upon returning during my first leave, I found her in the cellar—it came to pass that, in my absence, she had turned herself to stone.
 
-**Marsha:** She can stay in this form as she pleases?
+<strong>Marsha:</strong> She can stay in this form as she pleases?
 
-**Sentinel:** Only so long as her heart yet beats. Were she to turn to stone from within, she would be unable to restore her body to flesh.
+<strong>Sentinel:</strong> Only so long as her heart yet beats. Were she to turn to stone from within, she would be unable to restore her body to flesh.
 
-**Sentinel:** But Ladislas informed me of another possibility.
+<strong>Sentinel:</strong> But Ladislas informed me of another possibility.
 
-**Sentinel:** He said Agnès's petrification was an extraordinary act of self-sacrifice.
+<strong>Sentinel:</strong> He said Agnès's petrification was an extraordinary act of self-sacrifice.
 
-**Sentinel:** And that this sacrifice was also a prophecy: Gargoyles were not to coexist with this war.
+<strong>Sentinel:</strong> And that this sacrifice was also a prophecy: Gargoyles were not to coexist with this war.
 
-**Sentinel:** He said that a miracle would occur—that Agnès would be freed from her petrification. I thought it might have been true.
+<strong>Sentinel:</strong> He said that a miracle would occur—that Agnès would be freed from her petrification. I thought it might have been true.
 
-She glances toward Ladislas, still kneeling.
+<em>She glances toward Ladislas, still kneeling.</em>
 
-**Sentinel:** But I suppose it was not. Agnès has shown no signs of recovery.
+<strong>Sentinel:</strong> But I suppose it was not. Agnès has shown no signs of recovery.
 
-**Marsha:** There must be another way.
+<strong>Marsha:</strong> There must be another way.
 
-The Gargoyle shakes her head, disheartened.
+<em>The Gargoyle shakes her head, disheartened.</em>
 
-**Sentinel:** If only there were—if only I knew of one. But there is very little I know of our bloodline.
+<strong>Sentinel:</strong> If only there were—if only I knew of one. But there is very little I know of our bloodline.
 
-**Sentinel:** While the young of my kin generally receive a traditional education from within the clan, my grandmother supported my decision to attend a secular school in my youth.
+<strong>Sentinel:</strong> While the young of my kin generally receive a traditional education from within the clan, my grandmother supported my decision to attend a secular school in my youth.
 
-**Sentinel:** I resided in a small rented apartment in Paris for some time, hoping to enroll at l'ENSAD—that was, until the war broke out.
+<strong>Sentinel:</strong> I resided in a small rented apartment in Paris for some time, hoping to enroll at l'ENSAD—that was, until the war broke out.
 
-Sentinel forces herself to look into Marsha's eyes.
+<em>Sentinel forces herself to look into Marsha's eyes.</em>
 
-**Sentinel:** This war ... Well, you've seen the face of it. It takes but one shot to end a life, and this war has hurt millions. Friends, family, loved ones ... I have lost far too many.
+<strong>Sentinel:</strong> This war ... Well, you've seen the face of it. It takes but one shot to end a life, and this war has hurt millions. Friends, family, loved ones ... I have lost far too many.
 
-**Marsha:** Marie ...
+<strong>Marsha:</strong> Marie ...
 
-**Sentinel:** Forget it. Tell me, have you yet time today?
+<strong>Sentinel:</strong> Forget it. Tell me, have you yet time today?
 
-**Marsha:** What do you want to do?
+<strong>Marsha:</strong> What do you want to do?
 
-**Sentinel:** Take a stroll. I have spent far too much time in the monastery.
+<strong>Sentinel:</strong> Take a stroll. I have spent far too much time in the monastery.
 
 Windmill Plain
 
-After a long journey, they return to the field once soaked in blood.
+<em>After a long journey, they return to the field once soaked in blood.</em>
 
-**Sentinel:** A pilot?
+<strong>Sentinel:</strong> A pilot?
 
-Their earlier conversation still lingers.
+<em>Their earlier conversation still lingers.</em>
 
-**Marsha:** Yes, that's what I wanted to be.
+<strong>Marsha:</strong> Yes, that's what I wanted to be.
 
-**Sentinel:** Why?
+<strong>Sentinel:</strong> Why?
 
-**Marsha:** Many knights joined the air force at the time. They believed the sky to be the only battlefield that still maintained at least some semblance of knightly chivalry.
+<strong>Marsha:</strong> Many knights joined the air force at the time. They believed the sky to be the only battlefield that still maintained at least some semblance of knightly chivalry.
 
-**Marsha:** It had more than the ground, at least, crawling through mud and digging trenches.
+<strong>Marsha:</strong> It had more than the ground, at least, crawling through mud and digging trenches.
 
-**Sentinel:** I loathe airplanes. They're exceedingly difficult to withstand from the ground, and the engine noise.
+<strong>Sentinel:</strong> I loathe airplanes. They're exceedingly difficult to withstand from the ground, and the engine noise.
 
-She swallows the complaints, not wanting to sound bitter.
+<em>She swallows the complaints, not wanting to sound bitter.</em>
 
-Marsha extends her arm over to her friend's back.
+<em>Marsha extends her arm over to her friend's back.</em>
 
-**Marsha:** Relax, you don't need to fight them anymore. In fact, I'd wager you'll come to like traveling by plane in time.
+<strong>Marsha:</strong> Relax, you don't need to fight them anymore. In fact, I'd wager you'll come to like traveling by plane in time.
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-She turns to the sea of grass rippling in the wind.
+<em>She turns to the sea of grass rippling in the wind.</em>
 
-**Sentinel:** The corpses that lay yonder—did you see them earlier?
+<strong>Sentinel:</strong> The corpses that lay yonder—did you see them earlier?
 
-**Marsha:** No. Perhaps Charon had already buried them.
+<strong>Marsha:</strong> No. Perhaps Charon had already buried them.
 
-**Sentinel:** Hah, most likely. He is an interesting fellow, if not strange.
+<strong>Sentinel:</strong> Hah, most likely. He is an interesting fellow, if not strange.
 
-**Marsha:** And kind, too. Without him, you and I would certainly have fought again at the graveyard.
+<strong>Marsha:</strong> And kind, too. Without him, you and I would certainly have fought again at the graveyard.
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-**Marsha:** Oh, that reminds me!
+<strong>Marsha:</strong> Oh, that reminds me!
 
-Suddenly, she bends down, rummaging in the roadside dirt.
+<em>Suddenly, she bends down, rummaging in the roadside dirt.</em>
 
-**Sentinel:** What?
+<strong>Sentinel:</strong> What?
 
-**Marsha:** You threw a smoke grenade at me!
+<strong>Marsha:</strong> You threw a smoke grenade at me!
 
-**Sentinel:** Hey!
+<strong>Sentinel:</strong> Hey!
 
-**Marsha:** Hahaha!
+<strong>Marsha:</strong> Hahaha!
 
-They laugh as they race down the dirt road, feeling more like children than soldiers for the moment, however brief.
+<em>They laugh as they race down the dirt road, feeling more like children than soldiers for the moment, however brief.</em>
 
-They come to a halt before the windmill, its colossal gears interlocking and turning, like the breath of a slumbering ancient giant.
+<em>They come to a halt before the windmill, its colossal gears interlocking and turning, like the breath of a slumbering ancient giant.</em>
 
-The slow creaking of the windmill becomes the only sound.
+<em>The slow creaking of the windmill becomes the only sound.</em>
 
-**Sentinel:** Marsha.
+<strong>Sentinel:</strong> Marsha.
 
-**Marsha:** Hm?
+<strong>Marsha:</strong> Hm?
 
-**Sentinel:** Are you leaving?
+<strong>Sentinel:</strong> Are you leaving?
 
-**Marsha:** No. I have plenty of free time today.
+<strong>Marsha:</strong> No. I have plenty of free time today.
 
-**Sentinel:** Not now, after the armistice. I know well that the Foundation has tasked you with keeping a watchful eye on me.
+<strong>Sentinel:</strong> Not now, after the armistice. I know well that the Foundation has tasked you with keeping a watchful eye on me.
 
-**Marsha:** It's not exactly like that.
+<strong>Marsha:</strong> It's not exactly like that.
 
-**Sentinel:** All is well. You may stay, so long as you do not lie.
+<strong>Sentinel:</strong> All is well. You may stay, so long as you do not lie.
 
-**Sentinel:** I shall even aid you should you require it. But do not attempt to persuade me to join the Foundation. I cannot abandon my family.
+<strong>Sentinel:</strong> I shall even aid you should you require it. But do not attempt to persuade me to join the Foundation. I cannot abandon my family.
 
-**Marsha:** I know that. I'll be leaving after the armistice is officially signed.
+<strong>Marsha:</strong> I know that. I'll be leaving after the armistice is officially signed.
 
-**Sentinel:** \*sigh\*
+<strong>Sentinel:</strong> \*sigh\*
 
-**Sentinel:** ...?
+<strong>Sentinel:</strong> ...?
 
-**Sentinel:** It comes from the windmill.
+<strong>Sentinel:</strong> It comes from the windmill.
 
-**Marsha:** Sounds like a horse to me.
+<strong>Marsha:</strong> Sounds like a horse to me.
 
-**Sentinel:** A horse?
+<strong>Sentinel:</strong> A horse?
 
-They cautiously approach the windmill's entrance.
+<em>They cautiously approach the windmill's entrance.</em>
 
-Sentinel moves ahead of Marsha, turning her body sideways, and hardens into stone to give a weighty push on the door.
+<em>Sentinel moves ahead of Marsha, turning her body sideways, and hardens into stone to give a weighty push on the door.</em>
 
-**War Horse:** Neigh!
+<strong>War Horse:</strong> Neigh!
 
-**Marsha:** Wow, what a beauty!
+<strong>Marsha:</strong> Wow, what a beauty!
 
-**Sentinel:** A horse indeed. What brings it here?
+<strong>Sentinel:</strong> A horse indeed. What brings it here?
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Even now, her tears remain.
-
-> **Title card：** An Unfulfilled Prophecy
-
-Ladislas hasn't spoken a word since news of the ceasefire reached their sanctuary.
-
-**Ladislas**：...
-
-He's been kneeling at the altar for days, having eaten next to nothing. Always thin, he now looks more like a jagged stone obelisk than a man.
-
-**Female Gargoyle**：What am I to do, my sweetie? He will not so much as touch the biscuits I baked for him. Never have I seen him in such a state.
-
-The woman clasps her hands to her chest, worried but helpless.
-
-**Sentinel**：Ladislas.
-
-She gently calls out to him.
-
-**Ladislas**：...
-
-**Sentinel**：The war has ended not as he foretold.
-
-**Sentinel**：It may take some time ere he is able to free himself of his guilt.
-
-**Female Gargoyle**：Dear Ladislas, *sigh* keep thy heart in the Lord, for He shall forgive us, no matter how great our missteps.
-
-The good and pious woman stops herself from saying more. There's no line of reasoning sufficient to break him from his watch.
-
-**Female Gargoyle**：Marie, I beg thee do something. One way or another, we all must return to Rouen in the coming days.
-
-She leaves without another word.
-
-Sentinel comes to Ladislas's side but has no desire to interrupt his silent prayers. Her focus instead is on the statue of the crying girl.
-
-**Sentinel**：Ladislas, you foretold that Agnès would return to herself come the end of the war.
-
-She pulls out a handkerchief to softly clean the stone's unmoving face.
-
-**Sentinel**：Yet she remains unchanged. Is there truly no way to revive our dear friend? Our family?
-
-**Ladislas**：...
-
-Once again, she receives only a humbling, guilt-ridden silence.
-
-**Marsha**：Marie?
-
-She turns to the voice, finding it belongs to the woman that has become a regular visitor to their sanctuary. As usual, she brought food—this time some salami and dried cheese.
-
-After handing off the supplies, Marsha marches straight toward her.
-
-**Sentinel**：What news from the front?
-
-**Marsha**：Some troops have already withdrawn. The rest will follow suit once the armistice is officially signed.
-
-**Marsha**：Ladislas ... He still won't eat?
-
-**Sentinel**：Just leave him be.
-
-She doesn't let Marsha dwell on the matter, returning to her work dusting the statue.
-
-**Marsha**：If you don't mind me asking, is this statue real?
-
-**Sentinel**：What do you mean?
-
-**Marsha**：I-I'm not sure how to put this into words properly. It's just that I've never seen her move.
-
-**Sentinel**：Ah, now your words are clear.
-
-She gathers her handkerchief and takes a deep breath, the cold, wet morning mist filling her lungs.
-
-**Sentinel**：This is Agnès, a distant cousin of mine. We share a great-grandmother.
-
-She places her hand on Agnès's stone knee.
-
-**Sentinel**：We took residence together until 1914—both at our clan estate in the suburbs of Rouen and in my rented apartment in Paris.
-
-**Sentinel**：When the war broke out, I departed to join the army. Upon returning during my first leave, I found her in the cellar—it came to pass that, in my absence, she had turned herself to stone.
-
-**Marsha**：She can stay in this form as she pleases?
-
-**Sentinel**：Only so long as her heart yet beats. Were she to turn to stone from within, she would be unable to restore her body to flesh.
-
-**Sentinel**：But Ladislas informed me of another possibility.
-
-**Sentinel**：He said Agnès's petrification was an extraordinary act of self-sacrifice.
-
-**Sentinel**：And that this sacrifice was also a prophecy: Gargoyles were not to coexist with this war.
-
-**Sentinel**：He said that a miracle would occur—that Agnès would be freed from her petrification. I thought it might have been true.
-
-She glances toward Ladislas, still kneeling.
-
-**Sentinel**：But I suppose it was not. Agnès has shown no signs of recovery.
-
-**Marsha**：There must be another way.
-
-The Gargoyle shakes her head, disheartened.
-
-**Sentinel**：If only there were—if only I knew of one. But there is very little I know of our bloodline.
-
-**Sentinel**：While the young of my kin generally receive a traditional education from within the clan, my grandmother supported my decision to attend a secular school in my youth.
-
-**Sentinel**：I resided in a small rented apartment in Paris for some time, hoping to enroll at l'ENSAD—that was, until the war broke out.
-
-Sentinel forces herself to look into Marsha's eyes.
-
-**Sentinel**：This war ... Well, you've seen the face of it. It takes but one shot to end a life, and this war has hurt millions. Friends, family, loved ones ... I have lost far too many.
-
-**Marsha**：Marie ...
-
-**Sentinel**：Forget it. Tell me, have you yet time today?
-
-**Marsha**：What do you want to do?
-
-**Sentinel**：Take a stroll. I have spent far too much time in the monastery.
-
-> **Title card：** Windmill Plain
-
-After a long journey, they return to the field once soaked in blood.
-
-**Sentinel**：A pilot?
-
-Their earlier conversation still lingers.
-
-**Marsha**：Yes, that's what I wanted to be.
-
-**Sentinel**：Why?
-
-**Marsha**：Many knights joined the air force at the time. They believed the sky to be the only battlefield that still maintained at least some semblance of knightly chivalry.
-
-**Marsha**：It had more than the ground, at least, crawling through mud and digging trenches.
-
-**Sentinel**：I loathe airplanes. They're exceedingly difficult to withstand from the ground, and the engine noise.
-
-She swallows the complaints, not wanting to sound bitter.
-
-Marsha extends her arm over to her friend's back.
-
-**Marsha**：Relax, you don't need to fight them anymore. In fact, I'd wager you'll come to like traveling by plane in time.
-
-**Sentinel**：...
-
-She turns to the sea of grass rippling in the wind.
-
-**Sentinel**：The corpses that lay yonder—did you see them earlier?
-
-**Marsha**：No. Perhaps Charon had already buried them.
-
-**Sentinel**：Hah, most likely. He is an interesting fellow, if not strange.
-
-**Marsha**：And kind, too. Without him, you and I would certainly have fought again at the graveyard.
-
-**Sentinel**：...
-
-**Marsha**：Oh, that reminds me!
-
-Suddenly, she bends down, rummaging in the roadside dirt.
-
-**Sentinel**：What?
-
-**Marsha**：You threw a smoke grenade at me!
-
-**Sentinel**：Hey!
-
-**Marsha**：Hahaha!
-
-They laugh as they race down the dirt road, feeling more like children than soldiers for the moment, however brief.
-
-They come to a halt before the windmill, its colossal gears interlocking and turning, like the breath of a slumbering ancient giant.
-
-The slow creaking of the windmill becomes the only sound.
-
-**Sentinel**：Marsha.
-
-**Marsha**：Hm?
-
-**Sentinel**：Are you leaving?
-
-**Marsha**：No. I have plenty of free time today.
-
-**Sentinel**：Not now, after the armistice. I know well that the Foundation has tasked you with keeping a watchful eye on me.
-
-**Marsha**：It's not exactly like that.
-
-**Sentinel**：All is well. You may stay, so long as you do not lie.
-
-**Sentinel**：I shall even aid you should you require it. But do not attempt to persuade me to join the Foundation. I cannot abandon my family.
-
-**Marsha**：I know that. I'll be leaving after the armistice is officially signed.
-
-**Sentinel**：*sigh*
-
-**Sentinel**：...?
-
-**Sentinel**：It comes from the windmill.
-
-**Marsha**：Sounds like a horse to me.
-
-**Sentinel**：A horse?
-
-They cautiously approach the windmill's entrance.
-
-Sentinel moves ahead of Marsha, turning her body sideways, and hardens into stone to give a weighty push on the door.
-
-**War Horse**：Neigh!
-
-**Marsha**：Wow, what a beauty!
-
-**Sentinel**：A horse indeed. What brings it here?
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Entrusted Visions
 
@@ -7333,9 +4302,23 @@ Sentinel moves ahead of Marsha, turning her body sideways, and hardens into ston
 
 A Letter from Home​
 
-My Dearest Cousin Ladislas, How oft thou art in my prayers. I trust with all my heart that Italy hath already begun to feel as home unto thee. I am told the folk there are warm of spirit and generous of hand; I can well believe thou hast found many a kindly friend upon thy path. Marianne and I do prepare for a journey into Austria, and our hearts are full of longing. For there lieth, as thou hast spake so oft, the very heart of the new art. I yearn to lift mine eyes unto the golden tracery crowning the Secession Building, whilst Marianne doth dream of wandering through the galleries and little shops of the Wiener Werkstätte. We have set our minds also upon the Karlskirche—Fischer von Erlach's great Baroque church. They say its nineteen stained-glass windows shine as jewels and its nave holdeth a majesty not soon forgotten. Should any sketches from our travels serve thy studies, it would delight me to send them forth. Our past words dwell yet within me. Marianne telleth me ever of the new age dawning—of electric light supplanting the gentle glow of candles, and of the darkness of our nights fading away. Yet, dear Ladislas, I still feel the nearness of the old ways. This age of machines hath left many unsettled and without refuge; soon they shall crave a quiet place wherein to kneel and seek God's comfort and counsel. Then do I call to mind thy words, and my heart is moved—that our prayers must rise above the clamour of industry. And so do I begin to dream, with thee in my thoughts, of a church for this new century, yet still a haven for the soul. Though our cousin smileth at such fancies, her words have sown new imaginings in me, and I have begun to set them down in drawings. Mayhap to raise such a place would take ten, even fifteen years; yet it comforteth me to picture thee by my side when the time cometh, helping to bring our vision to life. Thou art ever in my thoughts and ever in my prayers. With all my love, Agnès April 2, 1914
+My Dearest Cousin Ladislas,
 
+How oft thou art in my prayers. I trust with all my heart that Italy hath already begun to feel as home unto thee. I am told the folk there are warm of spirit and generous of hand; I can well believe thou hast found many a kindly friend upon thy path.
 
+Marianne and I do prepare for a journey into Austria, and our hearts are full of longing. For there lieth, as thou hast spake so oft, the very heart of the new art. I yearn to lift mine eyes unto the golden tracery crowning the Secession Building, whilst Marianne doth dream of wandering through the galleries and little shops of the Wiener Werkstätte. We have set our minds also upon the Karlskirche—Fischer von Erlach's great Baroque church. They say its nineteen stained-glass windows shine as jewels and its nave holdeth a majesty not soon forgotten. Should any sketches from our travels serve thy studies, it would delight me to send them forth.
+
+Our past words dwell yet within me. Marianne telleth me ever of the new age dawning—of electric light supplanting the gentle glow of candles, and of the darkness of our nights fading away. Yet, dear Ladislas, I still feel the nearness of the old ways. This age of machines hath left many unsettled and without refuge; soon they shall crave a quiet place wherein to kneel and seek God's comfort and counsel.
+
+Then do I call to mind thy words, and my heart is moved—that our prayers must rise above the clamour of industry. And so do I begin to dream, with thee in my thoughts, of a church for this new century, yet still a haven for the soul. Though our cousin smileth at such fancies, her words have sown new imaginings in me, and I have begun to set them down in drawings. Mayhap to raise such a place would take ten, even fifteen years; yet it comforteth me to picture thee by my side when the time cometh, helping to bring our vision to life.
+
+Thou art ever in my thoughts and ever in my prayers.
+
+With all my love,
+
+Agnès
+
+April 2, 1914
 
 ---
 
@@ -7345,218 +4328,106 @@ My Dearest Cousin Ladislas, How oft thou art in my prayers. I trust with all my 
 > If only this war had never begun ...
 
 <!-- reader-body:start -->
-**War Horse:** Neigh.
+<strong>War Horse:</strong> Neigh.
 
-**Marsha:** Here, come on out. That's a good boy.
+<strong>Marsha:</strong> Here, come on out. That's a good boy.
 
-The horse seems to naturally gravitate to the knight, drooping its head to brush up against her.
+<em>The horse seems to naturally gravitate to the knight, drooping its head to brush up against her.</em>
 
-**War Horse:** Neigh ...
+<strong>War Horse:</strong> Neigh ...
 
-**Marsha:** Haha.
+<strong>Marsha:</strong> Haha.
 
-**Marsha:** Oh my, Marie, look at his beautiful coat! Not even the colonels have such handsome companions.
+<strong>Marsha:</strong> Oh my, Marie, look at his beautiful coat! Not even the colonels have such handsome companions.
 
-**Sentinel:** He seems to have taken a liking to you. Can you ride?
+<strong>Sentinel:</strong> He seems to have taken a liking to you. Can you ride?
 
-**Marsha:** What sort of question is that, Marianne? You're talking to a knight.
+<strong>Marsha:</strong> What sort of question is that, Marianne? You're talking to a knight.
 
-Even without a saddle, she mounts the horse with ease.
+<em>Even without a saddle, she mounts the horse with ease.</em>
 
-**Marsha:** Come on, take my hand. I'll give you a ride.
+<strong>Marsha:</strong> Come on, take my hand. I'll give you a ride.
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-After a moment's hesitation, Sentinel takes the offered hand and finds herself on the horse's back as well.
+<em>After a moment's hesitation, Sentinel takes the offered hand and finds herself on the horse's back as well.</em>
 
-**Marsha:** This field is perfect for a gallop, but I'm worried you might fall.
+<strong>Marsha:</strong> This field is perfect for a gallop, but I'm worried you might fall.
 
-**Sentinel:** Let me off, then. Enjoy it yourself.
+<strong>Sentinel:</strong> Let me off, then. Enjoy it yourself.
 
-**Marsha:** What fun would that be? Come on, just hold on tight.
+<strong>Marsha:</strong> What fun would that be? Come on, just hold on tight.
 
-**Marsha:** Giddy up!
+<strong>Marsha:</strong> Giddy up!
 
-**Sentinel:** Hey!
+<strong>Sentinel:</strong> Hey!
 
-**Marsha:** Hahahaha!
+<strong>Marsha:</strong> Hahahaha!
 
-**Marsha:** I can't believe you don't know how to ride a horse. But I can teach you. Just think of them as oversized hunting dogs.
+<strong>Marsha:</strong> I can't believe you don't know how to ride a horse. But I can teach you. Just think of them as oversized hunting dogs.
 
-**Marsha:** I'll come find you after you move. How does that sound? Where will you be if you're not staying with your family?
+<strong>Marsha:</strong> I'll come find you after you move. How does that sound? Where will you be if you're not staying with your family?
 
-**Sentinel:** Perhaps Paris? My mind is yet made. But, wherever I am, I should like to open a clothing store.
+<strong>Sentinel:</strong> Perhaps Paris? My mind is yet made. But, wherever I am, I should like to open a clothing store.
 
-**Marsha:** Then you'd better choose a store name I'll recognize right away. No, you'll become so famous that it'll take no work to find you.
+<strong>Marsha:</strong> Then you'd better choose a store name I'll recognize right away. No, you'll become so famous that it'll take no work to find you.
 
-**Marsha:** Could you make a parade dress for me?
+<strong>Marsha:</strong> Could you make a parade dress for me?
 
-**Sentinel:** I have never before made such a dress, but, I shall learn for you.
+<strong>Sentinel:</strong> I have never before made such a dress, but, I shall learn for you.
 
-**Marsha:** Wow, a parade dress tailor-made for me by a famous French fashion designer. It's like a dream come true.
+<strong>Marsha:</strong> Wow, a parade dress tailor-made for me by a famous French fashion designer. It's like a dream come true.
 
-**Sentinel:** Heh ...
+<strong>Sentinel:</strong> Heh ...
 
-This might be the first moment of true peace they've felt since the war began.
+<em>This might be the first moment of true peace they've felt since the war began.</em>
 
-The horse grows tired. They dismount to let it roam and feed on the tall meadow grass.
+<em>The horse grows tired. They dismount to let it roam and feed on the tall meadow grass.</em>
 
-**Sentinel:** What of you? How may I come into your contact? The Lord only knows where the Foundation will send you once this is ended.
+<strong>Sentinel:</strong> What of you? How may I come into your contact? The Lord only knows where the Foundation will send you once this is ended.
 
-**Marsha:** You may be right. The fight against Manus Vindictae isn't over. But don't worry. I'll always find a way to get in touch with you.
+<strong>Marsha:</strong> You may be right. The fight against Manus Vindictae isn't over. But don't worry. I'll always find a way to get in touch with you.
 
-**Sentinel:** I do not wish to judge your decision, but do all you can to stay alive, Marsha. Do not make a martyr of yourself.
+<strong>Sentinel:</strong> I do not wish to judge your decision, but do all you can to stay alive, Marsha. Do not make a martyr of yourself.
 
-**Marsha:** Why the sudden sentimentality, Marie?
+<strong>Marsha:</strong> Why the sudden sentimentality, Marie?
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** If all this—when all this—comes to an end one day, I hope ... I hope to see you again.
+<strong>Sentinel:</strong> If all this—when all this—comes to an end one day, I hope ... I hope to see you again.
 
-**Marsha:** Me too.
+<strong>Marsha:</strong> Me too.
 
-**Sentinel:** I will pray for you, though I am uncertain if my voice will be heard.
+<strong>Sentinel:</strong> I will pray for you, though I am uncertain if my voice will be heard.
 
-**Sentinel:** I am nothing like Agnès. She is an angel descended from heaven. And I am ...
+<strong>Sentinel:</strong> I am nothing like Agnès. She is an angel descended from heaven. And I am ...
 
-The Gargoyle keeps her eyes hidden in the shadow.
+<em>The Gargoyle keeps her eyes hidden in the shadow.</em>
 
-**Sentinel:** Never mind.
+<strong>Sentinel:</strong> Never mind.
 
-**Marsha:** ...
+<strong>Marsha:</strong> ...
 
-\*beep-beep\*
+<em>\*beep-beep\*</em>
 
-**War Horse:** Neigh!
+<strong>War Horse:</strong> Neigh!
 
-**Marsha:** Hmm?
+<strong>Marsha:</strong> Hmm?
 
-The communicator's noise startles the nibbling horse. It lifts its head and bolts into the distance.
+<em>The communicator's noise startles the nibbling horse. It lifts its head and bolts into the distance.</em>
 
-**Marsha:** Ah, there he goes.
+<strong>Marsha:</strong> Ah, there he goes.
 
-She picks up the device. Again, it's an anonymous caller.
+<em>She picks up the device. Again, it's an anonymous caller.</em>
 
-**???:** Marsha, we need you on the front immediately. I've already sent you the coordinates.
+<strong>???:</strong> Marsha, we need you on the front immediately. I've already sent you the coordinates.
 
-**???:** Bring the Gargoyle if she's willing.
+<strong>???:</strong> Bring the Gargoyle if she's willing.
 
-**Marsha:** Who are you?
+<strong>Marsha:</strong> Who are you?
 
-**???:** We'll meet soon enough.
+<strong>???:</strong> We'll meet soon enough.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** If only this war had never begun ...
-
-> **Title card：** Serenity on the Wind
-
-**War Horse**：Neigh.
-
-**Marsha**：Here, come on out. That's a good boy.
-
-The horse seems to naturally gravitate to the knight, drooping its head to brush up against her.
-
-**War Horse**：Neigh ...
-
-**Marsha**：Haha.
-
-**Marsha**：Oh my, Marie, look at his beautiful coat! Not even the colonels have such handsome companions.
-
-**Sentinel**：He seems to have taken a liking to you. Can you ride?
-
-**Marsha**：What sort of question is that, Marianne? You're talking to a knight.
-
-Even without a saddle, she mounts the horse with ease.
-
-**Marsha**：Come on, take my hand. I'll give you a ride.
-
-**Sentinel**：...
-
-After a moment's hesitation, Sentinel takes the offered hand and finds herself on the horse's back as well.
-
-**Marsha**：This field is perfect for a gallop, but I'm worried you might fall.
-
-**Sentinel**：Let me off, then. Enjoy it yourself.
-
-**Marsha**：What fun would that be? Come on, just hold on tight.
-
-**Marsha**：Giddy up!
-
-**Sentinel**：Hey!
-
-**Marsha**：Hahahaha!
-
-**Marsha**：I can't believe you don't know how to ride a horse. But I can teach you. Just think of them as oversized hunting dogs.
-
-**Marsha**：I'll come find you after you move. How does that sound? Where will you be if you're not staying with your family?
-
-**Sentinel**：Perhaps Paris? My mind is yet made. But, wherever I am, I should like to open a clothing store.
-
-**Marsha**：Then you'd better choose a store name I'll recognize right away. No, you'll become so famous that it'll take no work to find you.
-
-**Marsha**：Could you make a parade dress for me?
-
-**Sentinel**：I have never before made such a dress, but, I shall learn for you.
-
-**Marsha**：Wow, a parade dress tailor-made for me by a famous French fashion designer. It's like a dream come true.
-
-**Sentinel**：Heh ...
-
-This might be the first moment of true peace they've felt since the war began.
-
-The horse grows tired. They dismount to let it roam and feed on the tall meadow grass.
-
-**Sentinel**：What of you? How may I come into your contact? The Lord only knows where the Foundation will send you once this is ended.
-
-**Marsha**：You may be right. The fight against Manus Vindictae isn't over. But don't worry. I'll always find a way to get in touch with you.
-
-**Sentinel**：I do not wish to judge your decision, but do all you can to stay alive, Marsha. Do not make a martyr of yourself.
-
-**Marsha**：Why the sudden sentimentality, Marie?
-
-**Sentinel**：...
-
-**Sentinel**：If all this—when all this—comes to an end one day, I hope ... I hope to see you again.
-
-**Marsha**：Me too.
-
-**Sentinel**：I will pray for you, though I am uncertain if my voice will be heard.
-
-**Sentinel**：I am nothing like Agnès. She is an angel descended from heaven. And I am ...
-
-The Gargoyle keeps her eyes hidden in the shadow.
-
-**Sentinel**：Never mind.
-
-**Marsha**：...
-
-*beep-beep*
-
-**War Horse**：Neigh!
-
-**Marsha**：Hmm?
-
-The communicator's noise startles the nibbling horse. It lifts its head and bolts into the distance.
-
-**Marsha**：Ah, there he goes.
-
-She picks up the device. Again, it's an anonymous caller.
-
-**???**：Marsha, we need you on the front immediately. I've already sent you the coordinates.
-
-**???**：Bring the Gargoyle if she's willing.
-
-**Marsha**：Who are you?
-
-**???**：We'll meet soon enough.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -7566,141 +4437,141 @@ She picks up the device. Again, it's an anonymous caller.
 > History will remember this day.
 
 <!-- reader-body:start -->
-Half an hour earlier.
+<em>Half an hour earlier.</em>
 
-**Georg:** Yes, Mr. Chancellor. The delegations have arrived in Montpaix. The armistice will be signed before dinnertime.
+<strong>Georg:</strong> Yes, Mr. Chancellor. The delegations have arrived in Montpaix. The armistice will be signed before dinnertime.
 
-**Georg:** Understood. We will be sure to serve a simple but delicious dinner. And of course, all journalists granted entry will be carefully selected.
+<strong>Georg:</strong> Understood. We will be sure to serve a simple but delicious dinner. And of course, all journalists granted entry will be carefully selected.
 
-Mr. Georg hangs up the phone dryly and with full confidence before checking the ceasefire memorandum once again.
+<em>Mr. Georg hangs up the phone dryly and with full confidence before checking the ceasefire memorandum once again.</em>
 
-**Georg:** Phew. No problems so far.
+<strong>Georg:</strong> Phew. No problems so far.
 
-He picks up a fountain pen and sketches out his signature over and over again.
+<em>He picks up a fountain pen and sketches out his signature over and over again.</em>
 
-Each loop of the pen is taken with utmost seriousness—aware of the gravity it will soon hold.
+<em>Each loop of the pen is taken with utmost seriousness—aware of the gravity it will soon hold.</em>
 
-Another impatient ring, and the tip of his pen slips, leaving the letter "o" in a rather unsightly shape.
+<em>Another impatient ring, and the tip of his pen slips, leaving the letter "o" in a rather unsightly shape.</em>
 
-**Georg:** \*tut\*
+<strong>Georg:</strong> \*tut\*
 
-But the call isn't on his phone. It's the one on his assistant's desk.
+<em>But the call isn't on his phone. It's the one on his assistant's desk.</em>
 
-Which, thankfully, means it isn't his concern.
+<em>Which, thankfully, means it isn't his concern.</em>
 
-**Georg:** What are you waiting for, Friedrich? Pick up the phone already.
+<strong>Georg:</strong> What are you waiting for, Friedrich? Pick up the phone already.
 
-**Assistant:** ...
+<strong>Assistant:</strong> ...
 
-The assistant, buried in paperwork, fails to react to the ring.
+<em>The assistant, buried in paperwork, fails to react to the ring.</em>
 
-**Georg:** Pick up the phone, you hear?
+<strong>Georg:</strong> Pick up the phone, you hear?
 
-**Georg:** Damn it. I still fail to understand why they would assign me a deaf sloth as an assistant. I'll have you fired the moment I set foot on the fatherland!
+<strong>Georg:</strong> Damn it. I still fail to understand why they would assign me a deaf sloth as an assistant. I'll have you fired the moment I set foot on the fatherland!
 
-Georg storms over to the assistant's desk to scold him.
+<em>Georg storms over to the assistant's desk to scold him.</em>
 
-Jolting alert, the assistant grabs the receiver.
+<em>Jolting alert, the assistant grabs the receiver.</em>
 
-**Georg:** That's more like it.
+<strong>Georg:</strong> That's more like it.
 
-**Georg:** ...?
+<strong>Georg:</strong> ...?
 
-To Georg's surprise, his assistant then immediately puts the receiver down.
+<em>To Georg's surprise, his assistant then immediately puts the receiver down.</em>
 
-**Assistant:** That was an awful racket, sir.
+<strong>Assistant:</strong> That was an awful racket, sir.
 
-**Georg:** H-How dare you?!
+<strong>Georg:</strong> H-How dare you?!
 
-The man checks his watch, paying no mind to his superior.
+<em>The man checks his watch, paying no mind to his superior.</em>
 
-**Assistant:** I have more pressing matters to attend to. Yes, it's about time.
+<strong>Assistant:</strong> I have more pressing matters to attend to. Yes, it's about time.
 
-He stands up, picks up the receiver again, and hangs it up once more without a word.
+<em>He stands up, picks up the receiver again, and hangs it up once more without a word.</em>
 
-**Georg:** Wh-What? Explain yourself this instant!
+<strong>Georg:</strong> Wh-What? Explain yourself this instant!
 
-**Georg:** ...?
+<strong>Georg:</strong> ...?
 
-**Assistant:** Oh, I owe you no explanation, sir.
+<strong>Assistant:</strong> Oh, I owe you no explanation, sir.
 
-**Georg:** Who could that be?
+<strong>Georg:</strong> Who could that be?
 
-**Assistant:** Come in.
+<strong>Assistant:</strong> Come in.
 
-**Georg:** You—?!
+<strong>Georg:</strong> You—?!
 
-All attempts to reach the investigators sent to Hill 299 have failed.
+<em>All attempts to reach the investigators sent to Hill 299 have failed.</em>
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-Creius puts his communicator down, pauses, then tries again—this time calling Hound.
+<em>Creius puts his communicator down, pauses, then tries again—this time calling Hound.</em>
 
-But only static replies.
+<em>But only static replies.</em>
 
-**Creius:** No response, either.
+<strong>Creius:</strong> No response, either.
 
-Creius watches the passing politicians with growing unease.
+<em>Creius watches the passing politicians with growing unease.</em>
 
-**Negotiation Representative:** ...
+<strong>Negotiation Representative:</strong> ...
 
-They don't flinch under Creius's gaze. In fact, they don't seem to pay him any mind at all. Their limited time is devoted to the pressing matters of peace.
+<em>They don't flinch under Creius's gaze. In fact, they don't seem to pay him any mind at all. Their limited time is devoted to the pressing matters of peace.</em>
 
-Paravyan exits a nearby building and makes his way to Creius.
+<em>Paravyan exits a nearby building and makes his way to Creius.</em>
 
-**"Officer":** Sir, a new batch of counter-arcanum devices has been deployed as instructed.
+<strong>"Officer":</strong> Sir, a new batch of counter-arcanum devices has been deployed as instructed.
 
-**Creius:** Good. Any contact from Merel in the past three hours?
+<strong>Creius:</strong> Good. Any contact from Merel in the past three hours?
 
-**"Officer":** No. She's probably still on the front. There's a lot of celebrating going on out there.
+<strong>"Officer":</strong> No. She's probably still on the front. There's a lot of celebrating going on out there.
 
-Creius tries the communicator once more, this time calling a different squad member.
+<em>Creius tries the communicator once more, this time calling a different squad member.</em>
 
-\*beep—buzz\*
+<em>\*beep—buzz\*</em>
 
-Static.
+<em>Static.</em>
 
-**Creius:** Something's not right.
+<strong>Creius:</strong> Something's not right.
 
-A shot rings out like a thunderbolt on a cloudless day.
+<em>A shot rings out like a thunderbolt on a cloudless day.</em>
 
-**Creius:** ...!
+<strong>Creius:</strong> ...!
 
-**Security Guard I:** We're under attack!
+<strong>Security Guard I:</strong> We're under attack!
 
-Security forces rush into the streets, drawing any wandering delegates inside to safety.
+<em>Security forces rush into the streets, drawing any wandering delegates inside to safety.</em>
 
-Steel-eyed veterans fan out, searching for the gunfire's source.
+<em>Steel-eyed veterans fan out, searching for the gunfire's source.</em>
 
-**Security Guard II:** What's their location?
+<strong>Security Guard II:</strong> What's their location?
 
-**Security Guard I:** I saw them! In that house! They're wearing black—
+<strong>Security Guard I:</strong> I saw them! In that house! They're wearing black—
 
-**Security Guard I:** Ugrrrgh!
+<strong>Security Guard I:</strong> Ugrrrgh!
 
-**"Officer":** I have to—
+<strong>"Officer":</strong> I have to—
 
-The young man begins a charge, only to be held back.
+<em>The young man begins a charge, only to be held back.</em>
 
-**Creius:** Get back here, Paravyan! We need to get to the command post and inform all security staff to resume combat positions.
+<strong>Creius:</strong> Get back here, Paravyan! We need to get to the command post and inform all security staff to resume combat positions.
 
-**"Officer":** Yes, sir!
+<strong>"Officer":</strong> Yes, sir!
 
-Foundation security regroups around the most heavily guarded buildings.
+<em>Foundation security regroups around the most heavily guarded buildings.</em>
 
-Across the street, a man in a jet-black uniform exits Georg's makeshift office.
+<em>Across the street, a man in a jet-black uniform exits Georg's makeshift office.</em>
 
-**Manus Officer:** Heh ...
+<strong>Manus Officer:</strong> Heh ...
 
-As he walks into the open, he is flanked by soldiers covered in pitch black.
+<em>As he walks into the open, he is flanked by soldiers covered in pitch black.</em>
 
-**Manus Officer:** Finally! No more hiding. The moment of truth has arrived.
+<strong>Manus Officer:</strong> Finally! No more hiding. The moment of truth has arrived.
 
-He raises a hand, and the soldiers around him stand at attention.
+<em>He raises a hand, and the soldiers around him stand at attention.</em>
 
-**Manus Officer:** Leave a few of the Foundation lapdogs alive. I have something to say to those sanctimonious hypocrites.
+<strong>Manus Officer:</strong> Leave a few of the Foundation lapdogs alive. I have something to say to those sanctimonious hypocrites.
 
-**Manus Officer:** As for the rest, kill them all.
+<strong>Manus Officer:</strong> As for the rest, kill them all.
 
 ***
 
@@ -7708,137 +4579,137 @@ COMBAT:
 
 ***
 
-The ceasefire's signing descends into a bloody firefight.
+<em>The ceasefire's signing descends into a bloody firefight.</em>
 
-**Manus Officer:** Search every room! Leave no stone unturned!
+<strong>Manus Officer:</strong> Search every room! Leave no stone unturned!
 
-Every few seconds, a heavy, soft thud echoes as something limp crashes to the ground from above.
+<em>Every few seconds, a heavy, soft thud echoes as something limp crashes to the ground from above.</em>
 
-Foundation security offer what resistance they can, the counter-arcanum devices they've deployed providing them with a moment's respite.
+<em>Foundation security offer what resistance they can, the counter-arcanum devices they've deployed providing them with a moment's respite.</em>
 
-**Manus Officer:** Oh, but keep that signing desk and the documents on it intact.
+<strong>Manus Officer:</strong> Oh, but keep that signing desk and the documents on it intact.
 
-**Manus Officer:** It'll make for a great headline shot—perfect for the front page of the papers.
+<strong>Manus Officer:</strong> It'll make for a great headline shot—perfect for the front page of the papers.
 
-**Manus Officer:** Now, bring her out.
+<strong>Manus Officer:</strong> Now, bring her out.
 
-**Manus Soldier:** ...
+<strong>Manus Soldier:</strong> ...
 
-The soldiers of Manus Vindictae carry out their orders in wordless lockstep. Soon bodies in white and black riddle the streets.
+<em>The soldiers of Manus Vindictae carry out their orders in wordless lockstep. Soon bodies in white and black riddle the streets.</em>
 
-Moments later, two soldiers march a hostage into the center of the empty street.
+<em>Moments later, two soldiers march a hostage into the center of the empty street.</em>
 
-**Foundation Security Staff II:** Ah ...
+<strong>Foundation Security Staff II:</strong> Ah ...
 
-**Manus Officer:** Quiet.
+<strong>Manus Officer:</strong> Quiet.
 
-Once again, the assassin-turned-officer raises his hand and checks his watch.
+<em>Once again, the assassin-turned-officer raises his hand and checks his watch.</em>
 
-**Manus Officer:** Better late than never.
+<strong>Manus Officer:</strong> Better late than never.
 
-He strides forward as if he were participating in a triumphal parade.
+<em>He strides forward as if he were participating in a triumphal parade.</em>
 
-Stopping only a few short paces from the Foundation command post—so near that he can hear the flag fluttering in the wind.
+<em>Stopping only a few short paces from the Foundation command post—so near that he can hear the flag fluttering in the wind.</em>
 
-**Manus Officer:** All that endless searching. Heh. Well, here we are—you've finally "caught" us.
+<strong>Manus Officer:</strong> All that endless searching. Heh. Well, here we are—you've finally "caught" us.
 
-He spreads his arm wide like a showman.
+<em>He spreads his arm wide like a showman.</em>
 
-**Manus Officer:** You might ask, why must things end like this? Why must we kill one another?
+<strong>Manus Officer:</strong> You might ask, why must things end like this? Why must we kill one another?
 
-**Manus Officer:** Do you want to know why? Because our pleas, our pain, our suffering, were all ignored by you!
+<strong>Manus Officer:</strong> Do you want to know why? Because our pleas, our pain, our suffering, were all ignored by you!
 
-**Manus Officer:** Humans started this war, all these wars, and yet you hurled us—arcanists—onto the front lines like cheap cannon fodder.
+<strong>Manus Officer:</strong> Humans started this war, all these wars, and yet you hurled us—arcanists—onto the front lines like cheap cannon fodder.
 
-**Manus Officer:** You have created a world that despises us for our bloodlines and mocks us for our arcane skills, yet you force us to use those very skills to fight the war machines you built.
+<strong>Manus Officer:</strong> You have created a world that despises us for our bloodlines and mocks us for our arcane skills, yet you force us to use those very skills to fight the war machines you built.
 
-**Manus Officer:** You humans have sown untold horrors in the name of conflicts created by your own hand, and still, you refuse us even a single scrap of bread in reward.
+<strong>Manus Officer:</strong> You humans have sown untold horrors in the name of conflicts created by your own hand, and still, you refuse us even a single scrap of bread in reward.
 
-**Manus Officer:** These are the lessons history has taught us—a history of arcanist suffering that must end.
+<strong>Manus Officer:</strong> These are the lessons history has taught us—a history of arcanist suffering that must end.
 
-He draws a pistol from his waist and toys with it.
+<em>He draws a pistol from his waist and toys with it.</em>
 
-**Manus Officer:** So when I heard that arcanists were uniting—marching under the banner of a formidable army—
+<strong>Manus Officer:</strong> So when I heard that arcanists were uniting—marching under the banner of a formidable army—
 
-**Manus Officer:** I caught a glimpse of hope. In fact, it shone like never before.
+<strong>Manus Officer:</strong> I caught a glimpse of hope. In fact, it shone like never before.
 
-**Manus Officer:** Foundation lapdogs, human scum, mark my words!
+<strong>Manus Officer:</strong> Foundation lapdogs, human scum, mark my words!
 
-**Manus Officer:** This war has only just begun. From this era onward, the unjust reign of humanity shall be overturned.
+<strong>Manus Officer:</strong> This war has only just begun. From this era onward, the unjust reign of humanity shall be overturned.
 
-**Manus Officer:** All arcanists from every era shall march under the banner of Manus Vindictae.
+<strong>Manus Officer:</strong> All arcanists from every era shall march under the banner of Manus Vindictae.
 
-**Manus Officer:** Until the ultimate, most glorious era arriv—
+<strong>Manus Officer:</strong> Until the ultimate, most glorious era arriv—
 
-A bullet rips through his temple.
+<em>A bullet rips through his temple.</em>
 
-**Manus Soldier:** ...!
+<strong>Manus Soldier:</strong> ...!
 
-The remaining soldiers drop where they stand.
+<em>The remaining soldiers drop where they stand.</em>
 
-**Foundation Security Staff II:** Who did that?
+<strong>Foundation Security Staff II:</strong> Who did that?
 
-...
+<em>...</em>
 
-**???:** "Lapdogs," eh? Couldn't come up with anything more original?
+<strong>???:</strong> "Lapdogs," eh? Couldn't come up with anything more original?
 
-The stray Hound at last returns.
+<em>The stray Hound at last returns.</em>
 
-He marches straight through to the command post, kicking the fallen Manus Vindictae officer's corpse for good measure.
+<em>He marches straight through to the command post, kicking the fallen Manus Vindictae officer's corpse for good measure.</em>
 
-**Hound:** Command post's clear now.
+<strong>Hound:</strong> Command post's clear now.
 
-The door swings open, security staff cautiously scanning for trouble. Creius stands inside, waiting.
+<em>The door swings open, security staff cautiously scanning for trouble. Creius stands inside, waiting.</em>
 
-**Creius:** You're late, Yermolai.
+<strong>Creius:</strong> You're late, Yermolai.
 
-**Hound:** At least you're not dead.
+<strong>Hound:</strong> At least you're not dead.
 
-Yermolai balks. His voice, like his face, carries a permanent smirk.
+<em>Yermolai balks. His voice, like his face, carries a permanent smirk.</em>
 
-**Hound:** You won't always have someone around to cover your ass, Creius.
+<strong>Hound:</strong> You won't always have someone around to cover your ass, Creius.
 
-As always, Creius finds it easier to simply sidestep his insubordination.
+<em>As always, Creius finds it easier to simply sidestep his insubordination.</em>
 
-**Creius:** What have you found?
+<strong>Creius:</strong> What have you found?
 
-**Hound:** Long story short, we're a step behind the Manus. They've got an army, launching an assault on the front lines as we speak.
+<strong>Hound:</strong> Long story short, we're a step behind the Manus. They've got an army, launching an assault on the front lines as we speak.
 
-**Hound:** We're talking about a force the size of a traditional brigade—possibly even two. They're hiding out beneath Hill 299, and every one of their soldiers is an arcanist.
+<strong>Hound:</strong> We're talking about a force the size of a traditional brigade—possibly even two. They're hiding out beneath Hill 299, and every one of their soldiers is an arcanist.
 
-**Creius:** Hill 299. Any news on Charles and Amanda?
+<strong>Creius:</strong> Hill 299. Any news on Charles and Amanda?
 
-He lets the swagger drop from his voice.
+<em>He lets the swagger drop from his voice.</em>
 
-**Hound:** Yeah. They're both dead.
+<strong>Hound:</strong> Yeah. They're both dead.
 
-**Hound:** But they did leave behind some critical info.
+<strong>Hound:</strong> But they did leave behind some critical info.
 
-**Hound:** Turns out Manus Vindictae's built a colossal, full-fledged underground fortress inside Hill 299.
+<strong>Hound:</strong> Turns out Manus Vindictae's built a colossal, full-fledged underground fortress inside Hill 299.
 
-**Hound:** That's where all these Manus troops have been coming from—the ones here in the safe zone and the ones sent to eliminate the human soldiers at the front.
+<strong>Hound:</strong> That's where all these Manus troops have been coming from—the ones here in the safe zone and the ones sent to eliminate the human soldiers at the front.
 
-**Creius:** Did you carry out the other order?
+<strong>Creius:</strong> Did you carry out the other order?
 
-**Hound:** Yeah. I've sent the request for reinforcements and your "frontline contingency plan" to headquarters. All available Foundation personnel in the region are moving towards the designated locations on the front.
+<strong>Hound:</strong> Yeah. I've sent the request for reinforcements and your "frontline contingency plan" to headquarters. All available Foundation personnel in the region are moving towards the designated locations on the front.
 
-**Hound:** All except Merel. I haven't been able to make contact with her.
+<strong>Hound:</strong> All except Merel. I haven't been able to make contact with her.
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-Creius nods—an understated gesture of approval.
+<em>Creius nods—an understated gesture of approval.</em>
 
-He says nothing about Merel's radio silence, as if he had anticipated it all along.
+<em>He says nothing about Merel's radio silence, as if he had anticipated it all along.</em>
 
-**Hound:** You're really gonna do this, huh? This so-called "frontline contingency plan"?
+<strong>Hound:</strong> You're really gonna do this, huh? This so-called "frontline contingency plan"?
 
-**Creius:** I don't think we have much choice.
+<strong>Creius:</strong> I don't think we have much choice.
 
-**Hound:** How're we gonna deal with Hill 299? It came out of nowhere.
+<strong>Hound:</strong> How're we gonna deal with Hill 299? It came out of nowhere.
 
-**Creius:** Every plan has its surprises. We'll deal with it.
+<strong>Creius:</strong> Every plan has its surprises. We'll deal with it.
 
-**Creius:** Follow me. We're going to the front lines. You can fill me in on the details on the way.
+<strong>Creius:</strong> Follow me. We're going to the front lines. You can fill me in on the details on the way.
 <!-- reader-body:end -->
 
 ### Trail · Dog Whistle
@@ -7875,7 +4746,6 @@ Dog Whistle
 
 ???: Ahem ... Please accept my apologies. Wounds are hard to heal when they are torn open time and time again.
 
-
 ---
 
 <a id="episode-11119"></a>
@@ -7884,69 +4754,69 @@ Dog Whistle
 > Only the dead have seen the end of war.
 
 <!-- reader-body:start -->
-**Rudolph:** What's that sound?
+<strong>Rudolph:</strong> What's that sound?
 
-Rudolph has set about packing his things. Like many in the trenches, he doesn't have much, but his greatest treasure is a pile of manuscripts and notes.
+<em>Rudolph has set about packing his things. Like many in the trenches, he doesn't have much, but his greatest treasure is a pile of manuscripts and notes.</em>
 
-He lifts his head. A pale look glints behind his glasses.
+<em>He lifts his head. A pale look glints behind his glasses.</em>
 
-**Erich:** What are you standing there for?
+<strong>Erich:</strong> What are you standing there for?
 
-**Rudolph:** They're firing again.
+<strong>Rudolph:</strong> They're firing again.
 
-**Erich:** So? Surely you're used to it by now.
+<strong>Erich:</strong> So? Surely you're used to it by now.
 
-The rumble of artillery had become so familiar to them that its return is barely noticed.
+<em>The rumble of artillery had become so familiar to them that its return is barely noticed.</em>
 
-**Rudolph:** But, isn't there supposed to be a ceasefire? I know it isn't official yet, but there's no point in firing now, is there?
+<strong>Rudolph:</strong> But, isn't there supposed to be a ceasefire? I know it isn't official yet, but there's no point in firing now, is there?
 
-**Erich:** Ah!
+<strong>Erich:</strong> Ah!
 
-Erich draws in a sharp breath.
+<em>Erich draws in a sharp breath.</em>
 
-A low, ominous whistle follows.
+<em>A low, ominous whistle follows.</em>
 
-**Erich:** S\*\*t! Take cover!
+<strong>Erich:</strong> S\*\*t! Take cover!
 
-All at once, the quiet of the front erupts into fire and fury.
+<em>All at once, the quiet of the front erupts into fire and fury.</em>
 
-**Rudolph:** Ugh ... \*cough\*
+<strong>Rudolph:</strong> Ugh ... \*cough\*
 
-The impact of the explosions shakes the trench lines in unyielding waves, the blasts spraying mud and earth in every direction.
+<em>The impact of the explosions shakes the trench lines in unyielding waves, the blasts spraying mud and earth in every direction.</em>
 
-**Erich:** Damn it! Has everyone gone mad?! Those old farts! I thought they were supposed to be negotiating peace?
+<strong>Erich:</strong> Damn it! Has everyone gone mad?! Those old farts! I thought they were supposed to be negotiating peace?
 
-**Rudolph:** Why? Why are we fighting again?
+<strong>Rudolph:</strong> Why? Why are we fighting again?
 
-Rudolph sprawls out on the ground, trying to find his baggage, which has been scattered in the blast.
+<em>Rudolph sprawls out on the ground, trying to find his baggage, which has been scattered in the blast.</em>
 
-Clothes, notes, and cans are buried in loose dirt or carried off in the air.
+<em>Clothes, notes, and cans are buried in loose dirt or carried off in the air.</em>
 
-**Rudolph:** No!
+<strong>Rudolph:</strong> No!
 
-**Erich:** Forget that rubbish! Get inside!
+<strong>Erich:</strong> Forget that rubbish! Get inside!
 
-Erich forces the bespectacled soldier into a dugout, then forces himself up to the parapet, peering over with his periscope.
+<em>Erich forces the bespectacled soldier into a dugout, then forces himself up to the parapet, peering over with his periscope.</em>
 
-**Erich:** S\*\*t! S\*\*t! Who in the hell is attacking us?
+<strong>Erich:</strong> S\*\*t! S\*\*t! Who in the hell is attacking us?
 
-**Rudolph:** I-I don't know. They're not even wearing blue. They're in all black.
+<strong>Rudolph:</strong> I-I don't know. They're not even wearing blue. They're in all black.
 
-**Erich:** Right. Are they wearing masks? Can they even see through them?
+<strong>Erich:</strong> Right. Are they wearing masks? Can they even see through them?
 
-**Spotter:** \*pant\* The flank! \*pant\*
+<strong>Spotter:</strong> \*pant\* The flank! \*pant\*
 
-Scouts and messengers dash in every direction, alerting everyone they can reach of the attack.
+<em>Scouts and messengers dash in every direction, alerting everyone they can reach of the attack.</em>
 
-**Spotter:** I don't know who or what they are, \*pant\* but they're coming from our flank! \*pant\*
+<strong>Spotter:</strong> I don't know who or what they are, \*pant\* but they're coming from our flank! \*pant\*
 
-**Erich:** Damn it all to hell!
+<strong>Erich:</strong> Damn it all to hell!
 
-A stray bullet shatters his periscope. He tosses the device down with a stream of curses.
+<em>A stray bullet shatters his periscope. He tosses the device down with a stream of curses.</em>
 
-He grabs a messenger by the collar.
+<em>He grabs a messenger by the collar.</em>
 
-**Erich:** All men from the 2nd Company, assemble! Focus fire on enemies in black uniforms!
+<strong>Erich:</strong> All men from the 2nd Company, assemble! Focus fire on enemies in black uniforms!
 
 ***
 
@@ -7954,379 +4824,164 @@ COMBAT:
 
 ***
 
-Where are our men?
+<em>Where are our men?</em>
 
-This is all I could find ... We've been caught off guard ... Everyone's confused ...
+<em>This is all I could find ... We've been caught off guard ... Everyone's confused ...</em>
 
-Snap out of it! S\*\*t!! Don't you see what we're dealing with here?!
+<em>Snap out of it! S\*\*t!! Don't you see what we're dealing with here?!</em>
 
-Get to your positions, boys! Fire! You hear me? Fire!! Send these bastards to hell!
+<em>Get to your positions, boys! Fire! You hear me? Fire!! Send these bastards to hell!</em>
 
-Yes, sir!
-
-***
-
-Get the wounded to me!
-
-Stand strong! The Foundation's reinforcements will arrive soon!
-
-... The Foundation?
-
-We stand together as brothers-in-arms!
+<em>Yes, sir!</em>
 
 ***
 
-Their first assault breaks against the renewed defenses.
+<em>Get the wounded to me!</em>
 
-But the black-clad soldiers seem numb to their losses; they advance in rigid order, stepping over the dead and dying.
+<em>Stand strong! The Foundation's reinforcements will arrive soon!</em>
 
-**Erich:** Have they lost their minds? They just keep charging right into our gunfire.
+<em>... The Foundation?</em>
 
-Erich steps down from the parapet to relay orders; in every direction he sees his comrades lying wounded.
+<em>We stand together as brothers-in-arms!</em>
 
-Only yesterday they had begun to believe their fight was over, but the rattling barrage has shattered their dreams—a new war has begun.
+***
 
-**Erich:** Damn it. What the hell is going on?
+<em>Their first assault breaks against the renewed defenses.</em>
 
-Rudolph hasn't reported back. Concerned, Erich begins to search the dim trenches for his friend, only to bump into a striking figure in a white uniform.
+<em>But the black-clad soldiers seem numb to their losses; they advance in rigid order, stepping over the dead and dying.</em>
 
-**Creius:** Are you the captain of the 2nd Company?
+<strong>Erich:</strong> Have they lost their minds? They just keep charging right into our gunfire.
 
-The man speaks with a gravity of command that Erich still has yet to find.
+<em>Erich steps down from the parapet to relay orders; in every direction he sees his comrades lying wounded.</em>
 
-**Erich:** I am. You're ... with the Foundation?
+<em>Only yesterday they had begun to believe their fight was over, but the rattling barrage has shattered their dreams—a new war has begun.</em>
 
-Creius nods, articulating the battle at hand in an organized manner.
+<strong>Erich:</strong> Damn it. What the hell is going on?
 
-**Creius:** I am Creius, the commander of the Foundation personnel stationed in Montpaix. This is an emergency situation.
+<em>Rudolph hasn't reported back. Concerned, Erich begins to search the dim trenches for his friend, only to bump into a striking figure in a white uniform.</em>
 
-**Creius:** Manus Vindictae invaded the safe zone. We neutralized the threat there, but now they're on a mission to kill every human soldier on the front lines.
+<strong>Creius:</strong> Are you the captain of the 2nd Company?
 
-**Erich:** Every human soldier? You-You mean, including those on the other side?
+<em>The man speaks with a gravity of command that Erich still has yet to find.</em>
 
-He struggles to find sense in the words.
+<strong>Erich:</strong> I am. You're ... with the Foundation?
 
-Creius pats the soldier-turned-captain with a firm and steady grip.
+<em>Creius nods, articulating the battle at hand in an organized manner.</em>
 
-**Creius:** If you're willing to give up this position, follow me.
+<strong>Creius:</strong> I am Creius, the commander of the Foundation personnel stationed in Montpaix. This is an emergency situation.
 
-**Erich:** I couldn't give less of a damn about positions, but where are we going?
+<strong>Creius:</strong> Manus Vindictae invaded the safe zone. We neutralized the threat there, but now they're on a mission to kill every human soldier on the front lines.
 
-In a nearby section of trench.
+<strong>Erich:</strong> Every human soldier? You-You mean, including those on the other side?
 
-**Marsha:** Anyone still standing? Help me clear this bunker!
+<em>He struggles to find sense in the words.</em>
 
-The field medic arrives in sync with the rest of the Foundation's team.
+<em>Creius pats the soldier-turned-captain with a firm and steady grip.</em>
 
-**Soldier:** Doctor! Doctor! My brother—he's wounded! Please!
+<strong>Creius:</strong> If you're willing to give up this position, follow me.
 
-**Marsha:** Bring him to me!
+<strong>Erich:</strong> I couldn't give less of a damn about positions, but where are we going?
 
-The soldier hauls his wounded comrade to the makeshift aid station. The man's leg hangs limp, soaked in dark red blood.
+<em>In a nearby section of trench.</em>
 
-**Rudolph:** Urgh ...
+<strong>Marsha:</strong> Anyone still standing? Help me clear this bunker!
 
-**Marsha:** Easy. Put him down here. I'll patch him up. Have you seen any other Foundation personnel?
+<em>The field medic arrives in sync with the rest of the Foundation's team.</em>
 
-**Soldier:** I-I think I saw one—a redhead.
+<strong>Soldier:</strong> Doctor! Doctor! My brother—he's wounded! Please!
 
-**Marsha:** Good. Go tell him we need medical supplies. They should've brought plenty from Montpaix.
+<strong>Marsha:</strong> Bring him to me!
 
-**Soldier:** R-Right away!
+<em>The soldier hauls his wounded comrade to the makeshift aid station. The man's leg hangs limp, soaked in dark red blood.</em>
 
-Next to them, another soldier clutches his thigh, gasping for breath.
+<strong>Rudolph:</strong> Urgh ...
 
-Only a moment passes before yet another man is carried in. Marsha makes a brief inspection and returns to the soldier with the injured thigh.
+<strong>Marsha:</strong> Easy. Put him down here. I'll patch him up. Have you seen any other Foundation personnel?
 
-**Marsha:** I'll stop the bleeding first.
+<strong>Soldier:</strong> I-I think I saw one—a redhead.
 
-**Rudolph:** W-What about him?
+<strong>Marsha:</strong> Good. Go tell him we need medical supplies. They should've brought plenty from Montpaix.
 
-**Marsha:** He's dead. Now relax, and try to stay with me.
+<strong>Soldier:</strong> R-Right away!
 
-**Rudolph:** He's dead? No!
+<em>Next to them, another soldier clutches his thigh, gasping for breath.</em>
 
-**Rudolph:** Ahhhhh!
+<em>Only a moment passes before yet another man is carried in. Marsha makes a brief inspection and returns to the soldier with the injured thigh.</em>
 
-**Rudolph:** Good heavens! It's over. I'm dead. I'm dead.
+<strong>Marsha:</strong> I'll stop the bleeding first.
 
-**Rudolph:** Urgh ...
+<strong>Rudolph:</strong> W-What about him?
 
-**Marsha:** No, you're not. Not today, anyway.
+<strong>Marsha:</strong> He's dead. Now relax, and try to stay with me.
 
-**Rudolph:** Huff ...
+<strong>Rudolph:</strong> He's dead? No!
 
-His vision blurs—for a moment he thinks he sees a soldier in a gray and blue uniform.
+<strong>Rudolph:</strong> Ahhhhh!
 
-**Rudolph:** Is-Is that ...?
+<strong>Rudolph:</strong> Good heavens! It's over. I'm dead. I'm dead.
 
-Then he blacks out.
+<strong>Rudolph:</strong> Urgh ...
 
-**Sentinel:** Update? Have you located Creius?
+<strong>Marsha:</strong> No, you're not. Not today, anyway.
 
-**Marsha:** He's somewhere in the trench. A soldier spotted him.
+<strong>Rudolph:</strong> Huff ...
 
-The man soon appears before them.
+<em>His vision blurs—for a moment he thinks he sees a soldier in a gray and blue uniform.</em>
 
-With solemn deference, he nods to the sniper he once pursued.
+<strong>Rudolph:</strong> Is-Is that ...?
 
-**Creius:** I didn't expect to run into—
+<em>Then he blacks out.</em>
 
-**Sentinel:** Save the pleasantries.
+<strong>Sentinel:</strong> Update? Have you located Creius?
 
-The response is blunt.
+<strong>Marsha:</strong> He's somewhere in the trench. A soldier spotted him.
 
-**Sentinel:** Marsha made known to me the situation. The Foundation ought to have a sure plan, having requested me to join her.
+<em>The man soon appears before them.</em>
 
-**Sentinel:** Speak then, what would you have me do?
+<em>With solemn deference, he nods to the sniper he once pursued.</em>
 
-Creius adjusts his tone to match.
+<strong>Creius:</strong> I didn't expect to run into—
 
-**Creius:** The frontline soldiers have little experience fighting enemies with arcane skills.
+<strong>Sentinel:</strong> Save the pleasantries.
 
-**Creius:** If they stay here, it's only a matter of time until they fall to the Manus. I'm going to move them to a safer strategic position.
+<em>The response is blunt.</em>
 
-**Creius:** However, enemy forces on Hill 299 have us pinned down in the trenches. Manus Vindictae has turned it into an underground fortress, housing an estimated ten thousand troops. They've even—
+<strong>Sentinel:</strong> Marsha made known to me the situation. The Foundation ought to have a sure plan, having requested me to join her.
 
-**Creius:** They've even positioned artillery on the hillside. Retreating under that kind of fire would be a death sentence.
+<strong>Sentinel:</strong> Speak then, what would you have me do?
 
-**Sentinel:** Eliminate the threat from Hill 299, then withdraw the troops from the front—this is the Foundation's plan?
+<em>Creius adjusts his tone to match.</em>
 
-**Creius:** Not the Foundation's plan. Not yet, at least.
+<strong>Creius:</strong> The frontline soldiers have little experience fighting enemies with arcane skills.
 
-An icy restraint condenses in the man's eager eyes.
+<strong>Creius:</strong> If they stay here, it's only a matter of time until they fall to the Manus. I'm going to move them to a safer strategic position.
 
-**Creius:** This is my course of action.
+<strong>Creius:</strong> However, enemy forces on Hill 299 have us pinned down in the trenches. Manus Vindictae has turned it into an underground fortress, housing an estimated ten thousand troops. They've even—
 
-**Sentinel:** How do you intend to do this? Even with an army of a hundred thousand at your command, to take a fortified high ground under artillery fire is no surety.
+<strong>Creius:</strong> They've even positioned artillery on the hillside. Retreating under that kind of fire would be a death sentence.
 
-**Creius:** I know. That's why I need your help.
+<strong>Sentinel:</strong> Eliminate the threat from Hill 299, then withdraw the troops from the front—this is the Foundation's plan?
 
-Creius stands solemn and sure, though he knows how absurd his request sounds.
+<strong>Creius:</strong> Not the Foundation's plan. Not yet, at least.
 
-**Sentinel:** Such an act is to walk into the valley of the shadow of death. What difference would be made if I lent my aid or withheld it?
+<em>An icy restraint condenses in the man's eager eyes.</em>
 
-**Creius:** If I recall correctly, Gargoyles are insusceptible to poison gas.
+<strong>Creius:</strong> This is my course of action.
 
-**Sentinel:** That's correct. So?
+<strong>Sentinel:</strong> How do you intend to do this? Even with an army of a hundred thousand at your command, to take a fortified high ground under artillery fire is no surety.
 
-**Creius:** So, we may be able to take a subtler approach. Please, come with me; my subordinate will give you the details.
+<strong>Creius:</strong> I know. That's why I need your help.
+
+<em>Creius stands solemn and sure, though he knows how absurd his request sounds.</em>
+
+<strong>Sentinel:</strong> Such an act is to walk into the valley of the shadow of death. What difference would be made if I lent my aid or withheld it?
+
+<strong>Creius:</strong> If I recall correctly, Gargoyles are insusceptible to poison gas.
+
+<strong>Sentinel:</strong> That's correct. So?
+
+<strong>Creius:</strong> So, we may be able to take a subtler approach. Please, come with me; my subordinate will give you the details.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Only the dead have seen the end of war.
-
-### Segment 1 · `script 101124`
-
-> **Title card：** A False Dawn
-
-**Rudolph**：What's that sound?
-
-Rudolph has set about packing his things. Like many in the trenches, he doesn't have much, but his greatest treasure is a pile of manuscripts and notes.
-
-He lifts his head. A pale look glints behind his glasses.
-
-**Erich**：What are you standing there for?
-
-**Rudolph**：They're firing again.
-
-**Erich**：So? Surely you're used to it by now.
-
-The rumble of artillery had become so familiar to them that its return is barely noticed.
-
-**Rudolph**：But, isn't there supposed to be a ceasefire? I know it isn't official yet, but there's no point in firing now, is there?
-
-**Erich**：Ah!
-
-Erich draws in a sharp breath.
-
-A low, ominous whistle follows.
-
-**Erich**：S**t! Take cover!
-
-All at once, the quiet of the front erupts into fire and fury.
-
-**Rudolph**：Ugh ... *cough*
-
-The impact of the explosions shakes the trench lines in unyielding waves, the blasts spraying mud and earth in every direction.
-
-**Erich**：Damn it! Has everyone gone mad?! Those old farts! I thought they were supposed to be negotiating peace?
-
-**Rudolph**：Why? Why are we fighting again?
-
-Rudolph sprawls out on the ground, trying to find his baggage, which has been scattered in the blast.
-
-Clothes, notes, and cans are buried in loose dirt or carried off in the air.
-
-**Rudolph**：No!
-
-**Erich**：Forget that rubbish! Get inside!
-
-Erich forces the bespectacled soldier into a dugout, then forces himself up to the parapet, peering over with his periscope.
-
-**Erich**：S**t! S**t! Who in the hell is attacking us?
-
-**Rudolph**：I-I don't know. They're not even wearing blue. They're in all black.
-
-**Erich**：Right. Are they wearing masks? Can they even see through them?
-
-**Spotter**：*pant* The flank! *pant*
-
-Scouts and messengers dash in every direction, alerting everyone they can reach of the attack.
-
-**Spotter**：I don't know who or what they are, *pant* but they're coming from our flank! *pant*
-
-**Erich**：Damn it all to hell!
-
-A stray bullet shatters his periscope. He tosses the device down with a stream of curses.
-
-He grabs a messenger by the collar.
-
-**Erich**：All men from the 2nd Company, assemble! Focus fire on enemies in black uniforms!
-
-### Segment 2 · `script 101125`
-
-Their first assault breaks against the renewed defenses.
-
-But the black-clad soldiers seem numb to their losses; they advance in rigid order, stepping over the dead and dying.
-
-**Erich**：Have they lost their minds? They just keep charging right into our gunfire.
-
-Erich steps down from the parapet to relay orders; in every direction he sees his comrades lying wounded.
-
-Only yesterday they had begun to believe their fight was over, but the rattling barrage has shattered their dreams—a new war has begun.
-
-**Erich**：Damn it. What the hell is going on?
-
-Rudolph hasn't reported back. Concerned, Erich begins to search the dim trenches for his friend, only to bump into a striking figure in a white uniform.
-
-**Creius**：Are you the captain of the 2nd Company?
-
-The man speaks with a gravity of command that Erich still has yet to find.
-
-**Erich**：I am. You're ... with the Foundation?
-
-Creius nods, articulating the battle at hand in an organized manner.
-
-**Creius**：I am Creius, the commander of the Foundation personnel stationed in Montpaix. This is an emergency situation.
-
-**Creius**：Manus Vindictae invaded the safe zone. We neutralized the threat there, but now they're on a mission to kill every human soldier on the front lines.
-
-**Erich**：Every human soldier? You-You mean, including those on the other side?
-
-He struggles to find sense in the words.
-
-Creius pats the soldier-turned-captain with a firm and steady grip.
-
-**Creius**：If you're willing to give up this position, follow me.
-
-**Erich**：I couldn't give less of a damn about positions, but where are we going?
-
-In a nearby section of trench.
-
-**Marsha**：Anyone still standing? Help me clear this bunker!
-
-The field medic arrives in sync with the rest of the Foundation's team.
-
-**Soldier**：Doctor! Doctor! My brother—he's wounded! Please!
-
-**Marsha**：Bring him to me!
-
-The soldier hauls his wounded comrade to the makeshift aid station. The man's leg hangs limp, soaked in dark red blood.
-
-**Rudolph**：Urgh ...
-
-**Marsha**：Easy. Put him down here. I'll patch him up. Have you seen any other Foundation personnel?
-
-**Soldier**：I-I think I saw one—a redhead.
-
-**Marsha**：Good. Go tell him we need medical supplies. They should've brought plenty from Montpaix.
-
-**Soldier**：R-Right away!
-
-Next to them, another soldier clutches his thigh, gasping for breath.
-
-Only a moment passes before yet another man is carried in. Marsha makes a brief inspection and returns to the soldier with the injured thigh.
-
-**Marsha**：I'll stop the bleeding first.
-
-**Rudolph**：W-What about him?
-
-**Marsha**：He's dead. Now relax, and try to stay with me.
-
-**Rudolph**：He's dead? No!
-
-**Rudolph**：Ahhhhh!
-
-**Rudolph**：Good heavens! It's over. I'm dead. I'm dead.
-
-**Rudolph**：Urgh ...
-
-**Marsha**：No, you're not. Not today, anyway.
-
-**Rudolph**：Huff ...
-
-His vision blurs—for a moment he thinks he sees a soldier in a gray and blue uniform.
-
-**Rudolph**：Is-Is that ...?
-
-Then he blacks out.
-
-**Sentinel**：Update? Have you located Creius?
-
-**Marsha**：He's somewhere in the trench. A soldier spotted him.
-
-The man soon appears before them.
-
-With solemn deference, he nods to the sniper he once pursued.
-
-**Creius**：I didn't expect to run into—
-
-**Sentinel**：Save the pleasantries.
-
-The response is blunt.
-
-**Sentinel**：Marsha made known to me the situation. The Foundation ought to have a sure plan, having requested me to join her.
-
-**Sentinel**：Speak then, what would you have me do?
-
-Creius adjusts his tone to match.
-
-**Creius**：The frontline soldiers have little experience fighting enemies with arcane skills.
-
-**Creius**：If they stay here, it's only a matter of time until they fall to the Manus. I'm going to move them to a safer strategic position.
-
-**Creius**：However, enemy forces on Hill 299 have us pinned down in the trenches. Manus Vindictae has turned it into an underground fortress, housing an estimated ten thousand troops. They've even—
-
-**Creius**：They've even positioned artillery on the hillside. Retreating under that kind of fire would be a death sentence.
-
-**Sentinel**：Eliminate the threat from Hill 299, then withdraw the troops from the front—this is the Foundation's plan?
-
-**Creius**：Not the Foundation's plan. Not yet, at least.
-
-An icy restraint condenses in the man's eager eyes.
-
-**Creius**：This is my course of action.
-
-**Sentinel**：How do you intend to do this? Even with an army of a hundred thousand at your command, to take a fortified high ground under artillery fire is no surety.
-
-**Creius**：I know. That's why I need your help.
-
-Creius stands solemn and sure, though he knows how absurd his request sounds.
-
-**Sentinel**：Such an act is to walk into the valley of the shadow of death. What difference would be made if I lent my aid or withheld it?
-
-**Creius**：If I recall correctly, Gargoyles are insusceptible to poison gas.
-
-**Sentinel**：That's correct. So?
-
-**Creius**：So, we may be able to take a subtler approach. Please, come with me; my subordinate will give you the details.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Amid the Chaos
 
@@ -8338,9 +4993,17 @@ Creius stands solemn and sure, though he knows how absurd his request sounds.
 
 A Recent Report on Manus Vindictae​​
 
-Reports continue to arrive from across the globe concerning arcanists operating under Manus Vindictae (a complete list of names and locations can be found in the attached appendix). These individuals have been gathering in coordinated cells, their training evident. Given the efficiency and precision of their attacks against human military forces, it is no longer accurate to call them merely an "organization"; they are, in effect, an army. Each morning I open what feels like ten thousand urgent messages clamoring for my attention, with still more pleas for reinforcements. Our office has been working without pause. Fatigue has dulled even my anger; nothing surprises me anymore—not even reports of skirmishes between warlords in the eastern territories. At times, I am tempted to reply that they needn't fret; east or west, it makes little difference. The entire world is sliding into chaos. ... The contingency plan drafted by Creius has now been submitted to the committee for review. It addresses the escalating threat posed by Manus Vindictae. Should they succeed in building a large-scale regular force—or if their attacks continue to spread disorder—the proposal urges the Foundation to form its own standing military rather than rely on Zeno. Creius sets forth what he claims is the most efficient approach: recruiting and reorganizing both human and arcanist soldiers already at the front. This is madness. Does he intend to make the Foundation a rival to every government on earth—an entity viewed with still deeper suspicion? Creius has always been radical, but war elevates such voices. He shows no concern for how the world might react, arguing instead that "we live in an age the Storm could erase at any moment, so we are not obliged to heed their protests." Only recently would such words have been unthinkable. His position is plain: if Manus Vindictae declares open war, governments will have no choice but to align with the Foundation. Yet should we follow his plan, we begin the most perilous of games.
+Reports continue to arrive from across the globe concerning arcanists operating under Manus Vindictae <em>(a complete list of names and locations can be found in the attached appendix)</em>. These individuals have been gathering in coordinated cells, their training evident. Given the efficiency and precision of their attacks against human military forces, it is no longer accurate to call them merely an "organization"; they are, in effect, an army.
 
+<em>Each morning I open what feels like ten thousand urgent messages clamoring for my attention, with still more pleas for reinforcements. Our office has been working without pause. Fatigue has dulled even my anger; nothing surprises me anymore—not even reports of skirmishes between warlords in the eastern territories. At times, I am tempted to reply that they needn't fret; east or west, it makes little difference. The entire world is sliding into chaos.</em>
 
+...
+
+The contingency plan drafted by Creius has now been submitted to the committee for review. It addresses the escalating threat posed by Manus Vindictae. Should they succeed in building a large-scale regular force—or if their attacks continue to spread disorder—the proposal urges the Foundation to form its own standing military rather than rely on Zeno. Creius sets forth what he claims is the most efficient approach: recruiting and reorganizing both human and arcanist soldiers already at the front.
+
+<em>This is madness. Does he intend to make the Foundation a rival to every government on earth—an entity viewed with still deeper suspicion? Creius has always been radical, but war elevates such voices. He shows no concern for how the world might react, arguing instead that "we live in an age the Storm could erase at any moment, so we are not obliged to heed their protests." Only recently would such words have been unthinkable.</em>
+
+<em>His position is plain: if Manus Vindictae declares open war, governments will have no choice but to align with the Foundation. Yet should we follow his plan, we begin the most perilous of games.</em>
 
 ---
 
@@ -8352,29 +5015,29 @@ Reports continue to arrive from across the globe concerning arcanists operating 
 <!-- reader-body:start -->
 No Man's Land
 
-They race through the mud and debris.
+<em>They race through the mud and debris.</em>
 
-**Sentinel:** How much longer?
+<strong>Sentinel:</strong> How much longer?
 
-**Hound:** About ten more minutes at this pace.
+<strong>Hound:</strong> About ten more minutes at this pace.
 
-**Hound:** Maybe less if there are no interruptions.
+<strong>Hound:</strong> Maybe less if there are no interruptions.
 
-**Sentinel:** Hmph. What an optimist.
+<strong>Sentinel:</strong> Hmph. What an optimist.
 
-**Hound:** ...
+<strong>Hound:</strong> ...
 
-There isn't anything more to say. They just keep moving.
+<em>There isn't anything more to say. They just keep moving.</em>
 
-Until they leave the trench behind.
+<em>Until they leave the trench behind.</em>
 
-...
+<em>...</em>
 
-**Sentinel:** Take cover.
+<strong>Sentinel:</strong> Take cover.
 
-They dive into a shell crater. A bullet skips off the lip of earth in front of them, kicking up wet clods of dirt.
+<em>They dive into a shell crater. A bullet skips off the lip of earth in front of them, kicking up wet clods of dirt.</em>
 
-**Sentinel:** Pin them down.
+<strong>Sentinel:</strong> Pin them down.
 
 ***
 
@@ -8382,135 +5045,134 @@ COMBAT:
 
 ***
 
-\*clang\*
+<em>\*clang\*</em>
 
-A searing-hot shell casing ejects from the chamber.
+<em>A searing-hot shell casing ejects from the chamber.</em>
 
-**Sentinel:** Threat neutralized.
+<strong>Sentinel:</strong> Threat neutralized.
 
-**Hound:** Nice shot. Right, we've arrived.
+<strong>Hound:</strong> Nice shot. Right, we've arrived.
 
-Yermolai veers off to the side and drops into a stretch of abandoned trench.
+<em>Yermolai veers off to the side and drops into a stretch of abandoned trench.</em>
 
-Sentinel follows close behind.
+<em>Sentinel follows close behind.</em>
 
 Abandoned Trenches
 
-They stand before a sealed underground bunker.
+<em>They stand before a sealed underground bunker.</em>
 
-Yermolai stops a short distance from the entrance, pulling from his coat a bundle of explosives and a hastily drawn map.
+<em>Yermolai stops a short distance from the entrance, pulling from his coat a bundle of explosives and a hastily drawn map.</em>
 
-**Hound:** Take these.
+<strong>Hound:</strong> Take these.
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Without a word, she takes the key items for this suicide mission.
+<em>Without a word, she takes the key items for this suicide mission.</em>
 
-**Hound:** I'm surprised you'd agree to this.
+<strong>Hound:</strong> I'm surprised you'd agree to this.
 
-**Sentinel:** I have my reasons.
+<strong>Sentinel:</strong> I have my reasons.
 
-**Hound:** Sure. Let's go over the plan one more time.
+<strong>Hound:</strong> Sure. Let's go over the plan one more time.
 
-**Hound:** Two of our investigators discovered a number of tunnels running under Hill 299. The one we've just arrived at leads directly to the Manus's ammunition depot.
+<strong>Hound:</strong> Two of our investigators discovered a number of tunnels running under Hill 299. The one we've just arrived at leads directly to the Manus's ammunition depot.
 
-**Hound:** After the war broke out, the Manus sealed all accessible tunnels with poison gas. Judging by the bodies I found earlier, this gas can penetrate all existing gas masks.
+<strong>Hound:</strong> After the war broke out, the Manus sealed all accessible tunnels with poison gas. Judging by the bodies I found earlier, this gas can penetrate all existing gas masks.
 
-**Hound:** On the bright side, that means there aren't many guards in the tunnels—at least, that's what we think.
+<strong>Hound:</strong> On the bright side, that means there aren't many guards in the tunnels—at least, that's what we think.
 
-**Hound:** Your goal is simple: reach the ammunition depot, detonate the explosives, and destroy the fortress. After that, the Foundation will evacuate with the soldiers.
+<strong>Hound:</strong> Your goal is simple: reach the ammunition depot, detonate the explosives, and destroy the fortress. After that, the Foundation will evacuate with the soldiers.
 
-**Sentinel:** Good to know the Foundation's investigation bore some fruit.
+<strong>Sentinel:</strong> Good to know the Foundation's investigation bore some fruit.
 
-**Hound:** Hill 299 is so conspicuous that everyone just unconsciously overlooked it.
+<strong>Hound:</strong> Hill 299 is so conspicuous that everyone just unconsciously overlooked it.
 
-**Sentinel:** I'm prepared. You may leave now.
+<strong>Sentinel:</strong> I'm prepared. You may leave now.
 
-**Hound:** Alright. Good luck.
+<strong>Hound:</strong> Alright. Good luck.
 
-The man offers a wave.
+<em>The man offers a wave.</em>
 
-Only once Yermolai's footsteps have faded into the distance does Sentinel open the bunker door.
+<em>Only once Yermolai's footsteps have faded into the distance does Sentinel open the bunker door.</em>
 
-Violet-red mist billows out.
+<em>Violet-red mist billows out.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-She furrows her brow and takes a cautious sniff.
+<em>She furrows her brow and takes a cautious sniff.</em>
 
-Thankfully, as before, it has no effect on her.
+<em>Thankfully, as before, it has no effect on her.</em>
 
-Yet from within, she can hear something dragging. Sentinel holds position at the door, waiting as a shadow shuffles into view.
+<em>Yet from within, she can hear something dragging. Sentinel holds position at the door, waiting as a shadow shuffles into view.</em>
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-A grim figure emerges from the toxic mist.
+<em>A grim figure emerges from the toxic mist.</em>
 
-**Sentinel:** What are you doing here?
+<strong>Sentinel:</strong> What are you doing here?
 
-Charon drags a corpse out of the shelter and halts outside.
+<em>Charon drags a corpse out of the shelter and halts outside.</em>
 
-**Charon:** One war ends, and another begins. More lives will be claimed by their own kind.
+<strong>Charon:</strong> One war ends, and another begins. More lives will be claimed by their own kind.
 
-**Charon:** I am simply doing what I always do.
+<strong>Charon:</strong> I am simply doing what I always do.
 
-**Sentinel:** You knew of this tunnel?
+<strong>Sentinel:</strong> You knew of this tunnel?
 
-**Charon:** Tunnel? I know nothing of it. The cloud of death hanging above this place—that is what led me here.
+<strong>Charon:</strong> Tunnel? I know nothing of it. The cloud of death hanging above this place—that is what led me here.
 
-She knows better than to suspect him.
+<em>She knows better than to suspect him.</em>
 
-**Sentinel:** Cloud of death?
+<strong>Sentinel:</strong> Cloud of death?
 
-**Charon:** An ambiguous omen.
+<strong>Charon:</strong> An ambiguous omen.
 
-**Sentinel:** An omen, hmm. Tell me then, who will this cloud of death fall upon?
+<strong>Sentinel:</strong> An omen, hmm. Tell me then, who will this cloud of death fall upon?
 
-**Charon:** Death is impartial. It doesn't decide who will live and who will die.
+<strong>Charon:</strong> Death is impartial. It doesn't decide who will live and who will die.
 
-**Sentinel:** But I can.
+<strong>Sentinel:</strong> But I can.
 
-She breathes in the toxic air without concern.
+<em>She breathes in the toxic air without concern.</em>
 
-**Sentinel:** I suggest you leave. Should this cloud not fall upon me, an explosion will soon obliterate Hill 299.
+<strong>Sentinel:</strong> I suggest you leave. Should this cloud not fall upon me, an explosion will soon obliterate Hill 299.
 
-**Charon:** Do you intend to claim the lives of all the Manus Vindictae troops here?
+<strong>Charon:</strong> Do you intend to claim the lives of all the Manus Vindictae troops here?
 
-**Sentinel:** Do you intend to stop me?
+<strong>Sentinel:</strong> Do you intend to stop me?
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-He broods for a moment, as a silent war is waged behind his mask.
+<em>He broods for a moment, as a silent war is waged behind his mask.</em>
 
-**Sentinel:** I should leave. Time is pressing.
+<strong>Sentinel:</strong> I should leave. Time is pressing.
 
-But as she turns, Charon's voice breaks through with sudden clarity.
+<em>But as she turns, Charon's voice breaks through with sudden clarity.</em>
 
-**Charon:** I do not wish for such carnage to occur, yet I am powerless to prevent it.
+<strong>Charon:</strong> I do not wish for such carnage to occur, yet I am powerless to prevent it.
 
-**Charon:** But before you go, a word of warning ...
+<strong>Charon:</strong> But before you go, a word of warning ...
 
-**Charon:** The war you've been fighting is, in fact, over. What lies before you is a conflict all its own—a much harsher path.
+<strong>Charon:</strong> The war you've been fighting is, in fact, over. What lies before you is a conflict all its own—a much harsher path.
 
-**Charon:** You still have a chance to turn away from this and relieve yourself of the burdens placed upon you.
+<strong>Charon:</strong> You still have a chance to turn away from this and relieve yourself of the burdens placed upon you.
 
-**Sentinel:** In view of the sufferers of this war, my burden is light.
+<strong>Sentinel:</strong> In view of the sufferers of this war, my burden is light.
 
-**Sentinel:** Harsh or not, I shall not waver from the path I have chosen.
+<strong>Sentinel:</strong> Harsh or not, I shall not waver from the path I have chosen.
 
-**Charon:** You first set foot on the battlefield five years ago. What makes today different from that day?
+<strong>Charon:</strong> You first set foot on the battlefield five years ago. What makes today different from that day?
 
-**Sentinel:** I now know the true cause of the conflict, and I have seen the face of the true enemy.
+<strong>Sentinel:</strong> I now know the true cause of the conflict, and I have seen the face of the true enemy.
 
-**Sentinel:** If I must sin to fulfill my sacrifice, then so be it.
+<strong>Sentinel:</strong> If I must sin to fulfill my sacrifice, then so be it.
 
-**Charon:** Your willingness to suffer, your passion for sacrifice ... it is beyond me. Perhaps you possess a wisdom beyond my comprehension.
+<strong>Charon:</strong> Your willingness to suffer, your passion for sacrifice ... it is beyond me. Perhaps you possess a wisdom beyond my comprehension.
 
-**Charon:** Yet, still, I feel a deep sadness for you.
+<strong>Charon:</strong> Yet, still, I feel a deep sadness for you.
 
-**Charon:** I am in no position to stop you from walking through the gates of hell.
+<strong>Charon:</strong> I am in no position to stop you from walking through the gates of hell.
 <!-- reader-body:end -->
-
 
 ---
 
@@ -8520,143 +5182,143 @@ But as she turns, Charon's voice breaks through with sudden clarity.
 > Practical results often hold more weight than following orders.
 
 <!-- reader-body:start -->
-Deep underground, darkness reigns.
+<em>Deep underground, darkness reigns.</em>
 
-At first, she travels through cramped, unlit dirt tunnels until she reaches a poured concrete doorframe.
+<em>At first, she travels through cramped, unlit dirt tunnels until she reaches a poured concrete doorframe.</em>
 
-Its cold echo tells her she's entered a wider space.
+<em>Its cold echo tells her she's entered a wider space.</em>
 
-**Sentinel:** The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.
+<strong>Sentinel:</strong> The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.
 
 Tunnel, Underground Fortress
 
-She taps into the power of her ancient bloodline, her eyes adjusting rapidly to the pitch black. Yet she finds no comfort in seeing what surrounds her.
+<em>She taps into the power of her ancient bloodline, her eyes adjusting rapidly to the pitch black. Yet she finds no comfort in seeing what surrounds her.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Dark and viscous substances flow through the walls of the tunnel, like an endless mass of writhing insects.
+<em>Dark and viscous substances flow through the walls of the tunnel, like an endless mass of writhing insects.</em>
 
-In their trance, they form some kind of unrecognizable symbols, shifting back and forth into chaotic shapes.
+<em>In their trance, they form some kind of unrecognizable symbols, shifting back and forth into chaotic shapes.</em>
 
-**Sentinel:** Blasphemy.
+<strong>Sentinel:</strong> Blasphemy.
 
-But she has seen far more sinister abysses in her time.
+<em>But she has seen far more sinister abysses in her time.</em>
 
-**Sentinel:** The fortress's center ought to be closer to the peak, but this path appears to be extending downward.
+<strong>Sentinel:</strong> The fortress's center ought to be closer to the peak, but this path appears to be extending downward.
 
-She unrolls the map and reads the included intel.
+<em>She unrolls the map and reads the included intel.</em>
 
-**Sentinel:** The Foundation's map says this is the route.
+<strong>Sentinel:</strong> The Foundation's map says this is the route.
 
-Plumes of gas tumble with the intruder's movements, stinging her nostrils.
+<em>Plumes of gas tumble with the intruder's movements, stinging her nostrils.</em>
 
-**Sentinel:** Not the stench of rotting hay, not garlic or onion, either. This is a new kind of poison gas.
+<strong>Sentinel:</strong> Not the stench of rotting hay, not garlic or onion, either. This is a new kind of poison gas.
 
-**Sentinel:** Still, it has no effect on me.
+<strong>Sentinel:</strong> Still, it has no effect on me.
 
-Where art thou?
+<em>Where art thou?</em>
 
-An ethereal voice drifts down.
+<em>An ethereal voice drifts down.</em>
 
-**Sentinel:** Agnès.
+<strong>Sentinel:</strong> Agnès.
 
-Dost thou hear me, Marie? I heareth naught from thee.
+<em>Dost thou hear me, Marie? I heareth naught from thee.</em>
 
-**Sentinel:** You hear me not?
+<strong>Sentinel:</strong> You hear me not?
 
-She looks up, seeing nothing but the vaulted ceiling.
+<em>She looks up, seeing nothing but the vaulted ceiling.</em>
 
-Agnès's voice is like a biting acid in her ears.
+<em>Agnès's voice is like a biting acid in her ears.</em>
 
-Where hast thou gone, Marie? I sense thou art somewhere deep below the earth, surrounded by that which I cannot clearly see.
+<em>Where hast thou gone, Marie? I sense thou art somewhere deep below the earth, surrounded by that which I cannot clearly see.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** Bodies lay scattered around me, Agnès. Many of them.
+<strong>Sentinel:</strong> Bodies lay scattered around me, Agnès. Many of them.
 
-**Sentinel:** They're Manus soldiers. It appears they attempted to flee through this tunnel but an hour ago.
+<strong>Sentinel:</strong> They're Manus soldiers. It appears they attempted to flee through this tunnel but an hour ago.
 
-She steps over debris.
+<em>She steps over debris.</em>
 
-**Sentinel:** Their superior blocked their way and loosed upon them this poison gas, killing his own men.
+<strong>Sentinel:</strong> Their superior blocked their way and loosed upon them this poison gas, killing his own men.
 
-Bodies stare up at her from unblinking eyes.
+<em>Bodies stare up at her from unblinking eyes.</em>
 
-**Sentinel:** What kind of enemy am I soon to face, Agnès?
+<strong>Sentinel:</strong> What kind of enemy am I soon to face, Agnès?
 
-Art thou afraid?
+<em>Art thou afraid?</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Thou must have spoken much, Marie. I shall not leave thee. I am listening.
+<em>Thou must have spoken much, Marie. I shall not leave thee. I am listening.</em>
 
-Only I yet hear not thy voice.
+<em>Only I yet hear not thy voice.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Dost thou recall the day we hid together in the catacombs of the manor? Thou said unto me thou feared not the ghostly tales thy grandmother once spake.
+<em>Dost thou recall the day we hid together in the catacombs of the manor? Thou said unto me thou feared not the ghostly tales thy grandmother once spake.</em>
 
-Thou saidst thou bore a devil more terrifying than any tale. But on that night, thy breath did tremble—thou wert afraid.
+<em>Thou saidst thou bore a devil more terrifying than any tale. But on that night, thy breath did tremble—thou wert afraid.</em>
 
-She halts at the descending stairway.
+<em>She halts at the descending stairway.</em>
 
-**Sentinel:** That was not the thing of which I was afraid, Agnès.
+<strong>Sentinel:</strong> That was not the thing of which I was afraid, Agnès.
 
-Once again, she realizes her words cannot reach beyond the heavy rock above.
+<em>Once again, she realizes her words cannot reach beyond the heavy rock above.</em>
 
-From the depths of that pitch-black void, something waits, stretching out sharp, black claws.
+<em>From the depths of that pitch-black void, something waits, stretching out sharp, black claws.</em>
 
-I worry for thee, Marie. The path that thou dost walk holdeth no light. I can feel thee growing ever more distant from me.
+<em>I worry for thee, Marie. The path that thou dost walk holdeth no light. I can feel thee growing ever more distant from me.</em>
 
-Whatsoever it is—whatever thou dost wish to do, I know thou art determined to see it to its end. But I pray thee, make haste and come unto us soon, wilt thou?
+<em>Whatsoever it is—whatever thou dost wish to do, I know thou art determined to see it to its end. But I pray thee, make haste and come unto us soon, wilt thou?</em>
 
-Until that time, I shall pray for thy soul.
+<em>Until that time, I shall pray for thy soul.</em>
 
-Waves of cold stone scrape over her skin as she readies herself for battle.
+<em>Waves of cold stone scrape over her skin as she readies herself for battle.</em>
 
-Then begins her journey down.
+<em>Then begins her journey down.</em>
 
-In a brief lull between volleys, Yermolai returns to the trenches.
+<em>In a brief lull between volleys, Yermolai returns to the trenches.</em>
 
-It's little trouble to find his commander in the sea of gray uniforms.
+<em>It's little trouble to find his commander in the sea of gray uniforms.</em>
 
-**Creius:** To summarize, your troops must stay in place for the time being. We've made contact with the other side. They'll cooperate with you to create a fire network against the enemy.
+<strong>Creius:</strong> To summarize, your troops must stay in place for the time being. We've made contact with the other side. They'll cooperate with you to create a fire network against the enemy.
 
-**Erich:** Let's hope they do cooperate.
+<strong>Erich:</strong> Let's hope they do cooperate.
 
-**Creius:** Manus Vindictae has waged war against all humankind. We must work together if we're to get through this.
+<strong>Creius:</strong> Manus Vindictae has waged war against all humankind. We must work together if we're to get through this.
 
-Erich knocks his helmet with frustration as he leaves, chafing against his orders, burdened by the lives placed in his care. Wishing now, more than ever, that he was just a soldier again.
+<em>Erich knocks his helmet with frustration as he leaves, chafing against his orders, burdened by the lives placed in his care. Wishing now, more than ever, that he was just a soldier again.</em>
 
-Yermolai steps forward.
+<em>Yermolai steps forward.</em>
 
-**Hound:** So you're their commander too now, huh?
+<strong>Hound:</strong> So you're their commander too now, huh?
 
-**Creius:** All I did was convince them to work with the Foundation.
+<strong>Creius:</strong> All I did was convince them to work with the Foundation.
 
-**Hound:** But you don't represent the Foundation—not without proper authorization for your plan.
+<strong>Hound:</strong> But you don't represent the Foundation—not without proper authorization for your plan.
 
-**Creius:** The soldiers are desperate. I won't hesitate to do what I must to restore their hope. What's the status on your mission?
+<strong>Creius:</strong> The soldiers are desperate. I won't hesitate to do what I must to restore their hope. What's the status on your mission?
 
-**Hound:** The Gargoyle's en route to the target location as we speak. Conservative estimate says she'll take another hour to get there.
+<strong>Hound:</strong> The Gargoyle's en route to the target location as we speak. Conservative estimate says she'll take another hour to get there.
 
-Hound's voice comes out low and hoarse.
+<em>Hound's voice comes out low and hoarse.</em>
 
-**Hound:** But who knows what she'll come up against? She might not make it.
+<strong>Hound:</strong> But who knows what she'll come up against? She might not make it.
 
-**Creius:** Unusual for you to show compassion in such a moment.
+<strong>Creius:</strong> Unusual for you to show compassion in such a moment.
 
-**Hound:** It just brings back unpleasant memories. You know what I'm talking about, Creius.
+<strong>Hound:</strong> It just brings back unpleasant memories. You know what I'm talking about, Creius.
 
-That wolfish grin returns to Hound's face, and Creius ignores it once more.
+<em>That wolfish grin returns to Hound's face, and Creius ignores it once more.</em>
 
-**Creius:** Then we'll wait one more hour.
+<strong>Creius:</strong> Then we'll wait one more hour.
 
-**Creius:** The Foundation's reinforcements will likely have arrived by then. Should it come to it, we will regroup and consider our next steps with them.
+<strong>Creius:</strong> The Foundation's reinforcements will likely have arrived by then. Should it come to it, we will regroup and consider our next steps with them.
 
-**Hound:** Heh, if there really are reinforcements, that is.
+<strong>Hound:</strong> Heh, if there really are reinforcements, that is.
 
-**Creius:** They're launching a second offensive! Hold your ground!
+<strong>Creius:</strong> They're launching a second offensive! Hold your ground!
 
 ***
 
@@ -8664,304 +5326,78 @@ COMBAT:
 
 ***
 
-Charred earth splinters in the air, falling like black snow over the battlefield.
+<em>Charred earth splinters in the air, falling like black snow over the battlefield.</em>
 
-The soldiers reel from another shockwave. Scattered across the trenches, they grip their weapons tight, certain only of the coming battle.
+<em>The soldiers reel from another shockwave. Scattered across the trenches, they grip their weapons tight, certain only of the coming battle.</em>
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-His index finger taps his rifle's receiver with anticipation.
+<em>His index finger taps his rifle's receiver with anticipation.</em>
 
-He pulls out his communicator again and waits.
+<em>He pulls out his communicator again and waits.</em>
 
-\*beep-beep\*
+<em>\*beep-beep\*</em>
 
-**Creius:** Finally ...
+<strong>Creius:</strong> Finally ...
 
-The name Irinei appears on screen.
+<em>The name Irinei appears on screen.</em>
 
-**Irinei:** Creius, are you still on the front?
+<strong>Irinei:</strong> Creius, are you still on the front?
 
-**Creius:** Yes, Mr. Irinei, but I don't think we can hold out much longer.
+<strong>Creius:</strong> Yes, Mr. Irinei, but I don't think we can hold out much longer.
 
-**Creius:** Has the Committee reached a decision?
+<strong>Creius:</strong> Has the Committee reached a decision?
 
-**Irinei:** Not yet; the debate is still ongoing. The Doves find your "frontline contingency plan" absurd. They disapprove of the political risks involved in taking control of various nations' armies.
+<strong>Irinei:</strong> Not yet; the debate is still ongoing. The Doves find your "frontline contingency plan" absurd. They disapprove of the political risks involved in taking control of various nations' armies.
 
-**Irinei:** But I personally find it feasible. Just to be sure, do you have a clear understanding of your ultimate goal?
+<strong>Irinei:</strong> But I personally find it feasible. Just to be sure, do you have a clear understanding of your ultimate goal?
 
-He takes a deep, silent breath.
+<em>He takes a deep, silent breath.</em>
 
-**Creius:** This war between Manus Vindictae and the Foundation will only end once one of the two parties is completely destroyed.
+<strong>Creius:</strong> This war between Manus Vindictae and the Foundation will only end once one of the two parties is completely destroyed.
 
-**Creius:** And I refuse to let it be the Foundation.
+<strong>Creius:</strong> And I refuse to let it be the Foundation.
 
-**Creius:** If we're to prevail, the Foundation cannot rely on Zeno alone. We need more capable soldiers—soldiers like these on the front lines.
+<strong>Creius:</strong> If we're to prevail, the Foundation cannot rely on Zeno alone. We need more capable soldiers—soldiers like these on the front lines.
 
-**Creius:** With the proper arrangements, we may be able to recruit them to our cause. We'd have a whole new army to fight Manus Vindictae.
+<strong>Creius:</strong> With the proper arrangements, we may be able to recruit them to our cause. We'd have a whole new army to fight Manus Vindictae.
 
-**Irinei:** But even if you manage to bring them all—say, one hundred thousand soldiers—on board, it still won't be enough to sustain modern warfare.
+<strong>Irinei:</strong> But even if you manage to bring them all—say, one hundred thousand soldiers—on board, it still won't be enough to sustain modern warfare.
 
-**Creius:** This is about the bigger strategic picture, not just a single recruitment effort. I'm suggesting that the Foundation start canvassing all human armies, especially those under attack by the Manus.
+<strong>Creius:</strong> This is about the bigger strategic picture, not just a single recruitment effort. I'm suggesting that the Foundation start canvassing all human armies, especially those under attack by the Manus.
 
-**Irinei:** Bigger strategic picture. What about the governments behind these armies? Have you considered how they might react?
+<strong>Irinei:</strong> Bigger strategic picture. What about the governments behind these armies? Have you considered how they might react?
 
-**Creius:** It's about time they realized that the Foundation is their only hope—the last bastion for humanity to unite against their shared enemy.
+<strong>Creius:</strong> It's about time they realized that the Foundation is their only hope—the last bastion for humanity to unite against their shared enemy.
 
-**Creius:** The Foundation cannot take responsibility for all the lives in this era or in any other. The "Storm" is a near inevitability, and so too is the loss of many.
+<strong>Creius:</strong> The Foundation cannot take responsibility for all the lives in this era or in any other. The "Storm" is a near inevitability, and so too is the loss of many.
 
-**Creius:** Once it does come, the Manus won't hesitate to drag war into that new era—into any new era. It's time the Foundation took action and built an army capable of crossing the "Storm."
+<strong>Creius:</strong> Once it does come, the Manus won't hesitate to drag war into that new era—into any new era. It's time the Foundation took action and built an army capable of crossing the "Storm."
 
-**Irinei:** ...
+<strong>Irinei:</strong> ...
 
-The politician on the other end falls into a long silence.
+<em>The politician on the other end falls into a long silence.</em>
 
-**Irinei:** Enact your plan, Creius.
+<strong>Irinei:</strong> Enact your plan, Creius.
 
-**Irinei:** As long as you're successful on your end ...
+<strong>Irinei:</strong> As long as you're successful on your end ...
 
-**Irinei:** I will deal with the political obstacles in your way.
+<strong>Irinei:</strong> I will deal with the political obstacles in your way.
 
-The call is cut.
+<em>The call is cut.</em>
 
-Creius exhales.
+<em>Creius exhales.</em>
 
-**"Officer":** What next, sir?
+<strong>"Officer":</strong> What next, sir?
 
-The young soldier watches Creius, waiting for orders with a dutiful stare.
+<em>The young soldier watches Creius, waiting for orders with a dutiful stare.</em>
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-He casts a look toward Hill 299. The Manus Vindictae stronghold bristles with flashes of gunfire, yet to him it looks as if it were a slumbering beast.
+<em>He casts a look toward Hill 299. The Manus Vindictae stronghold bristles with flashes of gunfire, yet to him it looks as if it were a slumbering beast.</em>
 
-**Creius:** We stand our ground for an hour.
+<strong>Creius:</strong> We stand our ground for an hour.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Practical results often hold more weight than following orders.
-
-### Segment 1 · `script 101128`
-
-> **Title card：** 1-Hour Politics
-
-Deep underground, darkness reigns.
-
-At first, she travels through cramped, unlit dirt tunnels until she reaches a poured concrete doorframe.
-
-Its cold echo tells her she's entered a wider space.
-
-**Sentinel**：The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.
-
-> **Title card：** Tunnel, Underground Fortress
-
-She taps into the power of her ancient bloodline, her eyes adjusting rapidly to the pitch black. Yet she finds no comfort in seeing what surrounds her.
-
-**Sentinel**：...
-
-Dark and viscous substances flow through the walls of the tunnel, like an endless mass of writhing insects.
-
-In their trance, they form some kind of unrecognizable symbols, shifting back and forth into chaotic shapes.
-
-**Sentinel**：Blasphemy.
-
-But she has seen far more sinister abysses in her time.
-
-**Sentinel**：The fortress's center ought to be closer to the peak, but this path appears to be extending downward.
-
-She unrolls the map and reads the included intel.
-
-**Sentinel**：The Foundation's map says this is the route.
-
-Plumes of gas tumble with the intruder's movements, stinging her nostrils.
-
-**Sentinel**：Not the stench of rotting hay, not garlic or onion, either. This is a new kind of poison gas.
-
-**Sentinel**：Still, it has no effect on me.
-
-Where art thou?
-
-An ethereal voice drifts down.
-
-**Sentinel**：Agnès.
-
-Dost thou hear me, Marie? I heareth naught from thee.
-
-**Sentinel**：You hear me not?
-
-She looks up, seeing nothing but the vaulted ceiling.
-
-Agnès's voice is like a biting acid in her ears.
-
-Where hast thou gone, Marie? I sense thou art somewhere deep below the earth, <br>surrounded by that which I cannot clearly see.
-
-**Sentinel**：...
-
-**Sentinel**：Bodies lay scattered around me, Agnès. Many of them.
-
-**Sentinel**：They're Manus soldiers. It appears they attempted to flee through this tunnel but an hour ago.
-
-She steps over debris.
-
-**Sentinel**：Their superior blocked their way and loosed upon them this poison gas, killing his own men.
-
-Bodies stare up at her from unblinking eyes.
-
-**Sentinel**：What kind of enemy am I soon to face, Agnès?
-
-Art thou afraid?
-
-**Sentinel**：...
-
-Thou must have spoken much, Marie. I shall not leave thee. I am listening.
-
-Only I yet hear not thy voice.
-
-**Sentinel**：...
-
-Dost thou recall the day we hid together in the catacombs of the manor? <br>Thou said unto me thou feared not the ghostly tales thy grandmother once spake.
-
-Thou saidst thou bore a devil more terrifying than any tale. But on that night, thy breath did tremble—thou wert afraid.
-
-She halts at the descending stairway.
-
-**Sentinel**：That was not the thing of which I was afraid, Agnès.
-
-Once again, she realizes her words cannot reach beyond the heavy rock above.
-
-From the depths of that pitch-black void, something waits, stretching out sharp, black claws.
-
-I worry for thee, Marie. The path that thou dost walk holdeth no light. I can feel thee growing ever more distant from me.
-
-Whatsoever it is—whatever thou dost wish to do, I know thou art determined to see it to its end. <br>But I pray thee, make haste and come unto us soon, wilt thou?
-
-Until that time, I shall pray for thy soul.
-
-Waves of cold stone scrape over her skin as she readies herself for battle.
-
-Then begins her journey down.
-
-In a brief lull between volleys, Yermolai returns to the trenches.
-
-It's little trouble to find his commander in the sea of gray uniforms.
-
-**Creius**：To summarize, your troops must stay in place for the time being. We've made contact with the other side. They'll cooperate with you to create a fire network against the enemy.
-
-**Erich**：Let's hope they do cooperate.
-
-**Creius**：Manus Vindictae has waged war against all humankind. We must work together if we're to get through this.
-
-Erich knocks his helmet with frustration as he leaves, chafing against his orders, burdened by the lives placed in his care. Wishing now, more than ever, that he was just a soldier again.
-
-Yermolai steps forward.
-
-**Hound**：So you're their commander too now, huh?
-
-**Creius**：All I did was convince them to work with the Foundation.
-
-**Hound**：But you don't represent the Foundation—not without proper authorization for your plan.
-
-**Creius**：The soldiers are desperate. I won't hesitate to do what I must to restore their hope. What's the status on your mission?
-
-**Hound**：The Gargoyle's en route to the target location as we speak. Conservative estimate says she'll take another hour to get there.
-
-Hound's voice comes out low and hoarse.
-
-**Hound**：But who knows what she'll come up against? She might not make it.
-
-**Creius**：Unusual for you to show compassion in such a moment.
-
-**Hound**：It just brings back unpleasant memories. You know what I'm talking about, Creius.
-
-That wolfish grin returns to Hound's face, and Creius ignores it once more.
-
-**Creius**：Then we'll wait one more hour.
-
-**Creius**：The Foundation's reinforcements will likely have arrived by then. Should it come to it, we will regroup and consider our next steps with them.
-
-**Hound**：Heh, if there really are reinforcements, that is.
-
-**Creius**：They're launching a second offensive! Hold your ground!
-
-### Segment 2 · `script 101129`
-
-Charred earth splinters in the air, falling like black snow over the battlefield.
-
-The soldiers reel from another shockwave. Scattered across the trenches, they grip their weapons tight, certain only of the coming battle.
-
-**Creius**：...
-
-His index finger taps his rifle's receiver with anticipation.
-
-He pulls out his communicator again and waits.
-
-*beep-beep*
-
-**Creius**：Finally ...
-
-The name Irinei appears on screen.
-
-**Irinei**：Creius, are you still on the front?
-
-**Creius**：Yes, Mr. Irinei, but I don't think we can hold out much longer.
-
-**Creius**：Has the Committee reached a decision?
-
-**Irinei**：Not yet; the debate is still ongoing. The Doves find your "frontline contingency plan" absurd. They disapprove of the political risks involved in taking control of various nations' armies.
-
-**Irinei**：But I personally find it feasible. Just to be sure, do you have a clear understanding of your ultimate goal?
-
-He takes a deep, silent breath.
-
-**Creius**：This war between Manus Vindictae and the Foundation will only end once one of the two parties is completely destroyed.
-
-**Creius**：And I refuse to let it be the Foundation.
-
-**Creius**：If we're to prevail, the Foundation cannot rely on Zeno alone. We need more capable soldiers—soldiers like these on the front lines.
-
-**Creius**：With the proper arrangements, we may be able to recruit them to our cause. We'd have a whole new army to fight Manus Vindictae.
-
-**Irinei**：But even if you manage to bring them all—say, one hundred thousand soldiers—on board, it still won't be enough to sustain modern warfare.
-
-**Creius**：This is about the bigger strategic picture, not just a single recruitment effort. I'm suggesting that the Foundation start canvassing all human armies, especially those under attack by the Manus.
-
-**Irinei**：Bigger strategic picture. What about the governments behind these armies? Have you considered how they might react?
-
-**Creius**：It's about time they realized that the Foundation is their only hope—the last bastion for humanity to unite against their shared enemy.
-
-**Creius**：The Foundation cannot take responsibility for all the lives in this era or in any other. The "Storm" is a near inevitability, and so too is the loss of many.
-
-**Creius**：Once it does come, the Manus won't hesitate to drag war into that new era—into any new era. It's time the Foundation took action and built an army capable of crossing the "Storm."
-
-**Irinei**：...
-
-The politician on the other end falls into a long silence.
-
-**Irinei**：Enact your plan, Creius.
-
-**Irinei**：As long as you're successful on your end ...
-
-**Irinei**：I will deal with the political obstacles in your way.
-
-The call is cut.
-
-Creius exhales.
-
-**"Officer"**：What next, sir?
-
-The young soldier watches Creius, waiting for orders with a dutiful stare.
-
-**Creius**：...
-
-He casts a look toward Hill 299. The Manus Vindictae stronghold bristles with flashes of gunfire, yet to him it looks as if it were a slumbering beast.
-
-**Creius**：We stand our ground for an hour.
-<!-- client-body:end -->
-
-</details>
-
 
 ---
 
@@ -8971,177 +5407,177 @@ He casts a look toward Hill 299. The Manus Vindictae stronghold bristles with fl
 > Past the borders of bloodshed, boundaries, and concepts of purity and corruption.
 
 <!-- reader-body:start -->
-Though Agnès's voice has vanished, the sharp ringing in her ears remains.
+<em>Though Agnès's voice has vanished, the sharp ringing in her ears remains.</em>
 
-**Sentinel:** What's that sound?
+<strong>Sentinel:</strong> What's that sound?
 
-She casts more attention in the direction of the source of the sound, and the darkness is sliced like a curtain—a shadow that shouldn't be there is lurking behind a piece of wreckage.
+<em>She casts more attention in the direction of the source of the sound, and the darkness is sliced like a curtain—a shadow that shouldn't be there is lurking behind a piece of wreckage.</em>
 
-**???:** \*cough\* Ugh ...
+<strong>???:</strong> \*cough\* Ugh ...
 
-He lies prone, using bloodied fingers to scrawl erratic symbols across the ground.
+<em>He lies prone, using bloodied fingers to scrawl erratic symbols across the ground.</em>
 
-**???:** ...
+<strong>???:</strong> ...
 
-As the intruder draws near, he slowly raises his head.
+<em>As the intruder draws near, he slowly raises his head.</em>
 
-**Sentinel:** Oh. It's you.
+<strong>Sentinel:</strong> Oh. It's you.
 
-**Sterling:** You! You murderer! You murdered me. You murdered Kolten. \*cough\* You murdered Eugen too!
+<strong>Sterling:</strong> You! You murderer! You murdered me. You murdered Kolten. \*cough\* You murdered Eugen too!
 
-**Sterling:** You devil! You murderous demon—
+<strong>Sterling:</strong> You devil! You murderous demon—
 
-**Sterling:** Aaagghh!
+<strong>Sterling:</strong> Aaagghh!
 
-**Sentinel:** I have no qualms in doing so again.
+<strong>Sentinel:</strong> I have no qualms in doing so again.
 
-Thick, congealed black blood spreads across the ground.
+<em>Thick, congealed black blood spreads across the ground.</em>
 
-**Sentinel:** Pathetic illusions.
+<strong>Sentinel:</strong> Pathetic illusions.
 
-**Sentinel:** Incoming attack.
+<strong>Sentinel:</strong> Incoming attack.
 
-**Sentinel:** From behind.
+<strong>Sentinel:</strong> From behind.
 
-**Sentinel:** From the right.
+<strong>Sentinel:</strong> From the right.
 
-**Sentinel:** From below.
+<strong>Sentinel:</strong> From below.
 
-**Sentinel:** Right before me!
+<strong>Sentinel:</strong> Right before me!
 
-**Soldier?:** ...!
+<strong>Soldier?:</strong> ...!
 
-Petrified claws clamp down on his soft neck with precision, pulling him up into mid-air, his hands clawing against the chokehold.
+<em>Petrified claws clamp down on his soft neck with precision, pulling him up into mid-air, his hands clawing against the chokehold.</em>
 
-**Soldier?:** Ghk ... Let me go, please.
+<strong>Soldier?:</strong> Ghk ... Let me go, please.
 
-She eases her grip if only for the length of a breath, yet the soldier seizes the moment for all he's worth, drawing a blade from his belt.
+<em>She eases her grip if only for the length of a breath, yet the soldier seizes the moment for all he's worth, drawing a blade from his belt.</em>
 
-**Soldier?:** Urgh!
+<strong>Soldier?:</strong> Urgh!
 
-She arrives at the land where the flower of death blooms.
+<em>She arrives at the land where the flower of death blooms.</em>
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> ...
 
-Corpses are strewn across the ground.
+<em>Corpses are strewn across the ground.</em>
 
-A figure waits at the far end.
+<em>A figure waits at the far end.</em>
 
-**Manus Officer?:** How many have you killed? Do you even keep count? Remember, they were all arcanists like you.
+<strong>Manus Officer?:</strong> How many have you killed? Do you even keep count? Remember, they were all arcanists like you.
 
-**Sentinel:** Race is of no matter.
+<strong>Sentinel:</strong> Race is of no matter.
 
-**Manus Officer?:** Hm. So the killer does the killing, and the dead have no say at all. I like it.
+<strong>Manus Officer?:</strong> Hm. So the killer does the killing, and the dead have no say at all. I like it.
 
-A bullet rips through the officer's heart. A simple, blunt retort.
+<em>A bullet rips through the officer's heart. A simple, blunt retort.</em>
 
-She steps forward, only to find the figure standing before her once again.
+<em>She steps forward, only to find the figure standing before her once again.</em>
 
-**Manus Officer?:** Haven't had enough?
+<strong>Manus Officer?:</strong> Haven't had enough?
 
-**Sentinel:** Begone.
+<strong>Sentinel:</strong> Begone.
 
-**Sentinel:** One day, I shall personally deliver you to the fires of hell where you belong.
+<strong>Sentinel:</strong> One day, I shall personally deliver you to the fires of hell where you belong.
 
-**Manus Officer?:** Oh. It sounds like you know who I am.
+<strong>Manus Officer?:</strong> Oh. It sounds like you know who I am.
 
-**Sentinel:** Do not think me deceived by your disguise. I am well aware that your taint has long been tangled in the blood of my family.
+<strong>Sentinel:</strong> Do not think me deceived by your disguise. I am well aware that your taint has long been tangled in the blood of my family.
 
-**Gargoyles:** Demon.
+<strong>Gargoyles:</strong> Demon.
 
-**Sentinel:** Ladislas?
+<strong>Sentinel:</strong> Ladislas?
 
-Her devout cousin appears in the midst of this strange hell.
+<em>Her devout cousin appears in the midst of this strange hell.</em>
 
-**Ladislas:** Dear cousin, I bring thee a final warning. Thou art but a step away from utter corruption. Thou hast killed many in the years past, and now thou dost stand at the edge of the abyss.
+<strong>Ladislas:</strong> Dear cousin, I bring thee a final warning. Thou art but a step away from utter corruption. Thou hast killed many in the years past, and now thou dost stand at the edge of the abyss.
 
-**Ladislas:** Hast thou not understood the suffering endured by our fallen ancestors? Their conscience crumbled, their faith shattered, leaving naught but an insatiable thirst for blood.
+<strong>Ladislas:</strong> Hast thou not understood the suffering endured by our fallen ancestors? Their conscience crumbled, their faith shattered, leaving naught but an insatiable thirst for blood.
 
-**Ladislas:** It paineth me to see thee walk that same wretched path.
+<strong>Ladislas:</strong> It paineth me to see thee walk that same wretched path.
 
-The demon stands to the side with unhinged politesse, waiting until Ladislas has finished speaking before speaking again.
+<em>The demon stands to the side with unhinged politesse, waiting until Ladislas has finished speaking before speaking again.</em>
 
-**The Demon:** Well, don't blame me. I did nothing to entice her.
+<strong>The Demon:</strong> Well, don't blame me. I did nothing to entice her.
 
-Its voice no longer seems to come from the body before her but from some faraway place in the darkened sky.
+<em>Its voice no longer seems to come from the body before her but from some faraway place in the darkened sky.</em>
 
-**The Demon:** Marianne made this choice herself. Her hands have long been soaked in blood.
+<strong>The Demon:</strong> Marianne made this choice herself. Her hands have long been soaked in blood.
 
-**The Demon:** And yet, she has never been troubled by that so-called "guilt" of yours. I've come to adore her for that.
+<strong>The Demon:</strong> And yet, she has never been troubled by that so-called "guilt" of yours. I've come to adore her for that.
 
-**Ladislas:** Perhaps it is true that this path of carnage shall save many lives, but why, I pray, must it be thee who walkest it?
+<strong>Ladislas:</strong> Perhaps it is true that this path of carnage shall save many lives, but why, I pray, must it be thee who walkest it?
 
-**Ladislas:** Our blood beareth an impurity like no other. To kill so many is to will thyself to the bottom of the abyss, never to return.
+<strong>Ladislas:</strong> Our blood beareth an impurity like no other. To kill so many is to will thyself to the bottom of the abyss, never to return.
 
-**Ladislas:** The ten thousand thou art soon to kill—consider, I pray—how many among them are innocent victims of deception and coercion?
+<strong>Ladislas:</strong> The ten thousand thou art soon to kill—consider, I pray—how many among them are innocent victims of deception and coercion?
 
-**Ladislas:** The weight of so many lives shall weigh upon thee in far greater measure than any sin thou hast yet borne. What good shall it profit thee to gain the whole world, yet forfeit thy soul?
+<strong>Ladislas:</strong> The weight of so many lives shall weigh upon thee in far greater measure than any sin thou hast yet borne. What good shall it profit thee to gain the whole world, yet forfeit thy soul?
 
-**The Demon:** Did I hear that right? Are you also calculating the lives, Ladislas?
+<strong>The Demon:</strong> Did I hear that right? Are you also calculating the lives, Ladislas?
 
-**Ladislas:** ...!
+<strong>Ladislas:</strong> ...!
 
-**Ladislas:** Speak no more of thy filthy words!
+<strong>Ladislas:</strong> Speak no more of thy filthy words!
 
-**The Demon:** Oh, you silly, stubborn child.
+<strong>The Demon:</strong> Oh, you silly, stubborn child.
 
-The demon approaches Ladislas with sharp, graceful steps.
+<em>The demon approaches Ladislas with sharp, graceful steps.</em>
 
-**Ladislas:** What art thou ... O wicked dem—Rrghk!
+<strong>Ladislas:</strong> What art thou ... O wicked dem—Rrghk!
 
-His throat is seized in both hands.
+<em>His throat is seized in both hands.</em>
 
-**Ladislas:** Urggh ... Thou ... Marie ...
+<strong>Ladislas:</strong> Urggh ... Thou ... Marie ...
 
-**Ladislas:** ...
+<strong>Ladislas:</strong> ...
 
-The demon releases its grip. Ladislas's body collapses among the other corpses.
+<em>The demon releases its grip. Ladislas's body collapses among the other corpses.</em>
 
-Sentinel watches the scene with a probing gaze.
+<em>Sentinel watches the scene with a probing gaze.</em>
 
-**The Demon:** There, I silenced the noisy fool for you, Marianne.
+<strong>The Demon:</strong> There, I silenced the noisy fool for you, Marianne.
 
-**Sentinel:** Such pantomime shall not move me.
+<strong>Sentinel:</strong> Such pantomime shall not move me.
 
-**Sentinel:** This "Ladislas" was naught but an echo lingering in my mind. An illusion.
+<strong>Sentinel:</strong> This "Ladislas" was naught but an echo lingering in my mind. An illusion.
 
-**The Demon:** Oh, but I'm not. I am your very nature. The core of your being.
+<strong>The Demon:</strong> Oh, but I'm not. I am your very nature. The core of your being.
 
-The ground shakes, and their bloody silence is shattered.
+<em>The ground shakes, and their bloody silence is shattered.</em>
 
-The demon makes way for her, casting a grim smile at the Gargoyle before turning its head to look around.
+<em>The demon makes way for her, casting a grim smile at the Gargoyle before turning its head to look around.</em>
 
-As an army rumbles into view.
+<em>As an army rumbles into view.</em>
 
-The strange sound of engines grows clearer as the armored vanguard grinds over mangled corpses.
+<em>The strange sound of engines grows clearer as the armored vanguard grinds over mangled corpses.</em>
 
-**The Demon:** Oh, Manus Vindictae. They've finally noticed you.
+<strong>The Demon:</strong> Oh, Manus Vindictae. They've finally noticed you.
 
-The demon turns its back to Sentinel.
+<em>The demon turns its back to Sentinel.</em>
 
-**The Demon:** What a shame. They don't stand a chance against our ferocity, do they, Marianne?
+<strong>The Demon:</strong> What a shame. They don't stand a chance against our ferocity, do they, Marianne?
 
-She grips her gun, neither joining the demon, nor turning away.
+<em>She grips her gun, neither joining the demon, nor turning away.</em>
 
-She presses a kiss to the cold receiver.
+<em>She presses a kiss to the cold receiver.</em>
 
-**Sentinel:** I have seen sinners forsake themselves in service of the devil. The land they trod upon yielded only bitter, cursed fruit.
+<strong>Sentinel:</strong> I have seen sinners forsake themselves in service of the devil. The land they trod upon yielded only bitter, cursed fruit.
 
 COME
 
-**The Demon:** Come!
+<strong>The Demon:</strong> Come!
 
-**Sentinel:** But the hour for repentance has long since passed.
+<strong>Sentinel:</strong> But the hour for repentance has long since passed.
 
 COME WITH ME
 
-**The Demon:** Come with me!
+<strong>The Demon:</strong> Come with me!
 
-**Sentinel:** Then the Lord rained upon them brimstone and fire!
+<strong>Sentinel:</strong> Then the Lord rained upon them brimstone and fire!
 
 KILL THEM ALL
 
-**The Demon:** Let's kill them all—together!
+<strong>The Demon:</strong> Let's kill them all—together!
 
 ***
 
@@ -9149,193 +5585,193 @@ COMBAT:
 
 ***
 
-These things are pathetic. I could almost laugh.
+<em>These things are pathetic. I could almost laugh.</em>
 
-You'll rip their throats out, won't you, Marianne? Every last one of them.
+<em>You'll rip their throats out, won't you, Marianne? Every last one of them.</em>
 
-... Shut your mouth.
+<em>... Shut your mouth.</em>
 
-\*roar\*
+<em>\*roar\*</em>
 
-... A tank? Here?
+<em>... A tank? Here?</em>
 
-Look at you, Marianne, so tiny and pitiful in the face of that monster. Will you make it out this time, or will you crumble?
+<em>Look at you, Marianne, so tiny and pitiful in the face of that monster. Will you make it out this time, or will you crumble?</em>
 
-Cease your endless words.
-
-***
-
-Load AP rounds!
+<em>Cease your endless words.</em>
 
 ***
 
-Switch to incendiaries!
+<em>Load AP rounds!</em>
 
 ***
 
-Try the shock rounds!
+<em>Switch to incendiaries!</em>
 
 ***
 
-See how hard they're trying? I'm almost starting to have fun.
-
-The tank has been altered somehow ... I had better tread carefully.
+<em>Try the shock rounds!</em>
 
 ***
 
-Uhm ...
+<em>See how hard they're trying? I'm almost starting to have fun.</em>
 
-This feels ... wrong.
-
-Just a pitiful arcane trick. They can't stop you, Marianne.
+<em>The tank has been altered somehow ... I had better tread carefully.</em>
 
 ***
 
-Must get out of range!
+<em>Uhm ...</em>
+
+<em>This feels ... wrong.</em>
+
+<em>Just a pitiful arcane trick. They can't stop you, Marianne.</em>
 
 ***
 
-They have backup.
+<em>Must get out of range!</em>
 
 ***
 
-Tsk, not again.
+<em>They have backup.</em>
 
 ***
 
-You think me a devil, yet it is you who appears to be summoning the damned.
+<em>Tsk, not again.</em>
 
 ***
 
-**Marsha:** ...
+<em>You think me a devil, yet it is you who appears to be summoning the damned.</em>
 
-**Sentinel:** Marsha?
+***
 
-Marsha stands beneath a windmill. Her black warhorse pacing idly in the grass.
+<strong>Marsha:</strong> ...
 
-**Marsha:** I don't think I'll ever forget this windmill—the calm of this field.
+<strong>Sentinel:</strong> Marsha?
 
-**Marsha:** I can't believe I didn't appreciate how peaceful this place was the first time I came here.
+<em>Marsha stands beneath a windmill. Her black warhorse pacing idly in the grass.</em>
 
-She closes her eyes and breathes in the sweet scent of the meadow.
+<strong>Marsha:</strong> I don't think I'll ever forget this windmill—the calm of this field.
 
-**Marsha:** Perhaps it's because the land was quiet, just like our lives once were. And back then, we thought everything would be peaceful again once the war was over.
+<strong>Marsha:</strong> I can't believe I didn't appreciate how peaceful this place was the first time I came here.
 
-**Sentinel:** I'm sorry.
+<em>She closes her eyes and breathes in the sweet scent of the meadow.</em>
 
-**Marsha:** Why? There's no need to apologize.
+<strong>Marsha:</strong> Perhaps it's because the land was quiet, just like our lives once were. And back then, we thought everything would be peaceful again once the war was over.
 
-**Sentinel:** I was nigh on killing you. No, in a way, I did kill you, just as I have killed so many others.
+<strong>Sentinel:</strong> I'm sorry.
 
-**Marsha:** It's not our fault. None of this is …
+<strong>Marsha:</strong> Why? There's no need to apologize.
 
-**Sentinel:** You may have granted me your forgiveness, but those who have forever lost their lives due to my actions—I shall never have the chance, nor the right, to earn theirs.
+<strong>Sentinel:</strong> I was nigh on killing you. No, in a way, I did kill you, just as I have killed so many others.
 
-**Marsha:** We didn't start this war. Yet, we have had to bear the brunt of the pain it has caused.
+<strong>Marsha:</strong> It's not our fault. None of this is …
 
-**Marsha:** If all the sins of war are laid at our feet, where's the fairness in that?
+<strong>Sentinel:</strong> You may have granted me your forgiveness, but those who have forever lost their lives due to my actions—I shall never have the chance, nor the right, to earn theirs.
 
-**Marsha:** No. I refuse to accept it.
+<strong>Marsha:</strong> We didn't start this war. Yet, we have had to bear the brunt of the pain it has caused.
 
-Marsha seethes at injustice.
+<strong>Marsha:</strong> If all the sins of war are laid at our feet, where's the fairness in that?
 
-**Marsha:** Marie, perhaps when peace finally comes ...
+<strong>Marsha:</strong> No. I refuse to accept it.
 
-A gust carries her voice away.
+<em>Marsha seethes at injustice.</em>
 
-**Sentinel:** ...?
+<strong>Marsha:</strong> Marie, perhaps when peace finally comes ...
 
-The wind howls, and in it she hears the creaking of the old windmill.
+<em>A gust carries her voice away.</em>
 
-**Marsha:** ...
+<strong>Sentinel:</strong> ...?
 
-Sentinel walks along the path, wanting to stand closer to her.
+<em>The wind howls, and in it she hears the creaking of the old windmill.</em>
 
-—until the scene is torn apart by gunfire.
+<strong>Marsha:</strong> ...
 
-**Sentinel:** Marsha!
+<em>Sentinel walks along the path, wanting to stand closer to her.</em>
 
-**Soldier?:** Die!
+<em>—until the scene is torn apart by gunfire.</em>
 
-**Soldier?:** Arrgh ...
+<strong>Sentinel:</strong> Marsha!
 
-Wreckage is strewn over no man's land. The last of the assembled force falls with a gurgling scream that ushers in the silence of death.
+<strong>Soldier?:</strong> Die!
 
-**Sentinel:** ...
+<strong>Soldier?:</strong> Arrgh ...
 
-The demon and the Gargoyle stand side by side, looking over the destruction.
+<em>Wreckage is strewn over no man's land. The last of the assembled force falls with a gurgling scream that ushers in the silence of death.</em>
 
-**The Demon:** Take it all in, Marianne—the pools of blood, the piled corpses, the lingering echoes of the dead, their whimpering, desperate cries.
+<strong>Sentinel:</strong> ...
 
-**The Demon:** Aahh. How long has it been since I last witnessed such a beautifully gruesome massacre? The ancient bloodlust within you truly has awakened.
+<em>The demon and the Gargoyle stand side by side, looking over the destruction.</em>
 
-**The Demon:** You slaughtered every last one of them. Well done. Now, hand me the explosives. It's time to end them all.
+<strong>The Demon:</strong> Take it all in, Marianne—the pools of blood, the piled corpses, the lingering echoes of the dead, their whimpering, desperate cries.
 
-The demon holds out his hands, asking for the weapon that will take the lives of 10,000 men.
+<strong>The Demon:</strong> Aahh. How long has it been since I last witnessed such a beautifully gruesome massacre? The ancient bloodlust within you truly has awakened.
 
-**Sentinel:** Get thee behind me, Demon.
+<strong>The Demon:</strong> You slaughtered every last one of them. Well done. Now, hand me the explosives. It's time to end them all.
 
-**The Demon:** I won't force you. The choice is still yours. So, which will it be? The weight of ten thousand lives, or one that is ten times harder to bear?
+<em>The demon holds out his hands, asking for the weapon that will take the lives of 10,000 men.</em>
 
-**The Demon:** Well? Their blood will be on your hands, that's for certain, but the responsibility won't rest on you alone. Your soon-to-be-blood-soaked hands have been forced.
+<strong>Sentinel:</strong> Get thee behind me, Demon.
 
-**The Demon:** These are the only choices you have left.
+<strong>The Demon:</strong> I won't force you. The choice is still yours. So, which will it be? The weight of ten thousand lives, or one that is ten times harder to bear?
 
-**Sentinel:** ...
+<strong>The Demon:</strong> Well? Their blood will be on your hands, that's for certain, but the responsibility won't rest on you alone. Your soon-to-be-blood-soaked hands have been forced.
 
-The Gargoyle removes the bundle of heavy explosives and grasps them as tightly as if they were prayer beads.
+<strong>The Demon:</strong> These are the only choices you have left.
 
-**Sentinel:** I am powerless to cleanse the filth that muddies my blood, just as I am powerless to erase the sins I have already borne.
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** I have descended into the depths of hell—I know that. And this ancient darkness has already taken root in my soul.
+<em>The Gargoyle removes the bundle of heavy explosives and grasps them as tightly as if they were prayer beads.</em>
 
-**Sentinel:** But if sacrificing one can save ten, if sacrificing ten thousand can save a hundred thousand, if someone must make that impossible choice ...
+<strong>Sentinel:</strong> I am powerless to cleanse the filth that muddies my blood, just as I am powerless to erase the sins I have already borne.
 
-**Sentinel:** Then I am willing to bear that sin.
+<strong>Sentinel:</strong> I have descended into the depths of hell—I know that. And this ancient darkness has already taken root in my soul.
 
-She hands the explosives over to the demon.
+<strong>Sentinel:</strong> But if sacrificing one can save ten, if sacrificing ten thousand can save a hundred thousand, if someone must make that impossible choice ...
 
-**The Demon:** That's the spirit. From now on, we will walk together, side by side, a greater power as one—
+<strong>Sentinel:</strong> Then I am willing to bear that sin.
 
-Before he can say anything, the bayonet stabs through his body.
+<em>She hands the explosives over to the demon.</em>
 
-**The Demon:** …?!
+<strong>The Demon:</strong> That's the spirit. From now on, we will walk together, side by side, a greater power as one—
 
-Sentinel pulls out her bayonet and pushes the demon away, who staggers further back.
+<em>Before he can say anything, the bayonet stabs through his body.</em>
 
-**The Demon:** ...
+<strong>The Demon:</strong> …?!
 
-**The Demon:** You are fascinating, Marianne. You know this won't harm me. So, why did you do it?
+<em>Sentinel pulls out her bayonet and pushes the demon away, who staggers further back.</em>
 
-She lets out a heavy labored breath.
+<strong>The Demon:</strong> ...
 
-**Sentinel:** Look upon me, Demon. I am not like my ancestors, to be led astray by their thirst for blood and your honeyed words.
+<strong>The Demon:</strong> You are fascinating, Marianne. You know this won't harm me. So, why did you do it?
 
-**Sentinel:** Whatever choice I make, I make of my own free will.
+<em>She lets out a heavy labored breath.</em>
 
-**Sentinel:** I will not let your taint spread within my soul, yet still, your power shall be mine to command.
+<strong>Sentinel:</strong> Look upon me, Demon. I am not like my ancestors, to be led astray by their thirst for blood and your honeyed words.
 
-**The Demon:** Heh-heh ...
+<strong>Sentinel:</strong> Whatever choice I make, I make of my own free will.
 
-**The Demon:** Haha ... Hahahahaha!
+<strong>Sentinel:</strong> I will not let your taint spread within my soul, yet still, your power shall be mine to command.
 
-The figure vanishes, yet she can still feel the demon cackle madly from the depths of hell.
+<strong>The Demon:</strong> Heh-heh ...
 
-You truly are a genius, Marianne. A ruthless killer, a greedy devil ...
+<strong>The Demon:</strong> Haha ... Hahahahaha!
 
-And my most worthy child!
+<em>The figure vanishes, yet she can still feel the demon cackle madly from the depths of hell.</em>
 
-Join me! Let us reign together in hell!
+<em>You truly are a genius, Marianne. A ruthless killer, a greedy devil ...</em>
 
-**Sentinel:** Agnès, when I was young, I never truly understood the words you spake. Why would one man willingly bear the sins of all the world for the sake of others?
+<em>And my most worthy child!</em>
 
-**Sentinel:** I lingered on the thought of it—if all guilt and suffering were placed upon me, how cruel and unjust that would be.
+<em>Join me! Let us reign together in hell!</em>
 
-**Sentinel:** But now I think, perhaps it is best that they are mine alone to bear.
+<strong>Sentinel:</strong> Agnès, when I was young, I never truly understood the words you spake. Why would one man willingly bear the sins of all the world for the sake of others?
 
-**Sentinel:** ...
+<strong>Sentinel:</strong> I lingered on the thought of it—if all guilt and suffering were placed upon me, how cruel and unjust that would be.
 
-**Sentinel:** I'm sorry, Agnès.
+<strong>Sentinel:</strong> But now I think, perhaps it is best that they are mine alone to bear.
+
+<strong>Sentinel:</strong> ...
+
+<strong>Sentinel:</strong> I'm sorry, Agnès.
 
 We're getting out of here, brother! Come on!
 
@@ -9367,337 +5803,16 @@ There, we can follow the Foundation's people.
 
 Come on, pull yourself together!
 
-**Creius:** ...
+<strong>Creius:</strong> ...
 
-**Creius:** Attention all Foundation Operators: the Manus fortress at Hill 299 has been destroyed!
+<strong>Creius:</strong> Attention all Foundation Operators: the Manus fortress at Hill 299 has been destroyed!
 
-**Creius:** Execute retreat as planned!
+<strong>Creius:</strong> Execute retreat as planned!
 
-**Creius:** The Manus fortress has been destroyed, and the soldiers have been led in retreat to the rear.
+<strong>Creius:</strong> The Manus fortress has been destroyed, and the soldiers have been led in retreat to the rear.
 
-**Creius:** I understand. Thank you for your support in this critical time, Mr. Irinei.
+<strong>Creius:</strong> I understand. Thank you for your support in this critical time, Mr. Irinei.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** Past the borders of bloodshed, boundaries, and concepts of purity and corruption.
-
-### Segment 1 · `script 101130`
-
-> **Title card：** Brimstone and Fire
-
-Though Agnès's voice has vanished, the sharp ringing in her ears remains.
-
-**Sentinel**：What's that sound?
-
-She casts more attention in the direction of the source of the sound, and the darkness is sliced like a curtain—a shadow that shouldn't be there is lurking behind a piece of wreckage.
-
-**???**：*cough* Ugh ...
-
-He lies prone, using bloodied fingers to scrawl erratic symbols across the ground.
-
-**???**：...
-
-As the intruder draws near, he slowly raises his head.
-
-**Sentinel**：Oh. It's you.
-
-**Sterling**：You! You murderer! You murdered me. You murdered Kolten. *cough* You murdered Eugen too!
-
-**Sterling**：You devil! You murderous demon—
-
-**Sterling**：Aaagghh!
-
-**Sentinel**：I have no qualms in doing so again.
-
-Thick, congealed black blood spreads across the ground.
-
-**Sentinel**：Pathetic illusions.
-
-**Sentinel**：Incoming attack.
-
-**Sentinel**：From behind.
-
-**Sentinel**：From the right.
-
-**Sentinel**：From below.
-
-**Sentinel**：Right before me!
-
-**Soldier?**：...!
-
-Petrified claws clamp down on his soft neck with precision, pulling him up into mid-air, his hands clawing against the chokehold.
-
-**Soldier?**：Ghk ... Let me go, please.
-
-She eases her grip if only for the length of a breath, yet the soldier seizes the moment for all he's worth, drawing a blade from his belt.
-
-**Soldier?**：Urgh!
-
-She arrives at the land where the flower of death blooms.
-
-**Sentinel**：...
-
-Corpses are strewn across the ground.
-
-A figure waits at the far end.
-
-**Manus Officer?**：How many have you killed? Do you even keep count? Remember, they were all arcanists like you.
-
-**Sentinel**：Race is of no matter.
-
-**Manus Officer?**：Hm. So the killer does the killing, and the dead have no say at all. I like it.
-
-A bullet rips through the officer's heart. A simple, blunt retort.
-
-She steps forward, only to find the figure standing before her once again.
-
-**Manus Officer?**：Haven't had enough?
-
-**Sentinel**：Begone.
-
-**Sentinel**：One day, I shall personally deliver you to the fires of hell where you belong.
-
-**Manus Officer?**：Oh. It sounds like you know who I am.
-
-**Sentinel**：Do not think me deceived by your disguise. I am well aware that your taint has long been tangled in the blood of my family.
-
-**Gargoyles**：Demon.
-
-**Sentinel**：Ladislas?
-
-Her devout cousin appears in the midst of this strange hell.
-
-**Ladislas**：Dear cousin, I bring thee a final warning. Thou art but a step away from utter corruption. Thou hast killed many in the years past, and now thou dost stand at the edge of the abyss.
-
-**Ladislas**：Hast thou not understood the suffering endured by our fallen ancestors? Their conscience crumbled, their faith shattered, leaving naught but an insatiable thirst for blood.
-
-**Ladislas**：It paineth me to see thee walk that same wretched path.
-
-The demon stands to the side with unhinged politesse, waiting until Ladislas has finished speaking before speaking again.
-
-**The Demon**：Well, don't blame me. I did nothing to entice her.
-
-Its voice no longer seems to come from the body before her but from some faraway place in the darkened sky.
-
-**The Demon**：Marianne made this choice herself. Her hands have long been soaked in blood.
-
-**The Demon**：And yet, she has never been troubled by that so-called "guilt" of yours. I've come to adore her for that.
-
-**Ladislas**：Perhaps it is true that this path of carnage shall save many lives, but why, I pray, must it be thee who walkest it?
-
-**Ladislas**：Our blood beareth an impurity like no other. To kill so many is to will thyself to the bottom of the abyss, never to return.
-
-**Ladislas**：The ten thousand thou art soon to kill—consider, I pray—how many among them are innocent victims of deception and coercion?
-
-**Ladislas**：The weight of so many lives shall weigh upon thee in far greater measure than any sin thou hast yet borne. What good shall it profit thee to gain the whole world, yet forfeit thy soul?
-
-**The Demon**：Did I hear that right? Are you also calculating the lives, Ladislas?
-
-**Ladislas**：...!
-
-**Ladislas**：Speak no more of thy filthy words!
-
-**The Demon**：Oh, you silly, stubborn child.
-
-The demon approaches Ladislas with sharp, graceful steps.
-
-**Ladislas**：What art thou ... O wicked dem—Rrghk!
-
-His throat is seized in both hands.
-
-**Ladislas**：Urggh ... Thou ... Marie ...
-
-**Ladislas**：...
-
-The demon releases its grip. Ladislas's body collapses among the other corpses.
-
-Sentinel watches the scene with a probing gaze.
-
-**The Demon**：There, I silenced the noisy fool for you, Marianne.
-
-**Sentinel**：Such pantomime shall not move me.
-
-**Sentinel**：This "Ladislas" was naught but an echo lingering in my mind. An illusion.
-
-**The Demon**：Oh, but I'm not. I am your very nature. The core of your being.
-
-The ground shakes, and their bloody silence is shattered.
-
-The demon makes way for her, casting a grim smile at the Gargoyle before turning its head to look around.
-
-As an army rumbles into view.
-
-The strange sound of engines grows clearer as the armored vanguard grinds over mangled corpses.
-
-**The Demon**：Oh, Manus Vindictae. They've finally noticed you.
-
-The demon turns its back to Sentinel.
-
-**The Demon**：What a shame. They don't stand a chance against our ferocity, do they, Marianne?
-
-She grips her gun, neither joining the demon, nor turning away.
-
-She presses a kiss to the cold receiver.
-
-**Sentinel**：I have seen sinners forsake themselves in service of the devil. The land they trod upon yielded only bitter, cursed fruit.
-
-**The Demon**：Come!
-
-**Sentinel**：But the hour for repentance has long since passed.
-
-**The Demon**：Come with me!
-
-**Sentinel**：Then the Lord rained upon them brimstone and fire!
-
-**The Demon**：Let's kill them all—together!
-
-### Segment 2 · `script 101131`
-
-**Marsha**：...
-
-**Sentinel**：Marsha?
-
-Marsha stands beneath a windmill. Her black warhorse pacing idly in the grass.
-
-**Marsha**：I don't think I'll ever forget this windmill—the calm of this field.
-
-**Marsha**：I can't believe I didn't appreciate how peaceful this place was the first time I came here.
-
-She closes her eyes and breathes in the sweet scent of the meadow.
-
-**Marsha**：Perhaps it's because the land was quiet, just like our lives once were. And back then, we thought everything would be peaceful again once the war was over.
-
-**Sentinel**：I'm sorry.
-
-**Marsha**：Why? There's no need to apologize.
-
-**Sentinel**：I was nigh on killing you. No, in a way, I did kill you, just as I have killed so many others.
-
-**Marsha**：It's not our fault. None of this is …
-
-**Sentinel**：You may have granted me your forgiveness, but those who have forever lost their lives due to my actions—I shall never have the chance, nor the right, to earn theirs.
-
-**Marsha**：We didn't start this war. Yet, we have had to bear the brunt of the pain it has caused.
-
-**Marsha**：If all the sins of war are laid at our feet, where's the fairness in that?
-
-**Marsha**：No. I refuse to accept it.
-
-Marsha seethes at injustice.
-
-**Marsha**：Marie, perhaps when peace finally comes ...
-
-A gust carries her voice away.
-
-**Sentinel**：...?
-
-The wind howls, and in it she hears the creaking of the old windmill.
-
-**Marsha**：...
-
-Sentinel walks along the path, wanting to stand closer to her.
-
-—until the scene is torn apart by gunfire.
-
-**Sentinel**：Marsha!
-
-**Soldier?**：Die!
-
-**Soldier?**：Arrgh ...
-
-Wreckage is strewn over no man's land. The last of the assembled force falls with a gurgling scream that ushers in the silence of death.
-
-**Sentinel**：...
-
-The demon and the Gargoyle stand side by side, looking over the destruction.
-
-**The Demon**：Take it all in, Marianne—the pools of blood, the piled corpses, the lingering echoes of the dead, their whimpering, desperate cries.
-
-**The Demon**：Aahh. How long has it been since I last witnessed such a beautifully gruesome massacre? The ancient bloodlust within you truly has awakened.
-
-**The Demon**：You slaughtered every last one of them. Well done. Now, hand me the explosives. It's time to end them all.
-
-The demon holds out his hands, asking for the weapon that will take the lives of 10,000 men.
-
-**Sentinel**：Get thee behind me, Demon.
-
-**The Demon**：I won't force you. The choice is still yours. So, which will it be? The weight of ten thousand lives, or one that is ten times harder to bear?
-
-**The Demon**：Well? Their blood will be on your hands, that's for certain, but the responsibility won't rest on you alone. Your soon-to-be-blood-soaked hands have been forced.
-
-**The Demon**：These are the only choices you have left.
-
-**Sentinel**：...
-
-The Gargoyle removes the bundle of heavy explosives and grasps them as tightly as if they were prayer beads.
-
-**Sentinel**：I am powerless to cleanse the filth that muddies my blood, just as I am powerless to erase the sins I have already borne.
-
-**Sentinel**：I have descended into the depths of hell—I know that. And this ancient darkness has already taken root in my soul.
-
-**Sentinel**：But if sacrificing one can save ten, if sacrificing ten thousand can save a hundred thousand, if someone must make that impossible choice ...
-
-**Sentinel**：Then I am willing to bear that sin.
-
-She hands the explosives over to the demon.
-
-**The Demon**：That's the spirit. From now on, we will walk together, side by side, a greater power as one—
-
-Before he can say anything, the bayonet stabs through his body.
-
-**The Demon**：…?!
-
-Sentinel pulls out her bayonet and pushes the demon away, who staggers further back.
-
-**The Demon**：...
-
-**The Demon**：You are fascinating, Marianne. You know this won't harm me. So, why did you do it?
-
-She lets out a heavy labored breath.
-
-**Sentinel**：Look upon me, Demon. I am not like my ancestors, to be led astray by their thirst for blood and your honeyed words.
-
-**Sentinel**：Whatever choice I make, I make of my own free will.
-
-**Sentinel**：I will not let your taint spread within my soul, yet still, your power shall be mine to command.
-
-**The Demon**：Heh-heh ...
-
-**The Demon**：Haha ... Hahahahaha!
-
-The figure vanishes, yet she can still feel the demon cackle madly from the depths of hell.
-
-**The Demon**：You truly are a genius, Marianne. A ruthless killer, a greedy devil ...
-
-**The Demon**：And my most worthy child!
-
-**The Demon**：Join me! Let us reign together in hell!
-
-**Sentinel**：Agnès, when I was young, I never truly understood the words you spake. Why would one man willingly bear the sins of all the world for the sake of others?
-
-**Sentinel**：I lingered on the thought of it—if all guilt and suffering were placed upon me, how cruel and unjust that would be.
-
-**Sentinel**：But now I think, perhaps it is best that they are mine alone to bear.
-
-**Sentinel**：...
-
-**Sentinel**：I'm sorry, Agnès.
-
-**Creius**：...
-
-**Creius**：Attention all Foundation Operators: the Manus fortress at Hill 299 has been destroyed!
-
-**Creius**：Execute retreat as planned!
-
-**Creius**：The Manus fortress has been destroyed, and the soldiers have been led in retreat to the rear.
-
-**Creius**：I understand. Thank you for your support in this critical time, Mr. Irinei.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Harsh Condemnation
 
@@ -9709,8 +5824,23 @@ The figure vanishes, yet she can still feel the demon cackle madly from the dept
 
 Formula Excerpts
 
-**Living bone buds, withered mandrake leaves, owl feathers, turpentine. Burned in an airtight container.** Oily volatile liquid carrying a moss-like scent. Weakly soluble in water but readily absorbed by animal fat. Causes immediate nervous system damage, including tremors, aphasia, mania, delirium, and muscle paralysis. In rare instances, it may temporarily increase arcane abilities. **Jack jumper ants, Inchman ants, sulfur. Processed in acid-treated belladonna juice, using mithril as a catalyst .** Colorless gas with a faint garlic smell that often gets hidden by other odors. Slightly acidic, easily soluble in water, and potentially explosive at high concentrations. Causes acute liver and kidney injuries and mucous injuries, with particularly strong effects on humans. **Suriname toads, bloodroots, brown algae, shed snake skin. Heat to 180℉ while adding chlorine gas.** Deep purple gas with a sharp, irritating smell. Slightly soluble in water, slightly denser than air, and easily decomposes when exposed to light. Causes lacrimation and coughing. Pulmonary edema occurs within 2–3 minutes of inhalation. Both humans and arcanists may experience hallucinations after exposure.
+<strong>Living bone buds, withered mandrake leaves, owl feathers, turpentine. Burned in an airtight container.</strong>
 
+Oily volatile liquid carrying a moss-like scent. Weakly soluble in water but readily absorbed by animal fat.
+
+Causes immediate nervous system damage, including tremors, aphasia, mania, delirium, and muscle paralysis. In rare instances, it may temporarily increase arcane abilities.
+
+<strong>Jack jumper ants, Inchman ants, sulfur. Processed in acid-treated belladonna juice, using mithril as a catalyst .</strong>
+
+Colorless gas with a faint garlic smell that often gets hidden by other odors. Slightly acidic, easily soluble in water, and potentially explosive at high concentrations.
+
+Causes acute liver and kidney injuries and mucous injuries, with particularly strong effects on humans.
+
+<strong>Suriname toads, bloodroots, brown algae, shed snake skin. Heat to 180℉ while adding chlorine gas.</strong>
+
+Deep purple gas with a sharp, irritating smell. Slightly soluble in water, slightly denser than air, and easily decomposes when exposed to light.
+
+Causes lacrimation and coughing. Pulmonary edema occurs within 2–3 minutes of inhalation. Both humans and arcanists may experience hallucinations after exposure.
 
 ### Trail · Your Excellency, There's Nothing We Can Do
 
@@ -9722,9 +5852,21 @@ Formula Excerpts
 
 An Undelivered Letter​​
 
-████, It has taken me a long time to write this letter, though my mind has never ceased its vigilance. You know, as well as I, that I have spent my life mastering the concealment of intent, approaching even the unknown with a scholar's patience. You know, too, why I have worked to prevent conflict—not from idealism, but because I have seen what war truly leaves behind, long before the Foundation, long before the "Storm" rose. My principles have often led me to aid or forge alliances with adversaries. I have long sought to create a balance between humans and arcanists. I firmly believe that Force is a tool, nothing more, and its misuse brings only chaos. While we may bear a fraction of the consequences, ordinary lives carry the rest. I have acted with care, and for that I have been called a Dove—a label I dismiss. My concern has never been for titles or comfort, only for what must endure. Zeno's defection is largely credited with the rise of the Hawks. Committee members, wary and distrustful, sought to establish a military force directly under Foundation control. Meanwhile, the "Storm" has transported us back to a time dominated by warfare. Creius's philosophy runs contrary to our values and the traditions that preserve a fragile equilibrium. His contingency plan would not only threaten security but also collapse it. Should we provoke governments, forsake our mediating role, or coerce allegiance—how could the Foundation survive the "Storm", Manus Vindictae, or the world itself? And yet ████, I cannot deny that Creius has succeeded—though his triumph chills me more than it reassures. Hill 299 is secured. Eight divisions have been withdrawn from the frontline trenches. Soldiers untrained against arcane assault survived where they would otherwise have perished. Nearly one hundred thousand lives were spared. All achieved under the shadow of his contingency plan. None can dispute the effectiveness of his actions—but effectiveness is not wisdom. The currents he has unleashed will embolden the reckless. Those who were once cautious may now lean toward the Hawks. The balance we have preserved hangs by the thinnest of threads. When the battlefield dispatches arrived, I understood the inevitable: people will now march willingly into chaos, blind to the storm gathering beneath their feet.
+████,
 
+It has taken me a long time to write this letter, though my mind has never ceased its vigilance.
 
+You know, as well as I, that I have spent my life mastering the concealment of intent, approaching even the unknown with a scholar's patience. You know, too, why I have worked to prevent conflict—not from idealism, but because I have seen what war truly leaves behind, long before the Foundation, long before the "Storm" rose.
+
+My principles have often led me to aid or forge alliances with adversaries. I have long sought to create a balance between humans and arcanists. I firmly believe that Force is a tool, nothing more, and its misuse brings only chaos. While we may bear a fraction of the consequences, ordinary lives carry the rest. I have acted with care, and for that I have been called a Dove—a label I dismiss. My concern has never been for titles or comfort, only for what must endure.
+
+Zeno's defection is largely credited with the rise of the Hawks. Committee members, wary and distrustful, sought to establish a military force directly under Foundation control. Meanwhile, the "Storm" has transported us back to a time dominated by warfare. Creius's philosophy runs contrary to our values and the traditions that preserve a fragile equilibrium. His contingency plan would not only threaten security but also collapse it. Should we provoke governments, forsake our mediating role, or coerce allegiance—how could the Foundation survive the "Storm", Manus Vindictae, or the world itself?
+
+And yet ████, I cannot deny that Creius has succeeded—though his triumph chills me more than it reassures.
+
+Hill 299 is secured. Eight divisions have been withdrawn from the frontline trenches. Soldiers untrained against arcane assault survived where they would otherwise have perished. Nearly one hundred thousand lives were spared. All achieved under the shadow of his contingency plan. None can dispute the effectiveness of his actions—but effectiveness is not wisdom. The currents he has unleashed will embolden the reckless. Those who were once cautious may now lean toward the Hawks. The balance we have preserved hangs by the thinnest of threads.
+
+When the battlefield dispatches arrived, I understood the inevitable: people will now march willingly into chaos, blind to the storm gathering beneath their feet.
 
 ---
 
@@ -9734,172 +5876,168 @@ An Undelivered Letter​​
 > Coffee, pastries, family, memories of simpler times, and an ominous chain.
 
 <!-- reader-body:start -->
-> **Title card：** The Pardon
+<em>After yet another night passes, the hidden chapel once again welcomes the light of day.</em>
 
-After yet another night passes, the hidden chapel once again welcomes the light of day.
+<em>Time passes, reaching near to midday, and the grassy courtyard holds its quiet with a patience born of humility.</em>
 
-Time passes, reaching near to midday, and the grassy courtyard holds its quiet with a patience born of humility.
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** ...
+<em>The awaited figure finally appears at the forest's edge. She's spent the night tending to her wounds.</em>
 
-The awaited figure finally appears at the forest's edge. She's spent the night tending to her wounds.
+<strong>Female Gargoyle:</strong> My, Marie, thou hast returned!
 
-**Female Gargoyle:** My, Marie, thou hast returned!
+<em>She holds back the urge to embrace her family—her arms are filled with a silver tray of coffee and pastries.</em>
 
-She holds back the urge to embrace her family—her arms are filled with a silver tray of coffee and pastries.
+<strong>Sentinel:</strong> Coffee?
 
-**Sentinel:** Coffee?
+<strong>Female Gargoyle:</strong> Yes, just to thy liking—no milk, no sugar. There are also vanilla macarons and Mont Blanc besides.
 
-**Female Gargoyle:** Yes, just to thy liking—no milk, no sugar. There are also vanilla macarons and Mont Blanc besides.
+<em>The bright colors of the pastries feel all the more surreal for the darkness she has gone through.</em>
 
-The bright colors of the pastries feel all the more surreal for the darkness she has gone through.
+<em>Sentinel takes the warm coffee from her aunt's hands and takes a small sip in disbelief. Of course, it's far from the quality of a Parisian café, but at this moment, it is more than enough.</em>
 
-Sentinel takes the warm coffee from her aunt's hands and takes a small sip in disbelief. Of course, it's far from the quality of a Parisian café, but at this moment, it is more than enough.
+<strong>Sentinel:</strong> Where did you get these desserts?
 
-**Sentinel:** Where did you get these desserts?
+<em>The woman clasps her hands together, wearing a faint, bittersweet smile.</em>
 
-The woman clasps her hands together, wearing a faint, bittersweet smile.
+<strong>Female Gargoyle:</strong> Look, who is here, my sweetie.
 
-**Female Gargoyle:** Look, who is here, my sweetie.
+<em>Sentinel takes notice of the tall figure stepping into view—a face she has not seen for a long time.</em>
 
-Sentinel takes notice of the tall figure stepping into view—a face she has not seen for a long time.
+<strong>Immanuel:</strong> Marianne.
 
-**Immanuel:** Marianne.
+<strong>Sentinel:</strong> Father.
 
-**Sentinel:** Father.
+<strong>Sentinel:</strong> What brought you here?
 
-**Sentinel:** What brought you here?
+<strong>Immanuel:</strong> A pardon hath been issued by the president. Thou art free.
 
-**Immanuel:** A pardon hath been issued by the president. Thou art free.
+<strong>Immanuel:</strong> As for Ladislas, he is gravely ill. His stubbornness was ever bound to lead to trouble.
 
-**Immanuel:** As for Ladislas, he is gravely ill. His stubbornness was ever bound to lead to trouble.
+<em>He ends the topic with mild discontent.</em>
 
-He ends the topic with mild discontent.
+<strong>Immanuel:</strong> Hmph. To answer thy question: I am here to gather ye. We are to depart.
 
-**Immanuel:** Hmph. To answer thy question: I am here to gather ye. We are to depart.
+<strong>Sentinel:</strong> So, you are now the leader of the clan?
 
-**Sentinel:** So, you are now the leader of the clan?
+<strong>Immanuel:</strong> Verily. After all we have suffered under this war, someone must lead the Ténébrun family's reconstruction. I seek to re-establish contact with those of our kin with whom we have lost fellowship.
 
-**Immanuel:** Verily. After all we have suffered under this war, someone must lead the Ténébrun family's reconstruction. I seek to re-establish contact with those of our kin with whom we have lost fellowship.
+<strong>Immanuel:</strong> The hand of Manus Vindictae has not yet fallen upon Paris. I have purchased a number of dwellings in Montmartre. They are to be our temporary homes until the conflict between the Manus and the Foundation reaches its end.
 
-**Immanuel:** The hand of Manus Vindictae has not yet fallen upon Paris. I have purchased a number of dwellings in Montmartre. They are to be our temporary homes until the conflict between the Manus and the Foundation reaches its end.
+<em>The Ténébrun patriarch makes an imperturbable gesture as he turns to face Agnès.</em>
 
-The Ténébrun patriarch makes an imperturbable gesture as he turns to face Agnès.
+<strong>Immanuel:</strong> Agnès shall be sent to our cemetery in Rouen.
 
-**Immanuel:** Agnès shall be sent to our cemetery in Rouen.
+<strong>Sentinel:</strong> Cemetery?
 
-**Sentinel:** Cemetery?
+<em>She cannot—or will not—accept the words.</em>
 
-She cannot—or will not—accept the words.
+<strong>Sentinel:</strong> But Agnès is not dead; she's simply ... Ladislas said there was a reason behind her—
 
-**Sentinel:** But Agnès is not dead; she's simply ... Ladislas said there was a reason behind her—
+<em>Marianne raises her eyes and meets her father's mournful gaze.</em>
 
-Marianne raises her eyes and meets her father's mournful gaze.
+<strong>Immanuel:</strong> This is what comes of disrespecting tradition, Marianne. Thou wert too easily swayed by Ladislas's maddened words.
 
-**Immanuel:** This is what comes of disrespecting tradition, Marianne. Thou wert too easily swayed by Ladislas's maddened words.
+<strong>Sentinel:</strong> He lied to us?
 
-**Sentinel:** He lied to us?
+<strong>Immanuel:</strong> Nay. I believe not that such was his intent. He was simply too fervent in his pursuit of Gnosis.
 
-**Immanuel:** Nay. I believe not that such was his intent. He was simply too fervent in his pursuit of Gnosis.
+<strong>Immanuel:</strong> There is no record in the family archives that suggests any sort of prophecy should befall our kin in so strange a form.
 
-**Immanuel:** There is no record in the family archives that suggests any sort of prophecy should befall our kin in so strange a form.
+<strong>Immanuel:</strong> Agnès's condition is the result of a tragic accident, nothing more. There is no divine meaning behind it whatsoever.
 
-**Immanuel:** Agnès's condition is the result of a tragic accident, nothing more. There is no divine meaning behind it whatsoever.
+<strong>Immanuel:</strong> Her fear of the war was too great. She simply faltered in the casting of her arcane skill and petrified her body to the core.
 
-**Immanuel:** Her fear of the war was too great. She simply faltered in the casting of her arcane skill and petrified her body to the core.
+<strong>Immanuel:</strong> That is all.
 
-**Immanuel:** That is all.
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** ...
+<strong>Immanuel:</strong> I know well that Agnès meant a great deal to both Ladislas and thee, but she was only an ordinary child. She was not an angel descended from heaven.
 
-**Immanuel:** I know well that Agnès meant a great deal to both Ladislas and thee, but she was only an ordinary child. She was not an angel descended from heaven.
+<strong>Immanuel:</strong> Though it doth bring sorrow for me to say, we must all come to accept that no miracle shall ever come to Agnès—she will forever remain a statue.
 
-**Immanuel:** Though it doth bring sorrow for me to say, we must all come to accept that no miracle shall ever come to Agnès—she will forever remain a statue.
+<em>He reaches out to take his daughter's shoulder, already bearing too many burdens.</em>
 
-He reaches out to take his daughter's shoulder, already bearing too many burdens.
+<em>Their conversation falls away into a pensive silence before the "statue" of Agnès.</em>
 
-Their conversation falls away into a pensive silence before the "statue" of Agnès.
+<em>He is the first to leave, attending to more pressing matters—several moving trucks are already parked outside the church.</em>
 
-He is the first to leave, attending to more pressing matters—several moving trucks are already parked outside the church.
+<em>Trembling chains pierce the air.</em>
 
-Trembling chains pierce the air.
+<strong>Sentinel:</strong> ...?
 
-**Sentinel:** ...?
+<strong>Ladislas:</strong> Marianne, thou hast returned. How ...?
 
-**Ladislas:** Marianne, thou hast returned. How ...?
+<em>He staggers forward, as if pushed by some invisible force, drawing closer to Sentinel.</em>
 
-He staggers forward, as if pushed by some invisible force, drawing closer to Sentinel.
+<em>In his palm lies a chain that glints coldly in the sunlight.</em>
 
-In his palm lies a chain that glints coldly in the sunlight.
+<strong>Sentinel:</strong> S\*\*t, I thought Father was only ... Have you truly fallen ill?
 
-**Sentinel:** S\*\*t, I thought Father was only ... Have you truly fallen ill?
+<strong>Ladislas:</strong> That I have. But what of thee, Marianne? Art thou not in a condition far graver than my own? Or art thou simply too blind to see it?
 
-**Ladislas:** That I have. But what of thee, Marianne? Art thou not in a condition far graver than my own? Or art thou simply too blind to see it?
+<em>He babbles on. With every word, his madness grows. There seems to be no trace of his old humility left.</em>
 
-He babbles on. With every word, his madness grows. There seems to be no trace of his old humility left.
+<strong>Ladislas:</strong> Thy soul is stained with the wickedness of sin! Thou art as miserable as I ... O Lord, I-I can smell the stench of hell upon thee ...
 
-**Ladislas:** Thy soul is stained with the wickedness of sin! Thou art as miserable as I ... O Lord, I-I can smell the stench of hell upon thee ...
+<strong>Ladislas:</strong> Thou hast passed through the gates of hell and returned, Marianne ... How wretched ...
 
-**Ladislas:** Thou hast passed through the gates of hell and returned, Marianne ... How wretched ...
+<strong>Sentinel:</strong> You are ill, Ladislas. Gravely so.
 
-**Sentinel:** You are ill, Ladislas. Gravely so.
+<strong>Sentinel:</strong> Take a moment's rest in the quiet of a sanatorium upon reaching Paris, won't you? It ought to do you good.
 
-**Sentinel:** Take a moment's rest in the quiet of a sanatorium upon reaching Paris, won't you? It ought to do you good.
+<em>Ladislas squints like a child sharing a secret.</em>
 
-Ladislas squints like a child sharing a secret.
+<strong>Ladislas:</strong> Perhaps I shall. But thou wilt not return with us, wilt thou?
 
-**Ladislas:** Perhaps I shall. But thou wilt not return with us, wilt thou?
+<strong>Sentinel:</strong> I am yet undecided. Perhaps I will ...
 
-**Sentinel:** I am yet undecided. Perhaps I will ...
+<strong>Ladislas:</strong> Nay. Nay. Thou must not! Thou must never return!
 
-**Ladislas:** Nay. Nay. Thou must not! Thou must never return!
+<strong>Sentinel:</strong> Why?
 
-**Sentinel:** Why?
+<strong>Ladislas:</strong> I see that which others cannot, and I see it in thee. Thou art not who thou once wast! Inside thee, there is ...
 
-**Ladislas:** I see that which others cannot, and I see it in thee. Thou art not who thou once wast! Inside thee, there is ...
+<strong>Ladislas:</strong> A demon, the demon which doth linger in our veins. It hath opened its eyes, its wretched eyes!
 
-**Ladislas:** A demon, the demon which doth linger in our veins. It hath opened its eyes, its wretched eyes!
+<strong>Ladislas:</strong> Aaagghh!
 
-**Ladislas:** Aaagghh!
+<em>Ladislas howls in pain, his body shaking violently. The chain in his hand clatters and rings.</em>
 
-Ladislas howls in pain, his body shaking violently. The chain in his hand clatters and rings.
+<strong>Ladislas:</strong> Thou cannot return—cannot turn back! For there is no path left for thee ...
 
-**Ladislas:** Thou cannot return—cannot turn back! For there is no path left for thee ...
+<strong>Ladislas:</strong> But ... but I desire naught more than to aid thee, my dear cousin. Yea, I shall help us all, but most especially thee—to atone for my transgressions ...
 
-**Ladislas:** But ... but I desire naught more than to aid thee, my dear cousin. Yea, I shall help us all, but most especially thee—to atone for my transgressions ...
+<em>The shaking stops, and all at once, he bows with a gesture of utter submission, presenting the chain before her.</em>
 
-The shaking stops, and all at once, he bows with a gesture of utter submission, presenting the chain before her.
+<strong>Sentinel:</strong> Ladislas?
 
-**Sentinel:** Ladislas?
+<strong>Ladislas:</strong> These shackles are a soul-binding chain—a cage, yea, but I beg thee accept them.
 
-**Ladislas:** These shackles are a soul-binding chain—a cage, yea, but I beg thee accept them.
+<strong>Ladislas:</strong> And I shall devote my life to prayer over thee—both night and day—that thy soul shall not be shaded in eternal darkness.
 
-**Ladislas:** And I shall devote my life to prayer over thee—both night and day—that thy soul shall not be shaded in eternal darkness.
+<strong>Sentinel:</strong> ...
 
-**Sentinel:** ...
+<strong>Ladislas:</strong> May thy blood be washed clean one day. May it nourish the soil when thou art laid to rest. May thy journey to hell yet be graced by God's mercy.
 
-**Ladislas:** May thy blood be washed clean one day. May it nourish the soil when thou art laid to rest. May thy journey to hell yet be graced by God's mercy.
+<em>Another not-so-light burden to serve as a constant reminder of the limits of evil.</em>
 
-Another not-so-light burden to serve as a constant reminder of the limits of evil.
+<strong>Sentinel:</strong> And if I refuse these shackles?
 
-**Sentinel:** And if I refuse these shackles?
+<strong>Ladislas:</strong> It mattereth not. I shall pray for thee still, as I have ever done.
 
-**Ladislas:** It mattereth not. I shall pray for thee still, as I have ever done.
+<em>A sudden impulse moves her to look at the statue of Agnès.</em>
 
-A sudden impulse moves her to look at the statue of Agnès.
+<strong>Ladislas:</strong> ...
 
-**Ladislas:** ...
+<em>At last, she takes the chain.</em>
 
-At last, she takes the chain.
+<em>The metal hangs in her hand; its weight feels far greater than its size would merit.</em>
 
-The metal hangs in her hand; its weight feels far greater than its size would merit.
+<strong>Sentinel:</strong> Tell my father that I will not return.
 
-**Sentinel:** Tell my father that I will not return.
-
-**Sentinel:** Until the true conflict is brought to an end.
+<strong>Sentinel:</strong> Until the true conflict is brought to an end.
 <!-- reader-body:end -->
-
-
 
 ### Trail · Heartfelt Blessing
 
@@ -9911,9 +6049,19 @@ The metal hangs in her hand; its weight feels far greater than its size would me
 
 To Marianne
 
-Marianne,​​ I hope you'll understand why I couldn't say goodbye properly, as I understood when you did the same. By the time I finally learned where you had gone, you were already deep underground, facing poisonous gases. Anyway, I just want this letter to reach you safely. The "XII" required a medic, and although I sensed there was something distinct about this squad, I accepted; it would keep me on the front lines longer, and Mr. Creius's invitation could not have been more timely. Of course, this means I had to leave immediately with the squad. We're moving to the Eastern Front soon, where some of my comrades are reportedly stationed. While I'm now part of the "XII," I've been granted permission to operate independently in the eastern region for a while. I'm hoping to locate some of my former comrades from my order to see if any might be interested in joining the Foundation. Marianne, I know your family has an unusual constitution, and you might think overly cautious, but I have to say this: after prolonged combat in poisonous gas conditions, you really should get a full medical examination. Wishing you all the best. Marsha
+Marianne,​​
 
+I hope you'll understand why I couldn't say goodbye properly, as I understood when you did the same. By the time I finally learned where you had gone, you were already deep underground, facing poisonous gases. Anyway, I just want this letter to reach you safely.
 
+The "XII" required a medic, and although I sensed there was something distinct about this squad, I accepted; it would keep me on the front lines longer, and Mr. Creius's invitation could not have been more timely. Of course, this means I had to leave immediately with the squad. We're moving to the Eastern Front soon, where some of my comrades are reportedly stationed.
+
+While I'm now part of the "XII," I've been granted permission to operate independently in the eastern region for a while. I'm hoping to locate some of my former comrades from my order to see if any might be interested in joining the Foundation.
+
+Marianne, I know your family has an unusual constitution, and you might think overly cautious, but I have to say this: after prolonged combat in poisonous gas conditions, you really should get a full medical examination.
+
+Wishing you all the best.
+
+Marsha
 
 ---
 
@@ -9923,553 +6071,274 @@ Marianne,​​ I hope you'll understand why I couldn't say goodbye properly, as
 > A tiny fraction of those names.
 
 <!-- reader-body:start -->
-A completed mountain. Though only a mere fraction of what death truly claims.
+<em>A completed mountain. Though only a mere fraction of what death truly claims.</em>
 
-**Charon:** ...
+<strong>Charon:</strong> ...
 
-It left everything behind: a coat, a helmet, a pair of boots ... a butterfly-covered notebook.
+<em>It left everything behind: a coat, a helmet, a pair of boots ... a butterfly-covered notebook.</em>
 
-—Everything that once belonged to a young man named Paul.
+<em>—Everything that once belonged to a young man named Paul.</em>
 
-**Charon:** Your war is over, Paul.
+<strong>Charon:</strong> Your war is over, Paul.
 
-His belongings are fittingly buried at the last grave, beside the major who died atop the hill.
+<em>His belongings are fittingly buried at the last grave, beside the major who died atop the hill.</em>
 
-A clatter of hooves approaches from the road.
+<em>A clatter of hooves approaches from the road.</em>
 
-**Charon:** Andreas?
+<strong>Charon:</strong> Andreas?
 
-The name is whispered softly, as if not to disturb those resting here.
+<em>The name is whispered softly, as if not to disturb those resting here.</em>
 
-The sound stops where gravel meets the mush of mud and snowmelt.
+<em>The sound stops where gravel meets the mush of mud and snowmelt.</em>
 
-**Andreas:** Neigh—
+<strong>Andreas:</strong> Neigh—
 
-A black horse breaks the veil of mist and approaches.
+<em>A black horse breaks the veil of mist and approaches.</em>
 
-The horse exhales a comforting snort—leaning in—yearning for his hand.
+<em>The horse exhales a comforting snort—leaning in—yearning for his hand.</em>
 
-**Charon:** Good boy.
+<strong>Charon:</strong> Good boy.
 
-**Charon:** You have been gone for a long time. Off to dangerous places again to search for your lost friends?
+<strong>Charon:</strong> You have been gone for a long time. Off to dangerous places again to search for your lost friends?
 
-**Andreas:** ...
+<strong>Andreas:</strong> ...
 
-**Charon:** It seems luck has been on your side. You have dodged danger time and again amidst this slaughter.
+<strong>Charon:</strong> It seems luck has been on your side. You have dodged danger time and again amidst this slaughter.
 
-**Charon:** But I cannot help but worry that, one day, a stray bullet will pierce you, or a poison gas will choke you.
+<strong>Charon:</strong> But I cannot help but worry that, one day, a stray bullet will pierce you, or a poison gas will choke you.
 
-**Andreas:** Neigh!
+<strong>Andreas:</strong> Neigh!
 
-The horse lowers its head.
+<em>The horse lowers its head.</em>
 
-**Charon:** Harshness is not my intention, Andreas. But I am grateful that you have returned to my side hale and whole.
+<strong>Charon:</strong> Harshness is not my intention, Andreas. But I am grateful that you have returned to my side hale and whole.
 
-They look eastward. Toward the rising sun, where ominous clouds gather.
+<em>They look eastward. Toward the rising sun, where ominous clouds gather.</em>
 
-**Charon:** It's time. The next destination is a distant one. Your help will be appreciated.
+<strong>Charon:</strong> It's time. The next destination is a distant one. Your help will be appreciated.
 
-**Andreas:** ...
+<strong>Andreas:</strong> ...
 
-Andreas tilts its head to one side, signaling its master's attention to the youth who has arrived behind them.
+<em>Andreas tilts its head to one side, signaling its master's attention to the youth who has arrived behind them.</em>
 
-**"Officer":** Mr. Charon, is this your horse?
+<strong>"Officer":</strong> Mr. Charon, is this your horse?
 
-The grim figure turns his face toward the source of the question.
+<em>The grim figure turns his face toward the source of the question.</em>
 
-**Charon:** In a sense, young man.
+<strong>Charon:</strong> In a sense, young man.
 
-**"Officer":** Oh, then it's nothing. He showed up near Montpaix all by himself, so I followed him here to see if he might be connected to Manus Vindictae.
+<strong>"Officer":</strong> Oh, then it's nothing. He showed up near Montpaix all by himself, so I followed him here to see if he might be connected to Manus Vindictae.
 
-**Charon:** The Foundation is still in Montpaix?
+<strong>Charon:</strong> The Foundation is still in Montpaix?
 
-**"Officer":** We'll head off soon along with the soldiers to a safer position.
+<strong>"Officer":</strong> We'll head off soon along with the soldiers to a safer position.
 
-**"Officer":** By the way, do you know where Blackbird is?
+<strong>"Officer":</strong> By the way, do you know where Blackbird is?
 
-**Charon:** Blackbird?
+<strong>Charon:</strong> Blackbird?
 
-**"Officer":** Oh, I mean Merel—the girl who went to the front with you. I haven't been able to get in touch with her since the Manus attacked.
+<strong>"Officer":</strong> Oh, I mean Merel—the girl who went to the front with you. I haven't been able to get in touch with her since the Manus attacked.
 
-**"Officer":** Where could she be? I just hope she hasn't gotten herself into any serious trouble.
+<strong>"Officer":</strong> Where could she be? I just hope she hasn't gotten herself into any serious trouble.
 
-**Charon:** She is alive and well.
+<strong>Charon:</strong> She is alive and well.
 
-A surprise. The young man's eyes alight with joy.
+<em>A surprise. The young man's eyes alight with joy.</em>
 
-**"Officer":** She is? Where did you see her?
+<strong>"Officer":</strong> She is? Where did you see her?
 
-**Charon:** That, I cannot tell.
+<strong>Charon:</strong> That, I cannot tell.
 
-His gleam dims as Paravyan adjusts to the unexpected refusal.
+<em>His gleam dims as Paravyan adjusts to the unexpected refusal.</em>
 
-**"Officer":** Why?
+<strong>"Officer":</strong> Why?
 
-**Charon:** She does not wish to be found.
+<strong>Charon:</strong> She does not wish to be found.
 
-**"Officer":** Wh-What? She doesn't wanna come back with us?
+<strong>"Officer":</strong> Wh-What? She doesn't wanna come back with us?
 
-**Charon:** Correct. She is afraid of the war that lies ahead.
+<strong>Charon:</strong> Correct. She is afraid of the war that lies ahead.
 
-**Charon:** Bloodshed, carnage ... She was unprepared to witness such harrowing scenes.
+<strong>Charon:</strong> Bloodshed, carnage ... She was unprepared to witness such harrowing scenes.
 
-**Charon:** She requested I not reveal her whereabouts to the Foundation—in fact, she demanded a promise.
+<strong>Charon:</strong> She requested I not reveal her whereabouts to the Foundation—in fact, she demanded a promise.
 
-**"Officer":** I don't understand. How could you just let her go like that?
+<strong>"Officer":</strong> I don't understand. How could you just let her go like that?
 
-**"Officer":** Isn't she more likely to run into danger if she's on her own? And leaving like this, she'll be marked as a deserter. Oh, no.
+<strong>"Officer":</strong> Isn't she more likely to run into danger if she's on her own? And leaving like this, she'll be marked as a deserter. Oh, no.
 
-**Charon:** I know little of your rules.
+<strong>Charon:</strong> I know little of your rules.
 
-**Charon:** But a promise was made, and her reasoning is understandable. It is her right to turn away from her fear, just as it is anyone else's.
+<strong>Charon:</strong> But a promise was made, and her reasoning is understandable. It is her right to turn away from her fear, just as it is anyone else's.
 
-The young man never thought about how to cope with such a situation.
+<em>The young man never thought about how to cope with such a situation.</em>
 
-He scratches his head, at last arriving at a simple conclusion.
+<em>He scratches his head, at last arriving at a simple conclusion.</em>
 
-**"Officer":** Fine. At least she's still alive.
+<strong>"Officer":</strong> Fine. At least she's still alive.
 
-**"Officer":** But I can't leave her alone out there. I'll find a way to track her down.
+<strong>"Officer":</strong> But I can't leave her alone out there. I'll find a way to track her down.
 
-The voice is clear and certain. He is willing and able, no matter how daunting the task ahead.
+<em>The voice is clear and certain. He is willing and able, no matter how daunting the task ahead.</em>
 
-**"Officer":** Thank you for the information, Mr. Charon. Goodbye.
+<strong>"Officer":</strong> Thank you for the information, Mr. Charon. Goodbye.
 
-He sets off on the road back to Montpaix.
+<em>He sets off on the road back to Montpaix.</em>
 
-They watch him together, horse and rider, as he disappears into the woods.
+<em>They watch him together, horse and rider, as he disappears into the woods.</em>
 
-**Long Grass:** "Hiss—"
+<strong>Long Grass:</strong> "Hiss—"
 
-**Andreas:** ...?
+<strong>Andreas:</strong> ...?
 
-**Merel:** Has he gone?
+<strong>Merel:</strong> Has he gone?
 
-**Charon:** Yes.
+<strong>Charon:</strong> Yes.
 
-**Andreas:** Neigh ...
+<strong>Andreas:</strong> Neigh ...
 
-The girl leaps out from the grass.
+<em>The girl leaps out from the grass.</em>
 
-**Merel:** Why did you tell him that I'm still alive?
+<strong>Merel:</strong> Why did you tell him that I'm still alive?
 
-**Charon:** You did not request that to be kept a secret.
+<strong>Charon:</strong> You did not request that to be kept a secret.
 
-**Merel:** ...
+<strong>Merel:</strong> ...
 
-**Merel:** Fine.
+<strong>Merel:</strong> Fine.
 
-He nods his assent and begins to shuffle away.
+<em>He nods his assent and begins to shuffle away.</em>
 
-Andreas snorts as it circles between them.
+<em>Andreas snorts as it circles between them.</em>
 
-**Andreas:** ...
+<strong>Andreas:</strong> ...
 
-Merel pats the horse's cheek.
+<em>Merel pats the horse's cheek.</em>
 
-**Merel:** Umm, Charon?
+<strong>Merel:</strong> Umm, Charon?
 
-**Charon:** Huh?
+<strong>Charon:</strong> Huh?
 
-**Merel:** Actually, I wasn't serious, you know, when I said I wanted to become a gravekeeper here.
+<strong>Merel:</strong> Actually, I wasn't serious, you know, when I said I wanted to become a gravekeeper here.
 
-**Charon:** The dead need no company, and every tombstone will one day fall to decay. In the end, time will pull us all into the sea of oblivion.
+<strong>Charon:</strong> The dead need no company, and every tombstone will one day fall to decay. In the end, time will pull us all into the sea of oblivion.
 
-**Charon:** Nothing in this world is immortal.
+<strong>Charon:</strong> Nothing in this world is immortal.
 
-The young girl scratches at the fabric covering her face. The tension of being a "deserter" seems to make her skin itch.
+<em>The young girl scratches at the fabric covering her face. The tension of being a "deserter" seems to make her skin itch.</em>
 
-**Merel:** Right. Well, anyway, the gravekeeper joke was a bad one, I admit it. But what I'm trying to say is, I'm not sure where to go next. I mean, who else can I depend on besides the Foundation?
+<strong>Merel:</strong> Right. Well, anyway, the gravekeeper joke was a bad one, I admit it. But what I'm trying to say is, I'm not sure where to go next. I mean, who else can I depend on besides the Foundation?
 
-**Merel:** I definitely don't want to get caught by Manus Vindictae, that's for sure. Trust me, you don't want to know what they were doing in Antarctica.
+<strong>Merel:</strong> I definitely don't want to get caught by Manus Vindictae, that's for sure. Trust me, you don't want to know what they were doing in Antarctica.
 
-**Merel:** Oh, not the Antarctica in this era—the one from before. Anyway, my point is, I can't deal with them on my own.
+<strong>Merel:</strong> Oh, not the Antarctica in this era—the one from before. Anyway, my point is, I can't deal with them on my own.
 
-**Andreas:** ...
+<strong>Andreas:</strong> ...
 
-**Merel:** But I can still do something, like dealing with troublemaking critters.
+<strong>Merel:</strong> But I can still do something, like dealing with troublemaking critters.
 
-**Merel:** So, um, if you need that kind of help, maybe we can travel together? I trust you.
+<strong>Merel:</strong> So, um, if you need that kind of help, maybe we can travel together? I trust you.
 
-**Charon:** My path will have little safety.
+<strong>Charon:</strong> My path will have little safety.
 
-**Merel:** That's alright. I'll just run off when danger comes.
+<strong>Merel:</strong> That's alright. I'll just run off when danger comes.
 
-**Charon:** In that case, follow me.
+<strong>Charon:</strong> In that case, follow me.
 
-**Charon:** We will take a detour to avoid entering territories under the Foundation's surveillance.
+<strong>Charon:</strong> We will take a detour to avoid entering territories under the Foundation's surveillance.
 
-He retrieves the familiar chocolates from his coat; they're unmelted and cool to the touch, despite having been kept so close to his body.
+<em>He retrieves the familiar chocolates from his coat; they're unmelted and cool to the touch, despite having been kept so close to his body.</em>
 
-**Charon:** If you're hungry, these can be returned to you. Andreas will carry you should you grow tired.
+<strong>Charon:</strong> If you're hungry, these can be returned to you. Andreas will carry you should you grow tired.
 
-The soldier who has at last escaped war nods with joy.
+<em>The soldier who has at last escaped war nods with joy.</em>
 
-**Merel:** Got it!
+<strong>Merel:</strong> Got it!
 
 Chief of Staff's Office
 
-**Z:** The revision to the Storm Reformation Act has been added to the agenda, and the Committee will soon begin the next round of discussion. You'll need to attend the meetings as well.
+<strong>Z:</strong> The revision to the Storm Reformation Act has been added to the agenda, and the Committee will soon begin the next round of discussion. You'll need to attend the meetings as well.
 
-**Z:** Recent events have given the Hawks a stronger voice, and they are in favor of expanding the authority and budget of Team Timekeeper.
+<strong>Z:</strong> Recent events have given the Hawks a stronger voice, and they are in favor of expanding the authority and budget of Team Timekeeper.
 
-**Z:** Stay ready, Vertin.
+<strong>Z:</strong> Stay ready, Vertin.
 
-**Vertin:** Understood.
+<strong>Vertin:</strong> Understood.
 
-Foundation staff and Committee members hurry through the hallway.
+<em>Foundation staff and Committee members hurry through the hallway.</em>
 
-Just as they exit Ms. Z's office, they're met with a familiar voice.
+<em>Just as they exit Ms. Z's office, they're met with a familiar voice.</em>
 
-**Creius:** Timekeeper?
+<strong>Creius:</strong> Timekeeper?
 
-**Vertin:** Were you waiting for me?
+<strong>Vertin:</strong> Were you waiting for me?
 
-**Creius:** No, just a happy coincidence. I'm glad to know that you remember me.
+<strong>Creius:</strong> No, just a happy coincidence. I'm glad to know that you remember me.
 
-**Vertin:** Of course. Your decisiveness saved the lives of many soldiers on the battlefield.
+<strong>Vertin:</strong> Of course. Your decisiveness saved the lives of many soldiers on the battlefield.
 
-**Vertin:** I also heard that the Doves agreed to further implement your "frontline contingency plan" after the Montpaix crisis was resolved.
+<strong>Vertin:</strong> I also heard that the Doves agreed to further implement your "frontline contingency plan" after the Montpaix crisis was resolved.
 
-**Creius:** Heh. I'm surprised to see you're interested in politics.
+<strong>Creius:</strong> Heh. I'm surprised to see you're interested in politics.
 
-**Vertin:** I'm not interested, just informed.
+<strong>Vertin:</strong> I'm not interested, just informed.
 
-Creius brushes aside the topic without comment.
+<em>Creius brushes aside the topic without comment.</em>
 
-**Creius:** I've been wanting to speak with you since our last meeting was cut short, but this certainly isn't the place for a proper conversation either.
+<strong>Creius:</strong> I've been wanting to speak with you since our last meeting was cut short, but this certainly isn't the place for a proper conversation either.
 
-**Creius:** Contact me if you're interested. I have some very valuable information for you, I'm sure. Both about the Foundation and about ...
+<strong>Creius:</strong> Contact me if you're interested. I have some very valuable information for you, I'm sure. Both about the Foundation and about ...
 
-**Creius:** Urd.
+<strong>Creius:</strong> Urd.
 
-**Vertin:** ...!
+<strong>Vertin:</strong> ...!
 
-Seeing the expected reaction, he smiles and hands over an envelope.
+<em>Seeing the expected reaction, he smiles and hands over an envelope.</em>
 
-**Creius:** I look forward to hearing from you. I'm sure we will make excellent collaborators.
+<strong>Creius:</strong> I look forward to hearing from you. I'm sure we will make excellent collaborators.
 
-**Sonetto:** Excuse me, Timekeeper.
+<strong>Sonetto:</strong> Excuse me, Timekeeper.
 
-Sonetto rushes over, looking at the red-haired man with a mix of suspicion and confusion.
+<em>Sonetto rushes over, looking at the red-haired man with a mix of suspicion and confusion.</em>
 
-**Sonetto:** Oh, Mr. Creius, do you have an urgent matter you'd like to discuss with the Timekeeper? I can arrange a meeting for you if necessary.
+<strong>Sonetto:</strong> Oh, Mr. Creius, do you have an urgent matter you'd like to discuss with the Timekeeper? I can arrange a meeting for you if necessary.
 
-**Creius:** No need for that. I was just saying hello.
+<strong>Creius:</strong> No need for that. I was just saying hello.
 
-**Creius:** Until next time—Timekeeper, Ms. Sonetto.
+<strong>Creius:</strong> Until next time—Timekeeper, Ms. Sonetto.
 
-He gives a nod, slight but confident, then takes his leave.
+<em>He gives a nod, slight but confident, then takes his leave.</em>
 
-**Vertin:** ...
+<strong>Vertin:</strong> ...
 
-**Sonetto:** Timekeeper, is there something wrong?
+<strong>Sonetto:</strong> Timekeeper, is there something wrong?
 
-**Vertin:** It's nothing. You seem a little anxious, Sonetto. What's the matter?
+<strong>Vertin:</strong> It's nothing. You seem a little anxious, Sonetto. What's the matter?
 
-Sonetto takes out her communicator.
+<em>Sonetto takes out her communicator.</em>
 
-**Sonetto:** Timekeeper, you need to look at this. It's an important message.
+<strong>Sonetto:</strong> Timekeeper, you need to look at this. It's an important message.
 
-**Vertin:** Sent from ... Lilya?
+<strong>Vertin:</strong> Sent from ... Lilya?
 
-I've been on a mission on the eastern front, under the direct orders of Admiral Somme.
+<em>I've been on a mission on the eastern front, under the direct orders of Admiral Somme.</em>
 
-Guess what I found, Captain? An \*static noise\* Zeno outpost without \*static noise\*.
+<em>Guess what I found, Captain? An \*static noise\* Zeno outpost without \*static noise\*.</em>
 
-From the looks of it, I think it's the \*static noise\* rebels.
+<em>From the looks of it, I think it's the \*static noise\* rebels.</em>
 
-I can tell \*static noise\* in more detail. Call me back as soon as you can.
+<em>I can tell \*static noise\* in more detail. Call me back as soon as you can.</em>
 
-The message ends in a burst of static.
+<em>The message ends in a burst of static.</em>
 
-**Sonetto:** I tried to contact Ms. Lilya after receiving the message, but I couldn't get through.
+<strong>Sonetto:</strong> I tried to contact Ms. Lilya after receiving the message, but I couldn't get through.
 
-**Sonetto:** She mentioned Zeno rebels. This is worrying.
+<strong>Sonetto:</strong> She mentioned Zeno rebels. This is worrying.
 
-**Vertin:** Could it be ... Igor? Lilya might be in trouble.
+<strong>Vertin:</strong> Could it be ... Igor? Lilya might be in trouble.
 
-**Vertin:** Sonetto, I think we'd better pay another visit to Madam Z.
+<strong>Vertin:</strong> Sonetto, I think we'd better pay another visit to Madam Z.
 <!-- reader-body:end -->
-
-<details>
-<summary>Client transcript</summary>
-
-<!-- client-body:start -->
-> **Subtitle：** A tiny fraction of those names.
-
-> **Title card：** The Hill
-
-A completed mountain. Though only a mere fraction of what death truly claims.
-
-**Charon**：...
-
-It left everything behind: a coat, a helmet, a pair of boots ... a butterfly-covered notebook.
-
-—Everything that once belonged to a young man named Paul.
-
-**Charon**：Your war is over, Paul.
-
-His belongings are fittingly buried at the last grave, beside the major who died atop the hill.
-
-A clatter of hooves approaches from the road.
-
-**Charon**：Andreas?
-
-The name is whispered softly, as if not to disturb those resting here.
-
-The sound stops where gravel meets the mush of mud and snowmelt.
-
-**Andreas**：Neigh—
-
-A black horse breaks the veil of mist and approaches.
-
-The horse exhales a comforting snort—leaning in—yearning for his hand.
-
-**Charon**：Good boy.
-
-**Charon**：You have been gone for a long time. Off to dangerous places again to search for your lost friends?
-
-**Andreas**：...
-
-**Charon**：It seems luck has been on your side. You have dodged danger time and again amidst this slaughter.
-
-**Charon**：But I cannot help but worry that, one day, a stray bullet will pierce you, or a poison gas will choke you.
-
-**Andreas**：Neigh!
-
-The horse lowers its head.
-
-**Charon**：Harshness is not my intention, Andreas. But I am grateful that you have returned to my side hale and whole.
-
-They look eastward. Toward the rising sun, where ominous clouds gather.
-
-**Charon**：It's time. The next destination is a distant one. Your help will be appreciated.
-
-**Andreas**：...
-
-Andreas tilts its head to one side, signaling its master's attention to the youth who has arrived behind them.
-
-**"Officer"**：Mr. Charon, is this your horse?
-
-The grim figure turns his face toward the source of the question.
-
-**Charon**：In a sense, young man.
-
-**"Officer"**：Oh, then it's nothing. He showed up near Montpaix all by himself, so I followed him here to see if he might be connected to Manus Vindictae.
-
-**Charon**：The Foundation is still in Montpaix?
-
-**"Officer"**：We'll head off soon along with the soldiers to a safer position.
-
-**"Officer"**：By the way, do you know where Blackbird is?
-
-**Charon**：Blackbird?
-
-**"Officer"**：Oh, I mean Merel—the girl who went to the front with you. I haven't been able to get in touch with her since the Manus attacked.
-
-**"Officer"**：Where could she be? I just hope she hasn't gotten herself into any serious trouble.
-
-**Charon**：She is alive and well.
-
-A surprise. The young man's eyes alight with joy.
-
-**"Officer"**：She is? Where did you see her?
-
-**Charon**：That, I cannot tell.
-
-His gleam dims as Paravyan adjusts to the unexpected refusal.
-
-**"Officer"**：Why?
-
-**Charon**：She does not wish to be found.
-
-**"Officer"**：Wh-What? She doesn't wanna come back with us?
-
-**Charon**：Correct. She is afraid of the war that lies ahead.
-
-**Charon**：Bloodshed, carnage ... She was unprepared to witness such harrowing scenes.
-
-**Charon**：She requested I not reveal her whereabouts to the Foundation—in fact, she demanded a promise.
-
-**"Officer"**：I don't understand. How could you just let her go like that?
-
-**"Officer"**：Isn't she more likely to run into danger if she's on her own? And leaving like this, she'll be marked as a deserter. Oh, no.
-
-**Charon**：I know little of your rules.
-
-**Charon**：But a promise was made, and her reasoning is understandable. It is her right to turn away from her fear, just as it is anyone else's.
-
-The young man never thought about how to cope with such a situation.
-
-He scratches his head, at last arriving at a simple conclusion.
-
-**"Officer"**：Fine. At least she's still alive.
-
-**"Officer"**：But I can't leave her alone out there. I'll find a way to track her down.
-
-The voice is clear and certain. He is willing and able, no matter how daunting the task ahead.
-
-**"Officer"**：Thank you for the information, Mr. Charon. Goodbye.
-
-He sets off on the road back to Montpaix.
-
-They watch him together, horse and rider, as he disappears into the woods.
-
-**Long Grass**："Hiss—"
-
-**Andreas**：...?
-
-**Merel**：Has he gone?
-
-**Charon**：Yes.
-
-**Andreas**：Neigh ...
-
-The girl leaps out from the grass.
-
-**Merel**：Why did you tell him that I'm still alive?
-
-**Charon**：You did not request that to be kept a secret.
-
-**Merel**：...
-
-**Merel**：Fine.
-
-He nods his assent and begins to shuffle away.
-
-Andreas snorts as it circles between them.
-
-**Andreas**：...
-
-Merel pats the horse's cheek.
-
-**Merel**：Umm, Charon?
-
-**Charon**：Huh?
-
-**Merel**：Actually, I wasn't serious, you know, when I said I wanted to become a gravekeeper here.
-
-**Charon**：The dead need no company, and every tombstone will one day fall to decay. In the end, time will pull us all into the sea of oblivion.
-
-**Charon**：Nothing in this world is immortal.
-
-The young girl scratches at the fabric covering her face. The tension of being a "deserter" seems to make her skin itch.
-
-**Merel**：Right. Well, anyway, the gravekeeper joke was a bad one, I admit it. But what I'm trying to say is, I'm not sure where to go next. I mean, who else can I depend on besides the Foundation?
-
-**Merel**：I definitely don't want to get caught by Manus Vindictae, that's for sure. Trust me, you don't want to know what they were doing in Antarctica.
-
-**Merel**：Oh, not the Antarctica in this era—the one from before. Anyway, my point is, I can't deal with them on my own.
-
-**Andreas**：...
-
-**Merel**：But I can still do something, like dealing with troublemaking critters.
-
-**Merel**：So, um, if you need that kind of help, maybe we can travel together? I trust you.
-
-**Charon**：My path will have little safety.
-
-**Merel**：That's alright. I'll just run off when danger comes.
-
-**Charon**：In that case, follow me.
-
-**Charon**：We will take a detour to avoid entering territories under the Foundation's surveillance.
-
-He retrieves the familiar chocolates from his coat; they're unmelted and cool to the touch, despite having been kept so close to his body.
-
-**Charon**：If you're hungry, these can be returned to you. Andreas will carry you should you grow tired.
-
-The soldier who has at last escaped war nods with joy.
-
-**Merel**：Got it!
-
-> **Title card：** Chief of Staff's Office
-
-**Z**：The revision to the Storm Reformation Act has been added to the agenda, and the Committee will soon begin the next round of discussion. You'll need to attend the meetings as well.
-
-**Z**：Recent events have given the Hawks a stronger voice, and they are in favor of expanding the authority and budget of Team Timekeeper.
-
-**Z**：Stay ready, Vertin.
-
-**Vertin**：Understood.
-
-Foundation staff and Committee members hurry through the hallway.
-
-Just as they exit Ms. Z's office, they're met with a familiar voice.
-
-**Creius**：Timekeeper?
-
-**Vertin**：Were you waiting for me?
-
-**Creius**：No, just a happy coincidence. I'm glad to know that you remember me.
-
-**Vertin**：Of course. Your decisiveness saved the lives of many soldiers on the battlefield.
-
-**Vertin**：I also heard that the Doves agreed to further implement your "frontline contingency plan" after the Montpaix crisis was resolved.
-
-**Creius**：Heh. I'm surprised to see you're interested in politics.
-
-**Vertin**：I'm not interested, just informed.
-
-Creius brushes aside the topic without comment.
-
-**Creius**：I've been wanting to speak with you since our last meeting was cut short, but this certainly isn't the place for a proper conversation either.
-
-**Creius**：Contact me if you're interested. I have some very valuable information for you, I'm sure. Both about the Foundation and about ...
-
-**Creius**：Urd.
-
-**Vertin**：...!
-
-Seeing the expected reaction, he smiles and hands over an envelope.
-
-**Creius**：I look forward to hearing from you. I'm sure we will make excellent collaborators.
-
-**Sonetto**：Excuse me, Timekeeper.
-
-Sonetto rushes over, looking at the red-haired man with a mix of suspicion and confusion.
-
-**Sonetto**：Oh, Mr. Creius, do you have an urgent matter you'd like to discuss with the Timekeeper? I can arrange a meeting for you if necessary.
-
-**Creius**：No need for that. I was just saying hello.
-
-**Creius**：Until next time—Timekeeper, Ms. Sonetto.
-
-He gives a nod, slight but confident, then takes his leave.
-
-**Vertin**：...
-
-**Sonetto**：Timekeeper, is there something wrong?
-
-**Vertin**：It's nothing. You seem a little anxious, Sonetto. What's the matter?
-
-Sonetto takes out her communicator.
-
-**Sonetto**：Timekeeper, you need to look at this. It's an important message.
-
-**Vertin**：Sent from ... Lilya?
-
-**Lilya**：I've been on a mission on the eastern front, under the direct orders of Admiral Somme.
-
-**Lilya**：Guess what I found, Captain? An *static noise* Zeno outpost without *static noise*.
-
-**Lilya**：From the looks of it, I think it's the *static noise* rebels.
-
-**Lilya**：I can tell *static noise* in more detail. Call me back as soon as you can.
-
-The message ends in a burst of static.
-
-**Sonetto**：I tried to contact Ms. Lilya after receiving the message, but I couldn't get through.
-
-**Sonetto**：She mentioned Zeno rebels. This is worrying.
-
-**Vertin**：Could it be ... Igor? Lilya might be in trouble.
-
-**Vertin**：Sonetto, I think we'd better pay another visit to Madam Z.
-<!-- client-body:end -->
-
-</details>
 
 ### Trail · Time to Go
 
@@ -10513,9 +6382,9 @@ Time to Go
 
 Burn After Reading
 
-Due to unexpected circumstances, I had temporary access to an incomplete report. While the information it contained was too fragmented to understand the complete situation, it did reveal one fact: Zeno and the Foundation have been secretly working on "Storm" research. This work is entirely separate from any known research and lies beyond the scope of security clearance. What is particularly concerning is that the majority of Foundation staff and Laplace personnel appear completely unaware of these covert operations. The mere existence of such hidden activities is, in itself, deeply concerning.
+Due to unexpected circumstances, I had temporary access to an incomplete report. While the information it contained was too fragmented to understand the complete situation, it did reveal one fact: Zeno and the Foundation have been secretly working on "Storm" research. This work is entirely separate from any known research and lies beyond the scope of security clearance.
 
-
+What is particularly concerning is that the majority of Foundation staff and Laplace personnel appear completely unaware of these covert operations. The mere existence of such hidden activities is, in itself, deeply concerning.
 
 ---
 
