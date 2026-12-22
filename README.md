@@ -6,7 +6,7 @@
 
 | 语言 | 版本基线 | 章节 | 剧情单元 | 小径 |
 | --- | --- | ---: | ---: | ---: |
-| [简体中文](readable/story_reader_linked/zh-CN/README.md) | 国服 4.1 | 147 | 1,636 | 671 |
+| [简体中文](readable/story_reader_linked/zh-CN/README.md) | 国服 4.2 | 152 | 1,711 | 693 |
 | [English](readable/story_reader_linked/en/README.md) | 国际服 3.9 | 137 | 1,509 | 620 |
 | [日本語](readable/story_reader_linked/ja/README.md) | 国际服 3.9 | 136 | 1,505 | 620 |
 | [한국어](readable/story_reader_linked/ko/README.md) | 国际服 3.9 | 136 | 1,505 | 620 |
@@ -14,10 +14,11 @@
 
 ## 版本与收录范围
 
-国服与国际服分别更新，剧情开放进度不同。当前资源基线为国服 4.1 和国际服 3.9，各语言按对应版本整理。国际服尚未上线的版本待上线后补充，不列为漏收或缺译。
+国服与国际服分别更新，剧情开放进度不同。当前资源基线为国服 4.2 和国际服 3.9，各语言按对应版本整理。国际服尚未上线的版本待上线后补充，不列为漏收或缺译。
 
-2026 年 11 月 23 日补录了五种语言的剧情、选项分支、论坛帖子与私信、词条注释、弹窗文档和独立小径。现共收录 692 份章节文件、7,660 个剧情单元、3,151 条小径。原有章节路径和锚点保留，部分篇目的客户端原文与旧版小径异文保留在同节折叠框中。
+2026 年 11 月 23 日补录了五种语言的剧情、选项分支、论坛帖子与私信、词条注释、弹窗文档和独立小径。现共收录 697 份章节文件、7,735 个剧情单元、3,173 条小径。原有章节路径和锚点保留，部分篇目的客户端原文与旧版小径异文保留在同节折叠框中。
 
+- [国服 4.2 收录与校对记录](structured/story_text_cn_4_2_20261222/README.md) · [荒野或仙境](readable/story_reader_linked/zh-CN/mainline/115-荒野或仙境.md) · [橙与白](readable/story_reader_linked/zh-CN/mainline/314-橙与白.md) · [浮游](readable/story_reader_linked/zh-CN/character/14214-浮游.md) · [旧芽新绿时](readable/story_reader_linked/zh-CN/character/14220-旧芽新绿时.md) · [无存之地](readable/story_reader_linked/zh-CN/anecdote/1936-无存之地.md) · [隙中仙境](readable/story_reader_linked/zh-CN/other/900026-隙中仙境.md)
 - [2026-12-22 国服小径核对与增补](structured/story_reader_trails_20261222/README.md) · 补录派遣说明、调查批注、测评结果和《户外实验》沿途对话，列出与 UTTU 的差异。
 - [2026-12-19 UTTU 正文合并与五语小径核对](structured/story_reader_uttu_20261204/README.md) · 依照 UTTU 12 月 4 日快照校对正文，保留本地小径并补齐谜题、信件和调查档案。
 - [2026-12-01 主线逐章修订](structured/story_reader_mainline_20261201/README.md)

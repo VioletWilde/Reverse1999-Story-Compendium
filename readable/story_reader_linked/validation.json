@@ -1,15 +1,15 @@
 {
-  "format": "reverse1999-linked-reader-index-validation-v6",
+  "format": "reverse1999-linked-reader-index-validation-v7",
   "date": "2026-12-22",
   "editions": {
     "zh-CN": {
-      "chapters": 147,
-      "episodes": 1636,
-      "trails": 671,
+      "chapters": 152,
+      "episodes": 1711,
+      "trails": 693,
       "edition": "CN",
-      "version_baseline": "4.1",
-      "source_version": "4.1",
-      "source_date": "2026-11-10"
+      "version_baseline": "4.2",
+      "source_version": "4.2",
+      "source_date": "2026-12-22"
     },
     "en": {
       "chapters": 137,
@@ -49,14 +49,14 @@
     }
   },
   "version_scope": "国服与国际服分别按对应版本收录；国际服未上线版本不计为漏收或缺译。",
-  "chapter_files_checked": 692,
+  "chapter_files_checked": 697,
   "blank_titles": [],
   "broken_links": [],
   "missing_navigation": [],
   "coverage_report": "../../structured/story_reader_completion_20261123/README.md",
   "passed": true,
-  "relative_links_checked": 12528,
-  "readme_files_checked": 18,
+  "relative_links_checked": 12660,
+  "readme_files_checked": 19,
   "body_proofreading_report": "../../structured/story_reader_proofreading_20261125/README.md",
   "body_proofreading": {
     "text_parts_compared": 7622,
@@ -301,23 +301,61 @@
     "map_source_version": "4.2",
     "installed_resource_version": "113.0.1455.0",
     "cn42_map_verified": true,
-    "checked_trails": 671,
+    "checked_trails": 693,
     "updated_existing_elements": 18,
     "uttu_date": "2026-12-22",
     "uttu_pages": 151,
     "uttu_trails": 684,
-    "common": 662,
+    "common": 684,
     "reader_only": 9,
-    "uttu_only_4_2": 22,
-    "map_dialogue_lines": 1664,
-    "map_choices": 276,
+    "map_dialogue_lines": 1735,
+    "map_choices": 289,
     "nested_choices": 10,
-    "standalone_lines": 940,
+    "standalone_lines": 975,
     "questionnaire_choices_with_feedback": 48,
     "voice_references_checked": 1459,
     "unmatched_voice_references": 0,
     "jump_event_lines": 12,
     "jump_dialogue_lines": 36,
-    "reader_baseline": "4.1"
+    "reader_baseline": "4.2",
+    "uttu_only": 0,
+    "added_from_4_2": 22,
+    "cn42_additions": {
+      "report": "../../structured/story_text_cn_4_2_20261222/README.md",
+      "rows": 749,
+      "unchanged_map_rows": 727,
+      "new_trails": 22,
+      "map_only": 2,
+      "matched_uttu_ids": 22,
+      "college_nodes": 23,
+      "additional_story_files_verified": 136,
+      "document": 14,
+      "branch_lines": 71,
+      "choices": 13,
+      "standalone": 35,
+      "college_fragment": 6,
+      "college_chessDialogue": 44,
+      "college_imageText1": 232,
+      "college_avg": 193
+    }
+  },
+  "cn42_release": {
+    "added_chapters": [
+      115,
+      314,
+      14214,
+      14220,
+      1936
+    ],
+    "expanded_chapter": 900026,
+    "added_episodes": 75,
+    "added_trails": 22,
+    "client_only_preload": [
+      14220
+    ],
+    "college_nodes_added": 23,
+    "anecdote_choices": 7,
+    "anecdote_terms": 7,
+    "anecdote_bonuses": 14
   }
 }

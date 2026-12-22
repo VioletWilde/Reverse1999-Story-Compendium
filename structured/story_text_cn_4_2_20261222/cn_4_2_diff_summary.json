@@ -1,0 +1,224 @@
+{
+  "resource_version": "113.0.1455.0",
+  "source_bundle": "luabytes/09a724d137fcf2d87672213643b075d0.dat",
+  "table_row_counts_4_2": {
+    "chapter": 366,
+    "episode": 4540,
+    "chapter_map_element": 749,
+    "chapter_map_fragment": 483,
+    "chapter_map_element_dialog": 2454,
+    "dialog": 108,
+    "dialog_group": 108,
+    "dialog_step": 1415,
+    "bbs_main": 92,
+    "activity": 781,
+    "activity220_episode": 171,
+    "hero_story": 36,
+    "hero_story_plot_group": 80,
+    "hero_story_plot": 7096,
+    "handbook_story_chapter": 56
+  },
+  "uttu_4_2_map_verification": {
+    "chapter_map_elements_4_2": 22,
+    "uttu_candidates_matched": 22,
+    "mismatches": 0,
+    "extra_in_client_not_uttu": [],
+    "extra_in_uttu_not_client": [],
+    "documents": 14,
+    "dialogue_groups": 4,
+    "dialogue_lines": 71,
+    "choices_with_responses": 13,
+    "standalone_groups": 2,
+    "standalone_lines": 35,
+    "map_only": [
+      3140301,
+      3140401
+    ]
+  },
+  "pre_4_2_changes": {
+    "chapter_map_element_changed_vs_4_0": 0,
+    "chapter_map_element_changed_vs_4_1": 0,
+    "chapter_map_element_dialog_changed_vs_4_0": 0,
+    "dialog_step_changed_vs_4_0": 0,
+    "bbs_main_changed_vs_4_0": 0,
+    "episode_changed_vs_4_0_non_schema": 0,
+    "chapter_map_fragment_changed_vs_4_0": [
+      {
+        "fragment_id": 208,
+        "old_title": "返校日",
+        "new_title": "关于英雄从何而来",
+        "body_changed": false
+      },
+      {
+        "fragment_id": 210,
+        "old_title": "探险家笔记",
+        "new_title": "探险家笔记",
+        "body_changed": true
+      },
+      {
+        "fragment_id": 214,
+        "old_title": "不变的变化",
+        "new_title": "关于什么是完美的形状",
+        "body_changed": false
+      },
+      {
+        "fragment_id": 216,
+        "old_title": "雅典娜读书俱乐部的午后",
+        "new_title": "雅典娜读书俱乐部的午后",
+        "body_changed": true
+      },
+      {
+        "fragment_id": 219,
+        "old_title": "行业竞争",
+        "new_title": "关于是否打出悲痛的一击",
+        "body_changed": false
+      },
+      {
+        "fragment_id": 221,
+        "old_title": "追悼会",
+        "new_title": "关于如何在岔路口做出选择",
+        "body_changed": false
+      }
+    ],
+    "hero_story_35_plot_changed_vs_4_1_count": 78,
+    "hero_story_35_plot_changed_vs_4_1_sample": [
+      {
+        "plot_id": 311302040,
+        "group_id": 311302,
+        "kind": "aside",
+        "old": "鉴定-观测星象（<b>智力</b>鉴定，难度低）",
+        "new": "检定-观测星象（<b>智力</b>检定，难度低）"
+      },
+      {
+        "plot_id": 311302041,
+        "group_id": 311302,
+        "kind": "aside",
+        "old": "选择一名角色参与鉴定。",
+        "new": "选择一名角色参与检定。"
+      },
+      {
+        "plot_id": 311302042,
+        "group_id": 311302,
+        "kind": "v4a1Check",
+        "old": "鉴定-观测星象（智力鉴定，难度低）",
+        "new": "检定-观测星象（智力检定，难度低）"
+      },
+      {
+        "plot_id": 311302043,
+        "group_id": 311302,
+        "kind": "selector",
+        "old": "鉴定成功",
+        "new": "检定成功"
+      },
+      {
+        "plot_id": 311302047,
+        "group_id": 311302,
+        "kind": "selector",
+        "old": "鉴定失败",
+        "new": "检定失败"
+      },
+      {
+        "plot_id": 311303074,
+        "group_id": 311303,
+        "kind": "aside",
+        "old": "鉴定-解除考古小队的神秘术（<b>灵知</b>鉴定，难度高）",
+        "new": "检定-解除考古小队的神秘术（<b>灵知</b>检定，难度高）"
+      },
+      {
+        "plot_id": 311303075,
+        "group_id": 311303,
+        "kind": "aside",
+        "old": "选择一名角色参与鉴定。请谨记，阿莱夫是一名人类，仅有少数的角色能够借助神秘学工具，短暂拥有施术的能力。",
+        "new": "选择一名角色参与检定。请谨记，阿莱夫是一名人类，仅有少数的角色能够借助神秘学工具，短暂拥有施术的能力。"
+      },
+      {
+        "plot_id": 311303076,
+        "group_id": 311303,
+        "kind": "v4a1Check",
+        "old": "鉴定-解除考古小队的神秘术（灵知鉴定，难度高）",
+        "new": "检定-解除考古小队的神秘术（灵知检定，难度高）"
+      },
+      {
+        "plot_id": 311303077,
+        "group_id": 311303,
+        "kind": "selector",
+        "old": "鉴定成功",
+        "new": "检定成功"
+      },
+      {
+        "plot_id": 311303081,
+        "group_id": 311303,
+        "kind": "selector",
+        "old": "鉴定失败",
+        "new": "检定失败"
+      }
+    ]
+  },
+  "new_dialog_groups_vs_4_0": {
+    "68": "职员Ⅰ/Ⅱ 度假对话（10 句有效 + 结束）",
+    "69": "洋葱头/和平乌鲁 火山岛运动会采访（14 句有效 + 结束）",
+    "4101-4103": "4.1 亚特兰蒂斯谋杀案",
+    "4201-4203": "4.2 学院/新角色相关独立对话",
+    "4204": "主线 15 章元素 1151901（成长的征兆）",
+    "4205": "主线 15 章元素 1152101（独特记号）"
+  },
+  "college_4_2_verification": {
+    "nodes": 23,
+    "documents": 6,
+    "standalone_groups": 3,
+    "standalone_lines": 44,
+    "image_text_groups": 8,
+    "image_text_lines": 232,
+    "avg_scripts": 6,
+    "avg_lines": 193
+  },
+  "cn_reader_4_2": {
+    "new_ids": 22,
+    "uttu_ids": 684,
+    "local_only": [
+      1011401,
+      1011601,
+      1011602,
+      3210501,
+      3210502,
+      3210503,
+      3210504,
+      3210505,
+      3210506
+    ],
+    "uttu_only": [],
+    "old_ids_with_client_text_differences": [
+      1011001,
+      1811401,
+      1811602,
+      1811914,
+      1811924,
+      1811933,
+      1811943,
+      2510114,
+      3210201,
+      3210202,
+      3210203,
+      3210204,
+      3210205,
+      3210206,
+      13101011,
+      13101021,
+      13101031,
+      13101041,
+      13101051
+    ],
+    "client_text_differences": 32,
+    "unresolved_map_bindings": [
+      30520101,
+      30520102,
+      30520103
+    ],
+    "new_termination_steps_in_old_groups": [
+      68011,
+      69015
+    ],
+    "baseline_4_1_ids": 671,
+    "reader_ids": 693
+  }
+}
