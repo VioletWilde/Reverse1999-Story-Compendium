@@ -42,7 +42,7 @@
 <a id="episode-11201"></a>
 ## 11201 · Quiet is the River Bank
 
-> And quiet flows the river, and quickly flies the bullet.
+> 1920/11/20 10:00 · And quiet flows the river, and quickly flies the bullet.
 
 <!-- reader-body:start -->
 <strong>Sergey:</strong> Did you see the bandits?
@@ -235,12 +235,6 @@ Above the Steppe
 
 <strong>Lilya:</strong> Alright, let's see what you got.
 
-***
-
-COMBAT:
-
-***
-
 <em>The brief exchange of fire ends quickly under air superiority. The riverside grows quiet again.</em>
 
 <em>Lilya hovers above, keeping a bird's-eye view of the area.</em>
@@ -397,7 +391,7 @@ He begins to ponder: could this small "crack" pose a risk of total collapse?
 <a id="episode-11202"></a>
 ## 11202 · The Eternal Autumn
 
-> O golden hue, no longer a gift from the Sun, nor a symbol of the harvest.
+> 1920/11/20 12:00 · O golden hue, no longer a gift from the Sun, nor a symbol of the harvest.
 
 <!-- reader-body:start -->
 Tent, Sich
@@ -710,7 +704,7 @@ Even if only enough to fill a child's smile
 <a id="episode-11203"></a>
 ## 11203 · Intersection
 
-> The currents converge here.
+> 1920/11/25 15:00 · The currents converge here.
 
 <!-- reader-body:start -->
 Perevoznaya
@@ -834,12 +828,6 @@ Perevoznaya
 <strong>Merel:</strong> I don't even know where to—
 
 <strong>Charon:</strong> Downstream of the Don River, like the officer said. Now go.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Merel:</strong> Andreas! I-I'm slipping!!
 
@@ -1151,7 +1139,7 @@ November 25, 1920
 <a id="episode-11204"></a>
 ## 11204 · Beneath the Silence
 
-> A newly emerging darkness covers the land.
+> 1920/11/25 16:00 · A newly emerging darkness covers the land.
 
 <!-- reader-body:start -->
 Riverside, Steppe
@@ -1446,7 +1434,7 @@ Tent, Krutov's Encampment
 <a id="episode-11205"></a>
 ## 11205 · Strange Gazes
 
-> Soldiers. Heads lowered. Lips sealed with orders.
+> 1920/11/26 06:30 · Soldiers. Heads lowered. Lips sealed with orders.
 
 <!-- reader-body:start -->
 <em>Thousands of warhorses carrying fully armed cavalrymen travel to Tamarovka, their heavy hooves pounding the dirt road into hard-packed earth.</em>
@@ -1689,12 +1677,6 @@ Indoors
 
 <em>But there is no escape. The knight is closing in on the crab.</em>
 
-***
-
-COMBAT:
-
-***
-
 <em>Fiddler crabs are usually found along the coasts of the Baltic Sea and the Mediterranean; they're favored by diviners in those regions.</em>
 
 <em>There's no way one could have made it all the way from the sea to here!</em>
@@ -1849,7 +1831,7 @@ Going forward, this book may only be borrowed under teacher supervision.
 <a id="episode-11206"></a>
 ## 11206 · A Son's Confession
 
-> Accept changing times, as farmers accept the coming of winter.
+> 1920/11/26 12:30 · Accept changing times, as farmers accept the coming of winter.
 
 <!-- reader-body:start -->
 <strong>Lilya:</strong> Faster!
@@ -1879,12 +1861,6 @@ Going forward, this book may only be borrowed under teacher supervision.
 <strong>Lilya:</strong> Good. Real enemies won't just stand around and wait for you to strike, but training like this can sharpen your eye.
 
 <strong>Lilya:</strong> Flank the target from both sides, avoid friendly fire, and dive!
-
-***
-
-COMBAT:
-
-***
 
 <em>Listen, keep your eyes on the target, and fire as soon as you hear the command.</em>
 
@@ -2226,7 +2202,7 @@ Besides, in the face of disaster, soldiers and civilians must be treated equally
 <a id="episode-11207"></a>
 ## 11207 · Both Sides of the River
 
-> They weep for the grain trampled under the boots of friend and foe alike.
+> 1920/11/26 14:30 · They weep for the grain trampled under the boots of friend and foe alike.
 
 <!-- reader-body:start -->
 <em>Several young men in Zeno cavalry uniforms surround the house, along with some boys not yet old enough to serve.</em>
@@ -2244,12 +2220,6 @@ Besides, in the face of disaster, soldiers and civilians must be treated equally
 <strong>Zeno Cavalryman II:</strong> This has nothing to do with you, outsider!
 
 <em>Another cavalryman steps out of the crowd, ready to fight.</em>
-
-***
-
-COMBAT:
-
-***
 
 <strong>Commander Ivan:</strong> Scatter!
 
@@ -2523,7 +2493,7 @@ Date: ██ ██
 <a id="episode-11208"></a>
 ## 11208 · The Negotiators and the Judge
 
-> It is simple to denounce the evildoer, and far more difficult to understand them.
+> 1920/11/26 16:30 · It is simple to denounce the evildoer, and far more difficult to understand them.
 
 <!-- reader-body:start -->
 <em>A shallow valley separates the two armies.</em>
@@ -2826,7 +2796,7 @@ They follow an ancient and rarely used encryption method. I deciphered them and 
 <a id="episode-11209"></a>
 ## 11209 · White Night
 
-> Comrades may be united in loyalty or by other means—hatred will do.
+> 1920/11/26 19:30 · Comrades may be united in loyalty or by other means—hatred will do.
 
 <!-- reader-body:start -->
 <em>Under the cover of night, the Zeno Cavalry Corps resumes its march toward Bereggrad.</em>
@@ -3129,7 +3099,7 @@ They follow an ancient and rarely used encryption method. I deciphered them and 
 <a id="episode-11210"></a>
 ## 11210 · Legacy of the Era
 
-> A worm frozen in resin, its body encased for hundreds of millions of years.Is it the prisoner within this silent amber or a creation of eternity?
+> 1920/11/27 15:30 · A worm frozen in resin, its body encased for hundreds of millions of years.Is it the prisoner within this silent amber or a creation of eternity?
 
 <!-- reader-body:start -->
 Street, Bereggrad
@@ -3470,7 +3440,7 @@ END OF DIALOGUE
 <a id="episode-11211"></a>
 ## 11211 · The Defender's Oath
 
-> An ancient proclamation arrives at a foreign city's gate, clad in blood and dust.
+> 1920/11/27 19:30 · An ancient proclamation arrives at a foreign city's gate, clad in blood and dust.
 
 <!-- reader-body:start -->
 <strong>Laboratory Technician:</strong> How are you feeling, Ms. Urd?
@@ -3562,12 +3532,6 @@ END OF DIALOGUE
 <strong>Marsha:</strong> Ten minutes ago, a small force cut off our retreat. I'll attempt to break through a route connecting us to the militia's stronghold.
 
 <strong>Marsha:</strong> Wait for my signal, Timekeeper.
-
-***
-
-COMBAT:
-
-***
 
 <em>Please be careful, Ms. Marsha!</em>
 
@@ -3825,7 +3789,7 @@ Boyaryshkin, Artyom, Malyekhov—they came for me! I didn't mean to! I'm sorry, 
 <a id="episode-11212"></a>
 ## 11212 · Life and Fate
 
-> Reforge scythe and plow into sword's edge. Let iron learn to leave its sheath. Let our enemy know the taste of hunger.
+> 1920/11/28 07:30 · Reforge scythe and plow into sword's edge. Let iron learn to leave its sheath. Let our enemy know the taste of hunger.
 
 <!-- reader-body:start -->
 Militia Base, Bereggrad
@@ -4020,7 +3984,7 @@ Militia Base, Bereggrad
 <a id="episode-11213"></a>
 ## 11213 · Farewell Letter
 
-> Mounting their horses and clenching the reins, young men bid farewell and head to war—a story as old as time.
+> 1920/11/28 11:30 · Mounting their horses and clenching the reins, young men bid farewell and head to war—a story as old as time.
 
 <!-- reader-body:start -->
 <strong>Sternova:</strong> So, you're saying you devised this plan with Igor?
@@ -4301,7 +4265,7 @@ Maintain <em>"Status Quo"</em> until next classified order is received.
 <a id="episode-11214"></a>
 ## 11214 · The Night Before War
 
-> The fires of war burn ever nearer. Children of the Don, it's time to unite!
+> 1920/11/28 15:30 · The fires of war burn ever nearer. Children of the Don, it's time to unite!
 
 <!-- reader-body:start -->
 <em>Sonetto steps outside, looking out over the endless grassland and to the sky beyond. The afternoon wind rushes from across the steppe, carrying an unseasonable dryness.</em>
@@ -4534,7 +4498,7 @@ Maintain <em>"Status Quo"</em> until next classified order is received.
 <a id="episode-11215"></a>
 ## 11215 · Dust Between Fingers
 
-> Feel the moment. Feel your feelings. That's what matters most.
+> 1920/11/29 10:30 · Feel the moment. Feel your feelings. That's what matters most.
 
 <!-- reader-body:start -->
 <em>The militia camp is full of makeshift beds, sheltering the many civilians injured in the warlord's raid. The wails of pain echo in every corner.</em>
@@ -4789,7 +4753,7 @@ XX XX, XXXX
 <a id="episode-11216"></a>
 ## 11216 · Mercy
 
-> She understood what the word means.
+> 1920/11/29 16:00 · She understood what the word means.
 
 <!-- reader-body:start -->
 <strong>Militiaman:</strong> You seem to know a thing or two about training horses. Impressive.
@@ -4905,12 +4869,6 @@ Alley, Bereggrad
 <strong>Merel:</strong> Understood. What about you?
 
 <strong>Marsha:</strong> I'll go check on the kids at the children's hospital. I have to make sure they're safe.
-
-***
-
-COMBAT:
-
-***
 
 <em>The kids at the children's hospital ... I've got to get to them before the Manus bring them any harm.</em>
 
@@ -5373,12 +5331,6 @@ Campsite, Riverside
 
 <strong>Ritualist:</strong> Children of the Great Mother of Resurrection, show your devotion to Her grand vision and the imminent brilliant Blank Era!
 
-***
-
-COMBAT:
-
-***
-
 <em>Open fire!</em>
 
 ***
@@ -5565,12 +5517,6 @@ The preparation method and procedures outlined in this project must strictly com
 <em>She grabs Red 38 and stands, the fire of the burning reeds blazing in her eyes.</em>
 
 <strong>Lilya:</strong> Good. They can watch as I tear them apart piece by piece!
-
-***
-
-COMBAT:
-
-***
 
 <em>She wipes the blood from her cheek.</em>
 
@@ -6219,12 +6165,6 @@ Battlefield, Tamarovka
 
 <strong>Igor:</strong> Now's your chance.
 
-***
-
-COMBAT:
-
-***
-
 <em>Forming familiars from clay? Your arcane skills have reached a whole new level.</em>
 
 <em>Mock me while you can, Igor; soon the only sounds you'll make are moans of pain and regret!</em>
@@ -6375,12 +6315,6 @@ COMBAT:
 <em>Igor draws his shashka. It trembles in the sudden cold, frost forming in diamonds along its blade.</em>
 
 <strong>Igor:</strong> Inform Lieutenant Lilya at once. We've found the final rite.
-
-***
-
-COMBAT:
-
-***
 
 <em>It seems he's developed the traits of a Terrafiend after passing Manus Vindictae's trial.</em>
 
@@ -6594,7 +6528,7 @@ COMBAT:
 <a id="episode-11223"></a>
 ## 11223 · The Long Road Ahead
 
-> The hammer of history strikes the anvil, yet the marks it makes will soon be smoothed away.
+> 1920/12/03 12:00 · The hammer of history strikes the anvil, yet the marks it makes will soon be smoothed away.
 
 <!-- reader-body:start -->
 My mission on the Eastern Front is over, but the battle that took place here has left an indelible impression on me. It still strikes me like lightning.
@@ -6857,7 +6791,7 @@ END OF DIALOGUE
 <a id="episode-11224"></a>
 ## 11224 · The Day of Departure
 
-> After the dust settles, he makes the decision.
+> 1920/12/03 12:00 · After the dust settles, he makes the decision.
 
 <!-- reader-body:start -->
 <em>The streets of Bereggrad are packed. The people hug and laugh, and the soldiers drink and sing to their hard-won victory.</em>
@@ -7112,7 +7046,7 @@ Invasion
 <a id="episode-11225"></a>
 ## 11225 · Crime and Punishment
 
-> Another bullet bearing another name falls into a tumbling brass bag.
+> 1920/12/03 14:00 · Another bullet bearing another name falls into a tumbling brass bag.
 
 <!-- reader-body:start -->
 <strong>Zeno Cavalryman I:</strong> Raise your glass to the Zeno Cavalry Corps!

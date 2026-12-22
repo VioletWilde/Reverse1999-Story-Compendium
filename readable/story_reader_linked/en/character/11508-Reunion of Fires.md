@@ -292,12 +292,6 @@ Only one tumbleweed unwittingly falls behind, distracted by the stones on the ro
 
 **Spathodea:** I should pick them up, put them on my knees... to get ready for Malingee.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Spathodea:** Hey, I got one.
 
 The girl bends down and picks up a pebble from the sand.
@@ -638,12 +632,6 @@ His finger points to the end of the line of photos—a blank space waiting to be
 
 **Spathodea:** ...I understand.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Mia:** Keep up, Flammy! We’re almost done picking up pebbles!
 
 **Mia:** Come, I found two really flat ones for you.
@@ -785,12 +773,6 @@ They are still friends. They still look the same as they did before. Not one of 
 But still, Spathodea lowers her head and rubs her fingers against the boxing gloves hanging around her waist. But still—
 
 It seems that some kind of change has already begun to take its toll on them.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Spathodea:** \*breathes out\*
 
@@ -1033,12 +1015,6 @@ Myriad voices twist into a rope, suddenly pulling her up.
 **Coach:** I knew that little boost would bag her the win...
 
 **Coach:** I was right about this one.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Slightly prickly fabric, with visible stitch marks at the edges, a gaudy combination of yellow and green.
 
@@ -1348,12 +1324,6 @@ Where it can accompany a small roll of bandage, a keychain, and a cloth for wipi
 
 **Liam:** See you next time, little brawler!
 
-***
-
-**GAMEPLAY**
-
-***
-
 It takes many times her previous effort to eke out a path through the frenzied crowd.
 
 She can vaguely see the edge of the ring. One of the neutral corners was littered by bags filled with bloodstained cotton balls.
@@ -1570,12 +1540,6 @@ Her view wobbles as she ascends from the bottom of the stairs. The girl bounds s
 
 **Ulu:** Flammy—
 
-***
-
-**GAMEPLAY**
-
-***
-
 The girl reads to her carefully crafted photo album and counts the names and details of each event.
 
 The Uluru Games. Round and smooth, a string of syllables roll around her throat like wild fruit. Reciting these words makes her feel the warmth rising in her palms.
@@ -1727,12 +1691,6 @@ Take another step forward.
 Step into the grounds of the Uluru Games. Go back to where you came from. Back to the fire...
 
 Return to that familiar place. The place you belong.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Spathodea:** Hah ... Haha... Again we walk on this glorious path together, Ulu!
 

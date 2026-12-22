@@ -118,12 +118,6 @@ Moldir surveys the deepening snow once again, then leads the team back.
 
 Her face is cold and still, but the Antarctic wind steals a quiet, frost-white sigh.
 
-***
-
-**GAMEPLAY**
-
-***
-
 All nine expedition members regroup at the rendezvous point and swiftly begin setting up their temporary outpost.
 
 **Moldir:** Yes. Understood.

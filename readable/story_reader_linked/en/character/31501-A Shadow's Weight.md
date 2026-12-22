@@ -802,12 +802,6 @@ Yet Rubuska pierces the night with a sharp note. As a familiar desperate melody 
 
 In the glow of the flames, the outlines sharpen, like living figures standing over their lifeless forms.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **"Rubuska's Mother":** My dearest girl ... why do you look so afraid? Has someone disturbed our rest ...
 
 **"Rubuska's Father":** Don't be afraid, Buska. We can take care of things now. No one will harm you ...
@@ -975,12 +969,6 @@ She climbs the tree. Though her hands and feet still tremble from weakness, she 
 She takes a deep breath and plays her seven-holed flute underneath the moonlight.
 
 Her shadow spreads out beneath her like an overflowing pool, flowing into the silent bodies and slowly standing them up.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Grieving Mother:** Milena! My God ... my child!
 
@@ -1423,12 +1411,6 @@ His voice is drowned out by the music and the panicked murmurs of his soldiers.
 The dark figures looming above them suddenly crash down, forming into different shapes, covering every surface. The graveyard becomes a pitch-black hell.
 
 A hell in which all their worst nightmares are magnified.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Garrison Soldier I:** Ahh! AHHH!
 

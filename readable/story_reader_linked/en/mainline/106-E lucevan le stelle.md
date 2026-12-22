@@ -43,7 +43,7 @@ Performances under the golden ball. The stage, the mirrors, and the circles that
 <a id="episode-10601"></a>
 ## 10601 · Razor in Green
 
-> A razor, impeccably sharp and dressed in green, that stands up for the people.
+> 1914/1/6 10:00 · A razor, impeccably sharp and dressed in green, that stands up for the people.
 
 <!-- reader-body:start -->
 <strong>???:</strong> Ladies and gentlemen, welcome.
@@ -290,6 +290,13 @@ A Doctor Interpreting Dreams
 ???: Come, listen ... Do you hear that? That shrill, piercing sound of metal on the skull, the blood-cuddling screams ... Even the strongest soul would quake in fear.
 
 ???: But this is the other way. However, funny enough, some people prefer the pain. It ends faster than a hard talk with the doctor.
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Choice** · Were you dreaming?
+
+</details>
 
 ### Trail · Trail ① Theater Impressions
 
@@ -675,7 +682,7 @@ Suggestion Box Samples
 <a id="episode-10603"></a>
 ## 10603 · Fork and Torte
 
-> Lengthy procedures, excessive paperwork, and bureaucratic red tape.
+> 1914/1/7 10:00 · Lengthy procedures, excessive paperwork, and bureaucratic red tape.
 
 <!-- reader-body:start -->
 Ring Road
@@ -793,12 +800,6 @@ Ring Road
 <em>Enough to compel these loyal city guardians to fulfill their duty.</em>
 
 <strong>Vienna Guard:</strong> Don't let her get away!
-
-***
-
-COMBAT:
-
-***
 
 <strong>???:</strong> What is happening?
 
@@ -1032,7 +1033,7 @@ Upon receipt of the notification letter, the administrative desk will archive it
 <a id="episode-10604"></a>
 ## 10604 · Secession Building
 
-> Must a fork always be paired with a cake? Must art always adhere to tradition?
+> 1914/1/7 10:15 · Must a fork always be paired with a cake? Must art always adhere to tradition?
 
 <!-- reader-body:start -->
 <strong>Marcus:</strong> So this ... is the Vienna branch?!
@@ -1172,12 +1173,6 @@ Upon receipt of the notification letter, the administrative desk will archive it
 <strong>Hofmann:</strong> Good.
 
 <strong>Hofmann:</strong> It's a good chance for you to get some experience. Just stay safe.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Karl:</strong> Oh no! Ms. Hofmann, these golems represent the spirit of the Vienna branch ... You shouldn't be so violent ...
 
@@ -1385,7 +1380,7 @@ The Mitosis
 <a id="episode-10605"></a>
 ## 10605 · A Bad Seance
 
-> They lift chairs, smash furniture, and jump out of walls. And there's nothing you can do to stop them.
+> 1914/1/7 10:15 · They lift chairs, smash furniture, and jump out of walls. And there's nothing you can do to stop them.
 
 <!-- reader-body:start -->
 <strong>Heinrich:</strong> ... Isolde? Isolde!
@@ -1488,12 +1483,6 @@ The Mitosis
 
 <strong>Kakania:</strong> Draw the ghosts away, by whatever means!
 
-***
-
-COMBAT:
-
-***
-
 <em>These souls are no longer bound to their bodies. They're a nuisance to deal with.</em>
 
 <em>Hey, over there! Leave the doctor alone!</em>
@@ -1586,7 +1575,7 @@ COMBAT:
 <a id="episode-10606"></a>
 ## 10606 · Yes, Prime Minister
 
-> Oh, if only you could say the right name, everything would be so much easier.
+> 1914/1/7 10:30 · Oh, if only you could say the right name, everything would be so much easier.
 
 <!-- reader-body:start -->
 <em>Outside the temple of art, the mentor imparts a final set of admonitions to her apprentice.</em>
@@ -1777,12 +1766,6 @@ COMBAT:
 
 <strong>Hofmann:</strong> Good. I'll draw its attention. You take care of the arcanum part.
 
-***
-
-COMBAT:
-
-***
-
 <strong>Foundation Staff:</strong> Ms. Dittarsdorf, you told me this was just an opera rehearsal. Now look at this mess—and more importantly, my two assistants are still here!
 
 <strong>Foundation Staff:</strong> I must ask you for a good reason to report to my superior.
@@ -1883,7 +1866,7 @@ The Weight of a Name
 <a id="episode-10607"></a>
 ## 10607 · A "Fair" Duel
 
-> A showdown for the future of a shining star.
+> 1914/1/7 14:12 · A showdown for the future of a shining star.
 
 <!-- reader-body:start -->
 <strong>Marcus:</strong> Good day. I would like to check the date of a novel.
@@ -2180,12 +2163,6 @@ The Weight of a Name
 
 <strong>Kakania:</strong> Okay, this is a quiet road ... We're going to jump, Ms. Foundation. Three, two, one ... Here we go!
 
-***
-
-COMBAT:
-
-***
-
 <em>Move! Seal off that exit! Don't let them get away!</em>
 
 <em>Got to sneak away ... Don't worry, Ms. Foundation. I won't leave you behind. I'll help you as you helped me.</em>
@@ -2274,7 +2251,7 @@ Smith & Wesson Model 1 <strong><em>This one is good.</em></strong>
 <a id="episode-10608"></a>
 ## 10608 · Mirror and Lantern
 
-> You and I met, and the room was aglow with light.
+> 1914/1/7 15:07 · You and I met, and the room was aglow with light.
 
 <!-- reader-body:start -->
 <strong>Vendor I:</strong> Kakania! This way! Over here!
@@ -2513,12 +2490,6 @@ Clinic
 
 <strong>Kakania:</strong> I am curious. No need to be alarmed—I'll treat you gently.
 
-***
-
-COMBAT:
-
-***
-
 <em>Deep breaths, miss. Look at the mirror.</em>
 
 <em>This is a private session. Your secrets are safe with me. Now, what do you see?</em>
@@ -2641,7 +2612,7 @@ Children of the Empire
 <a id="episode-10609"></a>
 ## 10609 · Between the Doors
 
-> Of doorways and brushing shoulders.
+> 1914/1/7 15:46 · Of doorways and brushing shoulders.
 
 <!-- reader-body:start -->
 <strong>Marcus:</strong> Phew. The reflections she created were real enough, but not perfect.
@@ -2914,7 +2885,7 @@ Is there any satisfaction in waking up? Once you do, it's gone forever. You're l
 <a id="episode-10610"></a>
 ## 10610 · The Mind's Endoscope
 
-> Glimpses of the heart.
+> 1914/1/7 16:15 · Glimpses of the heart.
 
 <!-- reader-body:start -->
 <em>Two invitations, from the founder of "The Circle," no less.</em>
@@ -3159,12 +3130,6 @@ Is there any satisfaction in waking up? Once you do, it's gone forever. You're l
 
 <strong>Kakania:</strong> Leave my patient alone, and never come back!
 
-***
-
-COMBAT:
-
-***
-
 <em>Hello? Hello! Are you talking to me?</em>
 
 <em>These ghosts are confusing her. I have to calm her before she hurts herself.</em>
@@ -3291,7 +3256,7 @@ Front Page and Beyond
 <a id="episode-10611"></a>
 ## 10611 · One-Act Play
 
-> Two pairs of eyes, locked upon the selfsame star.
+> 1914/1/7 18:45 · Two pairs of eyes, locked upon the selfsame star.
 
 <!-- reader-body:start -->
 <strong>Kakania:</strong> Feeling better now? Is anything still haunting you, talking to you?
@@ -3636,7 +3601,7 @@ Perhaps all this is just baseless speculation on my part. Perhaps I have been in
 <a id="episode-10612"></a>
 ## 10612 · Art Exhibit
 
-> Salvation shall be proclaimed.
+> 1914/1/8 10:00 · Salvation shall be proclaimed.
 
 <!-- reader-body:start -->
 <em>From a higher vantage, the view is much improved.</em>
@@ -3854,12 +3819,6 @@ Perhaps all this is just baseless speculation on my part. Perhaps I have been in
 <strong>Hofmann:</strong> Heinrich's escaped with Isolde. There's an opening behind the painting.
 
 <strong>Hofmann:</strong> After them!
-
-***
-
-COMBAT:
-
-***
 
 <em>Madam Hofmann! Are you alright?</em>
 
@@ -4164,7 +4123,7 @@ Viennese Coffee
 <a id="episode-10614"></a>
 ## 10614 · Fitcher's Bird
 
-> A surge of passion, a genuine heart, and a single tear.
+> 1914/1/11 17:00 · A surge of passion, a genuine heart, and a single tear.
 
 <!-- reader-body:start -->
 <strong>Kakania:</strong> I'm looking for Isolde von Dittarsdorf.
@@ -4220,12 +4179,6 @@ Viennese Coffee
 <strong>Vienna Guard:</strong> Disturbing the peace, inciting treason, and bewitching citizens with arcane skills! How dare she infiltrate the government!
 
 <strong>Vienna Guard:</strong> Halt, you're under arrest!
-
-***
-
-COMBAT:
-
-***
 
 Empty Room, Foundation Branch
 
@@ -4349,7 +4302,7 @@ Empty Room, Foundation Branch
 <a id="episode-10615"></a>
 ## 10615 · With Hope Rekindled
 
-> Don't fall into darkness.
+> 1914/1/11 17:07 · Don't fall into darkness.
 
 <!-- reader-body:start -->
 <strong>Hofmann:</strong> Burn these letters, Marcus.
@@ -4413,12 +4366,6 @@ Empty Room, Foundation Branch
 <strong>Hofmann:</strong> Shoot, they're attacking the Foundation branch?
 
 <strong>Hofmann:</strong> Focus on what's important, Marcus! Someone's summoned a bunch of critters on Carinthian Street! They're coming this way!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Hofmann:</strong> \*coughing\*
 
@@ -4648,7 +4595,7 @@ The Night before the Gunshot
 <a id="episode-10616"></a>
 ## 10616 · Quest in the Woods
 
-> "Seeking Silenus in the woods, I asked him."
+> 1914/1/11 17:09 · "Seeking Silenus in the woods, I asked him."
 
 <!-- reader-body:start -->
 <strong>Kakania:</strong> What are you talking about?
@@ -4939,7 +4886,7 @@ Like stray locusts or straggling rats, weak and exposed.
 <a id="episode-10617"></a>
 ## 10617 · Art Above All
 
-> And now, the most anticipated performance.
+> 1914/1/12 19:25 · And now, the most anticipated performance.
 
 <!-- reader-body:start -->
 Vienna People's Opera
@@ -5110,7 +5057,7 @@ Vienna People's Opera
 <a id="episode-10618"></a>
 ## 10618 · Only Applause
 
-> Applaud, applaud, applaud!
+> 1914/1/12 20:55 · Applaud, applaud, applaud!
 
 <!-- reader-body:start -->
 <em>gundongzimu\_1#0.1#52</em>
@@ -5295,7 +5242,7 @@ Stepping onto the path back to better-sweet days.
 <a id="episode-10619"></a>
 ## 10619 · The Clashing Tides
 
-> ... When all tides converge.
+> 1914/1/12 21:00 · ... When all tides converge.
 
 <!-- reader-body:start -->
 <strong>Marcus:</strong> Their faces are distorting ... like those paintings ...
@@ -5341,12 +5288,6 @@ Stepping onto the path back to better-sweet days.
 <strong>Marcus:</strong> No, I can't hear anything!
 
 <strong>Marcus:</strong> The crowd won't let me leave ... I need to make way myself!
-
-***
-
-COMBAT:
-
-***
 
 <em>Someone rushes out from the shadows, drawing a sidearm.</em>
 
@@ -5550,7 +5491,7 @@ After dropping 25% Picrasma tree solution on the inner wrists of volunteers (pur
 <a id="episode-10620"></a>
 ## 10620 · War and Peace
 
-> For whom does the bell toll?
+> 1914/1/12 21:25 · For whom does the bell toll?
 
 <!-- reader-body:start -->
 <em>I looked at it, the ring of life, the ring of all lives.</em>
@@ -5823,7 +5764,7 @@ But it's okay if no one comes to knock on the door, because the three of us are 
 <a id="episode-10621"></a>
 ## 10621 · Double Cross
 
-> ... Doctor?
+> 1914/1/12 21:45 · ... Doctor?
 
 <!-- reader-body:start -->
 <em>The scent from backstage strikes her as odd.</em>
@@ -5966,12 +5907,6 @@ But it's okay if no one comes to knock on the door, because the three of us are 
 
 <strong>Marcus:</strong> ... I'll kill you, Heinrich!!!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Isolde:</strong> ... Someone is calling me.
 
 <strong>Isolde:</strong> Leave here with me, doctor. Let the rain wash away the old world, so we can build your dream in a new one.
@@ -6091,12 +6026,23 @@ Mentally unstable.
 
 \*Often accompanied by strange odors.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Member of "The Circle," deceased, relationship to the Manus Vindictae unclear. His posthumous work, The Salvation, reveals information about to the "Storm." Suspected of having had contact with members of the Manus Vindictae during his lifetime.
+
+> A young man with a particular fondness for squares and diamonds. More interested in women than the Manus Vindictae.
+
+> A Dejected? Young man. relationship to the Manus Vindictae unclear.
+
+</details>
+
 ---
 
 <a id="episode-10622"></a>
 ## 10622 · Finished Page
 
-> Please don't ...
+> 1914/1/12 22:45 · Please don't ...
 
 <!-- reader-body:start -->
 <strong>Hofmann:</strong> \*pants\*
@@ -6365,7 +6311,7 @@ I never, ever stand still.
 <a id="episode-10623"></a>
 ## 10623 · Hansel and Gretel
 
-> The brother, the sister, and the evil witch.
+> 1914/1/12 22:55 · The brother, the sister, and the evil witch.
 
 <!-- reader-body:start -->
 <strong>Marcus:</strong> ...
@@ -6584,7 +6530,7 @@ I never, ever stand still.
 <a id="episode-10624"></a>
 ## 10624 · E lucevan le stelle
 
-> A circle, and time. No beginning, no end.
+> 1914/1/12 23:00 · A circle, and time. No beginning, no end.
 
 <!-- reader-body:start -->
 <strong>Isolde:</strong> You have everything wrapped up.
@@ -6682,12 +6628,6 @@ I never, ever stand still.
 <strong>Kakania:</strong> What did the leader of Manus Vindictae show you?! What is "the path to salvation"?! Is it a spell? A ritual?!
 
 <strong>Kakania:</strong> You're the only one who knows!!!
-
-***
-
-COMBAT:
-
-***
 
 <em>Watch the mirrors, Ms. Marcus. I'll guide Isolde to the memory.</em>
 

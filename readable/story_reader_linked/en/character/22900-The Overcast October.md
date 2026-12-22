@@ -340,12 +340,6 @@ With everyone's exclamations, before Moacir could react, Nala sways a little and
 
 **Old Quitéria:** Yes, and our very own little fool.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Old Quitéria:** Come on, let's all carry her back. You boys are welcome to rest at the Heartfelt Home for now!
 
 **Moacir:** Vamos—
@@ -2430,11 +2424,7 @@ After a long while, she sniffles.
 ## 2290009 · Hunters and Prey
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -2444,12 +2434,6 @@ After a long while, she sniffles.
 ## 2290010 · The Job
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 ...
 
 ...

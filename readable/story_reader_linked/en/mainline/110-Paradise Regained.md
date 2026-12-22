@@ -42,7 +42,7 @@
 <a id="episode-11001"></a>
 ## 11001 · Annum Novum Faustum et Beatum
 
-> The sleigh, empty of its precious gifts, glides quickly towards the future.
+> 1991/03/30 12:01 · The sleigh, empty of its precious gifts, glides quickly towards the future.
 
 <!-- reader-body:start -->
 <em>A sealed office, with a screen emitting white light.</em>
@@ -249,7 +249,7 @@ Antarctic Landing
 <a id="episode-11002"></a>
 ## 11002 · The Rime of the Ancient Mariner
 
-> Forward with heads bowedThe ship drove fast, loud roared the blast,The southward aye we fled.
+> 1991/03/30 13:55 · Forward with heads bowedThe ship drove fast, loud roared the blast,The southward aye we fled.
 
 <!-- reader-body:start -->
 <strong>Team Member I:</strong> Entering the ice zone. Grab your telescopes, explorers.
@@ -361,12 +361,6 @@ Antarctic Landing
 <strong>Nautika:</strong> Bring it on, Snow Monster. If I can wrestle a reindeer, then I can take on you.
 
 <strong>???:</strong> W-Wait!
-
-***
-
-COMBAT:
-
-***
 
 <em>S-Stay where you are! I-I'll fight you!!</em>
 
@@ -522,7 +516,7 @@ Ghost Radio
 <a id="episode-11003"></a>
 ## 11003 · An Icy Road
 
-> Beneath the ice the answers lie—for them, for her, for you.
+> 1991/03/30 14:32 · Beneath the ice the answers lie—for them, for her, for you.
 
 <!-- reader-body:start -->
 <em>The true horror happened on the third day, when we reached the hinterland. An aurora australis appeared in the sky in the broad daylight.</em>
@@ -705,7 +699,7 @@ Day 23.
 <a id="episode-11004"></a>
 ## 11004 · My Travel Companions
 
-> Come on, keep up—don't lag behind.
+> 1991/03/30 15:00 · Come on, keep up—don't lag behind.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Manus Vindictae is an extremist pure-blood arcanist organization. They used to act covertly to disrupt the world order in hopes of reviving arcanum.
@@ -921,12 +915,6 @@ Antarctic Sea
 <strong>Captain I:</strong> Let's see if their liquid metal reactor can resist Type 65-76 torpedoes and our aerial firepower.
 
 <strong>Captain I:</strong> Attack!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ---
@@ -934,7 +922,7 @@ COMBAT:
 <a id="episode-11005"></a>
 ## 11005 · Et tu, Brute?
 
-> Dear betrayer, have you claimed the gold you were promised?
+> 1991/03/30 16:05 · Dear betrayer, have you claimed the gold you were promised?
 
 <!-- reader-body:start -->
 <em>\*whoosh\*</em>
@@ -1167,7 +1155,7 @@ END OF DIALOGUE
 <a id="episode-11006"></a>
 ## 11006 · Safe Driving
 
-> Let's just be grateful that there are no traffic police in Antarctica.
+> 1991/03/30 17:19 · Let's just be grateful that there are no traffic police in Antarctica.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Timekeeper, are you sure this is the right direction?
@@ -1484,12 +1472,6 @@ END OF DIALOGUE
 
 <strong>Sonetto:</strong> Ed è subito sera!
 
-***
-
-COMBAT:
-
-***
-
 <em>These are the biggest sled dogs I've ever seen. But working dogs shouldn't be this aggressive ...</em>
 
 <em>I'm sensing very familiar arcane fluctuations ...</em>
@@ -1534,7 +1516,7 @@ COMBAT:
 <a id="episode-11007"></a>
 ## 11007 · Under Glaring Light
 
-> No, not a coronal mass ejection—just an unexpected firework.
+> 1991/03/30 20:40 · No, not a coronal mass ejection—just an unexpected firework.
 
 <!-- reader-body:start -->
 Abandoned Research Station
@@ -1727,12 +1709,6 @@ Abandoned Research Station
 
 <strong>Sonetto:</strong> Ms. Amundsen, stay back.
 
-***
-
-COMBAT:
-
-***
-
 <em>The "Snow Monsters" ... They sent their flying beasts!</em>
 
 <em>These are Manus reformed olitiaus. We've encountered them before.</em>
@@ -1771,7 +1747,7 @@ COMBAT:
 <a id="episode-11008"></a>
 ## 11008 · The Worst Journey in the World
 
-> We hope someone found joy in the ride, even if just for a moment.
+> 1991/03/31 00:00 · We hope someone found joy in the ride, even if just for a moment.
 
 <!-- reader-body:start -->
 <em>They trudge upward through the deep snow.</em>
@@ -2038,7 +2014,7 @@ Former Zeno Sentinel Unit Station
 <a id="episode-11009"></a>
 ## 11009 · The Fool and the High Priestess
 
-> The introspective wields the blade of defiance, while the defiant veils herself in introspection.
+> 1991/03/31 01:22 · The introspective wields the blade of defiance, while the defiant veils herself in introspection.
 
 <!-- reader-body:start -->
 Former Zeno Sentinel Unit Station
@@ -2245,12 +2221,6 @@ Former Zeno Sentinel Unit Station
 
 <strong>Moldir:</strong> Tch. She's a tricky one.
 
-***
-
-COMBAT:
-
-***
-
 <em>Mol—Lieutenant! Sorry we're late!</em>
 
 <em>Actually, you're here just in time.</em>
@@ -2389,7 +2359,7 @@ The Measure of Loyalty
 <a id="episode-11010"></a>
 ## 11010 · The Call of the Wild
 
-> Instinct, faith, and a turn of fate—that's all it takes to succeed.
+> 1991/03/31 01:42 · Instinct, faith, and a turn of fate—that's all it takes to succeed.
 
 <!-- reader-body:start -->
 <strong>Nautika:</strong> That's odd.
@@ -2562,7 +2532,7 @@ Stone Labyrinth
 <a id="episode-11011"></a>
 ## 11011 · Des pas sur la neige
 
-> It's always darkest before the dawn.
+> 1991/03/31 02:30 · It's always darkest before the dawn.
 
 <!-- reader-body:start -->
 <strong>Nautika:</strong> Umm, guys ...
@@ -2777,7 +2747,7 @@ Metaphor in the Fresco
 <a id="episode-11012"></a>
 ## 11012 · Just Another Laplace Experiment
 
-> All is prepared. We are but a single step from a successful experiment.
+> 1991/03/31 02:30 · All is prepared. We are but a single step from a successful experiment.
 
 <!-- reader-body:start -->
 There was a saviour
@@ -3103,12 +3073,14 @@ Moldir snaps a salute to Ulrich.
 
 > **Action：** Go to the experimental site
 
+Read: [Outdoor Experiment](../trails/900028-Outdoor%20Experiment.md#episode-90002801)
+
 ---
 
 <a id="episode-11013"></a>
 ## 11013 · The Nine-Layered City
 
-> Down, down, descend the stair,Step down, I say, to the devil's lair.
+> 1991/03/31 02:45 · Down, down, descend the stair,Step down, I say, to the devil's lair.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> I see. Thank you, Mr. Ulrich. This is exactly the information we needed.
@@ -3419,12 +3391,6 @@ City Ruins
 
 <em>With a whimper, the humanoid creatures lurch toward the group.</em>
 
-***
-
-COMBAT:
-
-***
-
 <em>\*roaring\*</em>
 
 <em>The ground! I-It's opening up!</em>
@@ -3505,7 +3471,7 @@ COMBAT:
 <a id="episode-11014"></a>
 ## 11014 · My Dear Siblings
 
-> They shared it all—warmth in cold, cool in heat. But now, there is something she holds alone.
+> 1991/03/31 02:50 · They shared it all—warmth in cold, cool in heat. But now, there is something she holds alone.
 
 <!-- reader-body:start -->
 Former Zeno Sentinel Unit Station
@@ -3726,7 +3692,7 @@ Makeshift Clinic, Squad Outpost
 <a id="episode-11015"></a>
 ## 11015 · In the Mouth of Madness
 
-> The mad often speak the truth.
+> 1991/03/31 03:50 · The mad often speak the truth.
 
 <!-- reader-body:start -->
 City Ruins
@@ -4039,7 +4005,7 @@ Many, many years later, when the earth was again dotted with trees and flowers, 
 <a id="episode-11016"></a>
 ## 11016 · The Broken Land of Bliss
 
-> I strain my eyes into the abyss, but darkness is all I see.
+> 1991/03/31 04:17 · I strain my eyes into the abyss, but darkness is all I see.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Ms. Stranger, where are we now? Ms. Amundsen is a human. If she's been caught by Manus Vindictae ...
@@ -4468,7 +4434,7 @@ Plaza, City Ruins
 <a id="episode-11017"></a>
 ## 11017 · The Owl of Minerva
 
-> All she wants, is to stand in the light forever
+> 1991/03/31 04:30 · All she wants, is to stand in the light forever
 
 <!-- reader-body:start -->
 <strong>Animus:</strong> Your friend is gone. She will never return from the gate.
@@ -4721,12 +4687,6 @@ Plaza, City Ruins
 
 <strong>Manus Believer:</strong> \*roar\*
 
-***
-
-COMBAT:
-
-***
-
 <em>This arcane fluctuation ... Is it Moth's?</em>
 
 <em>\*coughing weakly\*</em>
@@ -4797,7 +4757,7 @@ COMBAT:
 <a id="episode-11018"></a>
 ## 11018 · To a Skylark
 
-> Goodbye, Máhtu.
+> 1991/03/31 05:11 · Goodbye, Máhtu.
 
 <!-- reader-body:start -->
 <em><strong>Máhtu?</strong></em>
@@ -5166,7 +5126,7 @@ A Debate on Religion
 <a id="episode-11019"></a>
 ## 11019 · Same Road, Different Destinations
 
-> Poor soul, so eager for salvation—where will you go now?
+> 1991/03/31 05:20 · Poor soul, so eager for salvation—where will you go now?
 
 <!-- reader-body:start -->
 The way he came, not having marked return,
@@ -5413,12 +5373,6 @@ Former Zeno Sentinel Unit Station
 
 <strong>Sophia the Preacher:</strong> Διορθωθεί το σφάλμα!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Vertin:</strong> Now, Sonetto.
 
 <strong>Sophia the Preacher:</strong> \*coughing\* What's ...
@@ -5573,7 +5527,7 @@ Reply: All vessels evade ice zones and reorganize defense.
 <a id="episode-11020"></a>
 ## 11020 · The Weaving of Our Pasts
 
-> Go and seek the Golden Fleece. In the land of endless peace.
+> 1991/03/31 06:00 · Go and seek the Golden Fleece. In the land of endless peace.
 
 <!-- reader-body:start -->
 Lava Tube, Sanctuary
@@ -6217,12 +6171,6 @@ Altar, Sanctuary
 
 <strong>Nautika:</strong> Come, Vertin. Come. Let's get out of here.
 
-***
-
-COMBAT:
-
-***
-
 <em>No ... Stay ...</em>
 
 <em>Take me with you ... Don't go ...</em>
@@ -6397,12 +6345,6 @@ Altar, Sanctuary
 <em>The once separated companions now meet again in midair, hands clasped tight.</em>
 
 <strong>Nautika:</strong> Haha! The team's back together again. And we can stop them together.
-
-***
-
-COMBAT:
-
-***
 
 <em>Yes, fly. Bask in the light of arcanum while you still can. It shan't last long.</em>
 
@@ -6988,6 +6930,8 @@ Altar, Sanctuary
 
 - Element：`101023`
 
+Read: [Against the Flood](../activity/28101-Against%20the%20Flood.md#episode-2810105)
+
 
 
 ### Trail · Gill-Breathing
@@ -7332,7 +7276,7 @@ Breathe Again
 <a id="episode-11025"></a>
 ## 11025 · Apocalypsis cum figuris
 
-> On the never-ending relentless march through time, the future will come again.
+> 1991/03/31 19:99 · On the never-ending relentless march through time, the future will come again.
 
 <!-- reader-body:start -->
 Antarctic Plain

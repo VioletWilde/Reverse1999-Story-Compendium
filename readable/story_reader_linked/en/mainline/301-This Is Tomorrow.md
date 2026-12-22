@@ -209,35 +209,17 @@ NEWTON STREET
 
 > **Choice 1：** I see.
 
-***
-
-<strong>ENTER VERTIN</strong>
-
-***
-
 <strong>"Teleport":</strong> Yes, that's right. Everyone is waiting to serve you.
 
 <strong>"Teleport":</strong> Ms. Vertin ...
 
 <strong>"Teleport":</strong> You are just like her ... the child whose real name is hidden.
 
-***
-
-<strong>ENTER OTHER NAME</strong>
-
-***
-
 <strong>"Teleport":</strong> Yes, that's right. I've seen you before. This name is permitted.
 
 <strong>"Teleport":</strong> Wait, something is different ... Your name is, Vertin?
 
 <strong>"Teleport":</strong> Or ...
-
-***
-
-<strong>NEXT SCENE</strong>
-
-***
 
 <strong>Female Investigator:</strong> There are too many of them! I can't hold on much longer! What's your status?
 
@@ -312,12 +294,6 @@ NEWTON STREET
 <strong>Vertin:</strong> Sonetto, your assistance please.
 
 <strong>Vertin:</strong> The breach is behind us. The alley towards King's Road!
-
-***
-
-COMBAT:
-
-***
 
 <em>The enemies are attacking. We're counting on you, Timekeeper.</em>
 
@@ -405,12 +381,6 @@ COMBAT:
 <strong>Sonetto:</strong> Manus Vindictae has been silent for some time ... Why are there so many of them now?
 
 <strong>Vertin:</strong> We need to take them down first. Sonetto, your assistance, please!
-
-***
-
-COMBAT:
-
-***
 
 <em>These enemies look stranger than before, and even more dangerous.</em>
 
@@ -572,12 +542,6 @@ COMBAT:
 <em>It seems to be her habit before a battle.</em>
 
 <strong>Sonetto:</strong> ... May the peace be with us.
-
-***
-
-COMBAT:
-
-***
 
 <em>Hmph! So you sabotaged my arcane skills, who cares? I'll just go invisible again!</em>
 

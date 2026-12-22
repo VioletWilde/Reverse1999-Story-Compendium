@@ -930,12 +930,6 @@ The circus barker's introduction booms above the blinding lights, followed by a 
 
 **Circus Barker:** Kiperina!
 
-***
-
-COMBAT:
-
-***
-
 Calm down, and relax ... it's just a simple performance, no different from all the ones that came before.
 
 ***
@@ -1364,12 +1358,6 @@ Mirny is a place in the far north where you can see the aurora. She hopes it's a
 **???:** ...
 
 **Mirny Soldier II:** I caught it! Over here! Help, quickly!
-
-***
-
-COMBAT:
-
-***
 
 Am I seeing things, or have I gone snow-blind? What the hell was that? What exactly are we chasing here?
 
@@ -2214,12 +2202,6 @@ Name Day's blade lands right in time, stopping the hand reaching for the vessel.
 
 **Name Day:** \*Čабля.
 
-***
-
-COMBAT:
-
-***
-
 Careful now, gentlemen—you might be biting off more than you can chew.
 
 Pfft ... Nice try. That little trick won't earn you a single coin in the hat, let alone a scare.
@@ -2673,12 +2655,6 @@ Almost like she's trying to convince herself, she nods twice in a row and makes 
 
 A question rises up in her, just below the surface. How can she be sure? She chooses not to ask.
 
-***
-
-COMBAT:
-
-***
-
 You seriously think some no-name circus performer can pull off something this important?
 
 I know they have their reasons to doubt, but like it or not, this is my job now.
@@ -3081,12 +3057,6 @@ She doesn't look up and never reaches for the disk. She's made up her mind.
 **Pointer:** I won't take it, and I won't submit this petition for you. I can't stand by and let you kill yourselves.
 
 **Pointer:** I'm done. I quit.
-
-***
-
-COMBAT:
-
-***
 
 Miss Kiperina, your coordination training is about to commence. Perform the designated actions according to the guidance. Your performance will be evaluated accordingly.
 
@@ -3559,12 +3529,6 @@ Several minutes pass, then Windsong gasps.
 **Windsong:** Sorry, Ulrich, do you mind walking me back?
 
 **Windsong:** By the way, you didn't answer whether you'll be at Hissabeth's experiment.
-
-***
-
-COMBAT:
-
-***
 
 Perhaps even the stars in the cosmos have songs to sing, too.
 
@@ -4121,12 +4085,6 @@ Everyone standing here has a reason to keep going—reasons strong enough to cha
 
 In other words, no one here knows the real answer.
 
-***
-
-COMBAT:
-
-***
-
 Everyone, listen up. It's time to pull out.
 
 ***
@@ -4401,12 +4359,6 @@ So, she looks for comfort in steady, familiar routines.
 One, two, three.
 
 She finishes her count silently. Right on cue, the blast doors slide open.
-
-***
-
-COMBAT:
-
-***
 
 I'm going to perform better in this simulation than ever before.
 
@@ -4787,12 +4739,6 @@ The wild dogs, drawn by the faint scent of blood, arrive to enjoy a feast.
 **Pointer:** Well, that's a security risk.
 
 She calculates the best angle for a clean attack and starts to move.
-
-***
-
-COMBAT:
-
-***
 
 Surely those keen little noses of yours should've smelled the rain coming by now? Off you go now, pups.
 
@@ -5302,12 +5248,6 @@ Out of one, two is born; out of two, three; out of three, everything.
 It all started from an atom.
 
 Your entire life story is in there.
-
-***
-
-COMBAT:
-
-***
 
 Warning! Unknown danger! Please contact ground control! Please contact ground control!
 

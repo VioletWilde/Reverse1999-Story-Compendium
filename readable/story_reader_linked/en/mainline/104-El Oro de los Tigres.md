@@ -40,7 +40,7 @@
 <a id="episode-10401"></a>
 ## 10401 · An Old Umbrella
 
-> You've had it before. The silent, old and familiar black.
+> 1913/8/26 06:11 · You've had it before. The silent, old and familiar black.
 
 <!-- reader-body:start -->
 <strong>Druvis Ⅲ:</strong> ...!
@@ -209,7 +209,7 @@ From the France branch
 <a id="episode-10402"></a>
 ## 10402 · The Outsider
 
-> Under the bricks and stones, few plants can vegetate here.
+> 1913/8/26 12:05 · Under the bricks and stones, few plants can vegetate here.
 
 <!-- reader-body:start -->
 <strong>Foundation Staff:</strong> Ms. Druvis, we are waiting for your response.
@@ -322,7 +322,7 @@ SPDM Library
 <a id="episode-10403"></a>
 ## 10403 · A Coat Rack
 
-> Hopping and bouncing, it marches forward with the pride of an alchemist and the manner of a lady.
+> 1913/8/27 17:30 · Hopping and bouncing, it marches forward with the pride of an alchemist and the manner of a lady.
 
 <!-- reader-body:start -->
 Lobby, St. Foundation
@@ -511,12 +511,6 @@ Guest Room, St. Foundation
 
 <strong>Sotheby:</strong> Bodyguards! Bodyguards!!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Guard I:</strong> A-achoo ...!
 
 <em>The potion Sotheby smashes on the floor has taken effect; the guard is deeply troubled by the sneezes one after another.</em>
@@ -572,12 +566,21 @@ The Sun Also Rises
 
 ???: Take the microscope with you and dig into the rotten history of those poor little things!
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Title** · The Sun Will Continue to Rise
+
+> **Choice** · These stupid commas!
+
+</details>
+
 ---
 
 <a id="episode-10404"></a>
 ## 10404 · Raise A Glass!
 
-> See, we are all experts in Vodka.
+> 1913/8/28 14:30 · See, we are all experts in Vodka.
 
 <!-- reader-body:start -->
 Laplace Rehabilitation Center
@@ -615,12 +618,6 @@ Laplace Rehabilitation Center
 <strong>Lilya:</strong> Hmm ... close enough. Ready to fight.
 
 <em>Lilya signs her name on the paper.</em>
-
-***
-
-COMBAT:
-
-***
 
 <strong>Lilya:</strong> That's it? Boring.
 
@@ -806,7 +803,7 @@ I think I am going to enjoy working here.
 <a id="episode-10405"></a>
 ## 10405 · In the Castle
 
-> Harder than the sands, warmer than the stones. Another shelter that you can count on.
+> 1913/8/31 09:45 · Harder than the sands, warmer than the stones. Another shelter that you can count on.
 
 <!-- reader-body:start -->
 Guest Room, St. Foundation
@@ -937,12 +934,6 @@ Guest Room, St. Foundation
 
 <strong>Sotheby:</strong> Come on! Try and catch me again if you can!
 
-***
-
-COMBAT:
-
-***
-
 <em>The woods always welcome their friends to come under their shelter while keep out the ill-intentioned. This has been their way in the past, and it will stay the same in the future.</em>
 
 ***
@@ -953,7 +944,7 @@ COMBAT:
 <a id="episode-10406"></a>
 ## 10406 · The Forest Express
 
-> To welcome the unexpected good luck, clean your chimney so it won't get stuck.
+> 1913/8/31 11:22 · To welcome the unexpected good luck, clean your chimney so it won't get stuck.
 
 <!-- reader-body:start -->
 Guest Room, St. Foundation
@@ -1143,12 +1134,6 @@ Guest Room, St. Foundation
 <strong>Guard II:</strong> Watch out! Incoming!
 
 <strong>Guard I:</strong> Everyone, get ready to engage!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Projector Relay Controller
@@ -1166,7 +1151,7 @@ Following the hissing noise of machine, the screen lights up.
 <a id="episode-10407"></a>
 ## 10407 · The Pirate's Declaration
 
-> Don't cut off power so quick, silly! You missed that song.
+> 1913/8/31 16:00 · Don't cut off power so quick, silly! You missed that song.
 
 <!-- reader-body:start -->
 Lobby, St. Foundation
@@ -1365,7 +1350,7 @@ Puffed snack. CHEESE SURINAME TOAD JAM FLAVORED.
 <a id="episode-10408"></a>
 ## 10408 · Both Sides of the Table
 
-> Divide a circle into half, each curve has its own direction.
+> 1913/9/2 10:40 · Divide a circle into half, each curve has its own direction.
 
 <!-- reader-body:start -->
 The meeting room
@@ -1554,7 +1539,7 @@ A Ride on the Toboggan
 <a id="episode-10409"></a>
 ## 10409 · A Wandering Dog
 
-> Ears low, tail down, she sidles back to the shadow of the house.
+> 1913/9/2 13:50 · Ears low, tail down, she sidles back to the shadow of the house.
 
 <!-- reader-body:start -->
 <strong>Committee Member Ⅰ:</strong> We are on page 21, section 3.
@@ -1751,7 +1736,7 @@ The woods cannot shelter everyone. Some have to seek themselves a new home.
 <a id="episode-10410"></a>
 ## 10410 · Sailing at Night
 
-> I've seen you when we were two boards, side by side, drifting on the sea.
+> 1913/9/2 20:30 · I've seen you when we were two boards, side by side, drifting on the sea.
 
 <!-- reader-body:start -->
 Guest Room, St. Foundation
@@ -1801,12 +1786,6 @@ Guest Room, St. Foundation
 <strong>Matilda:</strong> Ugh ... Looks like you need a good lesson to understand why you shouldn't do this!
 
 <strong>Matilda:</strong> Wait and see. I'll let you know the consequence of messing with Ms. Matilda Bouanich!
-
-***
-
-COMBAT:
-
-***
 
 <em>The silver basin falls to the floor, knocking a shallow crater on it.</em>
 
@@ -2076,7 +2055,7 @@ Maybe it is a glimpse of what will happen in the future. Or it is just another s
 <a id="episode-10411"></a>
 ## 10411 · A Sweet APPLe
 
-> Sweet and juicy. Everyone wants to take a bite.
+> 1913/9/4 09:15 · Sweet and juicy. Everyone wants to take a bite.
 
 <!-- reader-body:start -->
 <strong>Z:</strong> Richard, tends to oppose.
@@ -2245,12 +2224,6 @@ Maybe it is a glimpse of what will happen in the future. Or it is just another s
 
 <strong>Sotheby:</strong> Ms. Druvis, let's help out right away!
 
-***
-
-COMBAT:
-
-***
-
 <strong>APPLe:</strong> \*sighs\* ... This APPLe is deeply grateful for what you've done.
 
 <strong>APPLe:</strong> I almost thought I was caught in a nightmare. This APPLe has never seen so many moths.
@@ -2393,7 +2366,7 @@ The gear set includes a carbon fishing rod with woolen core, a foldable rubber f
 <a id="episode-10412"></a>
 ## 10412 · A Letter
 
-> Its creases and folds are smoothened carefully. The writer's seriousness and sincerity could be read between the lines.
+> 1913/9/10 15:00 · Its creases and folds are smoothened carefully. The writer's seriousness and sincerity could be read between the lines.
 
 <!-- reader-body:start -->
 <em>Committee member Pedra walks out of the changing room.</em>
@@ -2606,7 +2579,7 @@ aluminium wares;
 <a id="episode-10413"></a>
 ## 10413 · Flashing Red
 
-> Sharp and glaring. I can tell it's the color of warning.
+> 1913/9/13 16:28 · Sharp and glaring. I can tell it's the color of warning.
 
 <!-- reader-body:start -->
 <strong>Lilya:</strong> Oh. You're also here?
@@ -2696,12 +2669,6 @@ aluminium wares;
 <strong>Lilya:</strong> Don't fail me, top student.
 
 <em>The helmet has cut off their vital fluids and diverted them to a pre-programmed battlefield. The operators' vision is about to change ...</em>
-
-***
-
-COMBAT:      …
-
-***
 
 <strong>Sonetto:</strong> \*breathing out\* ... I am ... exhausted.
 
@@ -2827,7 +2794,7 @@ COMBAT:      …
 <a id="episode-10414"></a>
 ## 10414 · All-or-Nothing
 
-> The good news is, 10 more moves to go.
+> 1913/9/16 10:10 · The good news is, 10 more moves to go.
 
 <!-- reader-body:start -->
 <strong>Delegate:</strong> We are falling behind even further. A vote or two won't help us turn this around ...
@@ -2984,7 +2951,7 @@ Legwork
 <a id="episode-10415"></a>
 ## 10415 · From the Ashes
 
-> Be burnt, be torn, be hidden in the corner, then be pecked up by a bird.
+> 1913/9/18 14:55 · Be burnt, be torn, be hidden in the corner, then be pecked up by a bird.
 
 <!-- reader-body:start -->
 <strong>Follower I:</strong> Best wishes for the upcoming victory!
@@ -3109,7 +3076,7 @@ Legwork
 <a id="episode-10416"></a>
 ## 10416 · Contact Point
 
-> Friendship first, my friend.
+> 1913/9/20 18:42 · Friendship first, my friend.
 
 <!-- reader-body:start -->
 <em>Unlike the other days, Constantine isn't by her desk today.</em>
@@ -3175,12 +3142,6 @@ Sports Field of the SPDM
 <strong>Committee Member Ⅱ:</strong> Serve it, Madam Z.
 
 <strong>Committee Member Ⅱ:</strong> Let's compete.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Committee Member Ⅱ:</strong> Hahaha ...! Backhand chop? Great, great.
 
@@ -3320,7 +3281,7 @@ You received applause and admiration.
 <a id="episode-10417"></a>
 ## 10417 · Echoes in the Dark
 
-> A sentence falls down in to a cave, and breaks into countless words.
+> 1913/9/26 17:45 · A sentence falls down in to a cave, and breaks into countless words.
 
 <!-- reader-body:start -->
 <em>Days later</em>
@@ -3547,7 +3508,7 @@ Dances with Fire
 <a id="episode-10418"></a>
 ## 10418 · Road of a Puppy
 
-> Footprints. Muddy, determined footprints in lines on the white marble floor are easily recognizable.
+> 1913/9/30 11:02 · Footprints. Muddy, determined footprints in lines on the white marble floor are easily recognizable.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> As witness?
@@ -3655,12 +3616,6 @@ The meeting room
 <strong>Special Prosecutor:</strong> Three defeats in the debate of one side will end the duel.
 
 <strong>Special Prosecutor:</strong> You have the floor now.
-
-***
-
-COMBAT:
-
-***
 
 <em>I have decades of historical materials of the office and know it better than anyone else.</em>
 
@@ -3822,7 +3777,7 @@ I trust myself, that I have encountered such whiteness before, sometime, somewhe
 <a id="episode-10419"></a>
 ## 10419 · A Corner of the Board
 
-> After a life-long moment of waiting, two pieces are carefully placed here.
+> 1913/10/6 09:30 · After a life-long moment of waiting, two pieces are carefully placed here.
 
 <!-- reader-body:start -->
 <strong>Constantine:</strong> I was told you have something important to share?
@@ -3966,12 +3921,19 @@ Article 15 In 10 days after the debate starts, both parties involved will be all
 
 Article 20 The filibuster is a special legislative process established for controversial issues. Any bill being put through the filibuster process will require two thirds of the votes of the Committee members' to pass. The Supreme Court will determine the bills which has less than two thirds of the votes to be repealed.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Title** · Interpretation of the Supreme Court concerning Some Issues on the Use of Filibusters
+
+</details>
+
 ---
 
 <a id="episode-10420"></a>
 ## 10420 · Picnic on the Lawn
 
-> Ham, bread and drink ... I assume they taste much better than critters.
+> 1913/10/6 10:11 · Ham, bread and drink ... I assume they taste much better than critters.
 
 <!-- reader-body:start -->
 <strong>Regulus:</strong> Ah ...
@@ -4069,12 +4031,6 @@ Article 20 The filibuster is a special legislative process established for contr
 <strong>Regulus:</strong> Come and help!
 
 <strong>APPLe:</strong> Hold on, Captain! We're coming!
-
-***
-
-COMBAT:      …
-
-***
 
 <strong>Regulus:</strong> Oooh ... Are they really all inedible?
 
@@ -4298,7 +4254,7 @@ Outside the Spotlight
 <a id="episode-10421"></a>
 ## 10421 · Good Weather
 
-> The sunlight shed on our face — we've never been so close to the clouds.
+> 1913/10/6 12:00 · The sunlight shed on our face — we've never been so close to the clouds.
 
 <!-- reader-body:start -->
 <strong>Chairwoman:</strong> Final round of the vote.
@@ -4360,12 +4316,6 @@ Outside the Spotlight
 <strong>Senior Guard:</strong> Capture the intruder!
 
 <strong>Lilya:</strong> Hahaha! Bring it on! Let me have my dear long-lost real fight!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Lilya:</strong> Heh ... heh heh ... hahaha ...
 
@@ -4455,7 +4405,7 @@ Written by: John Greymirror Brown
 <a id="episode-10422"></a>
 ## 10422 · Returning Birds
 
-> Welcome back to your warm nest. Welcome back to a good ending.
+> 1913/10/6 14:00 · Welcome back to your warm nest. Welcome back to a good ending.
 
 <!-- reader-body:start -->
 <strong>Lilya:</strong> How do you feel?
@@ -4694,7 +4644,7 @@ It's again the brave young dog. Loyal and gutsy, it walks among the hearts of go
 <a id="episode-10423"></a>
 ## 10423 · Old Days Once More
 
-> Perhaps whipping cream only belongs to the past. Nowadays, they are soft and light, so unfamiliar.
+> 1913/10/10 17:49 · Perhaps whipping cream only belongs to the past. Nowadays, they are soft and light, so unfamiliar.
 
 <!-- reader-body:start -->
 <em>This is the end. Everything has been settled.</em>

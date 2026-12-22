@@ -143,17 +143,11 @@ An electric fan oscillates back and forth, attempting in vain to blow away the h
 
 Reed rests on a bamboo chair, her hand finding the mouse in a familiar motion.
 
-**OneWithFlow · 10:21:22**
-
-www.liushuiwuya.slhd
+**1 · OneWithFlow · 10:21:22**
 
 So? Did you find what was mentioned in the rhyme I sent you?
 
-IP: 114.104.153.\*\*\*
-
-**Reedit · 10:24:54**
-
-www.liushuiwuya.slhd
+**2 · Reedit · 10:24:54 · Reply to 13402101#1**
 
 > **OneWithFlow**
 >
@@ -162,11 +156,7 @@ www.liushuiwuya.slhd
 Yeah, the county annals are a solid lead! But I'm still not sure about the Method of Longevity... 555
 Wanna meet IRL? Can't wait to hear the rest of your intel~ (^\_^)
 
-IP: 183.6.68.\*\*\*
-
-**OneWithFlow · 10:26:31**
-
-www.liushuiwuya.slhd
+**3 · OneWithFlow · 10:26:31 · Reply to 13402101#2**
 
 > **Reedit**
 >
@@ -176,59 +166,29 @@ www.liushuiwuya.slhd
 Sure. Seeing = believing, right?
 Come to Huanzhou. I'll send the address when you get here along with snacks & inn spots. (But hey, if your article gets published, you owe me BIG.)
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 11:01:32**
-
-www.liushuiwuya.slhd
+**4 · Reedit · 11:01:32**
 
 Hey, I'm in Huanzhou already.
 
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 11:04:11**
-
-www.liushuiwuya.slhd
+**5 · OneWithFlow · 11:04:11**
 
 Wow, you're fast. Seems you could use a break. Go to Dongmen Street and try Grandma Wang's clear soup—classic Huanzhou sweet.
 Can't promise she's still there though ... Her stall was packed last time I went, but that was ages ago.
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 11:09:14**
-
-www.liushuiwuya.slhd
+**6 · Reedit · 11:09:14**
 
 Thx, but I'm racing the clock here. (\>\_\<)
 Can we meet before it gets dark? At the stall you mentioned.
 I'm easy to spot: green hair, glasses, a bunch of bags, and a notebook.
 
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 11:15:45**
-
-www.liushuiwuya.slhd
+**7 · OneWithFlow · 11:15:45**
 
 Alright, but not at the stall. Follow this: enter the county through the northern custom house, head east past the Great Buddha Temple, keep straight until you hit Zhang's Pharmacy, then turn south and walk on to the paifang.
 You'll find Jin's Well under the second tree. I'll see you there.
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 11:17:33**
-
-www.liushuiwuya.slhd
+**8 · Reedit · 11:17:33**
 
 On my way!
-
-No more messages. Please exit.
-
-IP: 114.104.145.\*\*
 
 Endless Stream BBS
 
@@ -315,62 +275,36 @@ For a moment, the approaching deadline and her still blank pages seem like a fre
 
 **Any travel guides to Zhu County?**
 
-**Reedit · 23:34:05**
-
-www.liushuiwuya.slhd
+**1 · Reedit · 23:34:05**
 
 Hi everyone! I'll be visiting Zhu County soon. Any recommendations for scenic spots, local snacks, or arcane lore worth checking out? (^\_^)
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_001.webp)
 
-IP: 183.6.68.\*\*\*
-
-**FragrantRice · 23:49:32**
-
-www.liushuiwuya.slhd
+**2 · FragrantRice · 23:49:32**
 
 Welcome to Zhu County!
 Come check out my dessert stall—it's just north of the custom house.
 I'll give you a discount!
 
-IP: 60.172.91.\*\*\*
-
-**feelin\_blue · 09:11:31**
-
-www.liushuiwuya.slhd
+**3 · feelin\_blue · 09:11:31**
 
 That signature—are you from UTTU? Zhu County's moving up in the world! You should check out the ancient city wall. It's remarkably well preserved.
 
-IP: 113.111.7.\*\*\*
-
-**shqj3744 · 09:46:01**
-
-www.liushuiwuya.slhd
+**4 · shqj3744 · 09:46:01**
 
 Speaking of which, don't go to Kangle Pedestrian Street at night. Don't say I didn't warn you.
 
-IP: 60.172.97.\*\*\*
-
-**when-pigs-fly · 10:10:53**
-
-www.liushuiwuya.slhd
+**5 · when-pigs-fly · 10:10:53**
 
 Or what? You'll stuff yourself till your belly bursts?
 
-IP: 124.135.26.\*\*
-
-**Reedit · 21:19:30**
-
-www.liushuiwuya.slhd
+**6 · Reedit · 21:19:30**
 
 By the way, does anyone here know wind-related arcane skills? I've been walking around, and the airflow in a lot of places feels ... sluggish.
 Did anyone else notice this? Is there a story behind it?
 
-IP: 114.104.145.\*\*
-
-**internet\_way\_too\_slow · 10:28:02**
-
-www.liushuiwuya.slhd
+**7 · internet\_way\_too\_slow · 10:28:02 · Reply to 1340202#6**
 
 > **Reedit**
 >
@@ -380,11 +314,7 @@ www.liushuiwuya.slhd
 I don't know much about arcane skills, but my family once hired a feng shui consultant when we were looking to buy a storefront on Renmin West Road. He said the Qi nearby was stagnant, and that we'd need a real master to fix it.
 Would you happen to be a master, OP? Want to come take a look?
 
-IP: 114.97.32.\*\*\*
-
-**Reedit · 12:32:40**
-
-www.liushuiwuya.slhd
+**8 · Reedit · 12:32:40 · Reply to 1340202#7**
 
 > **internet\_way\_too\_slow**
 >
@@ -393,18 +323,10 @@ www.liushuiwuya.slhd
 
 LOL, thanks! But I don't actually do feng shui readings—I just use related arcane skills for work! (^\_^)
 
-IP: 114.104.145.\*\*
-
-**CloudyHermit · 19:57:42**
-
-www.liushuiwuya.slhd
+**9 · CloudyHermit · 19:57:42**
 
 OP's talking a load of nonsense. Zhu County is a place where wind gathers and Qi pools—one of the best feng shui locations in the whole country!
 That's why it's thrived since ancient times!
-
-No more messages. Please exit.
-
-IP: 36.6.40.\*
 
 <details>
 <summary>Client transcript</summary>
@@ -442,86 +364,44 @@ IP: 36.6.40.\*
 > She spreads her leaves and follows the flow of air.
 
 <!-- reader-body:start -->
-**Reedit · 11:17:33**
-
-www.liushuiwuya.slhd
+**1 · Reedit · 11:17:33**
 
 On my way!
 
-Tap the chat box to reply.
-
-IP: 114.104.145.\*\*
-
-**Reedit · 15:32:38**
-
-www.liushuiwuya.slhd
+**2 · Reedit · 15:32:38**
 
 Hey, I searched the entire county and asked loads of elders about Jin's Well and Grandma Wang's dessert, but no one's heard of them. 555
 You got any worries about meeting up? Please let me know if there's anything I can do. I really need to meet you in person. (\>\_\<)
 
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 15:35:43**
-
-www.liushuiwuya.slhd
+**3 · OneWithFlow · 15:35:43**
 
 Sorry, but I can't do that.
 Maybe try the old gate. That likely hasn't changed much. You'll know if I'm lying when you get there.
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 15:36:34**
-
-www.liushuiwuya.slhd
+**4 · Reedit · 15:36:34**
 
 Why there? And could you please give me more details? Otherwise, I'm not sure I can trust you anymore.
 
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 15:42:50**
-
-www.liushuiwuya.slhd
+**5 · OneWithFlow · 15:42:50**
 
 You can read the flow of Qi, can't you? I saw you use the wind to contact your friends.
 Great to finally find another Qi reader. Perhaps destiny guided us to each other!
 So, the thing is, I need a Qi reader to untie the wind knots in the county for me. I wish I could let you start with an easy one, but it seems I don't have a choice.
 There's a wind knot at the old gate. Untie it and I'll come find you.
 
-IP: 114.104.153.\*\*\*
-
-**OneWithFlow · 15:45:05**
-
-www.liushuiwuya.slhd
+**6 · OneWithFlow · 15:45:05**
 
 I have to go. I've said too much and may have drawn unnecessary attention.
 Be careful. I'll talk to you later.
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 15:46:59**
-
-www.liushuiwuya.slhd
+**7 · Reedit · 15:46:59**
 
 A wind knot? How did you know I contacted my friends?
 Have you been spying on me?
 
-Please try refreshing before you reply.
-
-IP: 114.104.145.\*\*
-
-**Reedit · 15:49:33**
-
-www.liushuiwuya.slhd
+**8 · Reedit · 15:49:33**
 
 Are you still there?
-
-No more messages. Please exit.
-
-IP: 114.104.145.\*\*
 
 Reed shoots up from her seat. The storekeeper, half-startled, looks over to her.
 
@@ -613,12 +493,6 @@ Something warm and heavy presses against her leg, letting out a cry like a baby.
 
 She looks down, shocked. A bike bell rings behind her.
 
-***
-
-COMBAT:
-
-***
-
 Huh ... these look like regular Carbuncles that've adapted to the local culture.
 
 How'd they mimic the baby cry? I've never read anything about that in the Carbuncle encyclopedia.
@@ -686,9 +560,7 @@ The wind sweeps her up and pulls her toward the voice, then stops and plummets.
 
 **Worried about this forum's future!**
 
-**silent\_snowfall · 20:34:59**
-
-www.liushuiwuya.slhd
+**1 · silent\_snowfall · 20:34:59**
 
 Something's been going on with Endless Stream lately, and I need to get this off my chest. I'm an old-timer here—been around since '92, back when the site first launched and you still had to queue up for a dial-up connection. Then in '94, L decided (he wasn't even the admin yet, haha) to upgrade the forum to what it is today. I was so excited I pulled an all-nighter helping him get it done. Now, even though I stepped down as a mod a while back, I still talk a lot with active users like wa, Wanderer, and Cloud, and I stay involved in all kinds of forum business. After a lot of thought, I've finally decided to write this post.
 
@@ -698,33 +570,17 @@ Second, the people. Internet forums today are what the agora was to ancient Gree
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_002.webp)
 
-IP: 218.23.157.\*\*\*
-
-**Small-Mule-8148 · 20:35:44**
-
-www.liushuiwuya.slhd
+**2 · Small-Mule-8148 · 20:35:44**
 
 Well said!
 
-IP: 114.104.153.\*\*\*
-
-**silent\_snowfall · 23:00:21**
-
-www.liushuiwuya.slhd
+**3 · silent\_snowfall · 23:00:21**
 
 You're just someone's alt, aren't you?
 
-IP: 218.23.157.\*\*\*
-
-**wa666666 · 04:03:20**
-
-www.liushuiwuya.slhd
+**4 · wa666666 · 04:03:20**
 
 Bumping this. I've watched this forum grow from the start—of course I want to see it keep getting better.
-
-No more messages. Please exit.
-
-IP: 36.32.238.\*\*\*
 
 ### Trail · Strange News
 
@@ -732,9 +588,7 @@ IP: 36.32.238.\*\*\*
 
 **Please Be Kind to Animals!**
 
-**EZ\_BreeZ · 17:09:22**
-
-www.liushuiwuya.slhd
+**1 · EZ\_BreeZ · 17:09:22**
 
 I walked past the stadium today and noticed the woods out back have been fenced off with sheet metal. Someone told me it's a construction site now. I used to pick pinecones there with my classmates when I was a kid. Seeing it like that got me feeling a little sentimental, so I wanted to share a true story from my family.
 \<br\>My great-grandfather was a traveling merchant when he was young—he only came home for the New Year. One winter, heavy snowfall buried the roads. He couldn't tell which direction was which. By the time he'd eaten through all his rations, he still hadn't found the main road. He figured that was it for him: time to hide his goods in a thicket, then try to find some way to get word to his family. But just then, a chipmunk darted out of the brush, chattered at him a few times, and took off running.
@@ -744,33 +598,17 @@ I walked past the stadium today and noticed the woods out back have been fenced 
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_003.webp)
 
-IP: 39.137.59.\*\*\*
-
-**li555555555 · 19:37:03**
-
-www.liushuiwuya.slhd
+**2 · li555555555 · 19:37:03**
 
 All things truly do have spirits. Who knows—maybe the next commenter will be an arcane chipmunk in disguise!
 
-IP: 218.2.139.\*
-
-**alvin-simon-and-theo · 19:39:55**
-
-www.liushuiwuya.slhd
+**3 · alvin-simon-and-theo · 19:39:55**
 
 Wait, how did you know?!
 
-IP: 58.243.177.\*\*\*
-
-**sdfbf · 19:46:27**
-
-www.liushuiwuya.slhd
+**4 · sdfbf · 19:46:27**
 
 Hold on—I actually found a pile of almonds in the woods once. Every single one was perfectly plump. So that's what was going on?!
-
-No more messages. Please exit.
-
-IP: 36.57.83.\*\*\*
 
 
 ---
@@ -959,12 +797,6 @@ Under the bell's power, the man transforms into a large yellow dog, its features
 
 **Paper Heron:** Show me what you've got.
 
-***
-
-COMBAT:
-
-***
-
 Stop there! No violence at the gate!
 
 Oh? Lend us a hand, eh?
@@ -1040,9 +872,7 @@ She thinks of the calendar in her notebook. Over three hundred boxes, two-thirds
 
 **All Things Qi (4) —20-Year Fengshui Master Shares Authentic Teachings. Easy Practice for Everyone!**
 
-**CloudyHermit · 12:34:09**
-
-www.liushuiwuya.slhd
+**1 · CloudyHermit · 12:34:09**
 
 Last time, we talked about how Qi is the fundamental substance behind all things with form—solid, liquid, or gas. The gathering and dispersal of Qi within matter is what drives the creation and dissolution of physical things. But how does this process actually work? This time, let's dig into how Qi transforms!
 In fact, Qi is always in flux, just like the seasons—spring gives way to autumn, and the cycle never stops. You've all learned the 24 Solar Terms song in school, right? Each solar term is divided into three pentads, which means the climate shifts 72 times in a single year. Sound like a familiar number? That's exactly how many transformations Sun Wukong can perform!
@@ -1052,25 +882,13 @@ How exactly do you regulate your own Qi? Stay tuned for the next post! I'm typin
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_004.webp)
 
-IP: 36.6.40.\*
-
-**mei-flower-road · 12:35:43**
-
-www.liushuiwuya.slhd
+**2 · mei-flower-road · 12:35:43**
 
 Great read!
 
-IP: 114.104.153.\*\*\*
-
-**Rebellious-Orange · 12:50:20**
-
-www.liushuiwuya.slhd
+**3 · Rebellious-Orange · 12:50:20**
 
 So based on your last post, sunlight, flames, and even electric currents are all manifestations of Qi. Does that mean if we learn to regulate Qi, we can control electricity and get free internet? LOL
-
-No more messages. Please exit.
-
-IP: 1.87.221.\*\*\*
 
 
 ---
@@ -1081,70 +899,38 @@ IP: 1.87.221.\*\*\*
 > They turn their heads as the first leaf flutters to the ground.
 
 <!-- reader-body:start -->
-**Reedit · 15:49:33**
-
-www.liushuiwuya.slhd
+**1 · Reedit · 15:49:33**
 
 Are you still there?
 
-Tap the chat box to reply.
-
-IP: 114.104.145.\*\*
-
-**Reedit · 20:11:19**
-
-www.liushuiwuya.slhd
+**2 · Reedit · 20:11:19**
 
 Who are you? Why are you telling me all this?
 Whose memory did I see in the knot? Was it yours?
 You said you had the Method of Longevity ... Is it hidden in this memory?
 I untied the knot like you said. Can we meet now? (^\_^)
 
-Refresh to check for new messages.
-
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 20:14:43**
-
-www.liushuiwuya.slhd
+**3 · OneWithFlow · 20:14:43**
 
 I'm not obligated to answer your questions, but I can assure you I have the Method of Longevity.
 If you want it, untie all the knots in the town. I'll give it to you in return; you have my word.
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 20:17:27**
-
-www.liushuiwuya.slhd
+**4 · Reedit · 20:17:27**
 
 What? That's not what we agreed.
 And how did you know about UTTU's network? Why do you want me to untie all the knots?
 Please explain all this. How can I make a deal with someone I don't trust?
 
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 20:24:34**
-
-www.liushuiwuya.slhd
+**5 · OneWithFlow · 20:24:34**
 
 You make me laugh.
 "Rough winds do shake the darling buds of May, and summer's lease hath all too short a date."
 It's almost autumn, isn't it?
 How much time do you have left?
 
-IP: 114.104.153.\*\*\*
-
-**OneWithFlow · 20:26:04**
-
-www.liushuiwuya.slhd
+**6 · OneWithFlow · 20:26:04**
 
 You must understand that this benefits us both.
-
-No more messages. Please exit.
-
-IP: 114.104.153.\*\*\*
 
 Inn, Zhu County
 
@@ -1311,9 +1097,7 @@ Her thoughts sink first, spreading like roots digging into the earth. Then, a nu
 
 **\[Recruiting\] Urgent: Stilted Parade Needs Substitute. Locals Preferred!**
 
-**Wangmei\_Village\_Long · 10:17:49**
-
-www.liushuiwuya.slhd
+**1 · Wangmei\_Village\_Long · 10:17:49**
 
 Interested in the ritual of banishing evil and praying for a bountiful year?
 Ever dreamed of turning heads in a gorgeous traditional costume?
@@ -1323,42 +1107,22 @@ If you're interested, come find me at the open ground in front of the Wangmei Vi
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_005.webp)
 
-IP: 58.242.16.\*\*\*
-
-**boundless\_sky · 10:22:31**
-
-www.liushuiwuya.slhd
+**2 · boundless\_sky · 10:22:31**
 
 Can I ask where the original White Horse Warriors went ...? I heard they got into a huge fight with the Red Horse performers that day.
 
-IP: 39.134.130.\*\*\*
-
-**Bonsai-Wholesale-1847 · 15:36:08**
-
-www.liushuiwuya.slhd
+**3 · Bonsai-Wholesale-1847 · 15:36:08**
 
 What are you performing as this year?
 Can I play Bao Sanniang?
 
-IP: 60.172.104.\*\*
-
-**SpringInBloom · 15:57:30**
-
-www.liushuiwuya.slhd
+**4 · SpringInBloom · 15:57:30**
 
 Walking on stilts I can handle. But I heard you also have to put on armor while on the stilts, and wave command flags on top of that. That's way too hard.
 
-IP: 114.104.153.\*\*\*
-
-**duck\_rabbit\_problem · 18:16:05**
-
-www.liushuiwuya.slhd
+**5 · duck\_rabbit\_problem · 18:16:05**
 
 Can I come just to see Brother Long in action? ^o^
-
-No more messages. Please exit.
-
-IP: 218.26.79.\*
 
 
 ---
@@ -1689,12 +1453,6 @@ Her feet begin to stamp like war drums. The other Yao watch, then look at one an
 
 As they round the mouth of the alley, the parade vanishes as quickly as it appeared. The chanting music fades like smoke in the air.
 
-***
-
-COMBAT:
-
-***
-
 **Paper Heron:** Mayfly? Can you hear me? You were caught in the parade's illusion. I had to lead you away.
 
 **Mayfly:** I-I'm alright now. Those Yao—they're seeking longevity.
@@ -1929,12 +1687,6 @@ In a flash, Paper Heron stands amidst a newly formed ring of elm-leaf blades.
 
 **Paper Heron:** Oops! Should've been more careful.
 
-***
-
-COMBAT:
-
-***
-
 **Paper Heron:** Huff, huff. You surely can run, officer.
 
 **Cheng Heguang:** \*panting\*
@@ -2090,39 +1842,25 @@ The warm orange light of sunset bathes Zhu County. Against the busy evening traf
 
 **4. Bureaucratic System**
 
-**Dove-of-Peace · 19:40:48**
-
-www.liushuiwuya.slhd
+**1 · Dove-of-Peace · 19:40:48**
 
 4.3.2 Commander
 A commander was charged with the protection of a single city or fortress. Stationed at the city garrison, he commanded the local constables and answered to the Corps Leader and the Provincial Governor. The commander managed all military affairs within his city, including provisions, pay, and the administration of garrison farmland. Huanzhou frequently encountered trouble from Yaos, so the commander bore an additional duty: Yao disaster mitigation. This meant keeping them from infiltrating the county and stamping out any that caused trouble in the countryside. Working with the local soldiers, the commander investigated Yao-related incidents, arrested those who damaged farmland, and exterminated any violent Yao.
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_006.webp)
 
-IP: 114.253.103.\*
-
-**Dove-of-Peace · 19:58:24**
-
-www.liushuiwuya.slhd
+**2 · Dove-of-Peace · 19:58:24**
 
 4.5.1 Constable
 Patrol Bureaus were typically established in county towns and at key roads and river crossings. They answered to the local magistrate and the commander, and they followed military dispatch orders.
 The head of a Patrol Bureau was the chief constable, a rank of the lowest ninth grade. The constable led a force of archer-conscripts drawn from local farmers. His primary duties were interrogating travelers, apprehending bandits, and guarding against Yao. The rank of constable was a humble one—most were promoted from minor clerks, as scholars and degree holders considered the post beneath them. Performance reviews were held every three years, with a full evaluation at nine. The standards were harsh, and promotions were rare.
 
-IP: 114.253.103.\*
-
-**asdfwow · 22:34:54**
-
-www.liushuiwuya.slhd
+**3 · asdfwow · 22:34:54**
 
 This is exactly what I need for my grad school entrance exam!!! Amazing!!!
 Thank you sooo much!!!!!!
 
-IP: 223.244.97.\*\*\*
-
-**Dove-of-Peace · 9:23:54**
-
-www.liushuiwuya.slhd
+**4 · Dove-of-Peace · 9:23:54 · Reply to 1340207#3**
 
 > **asdfwow**
 >
@@ -2131,17 +1869,9 @@ www.liushuiwuya.slhd
 
 You're welcome. Hope these help. Good luck on your exam! :)
 
-IP: 114.253.103.\*
-
-**Guest\_3276 · 21:34:12**
-
-www.liushuiwuya.slhd
+**5 · Guest\_3276 · 21:34:12**
 
 Impressive work, thanks for putting this together. What about the middle sections though?
-
-No more messages. Please exit.
-
-IP: 223.244.207.\*\*\*
 
 <details>
 <summary>Client transcript</summary>
@@ -2301,12 +2031,6 @@ Entranced by the sight, the procession sweeps Mayfly off her feet, carrying her 
 
 **Yang Wu:** Hey! No pushing! Over there! Keep the peace, or we'll keep it for you!
 
-***
-
-COMBAT:
-
-***
-
 Longevity ... Please grant it to me! Ah—
 
 Look at that Yao. Is it crying blood?
@@ -2465,29 +2189,17 @@ Before she can even finish her words, Reed has returned to her glowing screen.
 
 Reed takes a deep breath before typing the words she spent the night planning.
 
-**OneWithFlow · 20:26:04**
-
-www.liushuiwuya.slhd
+**1 · OneWithFlow · 20:26:04**
 
 You must understand that this benefits us both.
 
-Tap the chat box to reply.
-
-IP: 114.104.153.\*\*\*
-
-**Reedit · 08:04:12**
-
-www.liushuiwuya.slhd
+**2 · Reedit · 08:04:12 · Reply to 13402104#1**
 
 > **OneWithFlow**
 >
 > You must understand that this benefits us both.
 
 I know who you are.
-
-Try refreshing.
-
-IP: 114.104.145.\*\*
 
 The odd pace of the typing draws the storekeeper's attention.
 
@@ -2507,9 +2219,7 @@ It's only then that she notices that her whole arm has gone numb from the speed 
 
 The frantic typing resumes as soon as their conversation ends.
 
-**Reedit · 08:04:12**
-
-www.liushuiwuya.slhd
+**1 · Reedit · 08:04:12 · Reply to 13402104#1**
 
 > **OneWithFlow**
 >
@@ -2517,13 +2227,7 @@ www.liushuiwuya.slhd
 
 I know who you are.
 
-Tap the chat box to reply.
-
-IP: 114.104.145.\*\*
-
-**Reedit · 08:08:29**
-
-www.liushuiwuya.slhd
+**2 · Reedit · 08:08:29 · Reply to 13402104#1**
 
 > **OneWithFlow**
 >
@@ -2534,18 +2238,10 @@ As you can see, I can figure out the truth with or without your help.
 But, if you really want me to figure things out, why not just tell me what you know? (\>\_\<)
 It'll save us both the time and trouble.
 
-IP: 114.104.145.\*\*
-
-**OneWithFlow · 08:16:01**
-
-www.liushuiwuya.slhd
+**3 · OneWithFlow · 08:16:01**
 
 Bluffing doesn't work on me.
 But if you want to see me, come to the Mei tree in the old garden.
-
-No more messages. Please exit.
-
-IP: 114.104.153.\*\*\*
 
 Central Park, Zhu County
 
@@ -2908,9 +2604,7 @@ Master Rén replies with a solemn nod.
 
 **Help! I saw something using an arcane skill**
 
-**roaring-thunder · 19:42:51**
-
-www.liushuiwuya.slhd
+**1 · roaring-thunder · 19:42:51**
 
 We were cleaning out the family shrine today and found a set of nuo opera masks. My arcane skill lets me "see" things when I touch objects, so I went through them one by one. Here's what I got:
 
@@ -2926,37 +2620,21 @@ Do these images mean anything? Ideas?
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_007.webp)
 
-IP: 114.97.8.\*\*\*
-
-**Guest\_9031 · 19:59:07**
-
-www.liushuiwuya.slhd
+**2 · Guest\_9031 · 19:59:07**
 
 If you've got the names right, those all sound like Xiandao Beast masks. My guess? What you "saw" were the things they've eaten! LOL
 Excluding your uncle, of course~
 
-IP: 180.138.34.\*\*\*
-
-**Dove-of-Peace · 22:22:04**
-
-www.liushuiwuya.slhd
+**3 · Dove-of-Peace · 22:22:04**
 
 As far as I know, there are no records of Xiandao Beasts taking human form. The people you saw might be the Zhentong they were entrusted with? And if you couldn't see anyone ... maybe that means the Xiandao Beast has lost its Zhenzi for good.
 Just guessing though! Would you be willing to tell us more about your arcane skill?
 
-IP: 114.253.103.\*
-
-**CloudyHermit · 23:50:21**
-
-www.liushuiwuya.slhd
+**4 · CloudyHermit · 23:50:21**
 
 Your arcane skill is the real deal! Lanzhu gazing at the moon, Qiangliang with lightning—anyone who knows their stuff can tell from those two alone that you're not making it up.
 There are a lot of different accounts of what Lanzhu looks like, but few people know that Lanzhu is actually a rhinoceros. In folk legend, the rhino was a general sent down from the heavens—and that's why it loves to gaze at the moon, longing for someone to bring it home.
 They say Lanzhu's power can shake heaven and earth. A single roll of its body can trigger an earthquake. Back in the day, Fangxiangshi had to call upon the power of Dunzang, the God of Sheti, and wage a fierce battle before finally subduing it. But once subdued, Lanzhu just curled up underground and has been sleeping ever since. The laziest of all the Xiandao Beasts!
-
-No more messages. Please exit.
-
-IP: 36.6.40.\*
 
 ### Trail · Strange News
 
@@ -2964,51 +2642,29 @@ IP: 36.6.40.\*
 
 **\[Repost\] The World's Longest-Living Carp**
 
-**duck\_rabbit\_problem · 16:14:54**
-
-www.liushuiwuya.slhd
+**1 · duck\_rabbit\_problem · 16:14:54**
 
 Source: Wuzhong Online
 On the 9th of this month, a fisherman on Lake Taihu netted a South China carp weighing 189 jin and measuring 2.2 meters in length. Experts sampled its scales and determined that the fish is roughly 245 years old, making it the longest-lived carp on record. The local Water Environment Research Institute has purchased the carp from the fisherman and plans to release it back into the wild after further study.
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_008.webp)
 
-IP: 218.26.79.\*
-
-**Bonsai-Wholesale-2260 · 17:28:39**
-
-www.liushuiwuya.slhd
+**2 · Bonsai-Wholesale-2260 · 17:28:39**
 
 If it lived long enough, would it turn into a loong?
 
-IP: 60.172.104.\*\*
-
-**JohnDoe · 18:41:35**
-
-www.liushuiwuya.slhd
+**3 · JohnDoe · 18:41:35**
 
 Whoa! What a giant fish! Imagine the size of the pot you'd need to stew that thing.
 
-IP: 27.109.124.\*\*\*
-
-**CloudyHermit · 21:37:04**
-
-www.liushuiwuya.slhd
+**4 · CloudyHermit · 21:37:04**
 
 Carp are spiritual creatures, just like turtles, snakes, cats, and dogs. But this one must be something truly extraordinary—a spirit among spirits. It's likely found a method of cultivation, one that lets it sense the Way and even refine itself in accordance with the Way. That's how it's lived so long. If I'm not mistaken, when the experts release their findings, the patterns of its swimming will turn out to align with certain mathematical principles.
 So what is the Way? The Way is an infinite existence and the sum of all natural laws. "That which is above form is called the Way." The Way is the origin of all things. Everything takes the Way as its foundation, and the Way in turn manifests within them all. Check out my other post for more details!
 
-IP: 36.6.40.\*
-
-**Dad\_Bod\_Dad\_Mod · 23:33:32**
-
-www.liushuiwuya.slhd
+**5 · Dad\_Bod\_Dad\_Mod · 23:33:32**
 
 Really? That "Aliens in Sichuan" post was yours too, right?
-
-No more messages. Please exit.
-
-IP: 222.190.128.\*\*\*
 
 
 ---
@@ -3294,9 +2950,7 @@ He bows deeply, then straightens his posture.
 
 **The Rats in Critters Clash are Too Weak (Experts Only)**
 
-**zzrrrr · 3:45:24**
-
-www.liushuiwuya.slhd
+**1 · zzrrrr · 3:45:24**
 
 I'm a long-time fighting game player. Critters Clash is the hottest game right now, so I headed to the arcade to get a few rounds in.
 I started with the Turtle. Tons of HP, but the attacks are painfully slow and the damage is laughable—not exactly a character built for someone at my level. So I switched to the Rat. The moves looked flashy, and I figured it had to hit hard, so I challenged one guy to a 1v1. He ran the Black Dog, and a single strike knocked me down to half HP. Two hits and the match was over. Ten rounds, ten losses.
@@ -3305,42 +2959,22 @@ Haha, can anyone actually win a match with the Rat???
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_009.webp)
 
-IP: 220.180.202.\*
-
-**Guest\_4517 · 4:24:35**
-
-www.liushuiwuya.slhd
+**2 · Guest\_4517 · 4:24:35**
 
 Regular Yaos live just as long as their animal forms. The Rat's lifespan is only a few months—so naturally, its HP bar reflects that. Yaos aren't exactly common these days, so it's totally understandable that you didn't know.
 The game stays true to the lore while still balancing the numbers so the HP gaps don't become unplayable. Solid design, IMO.
 
-IP: 36.33.191.\*\*\*
-
-**Dad\_Bod\_Dad\_Mod · 4:37:15**
-
-www.liushuiwuya.slhd
+**3 · Dad\_Bod\_Dad\_Mod · 4:37:15**
 
 Haha, what a noob. You didn't even know how to chain your moves. No wonder you got stomped. With the Rat, input ↓A→↓↓→↓→D, cancel into →↘↓↙←↘→B. Do it properly and you've got an infinite combo.
 
-IP: 222.190.128.\*\*\*
-
-**zzrrrr · 4:41:56**
-
-www.liushuiwuya.slhd
+**4 · zzrrrr · 4:41:56**
 
 \[This reply has been deleted by a moderator.\]
 
-IP: 220.180.202.\*
-
-**uy8877\[moderator\] · 8:17:36**
-
-www.liushuiwuya.slhd
+**5 · uy8877\[moderator\] · 8:17:36**
 
 Please keep it civil. You've been banned for one month.
-
-No more messages. Please exit.
-
-IP: 220.179.121.\*
 
 
 ---
@@ -3576,9 +3210,7 @@ She looks over to Master Rén as she continues her lesson and resolves herself t
 
 **Anyone know about the White Horse School?**
 
-**boundless\_sky · 13:28:29**
-
-www.liushuiwuya.slhd
+**1 · boundless\_sky · 13:28:29**
 
 My friends, do you practice Qi?
 My grandma said that when her grandfather was young, everyone practiced Qi to develop their arcane skills. Over time, though, the Qi in the world grew thin, and the practice all but died out. Grandma is from Zhu County, and our family still has a little rhyme that was passed down. It opens with: "The White Horse School shows you the way to longevity. Let go worldly concerns and seek stillness." I've been curious about what this White Horse School actually is, but my grandma doesn't know either.
@@ -3586,19 +3218,11 @@ Any Zhu County folks out there who can shed some light?
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_010.webp)
 
-IP: 39.134.130.\*\*\*
-
-**Dove-of-Peace · 20:08:33**
-
-www.liushuiwuya.slhd
+**2 · Dove-of-Peace · 20:08:33**
 
 I went to the library and did some digging. It looks like the sect dates back to the late Tang Dynasty. Some Song Dynasty records mention that its members practiced Inner Alchemy and had a unique way to subdue "evil beasts." The process was apparently exhausting, and the sect needed considerable time to recover after each one.
 
-IP: 114.253.103.\*
-
-**boundless\_sky · 20:34:17**
-
-www.liushuiwuya.slhd
+**3 · boundless\_sky · 20:34:17 · Reply to 1340211#2**
 
 > **Dove-of-Peace**
 >
@@ -3606,11 +3230,7 @@ www.liushuiwuya.slhd
 
 Evil beasts? Could these be the legendary Xiandao Beasts? Several Zhenzi family lines have been lost, and their Xiandao Beasts have vanished along with them.
 
-IP: 39.134.130.\*\*\*
-
-**Dove-of-Peace · 18:11:44**
-
-www.liushuiwuya.slhd
+**4 · Dove-of-Peace · 18:11:44 · Reply to 1340211#3**
 
 > **boundless\_sky**
 >
@@ -3619,18 +3239,10 @@ www.liushuiwuya.slhd
 Hard to say. The White Horse School also shows up in records from the early Ming Dynasty. There were plenty of odes and poems written in its honor, and many officials donated money to build its temple ... Its leader even held an official post at one point. They were clearly held in high regard back then.
 But all of these records are clustered within just a few years. After that, the White Horse School seems to have faded. Official documents began emphasizing that its members should only focus on self-cultivation and stay out of worldly affairs. The final record comes from the \<i\>Huanzhou Prefectural Gazette\</i\>: "A great earthquake struck Huanzhou. Bandits raided the White Horse School, seeking longevity. Many perished on that mountain." What exactly happened will take more digging to uncover :)
 
-IP: 114.253.103.\*
-
-**roaring-thunder · 10:44:32**
-
-www.liushuiwuya.slhd
+**5 · roaring-thunder · 10:44:32**
 
 I'm from Zhu County and I've never heard of this. Sounds like something out of a wuxia novel.
 ##The road to preserving traditional culture is long##
-
-No more messages. Please exit.
-
-IP: 114.97.8.\*\*\*
 
 <details>
 <summary>Client transcript</summary>
@@ -3705,12 +3317,6 @@ He draws his blade and throws the door open. The constables pour into the small 
 **Cheng Heguang:** Hmph, quite the posture for a wanted suspect.
 
 **Cheng Heguang:** You're all under arrest. Seize them!
-
-***
-
-COMBAT:
-
-***
 
 **Prominent Local Merchant II:** This is outrageous! You jumped-up toll collector! How dare you lay your hands on us!
 
@@ -4552,12 +4158,6 @@ She raises her brush in defense but is driven back a dozen steps.
 
 **Master Ren:** But if you choose to stand in my way, then I must take yours!
 
-***
-
-COMBAT:
-
-***
-
 This move feel familiar?
 
 ...
@@ -4627,9 +4227,7 @@ She casts one final sneering glance at the scrawny Mei tree in the courtyard, th
 
 **Selling a family sword :-)**
 
-**Guest\_9999 · 8:04:22**
-
-www.liushuiwuya.slhd
+**1 · Guest\_9999 · 8:04:22**
 
 My family has passed down a legendary sword—the very longevity treasure once wielded by the immortal of Huanzhou. The immortal sacrificed their life to save Zhu County and entrusted the sword to my ancestor.
 The sword is white jade, with a blade forged from crystal, litharge, cinnabar, and fluorite using ancient arcane skills. Anyone in the know will tell you swords like this require repeated forging in a furnace, with heavy infusions of chalcanthite essence and specific arcane materials. When enough powerful materials are used, the blade can interact with Qi—what is known today as arcane energy.
@@ -4638,25 +4236,13 @@ This sword is a priceless artifact. A comparable Qi-regulating vessel sold at au
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_011.webp)
 
-IP: 112.28.11.\*
-
-**Small-Mule-8148 · 8:13:36**
-
-www.liushuiwuya.slhd
+**2 · Small-Mule-8148 · 8:13:36**
 
 That's a fake. The real one is mine. Not for sale!
 
-IP: 114.104.153.\*\*\*
-
-**feelin\_blue · 17:59:05**
-
-www.liushuiwuya.slhd
+**3 · feelin\_blue · 17:59:05**
 
 Locals all know this legend is a scam. The front page is full of ads like this. Don't get fooled.
-
-No more messages. Please exit.
-
-IP: 113.111.7.\*\*\*
 
 
 ---
@@ -4897,12 +4483,6 @@ Before her, Yao surge from the shadows in their true forms, eyes gleaming green 
 
 **Paper Heron:** Come, let me see how Rén trains her students!
 
-***
-
-COMBAT:
-
-***
-
 Yamen, Ancient Zhu County
 
 The Yamen is silent. The bell beneath the roof's beastly guardians has not moved.
@@ -5139,12 +4719,6 @@ In the flickering lamplight, Lì Huìfēng's blade flashes forward before his ey
 
 **Li Huifeng:** But it seems you're too stubborn to be helped.
 
-***
-
-COMBAT:
-
-***
-
 The two men meet in a furious clash of blades and incantations, reducing the room around them to shambles.
 
 But at the height of their deadlock, Master Rén intervenes, suddenly striking Chéng Héguāng with her palm, forcing him back several steps.
@@ -5190,9 +4764,7 @@ Dazed by her assault, he nearly misses the slip of red paper drifting past him.
 
 **(Repost) Partial Records of Local Earthquakes**
 
-**wa666666 · 15:51:08**
-
-www.liushuiwuya.slhd
+**1 · wa666666 · 15:51:08**
 
 Year     EQ Epicenter - Magnitude
 1393            Huanzhou - 4 3/4
@@ -5213,25 +4785,13 @@ Year     EQ Epicenter - Magnitude
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_012.webp)
 
-IP: 36.32.238.\*\*\*
-
-**burst\_of\_flavor · 0:01:34**
-
-www.liushuiwuya.slhd
+**2 · burst\_of\_flavor · 0:01:34**
 
 Was it 1572? What was the era name for that year? I vaguely remember there being funerals and celebrations. It was the first time I cleared a Qi blockage on my own.
 
-IP: 114.104.153.\*\*\*
-
-**Guest\_3988 · 1:31:47**
-
-www.liushuiwuya.slhd
+**3 · Guest\_3988 · 1:31:47**
 
 Who hasn't had their heart broken? My heart is cold ... and so is the autumn wind against my cheek ... T\_T
-
-No more messages. Exit for now.
-
-IP: 221.197.53.\*\*
 
 
 ---
@@ -5255,12 +4815,6 @@ Seeing this, Master Rén lunges forward half a step, barring the doorway.
 **Master Ren:** You entrusted that sword to me long ago. Why not simply hand it over and return to your carefree wandering?
 
 **Master Ren:** Perhaps you aren't so free from desire!
-
-***
-
-COMBAT:
-
-***
 
 It pains me how you suffer, Master. I can't bear to see it a moment longer. So, I will fulfill your wish.
 
@@ -5393,9 +4947,7 @@ They exchange a quick glance. Chéng Héguāng turns and leaps back into the bur
 
 **Urgent!! Zhu County Annals Needed!**
 
-**Sweetie · 12:29:06**
-
-www.liushuiwuya.slhd
+**1 · Sweetie · 12:29:06**
 
 First, I'd like to thank everyone for their help.
 I'm a history graduate student currently researching the family history of the Lis of Huanzhou—a gentry family that produced many Imperial Scholars throughout the Ming Dynasty.
@@ -5405,29 +4957,17 @@ I suspect the \<i\>Zhu County Annual\</i\> may have more detailed records. Ming 
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_013.webp)
 
-IP: 183.6.104.\*\*\*
-
-**internet\_way\_too\_slow · 16:15:16**
-
-www.liushuiwuya.slhd
+**2 · internet\_way\_too\_slow · 16:15:16**
 
 Great work! There might be an original copy in the Zhu County Library. I'll check for you.
 
-IP: 114.97.32.\*\*\*
-
-**Sweetie · 20:14:31**
-
-www.liushuiwuya.slhd
+**3 · Sweetie · 20:14:31 · Reply to 1340214#2**
 
 > **internet\_way\_too\_slow**
 >
 > Great work! There might be an original copy in the Zhu County Library. I'll check for you.
 
 Thank you. Only local officials and wealthy families evacuated. I believe there's more to the story.
-
-No more messages. Exit for now.
-
-IP: 183.6.104.\*\*\*
 
 <details>
 <summary>Client transcript</summary>
@@ -5534,12 +5074,6 @@ Before the Yao can react, Chéng Héguāng drives his blade into the Quelling Ar
 **Master Ren:** Enough talk.
 
 **Master Ren:** There's nothing you can do to stop me. Get out of my way!
-
-***
-
-COMBAT:
-
-***
 
 What happened to her?!
 
@@ -6345,13 +5879,10 @@ One jumps up and vanishes away the moment it hits the water.
 
 **Paper Heron:** It was all but a splash in the pond.
 
-**Cheng Heguang · 01:23:01**
-
-www.liushuiwuya.slhd
+**1 · Cheng Heguang · 01:23:01**
 
 What time is it?
 
-IP: 114.104.153.\*\*\*
 <!-- reader-body:end -->
 
 ### Trail · Urban Legends
@@ -6360,9 +5891,7 @@ IP: 114.104.153.\*\*\*
 
 **\[Breaking\] That Mei Tree in the Central Park is Actually Haunted!!!!**
 
-**HardWorkPaysOff · 11:32:52**
-
-www.liushuiwuya.slhd
+**1 · HardWorkPaysOff · 11:32:52**
 
 I have to share a supernatural experience!! That Mei tree in the central park is genuinely haunted!!
 I've been working night shifts as a security guard at the central park—the one with that enormous Mei tree, right next to the "Immortal Residence."
@@ -6372,20 +5901,12 @@ After that, tourists showed up and the Mei tree bloomed again!! Last night I ran
 
 [Image](https://assets.merui.net/dungeon/fragmenticon/v3a4_fragmenticon_014.webp)
 
-IP: 218.23.144.\*\*\*
-
-**fantastic\_fox · 18:03:41**
-
-www.liushuiwuya.slhd
+**2 · fantastic\_fox · 18:03:41**
 
 I've always thought that Mei tree looks like the core of an array—something sealing away a powerful evil. The blossoms falling means the array has broken. The tree blooming again means the evil energy is surging.
 The further from the core, the weaker the seal—which is why the mule appeared at the outer edge of the park. Does anyone know anything about those two evil spirits? I doubt they'll be easy to deal with.
 
-IP: 36.57.88.\*\*\*
-
-**HardWorkPaysOff · 19:13:45**
-
-www.liushuiwuya.slhd
+**3 · HardWorkPaysOff · 19:13:45 · Reply to 1340215#2**
 
 > **fantastic\_fox**
 >
@@ -6394,33 +5915,17 @@ www.liushuiwuya.slhd
 
 O (≧口≦)O Is something terrible about to happen in Zhu County?
 
-IP: 218.23.144.\*\*\*
-
-**HardWorkPaysOff · 14:18:12**
-
-www.liushuiwuya.slhd
+**4 · HardWorkPaysOff · 14:18:12**
 
 Breaking news: officials have sealed off the central park. They say they're investigating arcane matters. I knew it—something was really there .............................. T\_T
 
-IP: 218.23.144.\*\*\*
-
-**Cheng Heguang · 6:08:07**
-
-www.liushuiwuya.slhd
+**5 · Cheng Heguang · 6:08:07**
 
 Nonsense.
 
-IP: 114.104.153.\*\*\*
-
-**OneWithFlow · 10:21:34**
-
-www.liushuiwuya.slhd
+**6 · OneWithFlow · 10:21:34**
 
 The blockage of Qi between heaven and earth has been cleared. The last of the Longevity Sword's Qi has been channeled into the Mei tree. Everything has come full circle. May that old tree flourish for another thousand years.
-
-No more messages. Exit for now.
-
-IP: 114.104.153.\*\*\*
 
 <details>
 <summary>Client transcript</summary>

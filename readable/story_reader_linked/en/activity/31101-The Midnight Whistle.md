@@ -289,12 +289,6 @@ His pupils shrink. His finger tightens on the trigger.
 
 **Maniacal Civilian:** Alright, then try me. Let's see who can pull the trigger first?
 
-***
-
-COMBAT:
-
-***
-
 This is mine! MINE! I've been waiting three whole days!
 
 Budapest is calling! Yes, the safe place, Budapest ...
@@ -2493,12 +2487,6 @@ The conductress loosens the strings that bind her.
 
 **Rubuska:** Take this, pal!
 
-***
-
-COMBAT:
-
-***
-
 Not bad, "assistant." You almost got me.
 
 Hmph, you're not so bad yourself.
@@ -3269,12 +3257,6 @@ She lunges, seizing his weapon in the same instant, turning it on the other.
 
 **Semmelweis:** Hands up where I can see them.
 
-***
-
-COMBAT:
-
-***
-
 Two young soldiers lie unconscious in the snow.
 
 **Semmelweis:** Something's wrong with these soldiers. Slow movements, unsteady steps, and their faces ... oddly pale ...
@@ -3400,12 +3382,6 @@ Because there, I can hear Mама's voice again.
 **Young Rubuska:** Mама! No, no, I, no, no ...
 
 **Mother:** Buska, RUN!
-
-***
-
-COMBAT:
-
-***
 
 Let's carry on with the story, shall we?
 
@@ -4072,12 +4048,6 @@ She spreads her arms, coat flaring wide, like a bat unfurling its wings in the n
 
 **Rubuska:** Sh-Show yourself! But don't think I'll let you touch a hair on their heads!
 
-***
-
-COMBAT:
-
-***
-
 An effortless battle, yet the defeated refuses to yield.
 
 **???:** Oh! That's quite enough!
@@ -4674,12 +4644,6 @@ In the chaos, a small figure breaks free and hurls herself at the soldier.
 Rubuska locks onto his arm, her fangs sinking deep into his skin, sucking as if to drain every drop from him.
 
 **Rubuska:** \*muffled\* Put it down!
-
-***
-
-COMBAT:
-
-***
 
 Gunshots ... I hate gunshots.
 
@@ -5605,12 +5569,6 @@ In a second, her arm snakes around his neck.
 
 **Aima:** Apologies for the shock, but thank you for the gun and whistle.
 
-***
-
-COMBAT:
-
-***
-
 The soldiers collapse.
 
 Aima drags them to the corner, exhales, and pulls her eyepatch down.
@@ -5748,12 +5706,6 @@ Cries of panic and bloodlust rise and fall.
 She steadies her breath, aiming at the door buckling under the assault.
 
 **Corvus:** We're about to find out.
-
-***
-
-COMBAT:
-
-***
 
 It's the soldiers stationed outside the train ... It seems there's another surprise waiting for us, Investigator.
 
@@ -6094,12 +6046,6 @@ Shadows lunge from the opposite corner.
 **???:** Arrrrgh!
 
 **Corvus:** Prepare for battle!
-
-***
-
-COMBAT:
-
-***
 
 Detention Room
 
@@ -6529,12 +6475,6 @@ The sound spreads through the night like a deadly signal, drawing hordes of the 
 
 **Corvus:** Pyrrhos. I will put a bullet through your heart myself.
 
-***
-
-COMBAT:
-
-***
-
 I know that look. Determined, resolute. Never thought it would be trained on me—along with the barrel of a gun.
 
 And you are as reckless as ever, Pyrrhos.
@@ -6926,12 +6866,6 @@ She instantly understands, slipping out from the shadows until she is free of th
 All is ready. The conductress narrows her gaze and gives the final order.
 
 **Corvus:** Three, two, one.
-
-***
-
-COMBAT:
-
-***
 
 Nicely done. Looks like the explosion took out most of them—and stunned the rest, too.
 

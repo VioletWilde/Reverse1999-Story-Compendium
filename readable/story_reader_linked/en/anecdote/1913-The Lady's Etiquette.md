@@ -1370,12 +1370,6 @@ Sotheby can hear her heartbeat in her chest.
 
 **Sotheby:** B-Bodyguard!
 
-***
-
-COMBAT:
-
-***
-
 **Sotheby:** Wow, I won? I really won! All by myself!
 
 **Sotheby:** Hmph! Nobody can make Sotheby the Great Potion Alchemist surrender!
@@ -1667,12 +1661,6 @@ The room bursts into laughter.
 **Elderly Woman:** We prefer the term "dogs" for those fools at Sizemore Road.
 
 The elderly woman raises her rifle, aiming the dark barrel of the 7.62mm caliber gun directly at Sotheby.
-
-***
-
-COMBAT:
-
-***
 
 Stay calm ... Sotheby, stay calm ...
 

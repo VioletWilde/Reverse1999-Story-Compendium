@@ -950,12 +950,6 @@ Marcus stares at the arcanist and frowns.
 
 **Marcus:** Alright. Allow me.
 
-***
-
-**COMBAT**
-
-***
-
 The trek ends with a tall building peeking out from beyond the trees.
 
 **Marcus:** Goodness, this really was a shortcut!
@@ -1091,12 +1085,6 @@ Maintaining her smile, Constantine steers the conversation in another direction.
 **Constantine:** All those years ago, a special candidate helped us in the first stages of this experiment. And now, we're finally starting to see results.
 
 **Constantine:** To this end, we hope to acquire help from Laplace.
-
-***
-
-COMBAT:
-
-***
 
 End! Less%\* in duh ￥shade, yes! Made-un\*@hair fern ...
 
@@ -1286,12 +1274,6 @@ They cheer and quickly clear a path toward the reef.
 
 On the other side, the "emergency" comes into view: a pack of Critters closing in.
 
-***
-
-**COMBAT**
-
-***
-
 **Critter:** \[Critter-Speech\] (Just you wait!)
 
 It doesn't take much before the Critters flee shrieking.
@@ -1357,12 +1339,6 @@ Leaving the question to hang in the air, "Hofmann" brushes past Enigma and follo
 Enigma doesn't move. The timer ticks on, converting precious time into numbers.
 
 A moment later, he sets off down the same road.
-
-***
-
-COMBAT:
-
-***
 
 Dose who@# can't tell ... good frum evil! Dis beach& ... iz our#￥ terrytory!
 
@@ -2278,12 +2254,6 @@ The darkness has sharpened their hearing. There's a rustling closing in from all
 
 **Enigma:** Looks like we'll have to deal with this first.
 
-***
-
-**COMBAT**
-
-***
-
 **X:** You two alright? We've got the data. The tower's new location—it's extremely close to your position!
 
 **X:** Wait, that's not right. It's ON your position.
@@ -2359,12 +2329,6 @@ The mystery of the badge goes unsolved. Their bodies begin to disintegrate into 
 **Enigma:** ...!
 
 Finally, he is pulled from the space. The tower collapses into a cone of light and disappears.
-
-***
-
-COMBAT:
-
-***
 
 What odd cipher devices. I suggest we observe how they move first.
 
@@ -3072,12 +3036,6 @@ He subconsciously reaches into his pocket. The metal tube is cold against his fi
 
 **Enigma:** Oh, fine. Just a piece who's gone mad.
 
-***
-
-**COMBAT**
-
-***
-
 Enigma looks up at the top of the tower for what feels like the thousandth time. It's faintly glowing.
 
 He raises the communicator.
@@ -3089,12 +3047,6 @@ He raises the communicator.
 **Enigma:** Even after all this walking, I haven't gotten any closer to the Tower of Babel.
 
 **Enigma:** If anything, it appears to be growing farther and farther away.
-
-***
-
-COMBAT:
-
-***
 
 Initiating research on a big-big-big ... unknown opponent. Sampling. Analyzing.
 
@@ -3215,12 +3167,6 @@ Bang. The staff member drops to the ground. Enigma isn't sure whether he should 
 Before he can decide, a pack of Critters pours out from behind the researcher piece and lunges at him.
 
 **Enigma:** What on ...?!
-
-***
-
-**COMBAT**
-
-***
 
 Stopping them isn't difficult. After so many explorations, Enigma has grown used to it.
 
@@ -3369,12 +3315,6 @@ Science carried him to the point where there seemed to be no going forward ...
 ... and arcanum has allowed him to touch the faint glimmer of light in the cracks.
 
 In the deepest dark, there's a soft knock on a brick.
-
-***
-
-COMBAT:
-
-***
 
 ... After I leave, I need to supervise X's experiments on Critters more closely.
 
@@ -3860,12 +3800,6 @@ Ludwig vanishes into the air, and on the wall behind where he had stood, a door 
 **Enigma:** Farewell.
 
 Enigma approaches the door.
-
-***
-
-COMBAT:
-
-***
 
 Your interference is the very proof that creating the "Perfect Language" is necessary. There's no need for us to confront each other like this.
 

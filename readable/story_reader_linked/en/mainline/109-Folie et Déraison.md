@@ -37,7 +37,7 @@
 <a id="episode-10901"></a>
 ## 10901 · Prologue
 
-> Our story begins on the evening of March 22, 1991.
+> 1991/3/22 16:26 · Our story begins on the evening of March 22, 1991.
 
 <!-- reader-body:start -->
 <em>So the platonic year</em>
@@ -226,12 +226,6 @@ Cafe, Ushuaia
 
 <strong>Recoleta:</strong> Just when I thought things couldn't get any worse.
 
-***
-
-COMBAT:
-
-***
-
 Street, Ushuaia
 
 <em>The gendarmes are left behind in the cold, but the flustered young writer still dares not stop running.</em>
@@ -382,7 +376,7 @@ Investigations confirm that the explosions originated from three sources: an oil
 <a id="episode-10902"></a>
 ## 10902 · More than Circles
 
-> A ring that closes on itself? That is far from enough to define the essence of "fate."
+> 1991/3/22 17:20 · A ring that closes on itself? That is far from enough to define the essence of "fate."
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> According to these news reports from Ushuaia, there was an arcane attack on the pier about a week ago. All the ships in the port were destroyed.
@@ -591,7 +585,7 @@ END OF DIALOGUE
 <a id="episode-10903"></a>
 ## 10903 · The Place That Time Forgot
 
-> Excellent, everything is going according to plan. "Fate" will not reveal its hand—at least, for now.
+> 1991/3/22 17:55 · Excellent, everything is going according to plan. "Fate" will not reveal its hand—at least, for now.
 
 <!-- reader-body:start -->
 Comala Prison Perimeter
@@ -659,12 +653,6 @@ Comala Prison Perimeter
 <strong>Recoleta:</strong> Damn! It's her again. The jailer of Comala!
 
 <strong>Sonetto:</strong> Did she say jailer or jaguar?
-
-***
-
-COMBAT:
-
-***
 
 <strong>Jailer:</strong> Ms. Recoleta. Haven't I made myself clear? I don't want to see you here again.
 
@@ -752,7 +740,7 @@ END OF DIALOGUE
 <a id="episode-10904"></a>
 ## 10904 · Comala's Callers
 
-> For a drifter, a stay behind an iron-barred window can feel like just another stretch of desert.
+> 1991/3/22 18:26 · For a drifter, a stay behind an iron-barred window can feel like just another stretch of desert.
 
 <!-- reader-body:start -->
 Día tras día, la Investigadora de Paracausalidad se escondía en
@@ -1028,7 +1016,7 @@ Corridor, Comala Prison
 
 > **Action：** Enter the Darkness
 
-The Weaving of Shadows, Volume I
+Read: [The Weaving of Shadows, Volume I](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002901)
 
 ### Trail · To the Pen Pal I Never Met
 
@@ -1065,7 +1053,7 @@ At the Comala Prison in Ushuaia
 <a id="episode-10905"></a>
 ## 10905 · A Latin American Fable
 
-> A salute to a literary society born within a prison—no, a tribute to an impossible miracle.
+> 1991/3/22 18:55 · A salute to a literary society born within a prison—no, a tribute to an impossible miracle.
 
 <!-- reader-body:start -->
 Hall of New Encounters
@@ -1266,12 +1254,6 @@ Hall of New Encounters
 
 <strong>The Idealist:</strong> Thank you, Jailer! Please, follow me.
 
-***
-
-COMBAT:
-
-***
-
 <em>Wait, this isn't the way to the gallery.</em>
 
 <em>It isn't the USUAL way. It's a shortcut. We call it the "Reptilian Complex and Primal Hunger" route—much faster than the "Limbic System and Postmodern Anxiety" route, let me tell you!</em>
@@ -1353,14 +1335,14 @@ El Sur También Existe
 
 > **Action：** Enter the Darkness
 
-The Weaving of Shadows, Volume II
+Read: [The Weaving of Shadows, Volume II](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002902)
 
 ---
 
 <a id="episode-10906"></a>
 ## 10906 · Shadows of the Living
 
-> Metallic sheen, rippling water, and shadows that peer back from within the dim reflection.
+> 1991/3/22 20:30 · Metallic sheen, rippling water, and shadows that peer back from within the dim reflection.
 
 <!-- reader-body:start -->
 La investigadora se despierta en su cueva en la duna, que le
@@ -1667,12 +1649,6 @@ Gallery of Bewilderment
 
 <strong>Jailer:</strong> I could use your help, ladies!
 
-***
-
-COMBAT:
-
-***
-
 <em>The frenzied prisoner is subdued. He lies convulsing in the center of the exhibit hall.</em>
 
 <strong>Roberta:</strong> Poor soul. I'll bring him to bed.
@@ -1726,7 +1702,7 @@ COMBAT:
 
 > **Action：** Enter the Darkness
 
-The Weaving of Shadows, Volume III
+Read: [The Weaving of Shadows, Volume III](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002903)
 
 ### Trail · Typewriter Record #P5
 
@@ -1755,7 +1731,7 @@ At first, they said nothing, but this very act of deliberate avoidance was what 
 <a id="episode-10907"></a>
 ## 10907 · Passion and Delirium
 
-> Open your eyes to see the night. Close them to see the light.
+> 1991/3/22 21:23 · Open your eyes to see the night. Close them to see the light.
 
 <!-- reader-body:start -->
 <strong>Jailer:</strong> This is a serious violation of the rules. I'll have to report this to the Physician, and all of your treatments will need to be reassessed.
@@ -1841,12 +1817,6 @@ At first, they said nothing, but this very act of deliberate avoidance was what 
 <strong>The Idealist:</strong> We agreed to mind our own business. Are you breaking our agreement?
 
 <strong>The Idealist:</strong> No one, no one will be allowed to erase a word from our poems!
-
-***
-
-COMBAT:
-
-***
 
 <em>Haven't you let your ego cause enough trouble, Idealist?</em>
 
@@ -1997,14 +1967,14 @@ Garden of Forking Paths
 
 > **Action：** Enter the Darkness
 
-The Weaving of Shadows, Volume IV
+Read: [The Weaving of Shadows, Volume IV](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002904)
 
 ---
 
 <a id="episode-10908"></a>
 ## 10908 · The Spider's Web
 
-> Open it, reread it. Witness firsthand the events that transpired within the desert.
+> 1991/3/22 22:10 · Open it, reread it. Witness firsthand the events that transpired within the desert.
 
 <!-- reader-body:start -->
 <strong>Jailer:</strong> Ladies, I must apologize for what happened back there.
@@ -2278,12 +2248,6 @@ Cell, Comala Prison
 <strong>Vertin:</strong> How can we help you?
 
 <strong>Sonetto:</strong> Who's there?
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Typewriter Record #P12
@@ -2307,7 +2271,7 @@ And as for humans—it seems they were driven to death en masse. At night, they 
 <a id="episode-10909"></a>
 ## 10909 · The Central Tower
 
-> A silent and merciless order of ideals.
+> 1991/3/22 22:55 · A silent and merciless order of ideals.
 
 <!-- reader-body:start -->
 <strong>García:</strong> Easy, easy! It's me, García! We met at the gallery earlier.
@@ -2596,7 +2560,7 @@ Based on the above information and recent intelligence from the Timekeeper's squ
 <a id="episode-10910"></a>
 ## 10910 · The Ant Mill
 
-> The truth is, no one can truly bend "fate."
+> 1991/3/23 12:00 · The truth is, no one can truly bend "fate."
 
 <!-- reader-body:start -->
 La cabaña con el techo azul estaba
@@ -2975,7 +2939,7 @@ Each person is uniformly allocated 6 doses of chlorpromazine and 11 doses of Ver
 <a id="episode-10911"></a>
 ## 10911 · Soothsayer, Worldmaker
 
-> The goddess delights in toying with the piety of her believers.
+> 1991/3/23 12:26 · The goddess delights in toying with the piety of her believers.
 
 <!-- reader-body:start -->
 <em>On the stage, Octavia remains the picture of serenity as she orchestrates the congress.</em>
@@ -3003,12 +2967,6 @@ Each person is uniformly allocated 6 doses of chlorpromazine and 11 doses of Ver
 <strong>Recoleta:</strong> Then, I'd like to perform my roll after the 27th inmate. Is that alright?
 
 <strong>Octavia:</strong> As you wish, Ms. Recoleta.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Octavia:</strong> It seems fate favors you, Ms. Recoleta.
 
@@ -3227,14 +3185,14 @@ COMBAT:
 
 > **Action：** Enter the Darkness
 
-The Weaving of Shadows, Volume V
+Read: [The Weaving of Shadows, Volume V](../trails/900029-The%20Weaving%20of%20Shadows.md#episode-90002905)
 
 ---
 
 <a id="episode-10912"></a>
 ## 10912 · Behind the Operating Curtain
 
-> What disrupted this era? What unraveled time? The shadow lurking in the ruins answers: madness.
+> 1991/3/23 12:53 · What disrupted this era? What unraveled time? The shadow lurking in the ruins answers: madness.
 
 <!-- reader-body:start -->
 Central Tower Waiting Area
@@ -3513,7 +3471,7 @@ In 1950, following strong recommendations from psychiatric pathologist Vasily Ga
 <a id="episode-10913"></a>
 ## 10913 · Master of the Labyrinth
 
-> Within the corpse of the labyrinth's builder, he proclaims: it is and has always been perfect.
+> 1991/3/23 13:30 · Within the corpse of the labyrinth's builder, he proclaims: it is and has always been perfect.
 
 <!-- reader-body:start -->
 <em>Only the steady beeping of a heart monitor keeps the eerie silence at bay.</em>
@@ -3591,12 +3549,6 @@ In 1950, following strong recommendations from psychiatric pathologist Vasily Ga
 <strong>The Physician:</strong> With this ever-shifting die, concepts may be transformed into reality, and ideals into substance.
 
 <strong>The Physician:</strong> I observe the movement of every entity—the passage of every second. The moment you entered this realm, you, too, became subjects of my experiment.
-
-***
-
-COMBAT:
-
-***
 
 <em>Admit it. This is all getting out of hand.</em>
 
@@ -3754,7 +3706,7 @@ END OF DIALOGUE
 <a id="episode-10914"></a>
 ## 10914 · The Mask in the Mirror
 
-> Between two mirrors hangs a single object. One face, two faces ... cascading into the infinite.
+> 1991/3/23 14:03 · Between two mirrors hangs a single object. One face, two faces ... cascading into the infinite.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> Where did the Physician go? Wait.
@@ -3945,7 +3897,7 @@ Regarding the ... (blurred by water stains) ritual:
 <a id="episode-10915"></a>
 ## 10915 · Aleph
 
-> The mournful, the grotesque, the sum of self and self.
+> 1991/3/23 14:26 · The mournful, the grotesque, the sum of self and self.
 
 <!-- reader-body:start -->
 Los registros históricos del Dado de Babilonia aún se pueden
@@ -4166,12 +4118,6 @@ lo que había vivido.
 
 <strong>Vertin:</strong> Aleph seems to be in a terrible state. We have to be careful. Something isn't right about that die!
 
-***
-
-COMBAT:
-
-***
-
 <em>Hahaha, go ahead! Keep the story going!</em>
 
 <em>Carry it through until we finally feel the sweet gratification of the ending.</em>
@@ -4260,7 +4206,7 @@ Additionally, regarding the character of the Blind Weaver ...
 <a id="episode-10916"></a>
 ## 10916 · The Boundary of Fiction
 
-> She does not hesitate.
+> 1991/3/23 15:13 · She does not hesitate.
 
 <!-- reader-body:start -->
 Expo Guadalajara
@@ -4451,12 +4397,6 @@ Street, Buenos Aires
 
 <strong>Recoleta:</strong> I never wanted any of this!
 
-***
-
-COMBAT:
-
-***
-
 <em>I see it—the perfect frequency, the admirable randomness of fate!</em>
 
 <em>I think I've found it—the source of the Die of Babylon!</em>
@@ -4527,7 +4467,7 @@ Attending Authors' Contact Information:
 <a id="episode-10917"></a>
 ## 10917 · Ghosts of the Past
 
-> Beneath the earth, those who were never granted marble nor memorials call out her name.
+> 1991/3/23 15:29 · Beneath the earth, those who were never granted marble nor memorials call out her name.
 
 <!-- reader-body:start -->
 En una noche misteriosa,
@@ -4842,7 +4782,7 @@ Armed with Literature
 <a id="episode-10918"></a>
 ## 10918 · In Praise of Folly
 
-> A tiny boat adrift upon a sea of ideals, convinced it has hoisted its sail.
+> 1991/3/23 15:50 · A tiny boat adrift upon a sea of ideals, convinced it has hoisted its sail.
 
 <!-- reader-body:start -->
 <em>A prisoner steps out from behind the wall, a weapon held in his shaking hand.</em>
@@ -4872,12 +4812,6 @@ Armed with Literature
 <em>The prisoner, in desperation, lunges forward.</em>
 
 <strong>Recoleta:</strong> Calm down, García!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Sonetto:</strong> Timekeeper, he's ...
 
@@ -5013,7 +4947,7 @@ Ship of Fools
 <a id="episode-10919"></a>
 ## 10919 · Aspects of Madness
 
-> Dreams are the first and last dance partner of madness.
+> 1991/3/23 16:13 · Dreams are the first and last dance partner of madness.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> "Dear Urd,"
@@ -5182,7 +5116,7 @@ It is time to speak with "Aleph," the one who answers all questions.
 <a id="episode-10920"></a>
 ## 10920 · In the Place of My Ashes
 
-> As day breaks, the story ends where the ashes rest. In the end, the night is not eternal.
+> 1991/3/23 16:26 · As day breaks, the story ends where the ashes rest. In the end, the night is not eternal.
 
 <!-- reader-body:start -->
 <em>Blazing flames reflect in their eyes, just like the name of this island might suggest.</em>

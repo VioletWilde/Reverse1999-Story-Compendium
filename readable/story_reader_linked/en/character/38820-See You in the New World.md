@@ -373,12 +373,6 @@ Even within the Foundation, the actual number and locations of "Points Irreversi
 
 **Cornerstone:** Good night.
 
-***
-
-**GAMEPLAY**
-
-***
-
 The season was different then. When Stasia was invited to the academy, summer dusk still held enough heat to roast a sharp, tarry smell out of the asphalt.
 
 It was a very unremarkable period of time.
@@ -496,12 +490,6 @@ This is a dream, and the dreamer has no obligation to answer the questions of a 
 **Cornerstone:** Buildings like this have a shape, a natural contour of their geometry that reveals their spirit. That can take the form of anything really: plants, animals, or even a crescent moon.
 
 **Cornerstone:** All I need to do is find the idea that fits within the lines of the masonry.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Rossella:** This is it.
 
@@ -730,12 +718,6 @@ By the time it accomplishes its first shape, the fountain pen's nib has been ben
 **"Building":** Professor, will you show me how to use these drawing tools?
 
 **Cornerstone:** Why not?
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Cornerstone:** Today will not be about the trivial intrigues of our work, like how Fallingwater was designed in half a day, nor for that matter, how Parisian city planning organically combined artistry with historical depth ...
 
@@ -1431,12 +1413,6 @@ The airport in the distance is no longer just a series of buildings but another 
 
 She imagines herself becoming a building.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Duvalle:** Professor ...
 
 **Duvalle:** Have you finished your design?
@@ -1645,11 +1621,7 @@ The gaudy lettering is lit by sunlight spreading across the floor, like a true r
 ## 3882009 · Talent's Game
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

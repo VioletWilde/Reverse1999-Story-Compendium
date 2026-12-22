@@ -132,12 +132,6 @@ But a small dragon pokes its head out from behind her collar and crawls into pos
 
 **Feufeu:** \*roar\*
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Melancholic Woman:** Urgh!
 
 Flame flares, wrapping the many-faceted emerald. As it fades, the little dragon lets out a tiny burp.
@@ -455,12 +449,6 @@ After a long while, she speaks again.
 **Brume:** It's genuine.
 
 **Brume:** By fire, what is false is purged.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Her small dragon flicks out a burst of flame, wrapping the red gemstone in the woman's palm.
 
@@ -787,12 +775,6 @@ He waves his hand like shooing flies, showing no pity.
 Small, rough hands place a simply cut, unheated stone into her palm. It has real weight to it.
 
 **Brume:** By fire, what is false is purged.
-
-***
-
-**GAMEPLAY**
-
-***
 
 No more words needed. The red dragon on her shoulder lifts its head. Flame erupts, briefly flashing across her eyes.
 
@@ -1774,11 +1756,7 @@ The winds of a new world rise.
 ## 3260109 · Jewel Hunter I
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -1788,11 +1766,7 @@ The winds of a new world rise.
 ## 3260110 · Jewel Hunter II
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -1802,11 +1776,7 @@ The winds of a new world rise.
 ## 3260111 · Jewel Hunter III
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

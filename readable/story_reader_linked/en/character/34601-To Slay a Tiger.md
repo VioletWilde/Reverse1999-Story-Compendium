@@ -404,12 +404,6 @@ In a split second, he grabs hold of the cliff edge, his body dangling below.
 
 **Cheng Heguang:** Urgh!
 
-***
-
-**GAMEPLAY**
-
-***
-
 One, two, three ... Feather after feather pierces downward.
 
 With the final impact, the tiger's grip loosens. It lets out a final howl as it plummets down into the ravine below and vanishes out of sight.
@@ -1251,12 +1245,6 @@ Fallen leaves scatter, turning into metallic blades as they tangle with silver t
 
 They streak through the air in a blur, impossible to make out.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Doctor Xiu:** You're improving quickly. Most struggle to see my thread, let alone defend against it.
 
 **Cheng Heguang:** Still not fast enough. I can't catch the silver thread's Qi. I can't turn it into metal.
@@ -1737,12 +1725,6 @@ The tiger pays no attention to him. Instead, it stretches its neck, lets out a d
 **Cheng Heguang:** That's the direction of the clinic!
 
 **Cheng Heguang:** Hold there!
-
-***
-
-**GAMEPLAY**
-
-***
 
 Chéng Héguāng clenches his fists, sending dozens of blades after the tiger.
 

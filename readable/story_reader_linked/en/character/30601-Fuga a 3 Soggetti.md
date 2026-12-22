@@ -1319,8 +1319,6 @@ A long silence passes. When she speaks again, her voice is weary.
 <!-- reader-body:start -->
 No Man's Land
 
-
-
 > **Title card：** Dead Man Walking
 
 **???:** I suppose you're Charon, right?
@@ -1398,12 +1396,6 @@ Through the swirling fog, he makes out the shapes of soldiers rushing his way.
 **Soldier II:** Makes sense. It's not like the ferryman of the dead should be able to die himself.
 
 **Charon:** I will try to bring him back.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Forest in the Southwest
 

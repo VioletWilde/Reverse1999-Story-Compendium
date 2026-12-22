@@ -1660,11 +1660,7 @@ As they talk, Ramona gathers a thick stack of letters and tosses them straight i
 ## 3550109 · Gloomy Air I
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -1674,11 +1670,7 @@ As they talk, Ramona gathers a thick stack of letters and tosses them straight i
 ## 3550110 · Gloomy Air II
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -1688,11 +1680,7 @@ As they talk, Ramona gathers a thick stack of letters and tosses them straight i
 ## 3550111 · Gloomy Air III
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

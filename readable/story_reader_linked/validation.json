@@ -1,6 +1,6 @@
 {
   "format": "reverse1999-linked-reader-index-validation-v6",
-  "date": "2026-12-01",
+  "date": "2026-12-19",
   "editions": {
     "zh-CN": {
       "chapters": 147,
@@ -55,8 +55,8 @@
   "missing_navigation": [],
   "coverage_report": "../../structured/story_reader_completion_20261123/README.md",
   "passed": true,
-  "relative_links_checked": 12467,
-  "readme_files_checked": 16,
+  "relative_links_checked": 12518,
+  "readme_files_checked": 17,
   "body_proofreading_report": "../../structured/story_reader_proofreading_20261125/README.md",
   "body_proofreading": {
     "text_parts_compared": 7622,
@@ -88,5 +88,212 @@
   },
   "mainline_revision_report": "../../structured/story_reader_mainline_20261201/README.md",
   "date_scope": "repository_markdown_and_reader_index",
-  "historical_body_checks_as_of": "2026-11-28"
+  "historical_body_checks_as_of": "2026-11-28",
+  "uttu_merge_report": "../../structured/story_reader_uttu_20261204/README.md",
+  "uttu_merge": {
+    "snapshot": "2026-12-04",
+    "zh-CN": {
+      "aligned": 1630,
+      "compared_bodies": 1577,
+      "updated_chapters": 88,
+      "retained_trails": 671
+    },
+    "en": {
+      "aligned": 1503,
+      "compared_bodies": 1472,
+      "updated_chapters": 80,
+      "retained_trails": 620
+    },
+    "episode_anchors_and_trail_ids_preserved": true
+  },
+  "trail_version_check": {
+    "historical_anchors_preserved": true,
+    "editions": {
+      "zh-CN": {
+        "historical_counts": {
+          "559265fc": 605,
+          "a2b5a883": 605,
+          "46d4cc4e": 605,
+          "v1.2.0": 641,
+          "ab56a8d8": 665,
+          "2a7b9ef3": 671
+        },
+        "trails": 671,
+        "options": 324,
+        "direct_links": 8,
+        "old_wording_trails": 1,
+        "title_and_id_only": [
+          100701,
+          100702,
+          100703,
+          100704,
+          100705,
+          100706,
+          100708,
+          100709,
+          3130501,
+          3130502
+        ]
+      },
+      "en": {
+        "historical_counts": {
+          "559265fc": 605,
+          "a2b5a883": 605,
+          "46d4cc4e": 605,
+          "v1.2.0": 605,
+          "ab56a8d8": 614,
+          "2a7b9ef3": 620
+        },
+        "trails": 620,
+        "options": 315,
+        "direct_links": 8,
+        "old_wording_trails": 34,
+        "title_and_id_only": [
+          12101011,
+          12101021,
+          12101031,
+          12101041,
+          12101051,
+          12101091,
+          12101061,
+          12101071,
+          12101081,
+          100701,
+          100702,
+          100703,
+          100704,
+          100705,
+          100706,
+          100708,
+          100709
+        ]
+      },
+      "ja": {
+        "historical_counts": {
+          "a2b5a883": 605,
+          "46d4cc4e": 605,
+          "v1.2.0": 605,
+          "ab56a8d8": 614,
+          "2a7b9ef3": 620
+        },
+        "trails": 620,
+        "options": 315,
+        "direct_links": 8,
+        "old_wording_trails": 17,
+        "title_and_id_only": [
+          12101011,
+          12101021,
+          12101031,
+          12101041,
+          12101051,
+          12101091,
+          12101061,
+          12101071,
+          12101081,
+          100701,
+          100702,
+          100703,
+          100704,
+          100705,
+          100706,
+          100708,
+          100709
+        ]
+      },
+      "ko": {
+        "historical_counts": {
+          "a2b5a883": 605,
+          "46d4cc4e": 605,
+          "v1.2.0": 605,
+          "ab56a8d8": 614,
+          "2a7b9ef3": 620
+        },
+        "trails": 620,
+        "options": 315,
+        "direct_links": 8,
+        "old_wording_trails": 7,
+        "title_and_id_only": [
+          12101011,
+          12101021,
+          12101031,
+          12101041,
+          12101051,
+          12101091,
+          12101061,
+          12101071,
+          12101081,
+          100701,
+          100702,
+          100703,
+          100704,
+          100705,
+          100706,
+          100708,
+          100709
+        ]
+      },
+      "zh-TW": {
+        "historical_counts": {
+          "a2b5a883": 605,
+          "46d4cc4e": 605,
+          "v1.2.0": 605,
+          "ab56a8d8": 614,
+          "2a7b9ef3": 620
+        },
+        "trails": 620,
+        "options": 315,
+        "direct_links": 8,
+        "old_wording_trails": 1,
+        "title_and_id_only": [
+          12101011,
+          12101021,
+          12101031,
+          12101041,
+          12101051,
+          12101091,
+          12101061,
+          12101071,
+          12101081,
+          100701,
+          100702,
+          100703,
+          100704,
+          100705,
+          100706,
+          100708,
+          100709
+        ]
+      }
+    },
+    "uttu_snapshot": "2026-12-04",
+    "early_sources": {
+      "runtime_export": "fc7ebcc4",
+      "runtime_elements": 161,
+      "runtime_with_content": 112,
+      "runtime_dialog_elements": 41,
+      "runtime_nested_response_keys_checked": 11,
+      "runtime_nested_response_elements": [
+        1020801,
+        1120301,
+        1121101
+      ],
+      "episode_reference": "46d4cc4e",
+      "matched_ids_and_episodes_per_locale": 605,
+      "elements_with_dialogue_found_elsewhere_per_locale": 43,
+      "restored_en_document_headings": {
+        "15103001": 2,
+        "15104002": 3
+      },
+      "earlier_titles": {
+        "en": [
+          1011501,
+          1040301
+        ],
+        "ja": [
+          3810104
+        ]
+      },
+      "earlier_ja_response": 3810104
+    }
+  }
 }

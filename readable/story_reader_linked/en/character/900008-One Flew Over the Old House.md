@@ -19,8 +19,8 @@ Within eleven days, she must complete a leap supported by six pairs of hands.
 - [90000802 · Extra](#episode-90000802)
 - [90000803 · Take Classes](#episode-90000803)
 - [90000804 · Rest](#episode-90000804)
-- [90000805 · Invite - Vertin](#episode-90000805)
-- [90000806 · Exam](#episode-90000806)
+- [90000805 · Look Around - Library](#episode-90000805)
+- [90000806 · Look Around - Office](#episode-90000806)
 - [90000807 · Look Around - Toilet](#episode-90000807)
 - [90000808 · Look Around - Guardhouse](#episode-90000808)
 - [90000809 · Look Around - Classroom](#episode-90000809)
@@ -541,7 +541,7 @@ Sitting or standing, she has spent some time in the classroom.
 ---
 
 <a id="episode-90000805"></a>
-## 90000805 · Invite - Vertin
+## 90000805 · Look Around - Library
 
 <!-- reader-body:start -->
 ***
@@ -697,7 +697,7 @@ Stand in front of that giant mirror in the library, gently lift up its thin hand
 ---
 
 <a id="episode-90000806"></a>
-## 90000806 · Exam
+## 90000806 · Look Around - Office
 
 <!-- reader-body:start -->
 ***

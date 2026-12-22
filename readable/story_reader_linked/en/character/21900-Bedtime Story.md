@@ -392,12 +392,6 @@ She used this power to learn more about her human mother and won herself a job a
 
 And now, she's using it to find her long-lost friend.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Barbara:** Still in the motel.
 
 **Barbara:** Hm. This place must mean a lot to her.
@@ -414,12 +408,6 @@ Every door in the hallway is tightly shut, and they all look exactly the same.
 
 There is no sign of the crimson velvet door.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Barbara:** This is the washroom. There are ghosts in the mirrors and weeping shadows lurking in the corners. When you turn on the tap, blood pours out.
 
 **Barbara:** A classic crime scene. The washroom is the most common place for motel victims to be killed.
@@ -435,12 +423,6 @@ Time to go to the motel entrance. Horror stories always start the moment you ste
 On her way down the stairs, she hears the sound of a door closing. It's quiet, but her ears are sensitive.
 
 She makes her way to the source of the sound.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Barbara:** This is the door.
 
@@ -465,12 +447,6 @@ Will Tuesday be waiting in the shadows? Or at the front desk?
 What's hiding in the silent darkness?
 
 **Barbara:** It's just a dream.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Barbara:** I've never known anyone to dream so calmly about their own death.
 
@@ -642,12 +618,6 @@ She disappears into the dark hallway.
 
 **Tuesday:** This is how the story started.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **???:** Hello? Is anyone there?
 
 **???:** I heard you're looking for a new maid.
@@ -663,12 +633,6 @@ A blank application form is lying on it.
 **Tuesday:** The name of the girl who ran away from home and broke into a haunted motel.
 
 **Tuesday:** Haha!
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Tuesday:** Excuse me? Can anyone help me?
 
@@ -697,12 +661,6 @@ Screams pour out of the doorways and into the hallway. They quickly merge into o
 **Tuesday:** Oh, do you need something? How can I help you?
 
 **Tuesday:** My apologies for the noise. I didn't mean to inconvenience you.
-
-***
-
-**GAMEPLAY**
-
-***
 
 She stops.
 
@@ -881,30 +839,6 @@ The weight of her body makes the door groan and creak. There's a faint scraping 
 She's also used to the sight of a dead person's eyes.
 
 **Tuesday:** Another poor guest.
-
-***
-
-**GAMEPLAY**
-
-***
-
-***
-
-**GAMEPLAY**
-
-***
-
-***
-
-**GAMEPLAY**
-
-***
-
-***
-
-**GAMEPLAY**
-
-***
 <!-- reader-body:end -->
 
 
@@ -1120,12 +1054,6 @@ Then she steps over her own body.
 
 **Tuesday:** And I decided to be its caretaker.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Tuesday:** I once found a notebook left by the previous owner.
 
 **Tuesday:** She got lost—wandered in here thinking it was just a haunted house. Poor girl had nowhere to go, so she decided to stay.
@@ -1155,12 +1083,6 @@ Sneering, scratchy sounds come from the walls.
 **Tuesday:** Ah. It must have been those blinking eyes outside, huh?
 
 A ridiculous story, like those she once told to scare her friends.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Tuesday:** There are many doors in the hallway.
 
@@ -1196,12 +1118,6 @@ A dull pounding sound comes from the wall beside her.
 
 **Tuesday:** Just like this.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Tuesday:** Hmm, no. That's not it.
 
 **Tuesday:** This room is far too small to hide in.
@@ -1233,12 +1149,6 @@ The vase on the cupboard falls to the floor and shatters.
 **Tuesday:** Luckily, there's a public washroom outside. I'd better lead it there.
 
 **Tuesday:** This disobedient child has to learn a lesson.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Tuesday:** But I have to get through this door first.
 
@@ -1272,12 +1182,6 @@ Ready ...
 
 The destination is at the end of the hallway. All she has to do is run, and keep running.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Tuesday:** These walls are thick enough to hold it off.
 
 **Tuesday:** But this door could be easily broken, and I don't have time to barricade it.
@@ -1309,12 +1213,6 @@ It's beating at a familiar pace—like when she looked down at the farm from the
 Is this the thrill of escaping death?
 
 No, it's more than that.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Tuesday:** The townsfolk were compelled by their curiosity, but even so, they didn't dare look at your bodies.
 

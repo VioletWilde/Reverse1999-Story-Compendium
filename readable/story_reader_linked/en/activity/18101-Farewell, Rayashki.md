@@ -235,12 +235,6 @@ She picks up a wooden chair to fend them off.
 
 **Guard I:** On it!
 
-***
-
-COMBAT:
-
-***
-
 **???:** \*wails\*
 
 The critters flee in a panic.
@@ -414,12 +408,6 @@ Rugged antlers aim squarely at the researcher.
 The creature's nose puffs with each aggravated breath.
 
 **Windsong:** Fine.
-
-***
-
-COMBAT:
-
-***
 
 **Windsong:** Природа это числа и черты.
 
@@ -1111,12 +1099,6 @@ Crimson eyes set in a furry head observe them with curiosity.
 
 The older boy opens his trembling arms defensively.
 
-***
-
-COMBAT:
-
-***
-
 Children's Square, Rayashki
 
 A mound of sunflower seeds is presented on a pair of tender hands.
@@ -1264,12 +1246,6 @@ The defense team moves swiftly and without hesitation.
 **Evgeni:** Get rid of them.
 
 **Guard I:** As you command, comrade!
-
-***
-
-COMBAT:
-
-***
 
 Sprays of bullets and bursts of flame disrupt the water's surface, following the Qiqirns as they dive in, one after another.
 
@@ -1848,12 +1824,6 @@ She pulls out the scanner, its gears whining as ley lines flood forth.
 With a swift kick, she sends the grinning critter tumbling.
 
 **Windsong:** Kids, get behind me!
-
-***
-
-COMBAT:
-
-***
 
 The undeterred Kikituks close in on the narrow ledge.
 
@@ -2487,12 +2457,6 @@ They bare their teeth and claws in a rhythmic way, like a primitive pre-feeding 
 
 The Kikituks can no longer contain themselves and pounce towards Windsong.
 
-***
-
-COMBAT:
-
-***
-
 Windsong sits slumped on the ground, gasping for air.
 
 Their fury has not yet abated; the creatures hold their ground.
@@ -2874,12 +2838,6 @@ She climbs over the wall of confused soldiers and charges forward.
 **Zeno Soldier:** Miste- ... Mister Bertolt.
 
 **Zeno Soldier:** We can't hold them any longer!
-
-***
-
-COMBAT:
-
-***
 
 Their conflict ceases.
 
@@ -3623,12 +3581,6 @@ Evgeni instinctively positions himself in front of everyone.
 
 They roll up their sleeves, pressing forward confidently.
 
-***
-
-COMBAT:
-
-***
-
 **Knut:** Phew! That was one powerful blow. Hahahahaha!
 
 The square is now pocked by groups of disheveled workers, resting after their rigorous exertion.
@@ -3842,12 +3794,6 @@ They shadow every move, intent on repelling their intruders.
 **Windsong:** Watch out!
 
 **Kikituk:** \*roars\*
-
-***
-
-COMBAT:
-
-***
 
 \*zap\*
 
@@ -4459,12 +4405,6 @@ More "weapons" are raised, clanging together as they begin their battle march.
 **Vila:** So long as we still have hope.
 
 Voices ring out one after another as they reach the end of their march.
-
-***
-
-COMBAT:
-
-***
 
 Damn it ... This thing is huge.
 
@@ -5174,7 +5114,7 @@ Raisa: Whether it is Comrade Vila or ... Comrade Evgeni, I trust in their abilit
 Raisa: Rayashki will always be here, steadfast and unwavering.
 
 
-### Trail · Town Square \<nobr\>Meet-Up\</nobr\>
+### Trail · Town Square Meet-Up
 
 - Element：`1811605`
 

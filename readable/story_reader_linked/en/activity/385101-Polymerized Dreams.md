@@ -1161,12 +1161,6 @@ The repair vendor's doors burst open, and several metal tendrils erupt from her 
 
 **Vertin:** X! Watch out!
 
-***
-
-COMBAT:
-
-***
-
 Never thought I'd see an Awakened fridge of all things.
 
 Perhaps she will be the second variable in our experiment.
@@ -1727,12 +1721,6 @@ A silver blur rams into the swarm with a deafening crash, flinging them into the
 Mesmer Jr. watches as a familiar slender figure emerges from the gap torn through the barricade of robots.
 
 **Left:** Please stand back.
-
-***
-
-COMBAT:
-
-***
 
 **Vertin:** Thank you, Left.
 
@@ -2442,12 +2430,6 @@ A grenade is tossed into the open space to draw the Belyash's attention. As soon
 
 **Granny Zina:** You wanted a plan, didn't you?
 
-***
-
-COMBAT:
-
-***
-
 This robot is programmed to follow a certain attack pattern, but you're not! Improvise, kids!
 
 You're more than just scientists; that much is obvious! You're crazier and bolder than you look!
@@ -2862,12 +2844,6 @@ Right stands in front of Left, shielding their companion from the debris.
 
 **Left:** Defensive matrixes engaged.
 
-***
-
-COMBAT:
-
-***
-
 Hacking the Kollektiv and now upgrading robots with high-powered weapons ...
 
 He has the makings of a brilliant engineer, so why bother with the journalism act?
@@ -3153,12 +3129,6 @@ Maxim stands up, fixing his wrinkled trousers.
 A huge robot with a round belly appears behind Maxim.
 
 **Maxim:** But I'm not special—making ends justify the means—that's just the way we do things here. Haven't you figured that out?
-
-***
-
-COMBAT:
-
-***
 
 The robot is torn apart, its components scattering all over the floor. Sparks pop from its torn wiring, lighting Maxim's dispirited face.
 
@@ -3623,12 +3593,6 @@ Black smoke billows out from Maxim's body as it begins to fall apart before thei
 **Maxim:** It's easy for people like you to say that—to pretend that a few kind words are enough to bury the dead.
 
 **Maxim:** But then you praise the man that took everything from them. It isn't fair!
-
-***
-
-COMBAT:
-
-***
 
 Vertin, are you alright?! I'm reading a massive shift in the dream space!
 

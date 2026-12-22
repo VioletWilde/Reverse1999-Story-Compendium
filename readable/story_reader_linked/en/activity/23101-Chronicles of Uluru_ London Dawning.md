@@ -242,12 +242,6 @@ The Sootikiki stirs in the shadows, disturbing the pale yellow smog before sudde
 
 **Tooth Fairy:** A frightened critter is dangerous. Please stay back, child.
 
-***
-
-COMBAT:
-
-***
-
 ...!
 
 Sir, I suggest you cover your mouth and nose. There's something off about this smog.
@@ -496,12 +490,6 @@ A dark cloud follows close behind him.
 **Vendor:** It's the hag. The hag's curse is coming for us!
 
 **Will:** Those nasty critters are comin' from her garden! Run!
-
-***
-
-COMBAT:
-
-***
 
 **Brimley:** May I say it was an honor to serve as your bodyguard, Miss. I'm Brimley, the ranger colleague of my mate here, Arthur Fog.
 
@@ -858,12 +846,6 @@ The typically docile Carbuncles are now locked in a frenzied shrieking match. Wh
 
 **Willow:** Enough! The last thing this haunted old place needs is another crazy creature!
 
-***
-
-COMBAT:
-
-***
-
 **Flutterpage:** Ms. Willow—
 
 **Willow:** ...!
@@ -1174,12 +1156,6 @@ Fortunately, reinforcements come galloping through the smog.
 **Caroline Bartley:** No ...
 
 **Caroline Bartley:** Just look at the state of this garden. Oh, Charlotte, what have you been through to fall this far?
-
-***
-
-COMBAT:
-
-***
 
 **Brimley:** Thank goodness, you're in one piece.
 
@@ -2077,12 +2053,6 @@ The alley is full of stalls for the Uluru Qualifiers. A crowd of people is gathe
 
 **Police Constable I:** Yes sir!
 
-***
-
-COMBAT:
-
-***
-
 **Mr. Fog:** \*panting\*
 
 **Brimley:** \*panting\*
@@ -2680,12 +2650,6 @@ Willow sits beside the sink, absorbed in cleaning her cauldron.
 
 **Willow:** Never mind. I can clean it off without water.
 
-***
-
-COMBAT:
-
-***
-
 **Willow:** \*pant\* Hah!
 
 **Willow:** Got it! It's off!
@@ -3016,12 +2980,6 @@ The smog rolls back in, but this time it has taken on a thick, blackened quality
 
 **Tooth Fairy:** I did hear that these little things tend to gather in the quiet alleys of Cross Street. Perhaps they'd like a visit from the toothfairies.
 
-***
-
-COMBAT:
-
-***
-
 **Tooth Fairy:** Slipped away at the first opportunity.
 
 She can't make out where they went through the thickness of the smog.
@@ -3096,12 +3054,6 @@ Flutterpage, imitating Willow, lays her hand on the didgeriwood.
 **Flutterpage:** Okay. Then what?
 
 **Willow:** I'll teach you how to play it.
-
-***
-
-COMBAT:
-
-***
 
 Imagine the note you want to play, and tell it to the didgeriwood.
 
@@ -3464,12 +3416,6 @@ Beside the device, the sign originally reading "London Air Pollution Auto-Detect
 \*beep-beep-beep\*
 
 **Will:** Oh! Christ! Cover your ears, Freddy! That howlin' will make you deaf. What in the bloody hell is goin' on?!
-
-***
-
-COMBAT:
-
-***
 
 \*boom\*
 
@@ -3917,12 +3863,6 @@ The three of them look up at the sky as the world is plunged into darkness.
 The thick black-and-yellow smog surges upward, like a massive arm poised to sweep them away.
 
 **Brimley:** Whoa! What the bloody hell is happening?!
-
-***
-
-COMBAT:
-
-***
 
 **Tooth Fairy:** Are you alright?
 
@@ -4873,12 +4813,6 @@ Willow strikes her beginning pose, a black swan in the smog, and the didgeriwood
 **Spectator I:** There's something there! There in the smog!
 
 **Black Fog:** \*roar\*
-
-***
-
-COMBAT:
-
-***
 
 Ms. Tooth Fairy, it's the black fog! It's here!
 

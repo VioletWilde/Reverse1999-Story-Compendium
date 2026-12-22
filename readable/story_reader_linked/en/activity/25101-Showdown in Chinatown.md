@@ -479,12 +479,6 @@ Liáng glances at her instructor. Poitier simply smirks and shrugs.
 
 **Munchalo:** Mooo.
 
-***
-
-COMBAT:
-
-***
-
 Oh no, \*cough cough\* … Officer, this thick fog is making my head spin! It reeks from those stinky, clumsy oafs!
 
 Damn it, they've all scurried behind those crates! Well, go ahead, what are you waiting for?!
@@ -762,12 +756,6 @@ Her words seem to have an effect. The hostage-taker hesitates, his face contorte
 
 **Poitier:** He's distracted. Rookie, time for us to take him down!
 
-***
-
-COMBAT:
-
-***
-
 **Liang Yue:** Please stand down, sir.
 
 Although almost half his size, Liáng manages to pin the suspect to the ground. The other officers swarm in, snapping handcuffs around his wrists before he can put up another fight.
@@ -959,12 +947,6 @@ Liáng gives a firm nod before rushing toward the suspect.
 **Liang Yue:** You'll soon find out.
 
 **Liang Yue:** Arise Qiángliáng, swift and fierce! Banish all evil and cleanse this place!
-
-***
-
-COMBAT:
-
-***
 
 Something … is coming out of his body?! Watch yourself, rookie!
 
@@ -1363,12 +1345,6 @@ The bizarreness of these words leaves Liáng no choice but to glance in the poin
 **???:** Now!
 
 **Liang Yue:** Hey, wait!
-
-***
-
-COMBAT:
-
-***
 
 Waaaah! Why are you chasing me?! The hamster's over that way!
 
@@ -2508,12 +2484,6 @@ They exchange a puzzled look.
 
 They rise from the table and approach the girl.
 
-***
-
-COMBAT:
-
-***
-
 Uh … is something the matter, officers?
 
 You seem to have overheard our conversation. Was there anything in it you might know about?
@@ -2752,12 +2722,6 @@ Two officers are standing in her sweet home.
 **Liang Yue:** We have some questions for you. Please try to cooperate.
 
 Liáng steps forward and closes the door on her behalf.
-
-***
-
-COMBAT:
-
-***
 
 What are you doing in my room?! This is a serious ... um … criminal offense!
 
@@ -3166,12 +3130,6 @@ It isn't a particularly clever trick, but fortunately, Latham's words weren't fa
 
 Noire would never turn down an opportunity to improve her films.
 
-***
-
-COMBAT:
-
-***
-
 Listen up! In the first scene, you're a martial arts apprentice in Chinatown, cornered in an alley by a group of thugs.
 
 You're an outsider here, trying to avoid trouble, so all you can do is curl up and take the beating.
@@ -3566,12 +3524,6 @@ The moment has come. Liáng strides out from the shadows.
 
 **Pug Dog:** F\*\*kin' cop!
 
-***
-
-COMBAT:
-
-***
-
 **Pug Dog:** Ow! Easy, easy.
 
 **Poitier:** Shut up and stay down!
@@ -3720,12 +3672,6 @@ Scott scoffs once more, refusing to look at her "friend" for even a second.
 
 **Liang Yue:** Wait, you're still going to fight?
 
-***
-
-COMBAT:
-
-***
-
 But how ... She doesn't have the reel anymore, how can she still summon these monsters?
 
 She's been deeply corrupted … The Ghost Plagues have latched onto her. She didn't summon them—they were always lurking within her.
@@ -3871,12 +3817,6 @@ This letter was tucked inside a folder of interrogation records, it appears to h
 > An empty heart and a pair of longing eyes.
 
 <!-- reader-body:start -->
-***
-
-COMBAT:
-
-***
-
 Good ... very good. I've been waiting for this moment.
 
 The time has come for you to uphold your duty, Miss Vigil.
@@ -4906,12 +4846,6 @@ Each officer stands tall and imposing, forming what feels like a solid wall befo
 
 **Liang Yue:** Yes, sir. I will prove myself to you.
 
-***
-
-COMBAT:
-
-***
-
 I didn't bring any tissues, princess. So if you start crying, you'll have to wipe your nose on your new uniform.
 
 Alright, let's see if I'm up against a powerless little girl, or a real challenger.
@@ -5109,12 +5043,6 @@ And Liáng takes it in her own.
 **Liang Yue:** That arcane fluctuation—it's from Reunion of the Three Swallows.
 
 **Liang Yue:** But, how did she ...?
-
-***
-
-COMBAT:
-
-***
 
 Wh-What are those twisted shadows?!
 
@@ -5484,12 +5412,6 @@ Her gaze burns with intensity, and yet, it carries a bone-chilling coldness. It 
 Silver needles streak through the air in a sudden downpour.
 
 **Liang Yue:** Ms. Noire, get back!
-
-***
-
-COMBAT:
-
-***
 
 Again and again ... you don't know when to quit, do you? Just like me when I was young.
 

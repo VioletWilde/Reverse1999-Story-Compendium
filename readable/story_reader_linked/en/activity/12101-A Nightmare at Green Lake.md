@@ -838,12 +838,6 @@ It is so decided.
 
 **Tooth Fairy:** His sanity has been taken away. We need to knock him out.
 
-***
-
-COMBAT:
-
-***
-
 **Tooth Fairy:** He fainted out. Problem solved.
 
 **Tooth Fairy:** But my car broke down. We have to walk there.
@@ -1258,12 +1252,6 @@ The critter roars in pain, waving its huge claws wildly. The Recorder is hit and
 **Blonney:** My camera!
 
 **Vertin:** Good. Now it's time!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 <details>
@@ -1691,8 +1679,6 @@ They push and shove each other, begrudgingly clearing the way for you.
 <!-- reader-body:start -->
 Living area of the Cabin
 
-
-
 > **Title card：** A Nightmare at Green Lake
 
 **Sonetto:** The lock has been broken. Those are bite marks from small critters. They might have nested inside.
@@ -1706,12 +1692,6 @@ Living area of the Cabin
 **Horropedia:** They are getting closer. Blondie, take your friends away.
 
 **Critter Crowd:** Coo ...!
-
-***
-
-COMBAT:
-
-***
 
 There's something... strange about these critters.
 
@@ -1954,8 +1934,6 @@ The rest of them look at each other. Suddenly, Horropedia gasps and rubs his sho
 **Horropedia:** We are in a horror movie. His actions are like taking some sleeping pills, putting the noose around his neck, and shooting himself in the head.
 
 > **Title card：** 2#1
-
-
 <!-- reader-body:end -->
 
 
@@ -2079,15 +2057,7 @@ She throws the glittering glass jar to her friends and runs into the forest with
 
 **Sonetto:** May the peace be with us.
 
-
 > **Title card：** 2#1
-
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -2476,12 +2446,6 @@ With the knife close to her neck, the girl can't help but tremble in fear.
 
 **Anne:** I can't be a burden to you now.
 
-***
-
-COMBAT:
-
-***
-
 **Anne:** Ahhh!
 
 **Horropedia:** Run, run away from him. Don't let him catch you!
@@ -2760,12 +2724,6 @@ Before the kindhearted girl finishes her words, someone else takes the boards fr
 **Vertin:** Good, they've set traps in front of the cabin. Sonetto!
 
 **Sonetto:** Activate the trap. Prepare to engage!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -3031,12 +2989,6 @@ A gust of cold wind, along with a bit of rain, swirls into the cabin. Outside th
 
 **Vertin:** Watch out! Something is approaching.
 
-***
-
-COMBAT:
-
-***
-
 **Blonney:** How many more dead men were buried here? I've had enough!
 
 **Blonney:** Can't we just get rid of that dead woman?
@@ -3142,8 +3094,6 @@ Horropedia shakes his hand, a grin spreading across his face.
 **Horropedia:** If you are willing to take advice from me, I would say don't overburden yourself.
 
 > **Title card：** 2#1
-
-
 <!-- reader-body:end -->
 
 
@@ -3212,12 +3162,6 @@ Horropedia raises the note with his left hand and the shiny ring with his right 
 **Horropedia:** The delirious fog, the attic filled with curses, the rainy night, and the countless monsters ...
 
 **Horropedia:** I praise you! My beloved cabin in the woods!
-
-***
-
-COMBAT:
-
-***
 
 I bet you this sneezing critter specimen has been standing here for over a hundred years. Eww! It's just like ...
 
@@ -3364,8 +3308,6 @@ Anne reaches out a dry palm and points to the moon.
 **Anne:** That … the rain has stopped.
 
 > **Title card：** 2#1
-
-
 <!-- reader-body:end -->
 
 
@@ -3641,15 +3583,7 @@ Jennifer, we gotta go. Where are you?
 
 **Sonetto:** Blonney! Watch out for the critters!
 
-
 > **Title card：** 2#1
-
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -3745,15 +3679,7 @@ As they move forward, the river bank extends from a point to a line. In the blin
 
 The critters guarding the bank are roaring together.
 
-
 > **Title card：** 2#1
-
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -3850,12 +3776,6 @@ The young girl takes a deep breath and tries to show a smile.
 The fog starts to surge, bringing a suffocating smell of grass.
 
 In the middle of the fog vortex, the deer girl approaches her targets step by step, her eyes glowing green.
-
-***
-
-COMBAT:
-
-***
 
 Don't worry, let me show you ...
 
@@ -4096,8 +4016,6 @@ A familiar figure approaches them.
 **Vertin:** You might receive some training for a period. It might be a bit boring, but I promise it won't last too long.
 
 > **Title card：** 2#1
-
-
 <!-- reader-body:end -->
 
 

@@ -475,12 +475,6 @@ Time is ruthless and consuming. Nautika's life, and her people's hopes, flicker 
 
 **Rolf:** Mother Spirit, hear my prayer. Please bring Nautika back. Please ... bring my little treasure home.
 
-***
-
-**GAMEPLAY**
-
-***
-
 Five days on from her disappearance, just as the ship to Antarctica is about to set sail, unexpected news arrives.
 
 Bedroom - Night
@@ -1010,12 +1004,6 @@ The snow rises over her knees. Each step is labored.
 **Nautika:** After that, all hope fizzled out. All you have left is stupid guts.
 
 The snow swallows her eyes. The world goes dark.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Nautika:** But ...
 
@@ -1548,12 +1536,6 @@ Yet, despite the terror of the moment, she doesn't pray.
 **Nautika:** Áddjá ...
 
 She wraps herself around that stone, the "miracle," heavier now than whatever is left of her.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Nautika:** Áddjá, white bones ...
 

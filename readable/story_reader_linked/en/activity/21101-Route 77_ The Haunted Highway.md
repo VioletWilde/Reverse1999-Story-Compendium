@@ -107,12 +107,6 @@ The mercenary decisively pulls the trigger of her shotgun. The bullet grazes the
 
 **"Order" Follower II:** Who's there?!
 
-***
-
-COMBAT:
-
-***
-
 **"Order" Follower I:** ...
 
 **Argus:** What're you waiting for? Get your ass outta here.
@@ -646,12 +640,6 @@ The Mummus before them opens its mouth wide, revealing its sharp white teeth.
 
 **Lilya:** Careful! It's going to attack!
 
-***
-
-COMBAT:
-
-***
-
 The creatures scatter, the grass rustling as they flee.
 
 **Maid:** Ah. They always run off so quickly.
@@ -969,12 +957,6 @@ He steps forward.
 **Argus:** Stay back!
 
 But the man has already lunged at them.
-
-***
-
-COMBAT:
-
-***
 
 A single blow from the butt of the mercenary's shotgun knocks the man out.
 
@@ -2080,12 +2062,6 @@ She turns, narrowly avoiding a bullet. It whizzes past her hair.
 
 **Lilya:** Oh, so we're doing this now, are we?
 
-***
-
-COMBAT:
-
-***
-
 Bottles crash to the floor, splashing alcohol all over the bar.
 
 **Bar Owner:** \*pant\*
@@ -2763,12 +2739,6 @@ The stain gradually takes the form of a hand, its five fingers all clearly defin
 
 Suddenly, the hand pulls itself from the wall and slams down.
 
-***
-
-COMBAT:
-
-***
-
 **Vertin:** This place is definitely more than meets the eye.
 
 **Argus:** I'm with you on that.
@@ -3071,12 +3041,6 @@ She opens her mouth wide, revealing a row of razorsharp teeth.
 
 **Lilya:** Stop asking me for candy. This isn't Halloween, idiot!
 
-***
-
-COMBAT:
-
-***
-
 **Lilya:** \*pant\*
 
 **Tuesday:** Hey.
@@ -3322,12 +3286,6 @@ She gives a sly smile and crushes the item in her hand, releasing a veil of thic
 **Ms. Kimberly:** You annoying little brats can catch me in your dreams!
 
 **Vertin:** She's casting a teleport ritual. Argus, your assistance! We can't let her get away!
-
-***
-
-COMBAT:
-
-***
 
 \*bang\*
 
@@ -3607,12 +3565,6 @@ She aims her gun squarely at the mirror.
 **Argus:** Here's my response.
 
 **???:** Urgh, i-it hurts.
-
-***
-
-COMBAT:
-
-***
 
 Argus, Argus. You've come to me.
 
@@ -4741,12 +4693,6 @@ How did she get all the way out here? Where did she come from?
 
 **Resident II:** Excellent timing. Come join the party!
 
-***
-
-COMBAT:
-
-***
-
 **Argus:** Vertin?
 
 **Vertin:** I'm here to get you out.
@@ -4853,12 +4799,6 @@ The maid's eyes widen in surprise.
 **Tuesday:** Please, come in, my dear guests.
 
 **Tuesday:** You'll find what you seek inside.
-
-***
-
-COMBAT:
-
-***
 
 Boohoo ... Booaaah ...
 

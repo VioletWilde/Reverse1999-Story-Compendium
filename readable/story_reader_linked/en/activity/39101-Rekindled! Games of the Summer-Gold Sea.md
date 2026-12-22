@@ -104,12 +104,6 @@ A thunderous roar tears the boundary between sea and sky apart.
 
 **Vertin:** They're coming aboard. Get ready for a fight!
 
-***
-
-COMBAT:
-
-***
-
 \*pant\* Is everyone still aboard? You alright, Mr. APPLe?
 
 We're fine, Captain. Everything's shipshape.
@@ -810,12 +804,6 @@ Regulus's voice comes out taut.
 
 **APPLe:** Careful, Captain!
 
-***
-
-COMBAT:
-
-***
-
 **APPLe:** Captain?
 
 **APPLe:** Ms. Sonetto? Ms. Vertin?
@@ -1098,12 +1086,6 @@ The ground trembles in rapid pulses as the chaotic stampede draws closer. Then, 
 **Narcissus:** This-This is an outrage. I won't let you touch them, Hedone, not even a hair on their heads!
 
 She spreads her arms wide, trembling as she stands before her chosen champions.
-
-***
-
-COMBAT:
-
-***
 
 **Narcissus:** We-We did it! Unbelievable! You really must be the promised heroes!
 
@@ -1669,12 +1651,6 @@ Parting the leaves veiling the path ahead, they find their destination at last.
 **Sonetto:** I believe they're Eclipse Bats. They're known for being territorial.
 
 **Narcissus:** Right, I-I forgot about them. Hedone never lets outsiders near this place.
-
-***
-
-COMBAT:
-
-***
 
 The wings stirring in the dark scatter and vanish.
 
@@ -2636,12 +2612,6 @@ Hedone gives a little wave and turns to go, leaving the team in a transmogrified
 
 **Regulus:** We'd be sunk for sure if we got stuck out there in our regular togs.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Sonetto:** Timekeeper, I think we're needed at the platform.
 
 Flight Event Plaza
@@ -3364,12 +3334,6 @@ Sonetto notices the small dorsal fin in front of her trembling. She looks up, fi
 **Delphyne II:** \*warning squeak\*
 
 **Sonetto:** Be careful, Timekeeper. Something's coming.
-
-***
-
-COMBAT:
-
-***
 
 Timekeeper, those are ... I think we have some more friends!
 
@@ -4276,12 +4240,6 @@ There's no trace of Hedone's direction from the surface. Yet with the Delphyne's
 
 **Vertin:** ...!
 
-***
-
-COMBAT:
-
-***
-
 **ONiON:** Vertin has defeated the wild Scyllas and successfully entered the next stage of the course.
 
 **ONiON:** To continue our coverage, we now turn to our eyes in the sky.
@@ -4596,12 +4554,6 @@ The terrifying beast wakes at last, stirring earth and fire around them.
 
 **Hedone:** All will be over soon.
 
-***
-
-COMBAT:
-
-***
-
 Struggling desperately, Typhon flees into the volcano's depths.
 
 **Hedone:** ARRGGHHH!
@@ -4836,12 +4788,6 @@ The beast, reborn from death, tears through solid rock and lets out a deafening 
 She reaches out one hand and slides her arm ring off the other.
 
 **Vertin:** I look forward to it, Lady Hedone.
-
-***
-
-COMBAT:
-
-***
 
 Heh! So, it's learned a trick or two—cladding itself in stone.
 

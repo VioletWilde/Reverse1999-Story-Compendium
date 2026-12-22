@@ -174,12 +174,6 @@ She catches the soft rustling of feet slinking in from behind her.
 
 **Gang Grunt I:** Sorry, but Tlazo ain't planning on cashing you out.
 
-***
-
-COMBAT:
-
-***
-
 Wanna make a bet?
 
 ...?
@@ -602,12 +596,6 @@ Not far off, she spies a Desert Devil Lizard hauling her belongings away.
 **Loggerhead:** ...
 
 **Loggerhead:** Stop right there!
-
-***
-
-COMBAT:
-
-***
 
 Hey, you darn dirty lizards! Give my luggage back!
 
@@ -1227,12 +1215,6 @@ Bad luck, as always. She flashes a cold smile.
 
 **Patroller II:** Who's there?!
 
-***
-
-COMBAT:
-
-***
-
 The results are unsurprising: six unconscious thugs lie heaped together in a pile.
 
 But their fight has drawn unnecessary attention. More patrollers close in.
@@ -1725,12 +1707,6 @@ A dark shadow rises from within.
 
 Her shriek pierces the night sky.
 
-***
-
-COMBAT:
-
-***
-
 **Loggerhead:** W-Wait!
 
 **Loggerhead:** You're not Ms. Ramona, are you? The exorcist that Ms. Black Ibis and Mr. Alan recommended?
@@ -2089,12 +2065,6 @@ The air above the candle's flame begins to warp, twisting into a form both human
 **Loggerhead:** Ghosts? I didn't know you could just reveal them like that.
 
 **Ramona:** Call them whatever you like. It's all the same.
-
-***
-
-COMBAT:
-
-***
 
 I'm curious. Can a robot be haunted too?
 
@@ -2806,12 +2776,6 @@ Whether taking her as an attendee or a guard they don't recognize, the two of th
 
 **Patroller IV:** Wait, who are you?
 
-***
-
-COMBAT:
-
-***
-
 **Lorentz Butterfly:** Don't worry, my friends.
 
 **Lorentz Butterfly:** I'll figure it all out for you.
@@ -3053,12 +3017,6 @@ In the backstage hallway, the unconscious patrollers are discovered.
 
 **Lorentz Butterfly:** This should be interesting.
 
-***
-
-COMBAT:
-
-***
-
 This is our chance to gain control.
 
 But how can we make our game a little more fun?
@@ -3136,12 +3094,6 @@ Ramona gives up her train of thought to deal with the escalating situation.
 **Smuggler III:** Guards! These two right here! Take them down!
 
 **Smuggler III:** You're trapped in the Turquoise Serpent Club now. There's no escape.
-
-***
-
-COMBAT:
-
-***
 
 **Ramona:** I hate fighting!
 
@@ -3314,12 +3266,6 @@ She smiles and opens the battered pigment case in front of her.
 The mice, waiting for this moment, lunge out in a desperate attack against their kidnapper.
 
 **Mamá Pérez:** This is our chance, my children! Kill the bipedal monster!
-
-***
-
-COMBAT:
-
-***
 
 The pointless fight ends. Bruised and battered, the little mice are tossed back into the case.
 
@@ -3892,12 +3838,6 @@ Several shadowy birds rush toward him, trailing smoke and ash.
 **???:** Who—are—you?
 
 **Enigma:** ...?!
-
-***
-
-COMBAT:
-
-***
 
 **Ludwig:** Seelentausch!
 
@@ -4573,12 +4513,6 @@ The diplomat scolds him, and they begin to argue. The aide shifts nervously and 
 
 **Ramona:** He's got a weapon. We gotta stop him.
 
-***
-
-COMBAT:
-
-***
-
 The thought-to-be assailant falls to the ground. He lifts his hand from his pocket, revealing nothing more than festive candy likely taken from an ofrenda far too soon.
 
 **Foreign Diplomat:** What on earth is wrong with you? Think you could go around roughing up my men?
@@ -4768,12 +4702,6 @@ She takes a deep breath.
 **Muriel:** And so, tonight, the souls of our warriors will be reborn like butterflies emerging from their cocoons, carried on sacred winds from the north.
 
 **Muriel:** This is our reunion, one not even death can keep us from.
-
-***
-
-COMBAT:
-
-***
 
 This ritual ... I can feel the painting melting my soul and absorbing me into it.
 
@@ -5065,12 +4993,6 @@ Their joy, their dreams, the time they shared—layer by layer, they fall into t
 His dim figure begins to glow.
 
 Memories cling to him like shards of sharpened glass until he takes on the form of a shining broken god.
-
-***
-
-COMBAT:
-
-***
 
 Let our pasts return to us as butterflies and hummingbirds, from Heaven to Earth.
 
@@ -5828,12 +5750,6 @@ She lunges for Marguerite's collar in the same way, but the young woman twists o
 **Marguerite:** You're wrong.
 
 **Hush Squad Commander:** What? L-Let go of me! What do you think you're doing?
-
-***
-
-COMBAT:
-
-***
 
 **Hush Squad Commander:** Argh!
 

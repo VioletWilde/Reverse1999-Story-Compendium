@@ -150,12 +150,6 @@ A black and yellow critter jumps out, baring a row of sharp little teeth.
 
 **Blonney:** You didn't eat that ghost for dinner, did ya?
 
-***
-
-COMBAT:
-
-***
-
 The critter squeaks again before scurrying back into its den.
 
 **Blonney:** Wonder if he's scared or just going back for reinforcements?
@@ -767,12 +761,6 @@ Baptiste stops for a second, marveling at the blood oozing from Blonney's finger
 **Blonney:** You're the only one meeting his maker today!
 
 She pulls out a sheet of drawing paper.
-
-***
-
-COMBAT:
-
-***
 
 Hey, little guys.
 

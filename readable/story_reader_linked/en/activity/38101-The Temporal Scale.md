@@ -660,6 +660,25 @@ Kenna: We can't be an island in times like these.
 
 Kenna: Sending a boat out toward the Point Irreversible is the first step to making sure we're not.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · Within the grids, words are weapons.
+
+> Kenna: Precisely because these are extraordinary times, Committee Member. We can't afford the luxury of overlooking a known exception.
+
+> Committee Member A: I think we have different definitions of waste, Ms. Kenna. I cannot agree to a risk like this—
+
+> Kenna: I prefer to call it necessary sowing, Committee Member. Plant a seed, and soon enough, it bears fruit.
+
+> Committee Member B: You've spent too long in Glasgow, Ms. Kenna. Does everyone there speak in metaphors?
+
+> Kenna: Would you like to discuss rhetoric with me, Committee Member? I could start with Georgian literature—though I doubt either of us wants that.
+
+> Kenna: One Point Irreversible means there could be more. As you said, our focus is fighting against Manus Vindictae. That's exactly why we need these strongholds, Committee Member.
+
+</details>
+
 
 
 ---
@@ -1134,12 +1153,6 @@ Then, a blinding light cuts through the shadows.
 
 **???:** But down ■■■■■ our grand-roof, aho!
 
-***
-
-COMBAT:
-
-***
-
 There's a trapdoor at the back! I wonder where it leads to.
 
 Ugh—you're no fun!
@@ -1250,6 +1263,13 @@ She stows her gun and gives Cornerstone a reserved nod.
 **Cornerstone：** I need to understand it ... understand it again.
 
 **Cornerstone：** Everything has to start over from the beginning.
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · The architect has brought up that topic again, and her partner knows there's no stopping her thoughts.
+
+</details>
 
 
 
@@ -1506,12 +1526,6 @@ Cornerstone has moved it away to reveal a nest of Critters, who are now glaring 
 **Cornerstone:** ...?
 
 **Critters:** ...?
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -2452,6 +2466,27 @@ Sequel · UTTU Scouting Trip
 
 Crossing most of that vast building—the long corridors, the broad staircases, the open ground beneath its fallen dome—left me exhausted. You can probably guess how I felt. I checked my notebook of hurried sketches one last time and told myself: "Just a little further—that drink the locals talked about is waiting for you." Unsurprisingly, the "neighbors" were at the tavern too. The old woman behind the bar mixed me her specialty. Beside me sat a man in an old postal uniform, his expression vacant, his shoulders worn pale. A ragged, half-transparent canvas mailbag rested on his lap. It seemed I had a Shade for company. "You're welcome to move seats if he makes you feel uneasy. Old Michał isn't particularly talkative anyway," the old woman offered gently. I thanked her but stayed put. It was, after all, a good chance to rest while observing a Shade. The old postman's Shade sat in silence, staring at the grain of the bar counter, as if an after-work vodka should have been waiting there. Not far off, an old woman wrapped in a heavy shawl stood by a table, taking out the same photo—or, to be more specific, a photo-shaped Shade—again and again, turning it over in her hands. I guessed she must have lived alone in some apartment block, in a room that always smelled of coal stove and old cloth. By the time I finished my drink and looked back, a man in work clothes was standing at the center of the empty tavern—I couldn't say when he'd arrived—as if he'd been waiting there for a hundred or a thousand years. Half his face was burnt, and I caught the faint scent of ash coming off him. Something about his face must have drawn me in, because I found myself standing, trying to speak with him. "Sir, if I may ask, what are you doing here?" "Waiting." His answer came out hoarse. "Waiting for whom?" "A woman with eyes as blue as Lake Baikal." "You're hurt, sir." "No ... this is no scar." "It's Her ... it's proof that God has forsaken us." He raised a hand to his scarred cheek. "We were promised gold. That year, winter went on forever. I waved her goodbye and headed into the frozen wild. "We labored on, day and night. "Until the black oil erupted from the wells, flames rising and fading in the falling snow." His pupils trembled faintly, a silent fire burning somewhere in him. "Our sky broke open—but no dawn ever came." I think I knew where he'd come from. Everyone in this country knew where he and his scars came from.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Crossing most of that vast building—the long corridors, the broad staircases, the open ground beneath its fallen dome—left me nearly spent. You can probably guess how I felt. I checked my notebook of hurried sketches one last time and told myself: "Just a little further—that tavern drink the locals talked about is waiting for you."
+
+> Unsurprisingly, the "neighbors" were at the tavern too. The old woman behind the bar mixed me a quick drink. Beside me sat a man in an old postal uniform, blank-faced, his shoulders worn pale. A ragged, half-transparent canvas mailbag rested on his lap. It seemed I had a "ghost" for company.
+
+> "You're welcome to move seats if he makes you uneasy. Old Michał never listens to anyone anyway," the old woman offered gently.
+
+> I thanked her but stayed put. It was, after all, a good chance to rest while observing a "ghost." The old postman's shade sat in silence, staring at the grain of the bar counter, as if an after-work vodka should have been waiting there. Not far off, an old woman wrapped in a heavy shawl stood by a table, taking out the same photo—a photo-shaped shade—again and again, turning it over in her hands. I guessed she must have lived alone in some apartment block, in a room that always smelled of coal stove and old cloth.
+
+> By the time I finished my drink and looked back, a man in work clothes was standing at the center of the empty tavern—I couldn't say when he'd arrived—as if he'd been waiting there for a hundred years, a thousand years. Half his face was burned, and I caught the faint scent of ash coming off him.
+
+> "No ... this isn't a wound."
+
+> He raised a hand to the burn scarring his cheek.
+
+> The workers labored on, day and night.
+
+</details>
+
 
 
 ---
@@ -2511,12 +2546,6 @@ An issue they've pushed from their minds, now laid bare.
 **Kenna:** And what if the Temporal Anomaly happens again? Where do we run next time?
 
 **Irinei:** I'm suggesting patience, not stagnation. The two are not to be conflated, Ms. Kenna.
-
-***
-
-COMBAT:
-
-***
 
 I have never opposed the New Office Construction Project.
 
@@ -3385,12 +3414,6 @@ Two hours later …
 
 **Construction Worker II:** Hey, who's pulling me? Stop it!
 
-***
-
-COMBAT:
-
-***
-
 The sun descends below the horizon.
 
 Amid the noisy construction, Grundriss sits alone, her eyes glazed over.
@@ -3891,6 +3914,21 @@ The Stone Remembers a New Voice
 
 "Ma'am, I have something for you. I found it in the residential wing." A faint clink of metal chain. The rustle of cloth. "There it is. I thought I'd lost it for good." "I opened it by accident and saw the photo inside. You were so beautiful back then. Eyes like lake water." "Thank you, Stasia." The click of metal opening. A gasp. "While we were surveying the building, we came across a man with burn scars on his face ... He told us he was waiting for a woman with eyes as blue as Lake Baikal." "Ah. So you've already met Tomasz." Another rustle of cloth. Knuckles clenching. A soft sigh. "He's always wandering around here—the stairs, the landings, my tavern. He's still wearing that old wool coat he had on the day I saw him off at the station. Even though he's long dead. What lingers around is just his ghost, his echo, whatever you want to call it—repeating the same few lines over and over even when I'm standing right in front of him." "I'm so ..." "No need to apologize, Stasia. You found my pendant for me—if anything, I owe you a few more drinks. "Don't worry ... that's just how life goes. He proposed before he left. He was planning to find work in some far-off oil fields and save up enough to come back and marry me. He never made it back. When they brought me the scraps of his clothes, I thought that was the end of everything. When I was exiled, I thought that was the end too ... And when the anomaly hit, I really thought it was over this time. But here I am. Even Tomasz is still here. "So ... life still goes on."
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · A locket pendant resting quietly in a gray corner.
+
+> "I opened it by accident and saw the photo inside. You were beautiful back then. Eyes like lake water."
+
+> "He's always wandering this building—the stairs, the landings, my tavern. He's still wearing that old wool coat he had on the day I saw him off at the station.
+
+> Even though he's long dead. What wanders here is just his ghost, his echo, whatever you want to call it—repeating the same few lines over and over even when I'm standing right in front of him."
+
+> "Don't worry ... that's just how life goes. Tomasz proposed to me once. He wanted to go work the far-off oil fields and save up enough to come back and marry me. He never made it back. When they brought me the scraps of his clothes, I thought that was the end of everything. When I was exiled, I thought that was the end too ... And when the anomaly hit, I really thought it was over this time. But here I am. Even Tomasz is still here.
+
+</details>
+
 
 ### Trail · Toast
 
@@ -3935,6 +3973,13 @@ The Stone Remembers a New Voice
 **Jasio：** It took everything—Lena, Kamila, and tomorrow ... Cheers to our vanishing tomorrow!
 
 **Jasio：** Cheers ... Cheers ...
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · No one can turn down Olga's signature drinks. Raise a glass to her health!
+
+</details>
 
 
 
@@ -4087,12 +4132,6 @@ Cornerstone's hand stays resting on her back.
 Her fingers apply the tiniest bit of pressure, just enough to feel coercive.
 
 **Cornerstone:** When you tried to destroy my secret weapon, of course.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 <details>
@@ -4370,12 +4409,6 @@ It's as if they're waking this slumbering ruin.
 **Grundriss:** Oh, no. The Echo Stones are resonating with each other!
 
 **Grundriss:** The building could collapse at any minute! Watch your heads for falling debris!
-
-***
-
-COMBAT:
-
-***
 
 Everecho's eyes open.
 
@@ -4710,6 +4743,19 @@ A rare good day today! The sky's still gray, but I actually saw the sun. I woke 
 
 We took the tram to see the new steel foundry. Emil and Andrzej wanted to see the chimney, and I wanted to sketch. It really was a huge chimney, like some beast breathing coal-fire smoke from its great mouth. Róża said that after all these years, Nowa Miedź finally having a factory this size is a good thing. I drew the chimney, the canal, and a few wildflowers. My river sketchbook keeps getting thicker. Andrzej said he thinks I'll become a river expert. But it's not the canal itself I want to draw, though it matters too, of course. Why do we build our houses by the river? Why do we build our factories by the river? Why does the canal bring more people here? Why does the river turn black? Could we live somewhere better? Róża's explained it all to me before, but I want to find the answers myself. Maybe once I've figured it all out, I can help Mom, Dad, and my friends live better lives.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · A diary rests quietly in the depths of memory. Its cover has long since faded, but you can still make out the cartoon character everyone loved that year.
+
+> Sat Sunny
+
+> We got a rare good day today! The sky's still gray, but I could actually see the sun. I woke up early, since Róża and I had agreed to meet at the flowerbed. I'd packed sliced black bread and pickles into my bag the night before. I couldn't wait, and after breakfast I ran straight there. Róża was already waiting for me, but Emil and Andrzej were late. We waited ten minutes for them, and Róża talked with me the whole time.
+
+> We took the tram to the newly built steel factory. Emil and Andrzej wanted to see the chimney, and I wanted to sketch. It really was a huge chimney, like some beast breathing coal-fire smoke from its great mouth. Róża said that after all these years, Nowa Miedź finally having a factory this size is a good thing. I drew the chimney, the canal, and a few wildflowers. My river sketchbook keeps getting thicker. Andrzej said he thinks I'll become a river expert. But it's not the canal itself I want to draw, though it matters too, of course. Why do we build our houses by the river? Why do we build our factories by the river? Why does the canal bring more people here? Why does the river turn black? Could we live somewhere better? Róża's explained it all to me before, but I want to find the answers myself. Maybe once I've figured it all out, I can help Mum, Dad, and my friends live better lives.
+
+</details>
+
 
 
 ---
@@ -4997,12 +5043,6 @@ No more tears nor regret.
 No more echoes of the past.
 
 Forward! Never look back!
-
-***
-
-COMBAT:
-
-***
 
 Tomorrow ...
 
@@ -5781,12 +5821,6 @@ Cornerstone's eyes narrow, and she traces a golden arc in the air.
 
 **Lucjan:** Hey, why is it wearing Mr. Marcin's helmet?
 
-***
-
-COMBAT:
-
-***
-
 **Cornerstone:** You followed us all the way up here? You are hard little workers, aren't you?
 
 She takes a long, tired breath and sits in the soft grass.
@@ -6391,6 +6425,17 @@ Still, the brick tells you only this: "I want to be an arch."
 
 At the end of the story, the old man said, "It's important to respect the material you've chosen. If you're going to use this brick, the best way is to respect it, to let it become what it is, not just to make do with it."
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> When I was still a student, I spent a year traveling, visiting buildings. I wandered the abandoned amphitheaters of Rome, its aqueducts and temples, sketching in the Mediterranean wind the way Brunelleschi and Donatello did in the 15th century. I was trying to find the essence, the true form of architecture, in those collapsed, unadorned ruins.
+
+> Until at last I arrived in India. At the Indian Institute of Management, I met an old man with scars on his face. He told me a story about a brick and an arch.
+
+> The architect says, "I want an arch too, but arches are too expensive. What if we use a concrete lintel instead?"
+
+</details>
+
 
 
 ---
@@ -6641,12 +6686,6 @@ Nothingness. Vastness. Connection.
 
 She is returned to infinity itself.
 
-***
-
-COMBAT:
-
-***
-
 What is ... this place ...?
 
 The sea of light, where all memories are kept. The sun, the waves, the dreams that have yet to be dreamed.
@@ -6794,6 +6833,27 @@ We asked around for a long time, and finally a fellow countryman told us your ad
 
 Always thinking of you, Katarzyna
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · She'll never forget where this letter is—and she never took it out, not once, until now. There's no need to keep it hidden any longer.
+
+> My warmest greetings to you, old friend!
+
+> You might be surprised to get this letter. Marek and I wrote it together because we thought you'd want to know how we're doing. And we wanted to talk to you too—to our dear old neighbor, someone who still remembers that we come from Nowa Miedź.
+
+> We're doing well in Gdańsk. The sky isn't gray here. We've rented a house near the north port and started a small business. Please, don't worry about us.
+
+> It's hard to put into words how I survived those first years. At least three times a week, I'd wake up crying because I'd dreamed of that day, the last time I saw Lucjan. Even now, I still feel sick when I see one of those cattle cars. It was cars just like that one that swallowed my child. They split families up between different groups, and by the time I finally got off that train alive, I'd lost my son forever.
+
+> Forgive me for writing about such painful things. But Lucjan loved you so much. I think about it often—if we could go back to Nowa Miedź, how he'd run straight into your arms, how he'd introduce you to his little sister. He never got to meet her. Maybe he's watching her from somewhere above.
+
+> Which reminds me, I should introduce you to the newest member of our family—Maja. She was born two winters ago. I've included a photo of her with this letter. I wanted you to see her for yourself. She has my nose, Marek's eyes, and ears just like Lucjan's, the same shape that came down from my grandmother. I think Lucjan would be happy for us. He always wanted a little sister.
+
+> We asked around for a long time, and finally a fellow countryman told us your address hadn't changed at all—still the one I remembered. I can't really describe how that felt to hear. You're a brave woman, Olga, and that's such a rare thing these days. We've all weathered the storm. No one escapes its ravages. I wish you health and good fortune, and that you and your family are well. Marek and I think of you often, and we hope that someday we'll see each other again.
+
+</details>
+
 
 ### Trail · The Wake
 
@@ -6822,6 +6882,21 @@ At dawn, the people set out from the bar with white candles in hand, heading for
 The architect stepped forward and cleared her throat. The words caught there like fine sand—an itch she couldn't clear.
 
 "I won't forget you, Lucjan." She began with those words, as sunlight spilled gently through the broken dome, and it made her think of the light that boy had become. "He ... he's with us."
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Someone should have done this for that boy years ago. He was left behind in the train car, among the exiled, in the very building he'd once lived in. This was a funeral long overdue.
+
+> Jasio put on his best suit, the only foreign wool one he owned. Everyone who'd known the boy dressed in their finest. There was no coffin at this funeral, but people still gathered at the little bar and kept vigil for the boy all through the night. Candlelight rose soft and warm, lighting up the seat where he used to sit.
+
+> They taught her how to sing a dirge. A wake needed no instruments, only song after song.
+
+> At dawn, the people set out from the bar with white candles in hand, heading for the dome. The boy had wanted to see that dome finished.
+
+> "I won't forget Lucjan." She began with those words, as sunlight spilled gently through the broken dome, and it made her think of the light that boy had become. "He ... he's with us."
+
+</details>
 
 
 
@@ -6942,12 +7017,6 @@ Once she's placed the box in the trunk, she smiles and waves to the team.
 **Honza:** Dead still it stays! Still stays it dead!
 
 **Honza:** Ha■■hahaha!
-
-***
-
-COMBAT:
-
-***
 
 No ... Honza ... Please, look at me ...
 
@@ -8326,12 +8395,6 @@ Cracks make their way across Honza's face.
 
 **The voices are gone. The names have faded.**
 
-***
-
-COMBAT:
-
-***
-
 Honza ...!!
 
 He's gone ... Those voices we heard and the construction materials have devoured him.
@@ -8802,6 +8865,21 @@ Clappy Jelly User Manual
 
 Name: Clappy Jelly Features: ① Monitors the local environment's energy levels in real time, precisely detecting spatial fluctuations. ② Automatically triggers a continuous alarm when abnormal or dangerous energy signals appear. How to Use: ① Place Clappy Jelly at the center of the intended monitoring area. ② Massage its tentacles until the sensor pads glow green. ③ Pat the top of its head for about 3 seconds. It will power on and float up to its working height. ④ Clap hard once, and it will expand a spherical monitoring field, the range of which will increase over time. ⑤ Clap hard once more, and it will lock in the current sphere size and begin monitoring energy. ⑥ While the environment's energy stays stable, the Clappy Jelly will cruise through the air on its own. If it detects abnormal fluctuations, its tentacles will clap rapidly, much as a nervous person might, sounding the alarm with a frightened cry. ⑦ Sing Clappy Jelly a lullaby, and it will descend slowly, save its monitoring data, and drift off to sleep. Manufacturer: Institutum Lorentz **Notice:** Please do not forcibly power down this device during large-scale arcane rituals. Clappy Jellies are consummate professionals, but not especially brave. If startled, they may enter a prolonged alert state.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> ① Place Clappy Jelly steadily at the center of the target monitoring area.
+
+> ③ Pat the top of its head for about 3 seconds. It will power on and float up slowly to its working height.
+
+> ④ Clap hard once, and it will expand a spherical monitoring field, gradually widening its range.
+
+> ⑥ While the environment's energy stays stable, Clappy Jelly will cruise slowly on its own. If it detects abnormal fluctuations, its tentacles will clap rapidly, much as a nervous person might, sounding the alarm with a frightened cry.
+
+> Clappy Jelly is professional, but not especially brave. If startled, it may enter a prolonged alert state.
+
+</details>
+
 
 ### Trail · Before the Rain
 
@@ -8814,6 +8892,15 @@ Name: Clappy Jelly Features: ① Monitors the local environment's energy levels 
 "Living Electricity System"
 
 "If blood turns to electric current, does the soul still stay in the body?" The blood vessels change first. They stop their soft pulsing and begin to grow straight, silent, climbing upward along the wrists—red, yellow, blue, green, black, and white gelcoat sheathing thin threads of metal, pushing slowly through skin, through flesh. The bakery clerk is the first to notice something wrong. She stops touching hot water. When the morning steam rises, her arms give off a faint glow, and in the places where blood should flow, something else now coils and branches quietly, like a tangle of wiring rewoven into place. More and more people fill the hospitals. X-rays line the light boxes. Inside the pale bodies there are no organs, only crisscrossing wires, like the vast, silent power grid beneath a city. The doctors say the humming in the chest, the numbness in the neck, and the teeth that flicker with light now and then—all of it is nothing but insomnia. Then even the chapel starts fizzing and crackling with prayer. The silver ornament on the pastor's chest is leaking current, throwing off tiny blue sparks. Someone weeps on their knees. Someone catches the smell of scorched metal in the air. An old woman looks up and quietly asks the question that has long lingered within her heart: "If blood turns to electric current, does the soul still stay in the body?" The pastor doesn't answer. A patch of bronze has surfaced on his palm too.
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Then even the chapel starts fizzing and crackling with prayer. The silver ornament on the host's chest is leaking current, throwing off tiny blue sparks. Someone weeps on their knees. Someone catches the smell of scorched metal in the air. An old woman looks up and quietly asks the question that has long lingered within her heart:
+
+> The host doesn't answer. A patch of bronze has surfaced on his palm too.
+
+</details>
 
 
 
@@ -9675,6 +9762,19 @@ As surely as light casts a shadow.
 
 Clearance Level: Top Secret Records on the Requisition of the Nowa Miedź Point Irreversible Building and the Establishment of the Eastern Europe Branch Attendee List: Lucy, Irinei, Kenna, Ida, Finn ... (and other authorized associated personnel). All personnel listed above must strictly comply with the confidentiality agreement. In accordance with the Temporal Anomaly Regional Intervention Regulations and related requisition management procedures, the following has been recorded regarding the elevation of the former "St. Pavlov Foundation Nowa Miedź Office" to the status of Eastern Europe Branch: I. Background The Temporal Anomaly is a highly dangerous arcane spatiotemporal hazard. Any individual exposed within its area of effect will vanish instantly, without a trace. This specific building in the Nowa Miedź region holds extremely high strategic value. It has been confirmed that this building is capable of stably resisting the Temporal Anomaly. Individuals within its enclosed structure are immune to the Temporal Anomaly's regressive effects. II. Establishment of the Office On November 8, 1996, the St. Pavlov Foundation Nowa Miedź Office was formally completed. Its primary responsibilities include monitoring abnormal environmental energy, coordinating resident evacuations, and handling regional anomalous incidents. Across multiple disaster events, this facility has operated stably, with no reversion breach incidents recorded. III. Formal Requisition On January 18, 1986, the Foundation formally initiated the permanent requisition process, bringing the building under core facility management. Structural and functional renovations followed, including a rebuilt disaster-prevention system, the addition of research and containment areas, and safety upgrades to public spaces. All former residents were properly resettled, and the corresponding community functions were transferred accordingly. IV. Establishment of the Branch On ██ ██, 19██, all renovation work was completed. With a portion of the public space preserved, the site was formally established as: "St. Pavlov Foundation Eastern Europe Branch" The former designation, "Nowa Miedź Office," is discontinued as of this date. All related files and authorizations are consolidated into the Eastern Europe Branch system. Recorded accordingly. St. Pavlov Foundation Central Council ██ ██, 19██
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · Many stories end with just a little piece of paper like this. At least we've got it.
+
+> **Title** · Record on the Requisition of the Nowa Miedź Point Irreversible Building and the Establishment of the Eastern Europe Branch
+
+> In accordance with the Temporal Anomaly Regional Intervention Regulations and related requisition management procedures, the following is recorded regarding the elevation of the former "St. Pavlov Foundation Nowa Miedź Office" to the status of Eastern Europe Branch:
+
+> A building in the Nowa Miedź region holds extremely high strategic value. It has been confirmed that this building is capable of stably resisting the regressive effects of the Temporal Anomaly. Individuals within its enclosed structure are immune to the Temporal Anomaly's effects.
+
+</details>
+
 
 ### Trail · Growth of Order
 
@@ -9687,6 +9787,17 @@ Clearance Level: Top Secret Records on the Requisition of the Nowa Miedź Point 
 Excerpt from the Storm Act (Temporary)
 
 Excerpt from the Storm Act (Temporary) Before the term "Storm" was formally established, the Foundation used "Temporal Anomaly" as an umbrella term for this new class of phenomena. Anomalous incidents, including time reversal, the disappearance of buildings, the erasure of populations, and historical discontinuities, were filed separately for a long time. It was only after the Nowa Miedź Project that the Foundation confirmed these were manifestations of the same systemic disaster and began drafting the first edition of the "Storm" Regional Intervention Regulations. I. Confirmation of Terminology The "Storm" is provisionally confirmed as a highly dangerous disaster whose core manifestations are time reversal, historical erosion, and the reconstruction of reality. "Temporal Anomaly" is retained solely as a legacy term from earlier records. ... II. Duties of the Foundation The Supplementary Act on the Foundation's Duties specifies the following: The Foundation bears responsibility for the research and early warning of the "Storm," the takeover of endangered zones, personnel evacuation, the preservation of civilization, and the humanitarian restoration of survivors' identities. The primary bearer of responsibility and the details of implementation remain under dispute. The portions that have been finalized are recorded as follows: ... At this stage, "Storm" research prioritizes early-warning mechanisms, with continued work toward advancing and refining the "Storm" emergency response system, and ongoing exploration into the possibility of crossing or ending the "Storm" ... ... A system of disclosure rights concerning "Storm"-related information should be established, with strict controls against leaks of classified information, and close attention paid to staff panic, despair, and other emotional strain ... ...
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · Order doesn't come from nothing. It's built by unremarkable bricks.
+
+> Before the term "Storm" was formally established, the Foundation used "Temporal Anomaly" as the umbrella term for this class of phenomena. Anomalous incidents, including time reversal, the disappearance of buildings, the erasure of populations, and historical discontinuities, were filed separately for a long time. It was only after the Nowa Miedź Project that the Foundation confirmed these were manifestations of the same systemic disaster and began drafting the first edition of the "Storm" Regional Intervention Regulations.
+
+> The Foundation bears responsibility for the research and early warning of the "Storm," the takeover of endangered zones, personnel evacuation, the preservation of historical civilizations, and the humanitarian restoration of survivors' identities.
+
+</details>
 
 
 ### Trail · Shh ...
@@ -9738,6 +9849,13 @@ Excerpt from the Storm Act (Temporary) Before the term "Storm" was formally esta
 **Bkornblume：** Her existence might be tied to that song ... that's just my theory. The current data can't confirm it yet.
 
 **Foundation Officer：** Fascinating ...
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · Some voices. Some voices that rise, quietly.
+
+</details>
 
 
 

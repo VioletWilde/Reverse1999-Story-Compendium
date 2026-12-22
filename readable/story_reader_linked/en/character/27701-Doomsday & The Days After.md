@@ -421,12 +421,6 @@ The ritual takes hold. The disk shakes in her grasp, and without warning, anothe
 
 Home.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Kozlov:** Heads up, your dear Aunt Natalya is making her grand entrance!
 
 In the distance, a slender figure slips into the tent.
@@ -1355,12 +1349,6 @@ She reaches into her pocket and pulls out her last teleport disk.
 
 Now, she moves onward into the future, into the unknown.
 
-***
-
-**GAMEPLAY**
-
-***
-
 Banquet Hall
 
 The grand hall is filled to bursting with guests. Some dressed in formal attire, while others are still in uniforms or researchers' coats that seem just a little out of place.
@@ -1549,11 +1537,7 @@ Kiperina laughs along.
 ## 2770109 · Challenge Stage
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

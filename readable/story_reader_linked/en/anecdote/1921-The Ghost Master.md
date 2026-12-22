@@ -266,12 +266,6 @@ The young, self-taught exorcist crouches down, clutching her peach-wood sword.
 
 **An-an Lee:** \*panting\*
 
-***
-
-COMBAT:
-
-***
-
 **???:** Haha. Hmm? Been out of the game too long, huh? This little one's got some moves. I didn't know Kowloon had such talent.
 
 He runs a hand through his messy hair and pulls at the yellow collar of his grubby shirt. He oozes the foul scent of booze from the previous night.
@@ -701,12 +695,6 @@ An-an stares through the gaps in the cabinet.
 Numerous twisted hands extend from beneath the bed, grabbing and clawing at her ankles.
 
 **An-an Lee:** ...!
-
-***
-
-COMBAT:
-
-***
 
 The arms drag her, their sharp nails scraping her legs and drawing blood.
 
@@ -1300,12 +1288,6 @@ Abated, the churning, chaotic mass whispers and shivers.
 
 **Lily:** Eat, eat #\*&￥ Fun, fun $%^@&(\*^%
 
-***
-
-COMBAT:
-
-***
-
 This is a place An-an will never think to look. He feels confident about that.
 
 He walks out through the back door, flicking a cigarette butt under his flip-flop and stomping it out.
@@ -1615,12 +1597,6 @@ Then, a wide, carefree smile forms on her face, just as it did the first time he
 **An-an Lee:** Action!
 
 **An-an Lee:** Neo-Science Exorcism Office, action!
-
-***
-
-COMBAT:
-
-***
 
 Tsk. Not you two again. What do you want? Get lost!
 

@@ -392,12 +392,6 @@ Her webbed hands clench.
 
 **Themis:** ...
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Narcissus:** Ah ... ugh ... ah!
 
 **Narcissus:** \*cough\*
@@ -1165,12 +1159,6 @@ She looks up at the crowded street. Posters for art exhibitions are plastered al
 
 **Narcissus:** I need to find the one who created these stories. I need to find Thalassa.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Citizen I:** Thalassa? They're a favorite of the family!
 
 **Citizen I:** You're in luck, actually. Tomorrow is the Thalassa Art Festival—only happens once every five years. There'll be performances at the theater downtown.
@@ -1612,12 +1600,6 @@ She turns amid the tide, swimming with ease.
 
 **Doris:** Thalassa, you really must see it with your own eyes to know what it's truly like.
 
-***
-
-**GAMEPLAY**
-
-***
-
 A Secluded Residence
 
 **Narcissus:** And then?
@@ -1887,12 +1869,6 @@ Before she can get an answer or even catch her breath, Narcissus starts running 
 **Policeman II:** Don't let them get away!
 
 Feet never made for land pound against the ground.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Town
 

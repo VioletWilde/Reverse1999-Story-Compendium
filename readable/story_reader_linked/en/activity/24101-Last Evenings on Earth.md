@@ -271,12 +271,6 @@ In the flashes of lightning, doubt and worry flicker across the Nukutai's faces.
 
 **Toa:** Understood!
 
-***
-
-COMBAT:
-
-***
-
 The fleeing critters surge like the tide, scattering the Nukutai.
 
 Many are left wounded.
@@ -1324,12 +1318,6 @@ There's no escape from those mathematical demons!
 
 **Regulus:** Somebody! Anybody! Help me, please!!
 
-***
-
-**GAMEPLAY**
-
-***
-
 The mathematical onslaught seems endless.
 
 Ulrich opens the door and takes Regulus's scribbled piece of notepaper.
@@ -1803,12 +1791,6 @@ He looks to the observation deck. There is Regulus, gleefully twisting to the mu
 He looks over the priceless equipment around him and sighs before ducking through the emergency exit.
 
 The Tripoderos follow in hot pursuit.
-
-***
-
-COMBAT:
-
-***
 
 Ulrich sends a current through the electronic components around him, creating a cacophony of sounds that sends the Tripoderos scattering.
 
@@ -3337,12 +3319,6 @@ Unfortunately, the guests can't tell a musician from a mechanic through the dark
 
 **Regulus:** Let me give you a hand!
 
-***
-
-COMBAT:
-
-***
-
 **Regulus:** Come on! There aren't as many of them this way!
 
 **Barcarola:** Unbelievable. It's like you're an escape artist or something!
@@ -3648,12 +3624,6 @@ The helmsmen exchange a few winks and shoulder pats. There is a clear camaraderi
 They roll up their sleeves as they prepare for their performance.
 
 **Helmsman Esam:** Get ready, folks! Port the helm!
-
-***
-
-COMBAT:
-
-***
 
 **Helmsman Esam:** Course 270, hard starboard!
 
@@ -4357,12 +4327,6 @@ Scrambling, Fatutu grabs whatever is nearby—signal lights, brooms, and heaving
 
 **Fatutu:** I'll protect you, Ms. Grace!
 
-***
-
-COMBAT:
-
-***
-
 The commotion seems to have come to an end.
 
 **Fatutu:** Is it dead?
@@ -4695,12 +4659,6 @@ No heed is taken. Instead, a hammer is raised high.
 
 **Vertin:** Stop them!
 
-***
-
-COMBAT:
-
-***
-
 More and more Manus disciples fill the perimeter of the hall, surrounding those inside like trembling penned sheep.
 
 **Barcarola:** W-What's happening!? Why are they acting crazy?
@@ -4959,12 +4917,6 @@ And they certainly cannot stop another poison arrow.
 **Sonetto:** \*Ed è sübito sera——！
 
 **Sonetto:** This is getting out of hand. Be careful, Timekeeper. They're coming for us!
-
-***
-
-COMBAT:
-
-***
 
 The hall is in utter disarray.
 
@@ -5275,12 +5227,6 @@ Sonetto turns to the crowd.
 **Ulrich:** I'm at your command!
 
 **Vertin:** Alright. Our priority is to bring the guests back to their senses.
-
-***
-
-COMBAT:
-
-***
 
 Everyone, please listen to me. The "Storm" isn't coming any time soon.
 
@@ -6313,12 +6259,6 @@ Their limbs have twisted into grotesque shapes, and they mutter to themselves, a
 
 **Vertin:** Sonetto, get ready to use those sedatogens.
 
-***
-
-COMBAT:
-
-***
-
 Their frenzy subsides as the suffering individuals drift into slumber.
 
 **Delirious Believer:** \*roar\* I ...
@@ -6634,12 +6574,6 @@ She glances at the Foundation emblem on her chest.
 **Ms. Grace:** \*Slæstu í djúpan dvala.
 
 **Fatutu:** Brother! No!
-
-***
-
-COMBAT:
-
-***
 
 Ms. Grace deliberately led us here to the deck ... but why?
 

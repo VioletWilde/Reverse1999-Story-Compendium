@@ -33,7 +33,7 @@
 <a id="episode-10101"></a>
 ## 10101 · Wretched Brats
 
-> They need to be punished. Of course, the penalties shall be kept within both ethical and legal boundaries.
+> 1929/2/14 07:30 · They need to be punished. Of course, the penalties shall be kept within both ethical and legal boundaries.
 
 <!-- reader-body:start -->
 <strong>Little Giant Tommy:</strong> P-p-people come out from the suitcase?!
@@ -61,12 +61,6 @@
 <strong>Vertin:</strong> Mr. APPLe, I need your help.
 
 <strong>APPLe:</strong> My pleasure. This APPLe will shed some light on justice for them—well, won't violate <em>the Declaration of the Rights of the Child</em>.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Vertin:</strong> Hide it in the tree hole this time. It shouldn't be that easy to be found.
 
@@ -110,12 +104,6 @@ COMBAT:
 
 <strong>Vertin:</strong> I should go and take a look.
 
-***
-
-<strong>SUMMONING TUTORIAL</strong>
-
-***
-
 <em>This is where Vertin has never been.</em>
 
 <strong>Vertin:</strong> Regulus! Regulus!
@@ -139,12 +127,6 @@ COMBAT:
 <em>The line in her hand, technically the line-like thing in her hand which cannot be felt in any way, has gradually formed a path in her sight.</em>
 
 <em>And someone is going to be invited over.</em>
-
-***
-
-<strong>AFTER SUMMONING</strong>
-
-***
 
 <strong>Vertin:</strong> ... Hm?
 
@@ -273,20 +255,23 @@ The Opportunist and the Sticky Gum
 
 ???: Though all she has been through was failure after failure, her vigorous vitality won't fade away, at least not now.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Choice** · What gum? I don't care!
+
+> **Choice** · Little girls? An excellent topic.
+
+</details>
+
 ---
 
 <a id="episode-10102"></a>
 ## 10102 · Dr. Papper
 
-> Buying the loyalty of a great, inspiring, and legendary rock pirate is far easier than you think.
+> 1929/2/14 08:00 · Buying the loyalty of a great, inspiring, and legendary rock pirate is far easier than you think.
 
 <!-- reader-body:start -->
-***
-
-<strong>GAMEPLAY</strong>
-
-***
-
 <em>Indeed, this lake is surrounded by a mysterious fog. Mr. APPLe tries to figure it out, but almost falls into a coma.</em>
 
 <em>The spinning wheel has been on standby for casting some arcane skill.</em>
@@ -381,7 +366,7 @@ The Opportunist and the Sticky Gum
 <a id="episode-10121"></a>
 ## 10121 · To the New World
 
-> An apple a day keeps the doctors away.
+> 1929/2/14 08:30 · An apple a day keeps the doctors away.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> I'm sorry ...
@@ -482,7 +467,7 @@ The Opportunist and the Sticky Gum
 <a id="episode-10103"></a>
 ## 10103 · Chicago Rescue
 
-> February 14, 1929. Lovebirds in Chicago kissed each other as the bell tolled. Nobody noticed the gunshots.
+> 1929/2/14 09:00 · February 14, 1929. Lovebirds in Chicago kissed each other as the bell tolled. Nobody noticed the gunshots.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> I did not expect that there is such a big place in your suitcase. I never knew it before.
@@ -559,12 +544,6 @@ The Opportunist and the Sticky Gum
 
 <strong>APPLe:</strong> Captain, hang in there!
 
-***
-
-COMBAT:
-
-***
-
 <em>Come here, help me! They are trying to take the Suitcase to make a nest!</em>
 
 <em>That's quite a lot of critters! Timekeeper, we must do something to turn things around now.</em>
@@ -585,7 +564,7 @@ COMBAT:
 <a id="episode-10104"></a>
 ## 10104 · Sharpodonty and Black Wine
 
-> A couple of gold coins, a severed finger, and a great deal of wine.
+> 1929/2/14 09:30 · A couple of gold coins, a severed finger, and a great deal of wine.
 
 <!-- reader-body:start -->
 <strong>APPLe:</strong> Even the tree hole is not safe enough ...
@@ -643,12 +622,6 @@ COMBAT:
 <strong>Sonetto:</strong> Don't let them wander around. It's too dangerous here! The gang fight will definitely hurt them.
 
 > **Choice 1：** Stun them first.
-
-***
-
-COMBAT:
-
-***
 
 <em>Casting an incantation while letting the incantations next to it to merge is an effective strategy!</em>
 
@@ -714,7 +687,7 @@ Are the cunning, ubiquitous critters annoying you again? Don't take that as bad 
 <a id="episode-10105"></a>
 ## 10105 · The Rosa Killer
 
-> She was sweeter than honey and lighter than feathers. She brought a rose to pin on the chest of your soul.
+> 1929/2/14 10:00 · She was sweeter than honey and lighter than feathers. She brought a rose to pin on the chest of your soul.
 
 <!-- reader-body:start -->
 <strong>???:</strong> James Clark.
@@ -748,12 +721,6 @@ Are the cunning, ubiquitous critters annoying you again? Don't take that as bad 
 > **Choice 1：** Rescue Adam Heyer.
 
 <strong>APPLe:</strong> Be careful with her gun. Seems it is not our body that she is aiming at.
-
-***
-
-COMBAT:
-
-***
 
 <strong>???:</strong> Umm huh. The last human ... You saved him?
 
@@ -946,12 +913,23 @@ Intermission
 
 ???: Now, lift your big ass and continue your wonderful journey. I will appear at any time, any moment, no matter you expect or not!
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Choice** · Come off it. I'll take a shot.
+
+> **Choice** · What the F\*\*k is this?
+
+> **Choice** · I really shouldn't click this bottle.
+
+</details>
+
 ---
 
 <a id="episode-10106"></a>
 ## 10106 · Scorched Woods
 
-> THEY are charred. THEY wept in the blaze. THEY remain unbroken. THEY still exist.
+> 1929/2/14 12:00 · THEY are charred. THEY wept in the blaze. THEY remain unbroken. THEY still exist.
 
 <!-- reader-body:start -->
 <strong>???\_1:</strong> It would be our honor to have the young lady's presence at The Walden.
@@ -1049,12 +1027,6 @@ Borderlands
 <strong>Vertin:</strong> Lots of unknown creatures! Sonetto, stay behind me!
 
 > **Choice 1：** Everyone, get ready to fight!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① Afflatus Relations
@@ -1140,7 +1112,7 @@ She seems to have screwed up the field battle test just now. Perhaps that overly
 <a id="episode-10107"></a>
 ## 10107 · Druvis III
 
-> She stood here. She was not waiting for anyone, nor was she trying to remember anyone.
+> 1929/2/14 13:00 · She stood here. She was not waiting for anyone, nor was she trying to remember anyone.
 
 <!-- reader-body:start -->
 <strong>Critters:</strong> \*appear\*
@@ -1154,12 +1126,6 @@ She seems to have screwed up the field battle test just now. Perhaps that overly
 <strong>Critters:</strong> …!
 
 <strong>Vertin:</strong> Coming again. Careful!
-
-***
-
-COMBAT:
-
-***
 
 <strong>APPLe:</strong> \*coughing\*
 
@@ -1285,7 +1251,7 @@ Quiet Ravenheart
 <a id="episode-10108"></a>
 ## 10108 · Security Carnival
 
-> The Rattenfanger atop the Eternal Heights remained tireless. He needed no sleep nor rest.
+> 1929/2/14 15:00 · The Rattenfanger atop the Eternal Heights remained tireless. He needed no sleep nor rest.
 
 <!-- reader-body:start -->
 <strong>APPLe:</strong> Finally, we are safe now.
@@ -1426,7 +1392,7 @@ You have mastered the art of depriving others of their actions.
 <a id="episode-10109"></a>
 ## 10109 · The Origin Butterfly
 
-> A first-time meeting of the young scientists. Let's shake hands and show respect to each other, dear friend. Do you wish to know more of the truth?
+> 1929/2/14 16:30 · A first-time meeting of the young scientists. Let's shake hands and show respect to each other, dear friend. Do you wish to know more of the truth?
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> Hello. Please get me Madam Z of St. Pavlov Foundation Committee.
@@ -1579,7 +1545,7 @@ The streets are now at peace. The dazed critter can no longer make any noise and
 <a id="episode-10110"></a>
 ## 10110 · Charge Baby, Charge!
 
-> Smarter than the Sphinx, hotter than the flames of Nirvana, and faster than Boreas, our chariot of war shall crush every lie and injustice.
+> 1929/2/14 15:30 · Smarter than the Sphinx, hotter than the flames of Nirvana, and faster than Boreas, our chariot of war shall crush every lie and injustice.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> ...
@@ -1672,12 +1638,6 @@ The streets are now at peace. The dazed critter can no longer make any noise and
 
 <strong>Sotheby:</strong> Ok. Let's do it! M-my alchemy will definitely come in handy!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Sonetto:</strong> Freddy ... leave him to me. I will carry him.
 
 <strong>Sonetto:</strong> Ms. Sotheby, you seem to know The Walden better. Please lead the way.
@@ -1742,7 +1702,7 @@ Chapter 19 Special Field Task
 <a id="episode-10111"></a>
 ## 10111 · Appetizers
 
-> Under the spotlight, freshly spilled blood is the best appetizer and agent for starting a fire.
+> 1929/2/14 17:45 · Under the spotlight, freshly spilled blood is the best appetizer and agent for starting a fire.
 
 <!-- reader-body:start -->
 <em>I'm surrounded by distances like a flag,</em>
@@ -1881,12 +1841,6 @@ Walden
 
 <strong>Schneider:</strong> Oops, I just lost my focus. I will become serious now!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Guest:</strong> Whoooah! I'm gonna raise! Just on that Ver-Ver-Ver-whatever!
 
 <strong>Vip Guest:</strong> Come on! The champion! I bet all my money on you!
@@ -1955,7 +1909,7 @@ While all of its members' whereabouts remain unknown, Lorentz still has branches
 <a id="episode-10112"></a>
 ## 10112 · The Rattenfanger
 
-> Those rats following him shrieked and threw themselves into the sea one after another.
+> 1929/2/14 18:00 · Those rats following him shrieked and threw themselves into the sea one after another.
 
 <!-- reader-body:start -->
 Underground, The Walden
@@ -2158,7 +2112,7 @@ You'll get an answer from it. Do pay attention to lies. Many creatures are skill
 <a id="episode-10113"></a>
 ## 10113 · The Eye of the Storm
 
-> You can now see everything unveiled here. Your option is to die or to apply yourself to the creation of a new order.
+> 1929/2/14 18:10 · You can now see everything unveiled here. Your option is to die or to apply yourself to the creation of a new order.
 
 <!-- reader-body:start -->
 Institutum Lorentz Branch
@@ -2252,12 +2206,6 @@ Walden
 <strong>Special Action Team Members:</strong> Let's go!
 
 > **Choice 1：** Don't hurt the innocents. Focus on the Manus!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① Poem
@@ -2295,7 +2243,7 @@ At the bottom of the cliff, a river always flows.
 <a id="episode-10120"></a>
 ## 10120 · Underground Labyrinth
 
-> Make the walls taller to guard more secrets. While people busy themselves with their affairs, the aroma of orange forces its way home.
+> 1929/2/14 19:00 · Make the walls taller to guard more secrets. While people busy themselves with their affairs, the aroma of orange forces its way home.
 
 <!-- reader-body:start -->
 <em>A vortex, inside the bar, is whirling.</em>
@@ -2395,12 +2343,6 @@ Underground, The Walden
 <strong>Vertin:</strong> No, it's nothing. You make the call.
 
 <strong>Vertin:</strong> There will be many unexpected dangers in the labyrinth. We need to move carefully.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ---
@@ -2408,7 +2350,7 @@ COMBAT:
 <a id="episode-10115"></a>
 ## 10115 · Heaven Apostles
 
-> Any exciting adventure needs at least one explosion.
+> 1929/2/14 20:00 · Any exciting adventure needs at least one explosion.
 
 <!-- reader-body:start -->
 <strong>APPLe:</strong> Not so many forks ahead! We are getting closer to the outer wall.
@@ -2599,12 +2541,6 @@ COMBAT:
 
 > **Choice 1：** We win, or we die!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Schneider:</strong> Huh ...
 
 <strong>Vertin:</strong> ...
@@ -2621,6 +2557,13 @@ COMBAT:
 > **Description：** Schneider's parents are still alive and have raised many daughters. How many older sisters does she have?
 
 12|Twelve|twelve
+
+<details>
+<summary>Earlier title · v1.2.0</summary>
+
+> How Many Older Sisters Does Schneider Have?
+
+</details>
 
 ### Trail · Trail ① Garden Scissors
 

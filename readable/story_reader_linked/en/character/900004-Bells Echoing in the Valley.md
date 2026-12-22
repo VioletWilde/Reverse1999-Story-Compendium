@@ -612,12 +612,6 @@ The squeezed carbuncle stares silently, seeming unwilling to let him go...
 
 **Shamane:** ...Fine.
 
-***
-
-**GAMEPLAY**
-
-***
-
 > **Choice 1：** Stone Circle: Two (Branch 1)
 
 A fierce battle ends...The furball jumps onto the fallen body, crawling up Shamane's back to his nape.
@@ -796,12 +790,6 @@ The carbuncle dutifully returns to its original spot, continuing its alert glanc
 
 ***
 
-**GAMEPLAY**
-
-***
-
-***
-
 **Carbuncle**
 
 ***
@@ -921,12 +909,6 @@ His unforgiving silhouette keeps moving, hands clasped behind his back as he gra
 Shamane catches up, but the pack quickly scurries back. Baring their blood-red gums, clearly hostile.
 
 With your fragile fists? Or... Perhaps you can find another way?
-
-***
-
-**GAMEPLAY**
-
-***
 
 ***
 

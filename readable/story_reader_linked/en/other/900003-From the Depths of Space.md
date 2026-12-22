@@ -355,12 +355,6 @@ Straightening both his attire and his back, he adopts a formal, courteous tone.
 
 **Ulrich:** Hello?
 
-***
-
-**GAMEPLAY**
-
-***
-
 Office, Branch Care Center
 
 He gives one last wave to the oscilloscope, only to receive a series of erratic, indecipherable waveforms in return.
@@ -658,12 +652,6 @@ Ulrich has no choice but to turn it on himself.
 Carefully feeling along the back of the machine, he finally finds a toggle switch.
 
 **Ulrich:** Success.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Office, Branch Care Center
 
@@ -1040,12 +1028,6 @@ He plugs the oscilloscope in and turns it on.
 **Research Assistant:** But I haven't been briefed on anything.
 
 **Ulrich:** No need. Get to work right away. I'll show you how it's done.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Cryptography Room, Laplace
 
@@ -1479,12 +1461,6 @@ Ulrich unplugs the music cable to ensure he heard her correctly.
 
 **Oscilloscope:** Beep-beep ...
 
-***
-
-**GAMEPLAY**
-
-***
-
 Cryptography Room, Laplace
 
 Today's results, like those of the past few years, amount to nothing.
@@ -1666,12 +1642,6 @@ He takes the notebook from Ulrich, flipping to a page marked with red annotation
 A silent smirk tugs at Enigma's lips.
 
 **Enigma:** Haven't we only just found a way to survive the "Storm"?
-
-***
-
-**GAMEPLAY**
-
-***
 
 Cryptography Room, Laplace
 

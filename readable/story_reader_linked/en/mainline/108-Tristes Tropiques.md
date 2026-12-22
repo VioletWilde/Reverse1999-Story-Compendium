@@ -41,7 +41,7 @@
 <a id="episode-10801"></a>
 ## 10801 · Unshakable Justice
 
-> Facing the firing squad, you must hold onto your dignity, even as a traitor.
+> 1990/11/12 11:12 · Facing the firing squad, you must hold onto your dignity, even as a traitor.
 
 <!-- reader-body:start -->
 <strong>Lopera:</strong> Cowards, mutineers, traitors!
@@ -244,7 +244,7 @@ Sotheby
 <a id="episode-10802"></a>
 ## 10802 · A New Photo of an Old Friend
 
-> In the reflection of the pooling rainwater, she sees an old friend.
+> 1990/11/12 11:30 · In the reflection of the pooling rainwater, she sees an old friend.
 
 <!-- reader-body:start -->
 Zeno Base
@@ -471,7 +471,7 @@ Meeting Room
 <a id="episode-10803"></a>
 ## 10803 · The Minotaur
 
-> Following the thread's guidance, she finds the way out.
+> 1990/11/12 12:10 · Following the thread's guidance, she finds the way out.
 
 <!-- reader-body:start -->
 Meeting Room
@@ -608,12 +608,6 @@ Zeno Base
 
 <strong>Sotheby:</strong> Oh! How terrible! It seems trouble has found us!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Sotheby:</strong> They gave me quite a start! Thankfully, they were easy to handle.
 
 <strong>Lopera:</strong> We can't let them run off. Who knows what damage they could do?
@@ -710,7 +704,7 @@ This transfer notice is official and has been approved by the Pax Security Counc
 <a id="episode-10804"></a>
 ## 10804 · Riptide
 
-> Then, your life is handed over to the river, and you are forced to struggle against the current.
+> 1990/11/13 11:30 · Then, your life is handed over to the river, and you are forced to struggle against the current.
 
 <!-- reader-body:start -->
 Zeno Base
@@ -975,7 +969,7 @@ Priority: High, please submit along with the above reports
 <a id="episode-10805"></a>
 ## 10805 · Waterway to Hell
 
-> The river is both home and life. The river gives, the river takes.
+> 1990/11/13 12:20 · The river is both home and life. The river gives, the river takes.
 
 <!-- reader-body:start -->
 Aboard the "Alligator"
@@ -1087,12 +1081,6 @@ Aboard the "Alligator"
 <strong>Lopera:</strong> Ah, slimy rats.
 
 <em>She holsters her guns and charges forward with her bare fists.</em>
-
-***
-
-COMBAT:
-
-***
 
 <em>Lopera grapples with the thug before wrestling him to the ground and punching him repeatedly in the nose.</em>
 
@@ -1250,7 +1238,7 @@ Detention Process: During the raid on the Apostles Brotherhood stronghold, the s
 <a id="episode-10806"></a>
 ## 10806 · Tender Pretender
 
-> While the stage shows the character in the script, it never truly reveals the person behind the role.
+> 1990/11/13 13:30 · While the stage shows the character in the script, it never truly reveals the person behind the role.
 
 <!-- reader-body:start -->
 Riverbank
@@ -1495,7 +1483,7 @@ Riverbank
 <a id="episode-10807"></a>
 ## 10807 · False Accusations
 
-> Considering your past actions, we hereby conclude and pronounce you ... guilty.
+> 1990/11/13 14:45 · Considering your past actions, we hereby conclude and pronounce you ... guilty.
 
 <!-- reader-body:start -->
 Chapel of Our Lady of Sorrows
@@ -1736,12 +1724,6 @@ Igor's Office
 
 <em>He tries to flee, but the thugs rush at him on command.</em>
 
-***
-
-COMBAT:
-
-***
-
 <em>In the chaos of the battle, Lopera grabs Sotheby, and they hop onto a small wooden boat.</em>
 
 <strong>Lopera:</strong> Let's go!
@@ -1821,12 +1803,19 @@ Who is the Savior?
 
 ???: Don't look at me for answers. It's none of my business.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Choice** · So, why can't this "savior" save me?
+
+</details>
+
 ---
 
 <a id="episode-10808"></a>
 ## 10808 · On the Margins of Life and Death
 
-> In the midst of such prolonged suffering, happiness feels as far away as the sun in the sky.
+> 1990/11/13 15:10 · In the midst of such prolonged suffering, happiness feels as far away as the sun in the sky.
 
 <!-- reader-body:start -->
 Life and Death in São Paulo
@@ -2079,7 +2068,7 @@ She used to comfort those childlike elders with a siren song that made them forg
 <a id="episode-10809"></a>
 ## 10809 · Aged Like Fine Wine
 
-> Live long enough, and you will see everything.
+> 1990/11/13 15:35 · Live long enough, and you will see everything.
 
 <!-- reader-body:start -->
 A Shelter in the Favela
@@ -2326,12 +2315,6 @@ Favela
 
 <strong>White Rum:</strong> Careful me lads. I wouldn't pull those knives. Things may go rougher than you'd bargained for.
 
-***
-
-COMBAT:
-
-***
-
 <em>Hey you! Jerk! Why don't you show us what you're \*really\* made of!</em>
 
 <em>My mom can throw plates better than you can throw that garbage! Was that the best you've got?</em>
@@ -2390,7 +2373,7 @@ A roll of bandages, fighting back death's descent upon her patients, and extingu
 <a id="episode-10810"></a>
 ## 10810 · Boarding the White Ship
 
-> Pursued yet eluded; seen yet unseen.
+> 1990/11/13 16:10 · Pursued yet eluded; seen yet unseen.
 
 <!-- reader-body:start -->
 Favela
@@ -2452,12 +2435,6 @@ A Shelter in the Favela
 <em>Marcando snaps his fingers.</em>
 
 <strong>Marcando:</strong> Grab the doctor. Ice the rest of them.
-
-***
-
-COMBAT:
-
-***
 
 <em>Kimberly clasps the head of a thug in her claws, poised to crush it, but she hesitates, glancing back at the doctor.</em>
 
@@ -2575,7 +2552,7 @@ COMBAT:
 <a id="episode-10811"></a>
 ## 10811 · Sao Paulo Bossa Nova
 
-> He dispenses justice, "São Paulo" style!
+> 1990/11/13 16:50 · He dispenses justice, "São Paulo" style!
 
 <!-- reader-body:start -->
 Favela
@@ -2708,12 +2685,6 @@ Favela
 
 <strong>Brotherhood Member:</strong> Mm? Who-Who are you?!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Mr. Duncan:</strong> Lopera! Galeno! Come on, give me a hand!
 
 <strong>Marcando:</strong> F\*\*king traitor!
@@ -2808,7 +2779,7 @@ An ordinary-looking wrench, bursting with stories and the marks of time, just li
 <a id="episode-10812"></a>
 ## 10812 · "Silent Night, Holy Night"
 
-> We hear the song every night we bid the day farewell. Wishing you peace, my dear.
+> 1990/11/13 19:45 · We hear the song every night we bid the day farewell. Wishing you peace, my dear.
 
 <!-- reader-body:start -->
 <em>The route from the favela to the Veterans' Residence is quite familiar to White Rum. She has ferried the doctor back and forth countless times.</em>
@@ -2989,7 +2960,7 @@ Those pristine wings, however, could never, ever fly across the riverbank.
 <a id="episode-10813"></a>
 ## 10813 · Boto Cor-de-Rosa
 
-> Light a candle in memory of the departed.
+> 1990/11/13 20:20 · Light a candle in memory of the departed.
 
 <!-- reader-body:start -->
 Sao Paulo Veterans' Residence
@@ -3274,7 +3245,7 @@ Below is a recording of the interrogation of a member of the Order of Enlightenm
 <a id="episode-10814"></a>
 ## 10814 · The Sleepless Man
 
-> Now, the die is cast.
+> 1990/11/14 14:11 · Now, the die is cast.
 
 <!-- reader-body:start -->
 Igor's Office
@@ -3523,7 +3494,7 @@ Gambling Etiquette
 <a id="episode-10815"></a>
 ## 10815 · The Northern Falcon
 
-> A long-awaited reunion, a shocking betrayal.
+> 1990/11/14 15:00 · A long-awaited reunion, a shocking betrayal.
 
 <!-- reader-body:start -->
 Igor's Office
@@ -3692,12 +3663,6 @@ Zeno Base
 
 <strong>Moldir:</strong> Soldiers! Fire!
 
-***
-
-COMBAT:
-
-***
-
 <em>Hah. Bring it on. Show me what you got.</em>
 
 <em>You traitorous rats!</em>
@@ -3816,7 +3781,7 @@ Good News and Bad News
 <a id="episode-10816"></a>
 ## 10816 · "Family Reunion"
 
-> "The call for slaughter has sounded, unleash the hounds of war!"
+> 1990/11/16 10:40 · "The call for slaughter has sounded, unleash the hounds of war!"
 
 <!-- reader-body:start -->
 Igor's Office
@@ -3999,12 +3964,6 @@ Holding Cell
 
 <strong>Zeno Rebel:</strong> More enemies over here!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Lilya:</strong> Comrade!
 
 <em>Amidst the chaos, the guard has been shot in the leg. Lilya goes to help, but the rebels are closing in fast.</em>
@@ -4095,7 +4054,7 @@ Containment Code: Ms. Kimberly
 <a id="episode-10817"></a>
 ## 10817 · The Black Lamb
 
-> It's better to flee into the wilderness than to return to a cold flock.
+> 1990/11/16 11:25 · It's better to flee into the wilderness than to return to a cold flock.
 
 <!-- reader-body:start -->
 Sao Paulo Veterans' Residence
@@ -4207,12 +4166,6 @@ Sao Paulo Veterans' Residence
 <strong>Ptolemy:</strong> I guess you need a little reminder of who your real master is.
 
 <strong>Ptolemy:</strong> Soldiers, prepare to fire!
-
-***
-
-COMBAT:
-
-***
 
 <em>Kimberly barely moves as she struggles against the command of the seal. Meanwhile, Ptolemy and his troops have taken control of the courtyard.</em>
 
@@ -4358,7 +4311,7 @@ An intercepted telegram, secrets revealed. Another bullet casing left on the exe
 <a id="episode-10818"></a>
 ## 10818 · Eye of the Hurricane
 
-> A bullet shot into the past.
+> 1990/11/16 11:40 · A bullet shot into the past.
 
 <!-- reader-body:start -->
 <strong>Anjo Nala:</strong> Vertin?
@@ -4390,12 +4343,6 @@ An intercepted telegram, secrets revealed. Another bullet casing left on the exe
 <em>Blood. His blood. She craves it.</em>
 
 <strong>Anjo Nala:</strong> I'll kill every last one of you!
-
-***
-
-COMBAT:
-
-***
 
 <em>The battle quickly becomes a massacre.</em>
 
@@ -4551,7 +4498,7 @@ An ugly little wind-up figure, and nothing more.
 <a id="episode-10819"></a>
 ## 10819 · The Gamble
 
-> The loser is left with nothing, the winner takes all.
+> 1990/11/16 10:55 · The loser is left with nothing, the winner takes all.
 
 <!-- reader-body:start -->
 Chapel of Our Lady of Sorrows
@@ -4718,12 +4665,6 @@ The Colonel's Manor
 
 <strong>Santos:</strong> You and I are nothing but specks of dust in the wind.
 
-***
-
-COMBAT:
-
-***
-
 <em>It was you, wasn't it?</em>
 
 <em>You came to this sacred place and attacked my people!</em>
@@ -4834,7 +4775,7 @@ A photograph from the 1961 peacekeeping mission in the Congo, with the photograp
 <a id="episode-10820"></a>
 ## 10820 · Farewell, Pera
 
-> Don't forget to bid the day farewell, and to honor yesterday.
+> 1990/11/16 11:20 · Don't forget to bid the day farewell, and to honor yesterday.
 
 <!-- reader-body:start -->
 The Colonel's Manor
@@ -4974,12 +4915,6 @@ The Colonel's Manor
 <em>That single word makes Lopera waver.</em>
 
 <strong>Moldir:</strong> Forgive me, Pera.
-
-***
-
-COMBAT:
-
-***
 
 <em>What's going on? What's Pa planning to do?!</em>
 
@@ -5165,7 +5100,7 @@ A pair of long-barreled revolvers that once accompanied sisters through countles
 <a id="episode-10821"></a>
 ## 10821 · Ground Zero
 
-> Farewell, Igor.
+> 1990/11/16 12:40 · Farewell, Igor.
 
 <!-- reader-body:start -->
 Sao Paulo Veterans' Residence
@@ -5376,12 +5311,6 @@ Zeno Base
 
 <strong>Moldir:</strong> Soldiers, take aim!
 
-***
-
-COMBAT:
-
-***
-
 <em>What on earth is Igor trying to do?</em>
 
 <em>We're soldiers. It's our duty to follow orders, not question them.</em>
@@ -5434,7 +5363,7 @@ We all know what Igor has done, but now may not be the most opportune time to co
 <a id="episode-10822"></a>
 ## 10822 · The Roaring Forties
 
-> Summer ends here, the icy sea begins.
+> 1990/11/18 10:00 · Summer ends here, the icy sea begins.
 
 <!-- reader-body:start -->
 Clifftop, Tierra del Fuego
@@ -5619,7 +5548,7 @@ A strangely shaped typewriter; the only weapon this doctor had in her battle wit
 <a id="episode-10823"></a>
 ## 10823 · The Final Curtain
 
-> Everything is a mess, everything has come to an end. Perhaps ... there's still a chance.
+> 1990/11/20 14:00 · Everything is a mess, everything has come to an end. Perhaps ... there's still a chance.
 
 <!-- reader-body:start -->
 Guest Room, St. Pavlov Foundation
@@ -5842,7 +5771,7 @@ The "Storm" doesn't kill people? At least, not physically?
 <a id="episode-10824"></a>
 ## 10824 · Monologues
 
-> A person is the total sum of their past.
+> 1990/11/20 14:35 · A person is the total sum of their past.
 
 <!-- reader-body:start -->
 <em>Lopera picks up her gun and loads the bullets one by one.</em>
@@ -5919,6 +5848,226 @@ Guest Room, St. Pavlov Foundation
 
 <strong>Anjo Nala:</strong> You will find the love of your life
 <!-- reader-body:end -->
+
+<details>
+<summary>Investigation conclusions</summary>
+
+#### Anjo Nala's Path I
+
+**Viewing condition**  View in Anjo Nala's Path
+
+**Recollection**  Under the dazzling chandelier, they indulge in toasts, dances, and self-congratulations, whispering lip to ear in high spirits. At the end of the red-carpeted stairs, the object of their discussion finally arrives, lifting her skirt and offering a slightly apologetic smile.
+
+"Mata Hari! Mata Hari, my darling!"
+
+The rich and powerful are reduced to bumbling fools with only a coy smile. People gather and cheer, fervently chanting their hostess' name, circling at her feet, offering gold, offering jewels, offering their loyal hearts.
+
+Accompanying the hostess is her sister, like a shadow at her side. Whispers of this one echo through the depths of the mansion.
+
+The little girl who grew up in her sister's shadow rules this mansion-sized kingdom. A child accustomed to tearing apart hot roast chicken with her hands, wiping grease from her mouth with her dress, and banging her tail on the chandelier as if it were a wind chime. She roams the back garden seated on a pony, laughing uncontrollably on its back as the scent of blood from the servants' thorn-pierced legs fills the air. Gentlemen love her innocent malice, clapping to please her all the while.
+
+That is until a bullet pierces her sister's head. Fate reclaims all it has given, just as man was banished from paradise, and so commences the prelude to wandering in exile. Merchants and drunken paupers covet her treasures. A farmer's wife exchanges a basket of cream cakes and eggs for her jewels, a child trades a wild flower for her hairpin. Finally, her dress is covered in dust, and the ornaments on her neck and wrists are all gone, like Inanna's encounter with the queen of the underworld.
+
+More malicious people end up wounded by her claws. Hunters love the scent of blood, swarming in for her bounty.
+
+So she hides in the forest, hides in the meadows, hides in the barn. Milk and meat run across the pasture, grain fills the warehouse. She searches everywhere, but cannot find food of her own.
+
+"When did all this change, sister?"
+
+"Why are my clothes always dusty?"
+
+"Why haven't the mansion's servants come to find me?"
+
+As her claws soak in the blood of a young rabbit that's jumped out of its burrow, she feels an intense hunger, for the first time in her life.
+
+#### Anjo Nala's Path II
+
+**Viewing condition**  View in Anjo Nala's Path
+
+**Recollection**  July 13, 1943
+
+This is my first diary entry Old Quitéria said she would help me with my writing
+
+She kept laughing and said I should use punctuation but she did not tell me what punctuation is it sounds like seasoning.
+
+Old Quitéria brought me to a place called a nursing home it is rubbish here and old too and the peoples faces are all wrinkled up and she wants me to start learning to read and do something called work so I can stay here and eat and I do not want to keep running away anyway those people cannot find me here
+
+August 15, 1943
+
+These "elderly" people move so slowly! Where is the thrill! They all looked at my clothes and said I must be a rich girl from somewhere far away! I told them about my past! They laughed so much! Old Quitéria didn't laugh and another didn't laugh either! The one they call the soprano! She said I was a pampered poor little thing! Fate likes to lift people up and then smash them down! I don't know what that means! But I don't like her calling me a poor little thing! Bugs are little! They are not good things they taste bad! Some even taste like dirt! So I'm not a bug! She also asked why I was not angry at the soprano I do not understand why I should be angry The soprano says bad things but she did not hurt me People who love to say good things are the most dangerous
+
+January 4, 1944
+
+After picking up the Morning Truth paper, I tidied up the soprano's bed. I saw many newspaper clippings under her pillow, all about the opera house. After evening prayers, I was about to take back the soprano's handkerchief when she suddenly grabbed me. She asked if I couldn't see that life was getting worse. She said I must understand that feeling, but I didn't understand what she was talking about. She said, "When your skin becomes wrinkled, you'll understand. And everyone, everyone will die without dignity in regret and ignorance." I didn't know what she was talking about. I was very scared. I thought of my sister. I don't want to become my sister.
+
+After I put out the candle by her bed, she suddenly hugged me tightly and cried like a little girl. I copied what Quitéria does and gently patted her back. She soon fell asleep.
+
+July 13, 1944
+
+Old Quitéria announced to everyone that it was the one-year anniversary of my arrival at "Heartfelt Home." I was very happy because it meant there was a lot of food and no work. They said I was the star today, and I could decide everything, just like when I was at the mansion. I asked them if there were any ponies here. I wanted to ride one and let them chase me. The elderly laughed so hard their dentures fell out, but they all said they wanted to try. So I rode our "Jenny the Cow," and she trotted majestically. I rode on its back, and they chased me with their canes and wheelchairs. They fell, got up, and laughed heartily. No one helped them up. Finally, the soprano caught me. She cleverly used a bundle of hay to catch Jenny. When we got back, Quitéria scolded me, saying I could have broken their old bones. But everyone was happy, and so was I.
+
+At night, Old Quitéria gently patted my back, but I couldn't sleep. I thought of the soprano's words. I've been thinking about her words a lot lately. I asked Quitéria if we would really just get worse and worse. She kissed my forehead and said, "What nonsense is that?"
+
+But I promised the soprano not to reveal her secret. So I said nothing. That night, I dreamt of my old gardens, but strangely, "Jenny the Cow" was there too.
+
+#### Anjo Nala's Path III
+
+**Viewing condition**  View in Anjo Nala's Path
+
+**Recollection**  Feathers fall to the ground; the white goose in her arms is gone.
+
+Through the endless days and nights, her stomach growls constantly. Sometimes, she mistakes ochre stones for chunks of meat; nearly breaking her teeth on them. She licks the cuts in her mouth from the stones' sharp edges, the warm blood flowing into her stomach.
+
+Occasionally, she dreams of the mansion, but that was so long ago that she starts to doubt whether any of it was real or just a long dream. In the dream, she runs and jumps at her sister's banquet, tapping guests on the shoulder—they drink and toast to a bright future, but no one pays attention to her. Confused, she leaps onto the table—still, no one notices her. She's lost the ability to distinguish her memories from fantasy, and nameless grievances ignite sparks of anger within her. She raises a torch, and the mansion in her dream burns away like dry leaves until ashes fill every corner of the dream world.
+
+Her memories have become a collapsed ruin, past faces shattered, experiences peeling away like old paint, impossible to piece together.
+
+Everything returns to dead silence. When she awakens from the dream, she's in a strange and empty place—it's terribly dull, nowhere near as interesting as the banquet. She once tried to scratch words on the walls with her claws, like writing a diary. Still, she began to prefer life in this place. Because her only chance to leave has been to carry out "missions"—of course, she hates missions, the blood always sticks to her claws, and sullies her clothes. Out of curiosity, she once tasted blood, it was as bitter as lettuce, and she hates lettuce more than anything.
+
+This is where she learned to sing—a song her sister taught her. She's forgotten too many of the words and has no idea what dragons and zippers have to do with each other. But still, she sings it often. Every time that she does, she pictures wrinkled faces. She doesn't know why she thinks of them. But every time she does, water flows from her eyes. She tasted that water too, and it was even more bitter than lettuce.
+
+Her eyes, looking at the goose feathers, are as empty as a deep well.
+
+#### Lopera's Path
+
+**Viewing condition**  View in Lopera's Path
+
+**Recollection**  01:32 AM
+
+The old geezers at the veterans residence always talk about scars, medals, and sleepless nights. Now that my battles are over, those nights have finally caught up with me.
+
+First it was my biological father, then "Pa," and today it's "Sis" ... every night there's a ghost that won't leave me be.
+
+No, she's no longer "Sis." What should I call her? Igor's lackey, or the rebels' watchdog?
+
+Forget it; it doesn't matter. Let's just call her by her name.
+
+Moldir.
+
+Uttering those familiar yet strange syllables one at a time, a question pops into my mind, making me shiver.
+
+—Next time we meet, will you pull the trigger ... ? Mierda! Don't ask me that! When did I become so weak and useless? When did I start depending on people? When did I start ... calling a stranger "Sis"?
+
+... I don't know.
+
+02:27 AM
+
+This black-and-white checkered room always reminds me of chess—every time I lost to Molly, Ptolemy would laugh at me for lacking a "tactical mind." The funny thing is, I never thought of them as my "brother and sister" back then.
+
+Then came field training. My competitive streak got me a nasty cut. Molly shoved the scared soldiers aside and cradled my head in her lap. It was the hottest day of the year in São Paulo, the ground and air were scorching, and warm, moist drops hit my cheeks.
+
+Between the shouts for a medic, I caught a hint of panic in her voice.
+
+After that, I saw Molly differently—turns out the tough, reliable adjutant had a soft side too!
+
+Wait ... was that sweat dripping on my cheeks back then?
+
+04:18 AM
+
+Molly said she was afraid of the cold, so on those rare cold nights in São Paulo, there was always someone else in my bed. She liked to call me an unquenchable crucible, and I'd joke about tossing her long hair into the fire to make a piñata ... back then, we were like real sisters. I nearly believed we were a normal family.
+
+I know I sleep like a pig. In the middle of the night, I'd find her curled up in the corner while I hogged the blanket.
+
+I know she didn't hate the cold as much as she claimed; she just ...
+
+In the end, we were never normal sisters, and we could never enjoy a normal life.
+
+Now, I've lost my identity and my siblings. I'm just "Lopera"—but who is "Lopera" anyway?
+
+05:33 AM
+
+The unfamiliar sound of birds outside the window means I've finally experienced my first sleepless night. Go ahead, chirp away. I envy you simple creatures—at least you have a nest to return to after catching your worms.
+
+In twenty-seven minutes, the dormitory door will be pushed open after three knocks, and Molly will find a way to drag me to the morning training drill.
+
+Something warm and moist fell from my eye. It was something I rarely got to experience, at least as far as I can remember ... no, it was just something brought about by sleepiness and yawning.
+
+... Sister, next time we meet, maybe I will pull the trigger.
+
+#### Mr. Duncan's Path
+
+**Viewing condition**  View in Mr. Duncan's Path
+
+**Recollection**  The night at the veterans residence is alive with laughter, as the farewell party for Mr. Duncan unfolds as planned.
+
+Empty wine bottles on the table pile up like fortifications, as Galeno spurs the crowd on, urging Mr. Duncan to share some tales from his younger days.
+
+"Haha, that's a fine idea! Don't worry, Old Duncan might have had a few drinks, but he's not about to spin yarns just to fool you all." Mr. Duncan chuckles, rubbing the white stubble on his chin. "Whether it's pink dolphins, headless mules, or treasure maps inside giant snakes—it all happened exactly as I told you!"
+
+A barrage of adventurous stories hits the listeners like a volley of cannonballs, until late into the night, when Mr. Duncan signals for everyone to settle down. He pauses for a moment, then begins to speak slowly: "Next is a story that's not so cheerful, one that I saved for last."
+
+"I'm sure my oldest friends here remember the '1959 Lufthansa Flight Incident.' Yes, it took my whole family from me. Looking back, I was like a training dummy knocked down in the field—nothing left intact except a pocket full of medals.
+
+Two years later, in the peacekeeping forces in the Congo, I met Don Mariano Martinez. The officers called him 'rookie,' but he fancied himself the proud 'lead singer' of the military songs we sang—in his language, those two words sounded quite similar. Eventually, everyone just called him 'Lead Singer Martin.'
+
+At first, I didn't want to get too close to the Argentine, but I ended up being 'Lead Singer Martin's' roommate. He was born with the gift of the gab, his thick lips were always flapping like wet palm leaves. Back then, I was still young and foolishly thought I could quiet him down with nothing but my silent protest, but gradually he wore me down and I became talkative myself. Once we got to know each other, we often argued about football, politics, and customs, but he always followed his officers' orders.
+
+Then our lead singer's voice was forever silenced, he sacrificed himself to protect the entire unit. That's another story. As I was sorting through his belongings, I learned he came from a wealthy family and left home in pursuit of a sense of honor; two years later, I discovered in an investigation that the daughter Martin entrusted to me was also a victim of Lufthansa Flight 502.
+
+Good heavens ... that was a devil's joke! The kind no one could appreciate!
+
+Many years passed and the decorated scout retired, and was replaced by an old man wandering the favelas.
+
+Now, I look back at that word—'honor' ... Haha, it seemed more valuable than gold! For it, Martin and I gave up everything precious to us, and in the end, we still relied on it to live. Like fine wine in a bottle, you always want another glass, and another, until you find yourself drunk and face down in the gutter.
+
+Now, your Old Duncan may be about to embark on the last journey of his life. Of course, it's no longer for those pretty 'honors,' but to make good on what the kids always say—
+
+*'Got yourself some trouble? Go find Old Duncan at the veterans' home. He'll sort it out for you!'"*
+
+#### Doctor Dores's Path
+
+**Viewing condition**  View in Doctor Dores's Path
+
+**Recollection**  Cholera, malaria ... and countless other maladies, some yet to be named by the medical community, weave their way through these streets, touching everyone, human and arcanist alike. The rampant spread of disease serves as a stark reminder: in the face of death, we are all the same.
+
+In the labyrinthine alleys of the favelas, life is a tapestry of shared hardship. Here, poverty and destitution know no boundaries, affecting all, both materially and spiritually. The root of disease may not lie here, but the sorrow that fuels the bloodshed in the streets certainly does.
+
+People are divided by wealth and poverty, not by the extreme claims that all arcanist suffering is caused by humans. Illnesses strike both arcanists and humans, just as hunger, violence, and the ignominy of enslavement are indiscriminately imposed on everyone. The authorities turn a blind eye to the spreading racial hatred, while the Apostles Brotherhood fans the flames under the noses of the sleeping watchdogs, deepening this tragic divide to recruit followers. Gangs, like parasitic vines, thrive on the misfortunes of the favelas, waging endless turf wars, where crime is as common as breathing.
+
+Yet, despite all this, the favelas are not the inferno people imagine.
+
+The residents of the favelas are both passionate and frugal, poor yet generous. They will share their meager food with you, thank you with crumpled cruzeiros and genuine tears for saving their child, and yet, they will draw a knife over the unsatisfactory price of a feijoa. A person's death merely adds another silent corpse to the river, and sometimes, even the deceased's family remains indifferent.
+
+Retired Zeno soldiers conduct charity work here, seeking alternatives to gang life for the youth: sports fields, the military, labor cooperatives ... no matter what, this is a land full of vitality. Despite the spread of crime, like the ever-flowing river beside them, their lives continue.
+
+This hellborn ship still sails through the troubled waters of São Paulo's fate, as it did before I arrived here, and perhaps will continue to do so long after I leave.
+
+All of Latin America suffers because of its imbalanced wealth, and is torn apart by insatiable greed. One person's poverty is another's feast, suffering nourishes happiness, like the two banks of a river, clearly divided.
+
+Dear reader, this is the land I currently inhabit.
+
+—A Friend from Afar
+
+</details>
+
+<details>
+<summary>Clues</summary>
+
+#### Clue 11
+
+**Record**  A dazzling necklace, that once belonged to an innocent heart, stolen by a young pickpocket during her wanderings and then traded for a few days' worth of food money.
+
+**Related quotation**  "I caught that little thief. His bones were as fragile and thin as twigs, but his newly grown teeth were sharp! Otherwise, I wouldn't have let him go."
+
+#### Clue 41
+
+**Record**  Every fallen bullet casing symbolizes a soldier's permanent rejection of their duty, honor, and the loyalty they should have upheld.
+
+**Related quotation**  "I never thought it was a disgrace ... on the contrary, it was the most honorable task Zeno ever gave me!"
+
+#### Clue 51
+
+**Record**  Relics of an old comrade, including a Zeno medal and a few letters filled with his wistful longing to see his daughter again.
+
+**Related quotation**  "Alright, alright. To be honest, I never had the courage to open these letters until I found that drowning girl."
+
+#### Clue 61
+
+**Record**  A doctor's medical kit, containing her compassion and regrets from her past journeys.
+
+**Related quotation**  "The root of the people's illness lies not in their bodies, but in a future they perceive as a dead end. No medicine can cure that future."
+
+</details>
 
 ### Trail · A Call to Gather
 

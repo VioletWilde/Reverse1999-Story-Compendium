@@ -807,12 +807,6 @@ The cover of The Revelations of Lenormand hits the table with a thud, breathing 
 
 **Beryl:** Maman, shall we bring my vision to reality?
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Guest II:** Thank you for your reading, Mademoiselle Beryl!
 
 **Guest II:** Madame Clairine, please show me only your finest crystals, would you? Price is no concern!
@@ -1095,12 +1089,6 @@ The young diviner smiles faintly.
 ## 3250106 · Familiar Strangers
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 Rain once again flows upward. The people swallow gold.
 
 Inside the safe house, a crystal has shattered into star-like fragments, and Beryl's face flickers in their glow.
@@ -1645,12 +1633,6 @@ The wave stands before her like a giant, then descends mercilessly.
 
 She sinks beneath the surface.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Beryl:** ... So this is your form.
 
 It's as if she has dived inside a crystal ball. A glistening golden thread is reflected in the distance.
@@ -1761,11 +1743,7 @@ She smiles with quiet satisfaction, recalling the faint silhouette she saw in th
 ## 3250109 · Your Life Story
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

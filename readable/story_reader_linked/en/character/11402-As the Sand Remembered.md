@@ -771,12 +771,6 @@ It was always so impossible to let go of that hand.
 ## 1140204 · Behind the Puzzle
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 **37:** Sophia, was the game helpful at all?
 
 37 rushed over as Sophia descended from the "playground".
@@ -1153,12 +1147,6 @@ Raising her hand high, 37 gestured from the ground to her head.
 
 **37:** I was hoping we could finish it together.
 
-***
-
-**GAMEPLAY**
-
-***
-
 Closing her notebook, 37 felt every detail course through her body.
 
 The result was clear; from the beginning, everyone could see the number laid bare on the paper.
@@ -1378,12 +1366,6 @@ She widened her eyes in surprise, showing her curiosity plainly.
 **Sophia:** It's quite a popular tune in my hometown, one which my father loved to hum ...
 
 **Sophia:** ... He must have poured his heart into these questions.
-
-***
-
-**GAMEPLAY**
-
-***
 
 If she could just recall the initial notes, the subsequent phrases would naturally follow.
 

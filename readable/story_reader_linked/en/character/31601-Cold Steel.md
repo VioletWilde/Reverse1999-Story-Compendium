@@ -1578,12 +1578,6 @@ She points at two who look like leaders.
 
 **Shepherd:** Yes, ma'am.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Iglika:** Cease fire!
 
 She drags the two instigators up onto the scaffold, and her troops force the factions apart.
@@ -2180,11 +2174,7 @@ Corvus steps to the rear window. The horizon glows pale with a new dawn.
 ## 3160109 · Ultimate Stitch
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

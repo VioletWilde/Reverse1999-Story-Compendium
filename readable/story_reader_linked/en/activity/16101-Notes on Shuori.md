@@ -343,12 +343,6 @@ The man shakes his head, clearly unwilling to accept the proposal.
 
 In her shock, Yenisei instinctively protects the person behind her, realizing that confrontation seems inevitable.
 
-***
-
-COMBAT:
-
-***
-
 **???:** \*coughs\* That, my friends, is not how civilized people solve their problem.
 
 The voice is calm and composed, but its gravity brings a swift end to the playful duel.
@@ -959,12 +953,6 @@ They are acutely aware that sacrificing one might save the many.
 
 It is a simple matter of arithmetic.
 
-***
-
-COMBAT:
-
-***
-
 Standing upright is a phenomenon exclusive to humans. It is a miracle born of a desire to break free from the earth and move upward towards the sky.
 
 The outcome unfolds quite apart from everyone's expectations.
@@ -1178,12 +1166,6 @@ As the wings of the "giant bird" rise and heave, in addition to the strange inst
 Their unhinged companions stand in the way as the music suddenly shifts from a melodious tone to a piercing frenzy.
 
 It paints the scene of a hopeless conflict.
-
-***
-
-COMBAT:
-
-***
 
 The striped horses are driven by the giant bird, turning their heads to block her path.
 
@@ -1526,12 +1508,6 @@ Unfortunately, she doesn't have wings, and so she must find some other way to de
 **Yenisei:** Just trying, because we are not given any choices, Sir.
 
 **Bessmert:** Wait, Yenisei ...!
-
-***
-
-COMBAT:
-
-***
 
 Emptying the glass bottles one by one, Yenisei's "weapons" are quickly depleted.
 
@@ -2088,12 +2064,6 @@ It seems as though the ringleader's movements are even more exaggerated than the
 It flies straight toward the center of the crowd, readying its talons.
 
 **Zhuye the Monster:** Coo!
-
-***
-
-COMBAT:
-
-***
 
 **Zhuye the Monster:** Coo! Squeak! Squeak!
 
@@ -2841,12 +2811,6 @@ Fortunately, she clearly remembered the location pointed out by Jiǔ Niángzǐ.
 
 The wooden dolls still sing happily, as if they are only playing a game of tag.
 
-***
-
-COMBAT:
-
-***
-
 **Yenisei:** Ugh!
 
 The wooden dolls stage a disorganized offensive, with a piercing song that twists Yenisei's perception of her surroundings.
@@ -3284,12 +3248,6 @@ Within the narrow chamber, the shadow of his wings appears unusually large, and 
 **Lizheng:** \*sighs\*
 
 **Lizheng:** Be careful not to hurt that horse. It might be one of the victims.
-
-***
-
-COMBAT:
-
-***
 
 Gětiān flaps his wings and flies out, escaping to the courtyard.
 
@@ -4033,12 +3991,6 @@ Following closely behind is a mysterious creature markedly different from the ot
 
 It is indeed exceptionally bright and long, illuminating the shallow stream in front of them on both sides.
 
-***
-
-COMBAT:
-
-***
-
 Gětiān stares in the direction the scattered Zhúyè ran off, his mind burdened with thought.
 
 **Getian:** Have you drunk the liquor ... offered by Jiǔ Niángzǐ?
@@ -4412,12 +4364,6 @@ At this moment, he truly seems like a bird of prey.
 **Getian:** Go!
 
 **Facao:** Don't you run! Catch them!
-
-***
-
-COMBAT:
-
-***
 
 Thanks to Gětiān's cover, the two successfully run from the neighborhood and arrive at the shallow shore on the city outskirts, where Yenisei has now stopped twice before.
 
@@ -4824,12 +4770,6 @@ Jiǔ Niángzǐ looks up into the air and stares straight at the looming figure o
 **Facao:** Save the talk.
 
 **Facao:** Catch him first.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -5132,12 +5072,6 @@ The sound of more wooden dolls leaping wildly rings out. They emerge from variou
 The miniature wooden creations begin to grow rapidly in a twisted transformation before Jiǔ Niángzǐ, who is now overwhelmed by a sudden burst of pain.
 
 They shift from a human form into strange, enormous beasts. To this point, everything has proceeded almost exactly like the prophecy.
-
-***
-
-COMBAT:
-
-***
 
 \*panting\*
 

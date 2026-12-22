@@ -32,7 +32,7 @@
 <a id="episode-10201"></a>
 ## 10201 · Courtesy
 
-> They have been looking for you. Well, not just for chit chat, of course.
+> 1929/2/14 20:30 · They have been looking for you. Well, not just for chit chat, of course.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Timekeeper ...
@@ -90,12 +90,6 @@
 <strong>The Manus Rioter:</strong> This is all because of you! Stop!
 
 <strong>Sonetto:</strong> Everybody, get ready to fight!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Special Action Team Captain:</strong> Come on, come on, we are all counting on you buddy!
 
@@ -207,7 +201,7 @@ The milkman who knew nothing about finance was laughing at the news.
 <a id="episode-10202"></a>
 ## 10202 · Manus Vindictae
 
-> Everyone deserves their own home. The people here understand you, bond with you and always welcome you.
+> 1929/2/14 21:00 · Everyone deserves their own home. The people here understand you, bond with you and always welcome you.
 
 <!-- reader-body:start -->
 <strong>???:</strong> I have been seeking a chance to talk to you from an equal position.
@@ -368,7 +362,7 @@ Now they have come onto the stage. What they want is power, freedom, the one and
 <a id="episode-10203"></a>
 ## 10203 · Green Oranges
 
-> You can pluck that green orange as easily as you take her life.
+> 1929/2/14 21:30 · You can pluck that green orange as easily as you take her life.
 
 <!-- reader-body:start -->
 <strong>Schneider:</strong> F\*\*k ... It hurts …
@@ -480,12 +474,6 @@ Now they have come onto the stage. What they want is power, freedom, the one and
 <strong>Critters:</strong> \*appear\*
 
 <strong>Vertin:</strong> Ah, the critters are making trouble now! Wait a minute. I will deal with them soon.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Schneider:</strong> Here you are.
 
@@ -607,7 +595,7 @@ I'll make her shroud.
 <a id="episode-10204"></a>
 ## 10204 · Antidote
 
-> D-Don't worry! Sotheby's got everything in her mansion! You'll definitely get better!
+> 1929/2/14 21:10 · D-Don't worry! Sotheby's got everything in her mansion! You'll definitely get better!
 
 <!-- reader-body:start -->
 <strong>Special Action Team Captain:</strong> How long before we get to the manor? Miss Sotheby, we've been driving for more than 40 minutes.
@@ -629,12 +617,6 @@ I'll make her shroud.
 <strong>Sonetto:</strong> We must not let the Manus know where we are going.
 
 <strong>Special Action Team Captain:</strong> Copy. Let's make it fast!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Sonetto:</strong> There should be no other enemies. Are you alright? Is anybody hurt?
 
@@ -780,7 +762,7 @@ Pls join me! FAIGHT TEH HOOMANS! FUR CRITTER FREEEEDOM!
 <a id="episode-10205"></a>
 ## 10205 · City's Gastrosis
 
-> Now I know why everyone's looking for a gastroenterologist.
+> 1929/2/14 22:00 · Now I know why everyone's looking for a gastroenterologist.
 
 <!-- reader-body:start -->
 <strong>Mr. Karson:</strong> I am doing the weekly inventory check. I apologise for not welcoming you in time.
@@ -838,12 +820,6 @@ Pls join me! FAIGHT TEH HOOMANS! FUR CRITTER FREEEEDOM!
 <strong>Sotheby:</strong> You actually sneaked out while Anna was sick! So, did you come out to steal cactus juice again?
 
 <strong>Sotheby:</strong> I will get you drunk right now, or the manor will be messed up again!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Sotheby:</strong> Little devils, I gotcha! Ha ha, I'm quite good!
 
@@ -959,7 +935,7 @@ COMBAT:
 <a id="episode-10206"></a>
 ## 10206 · The End of Immortal
 
-> It helps the deceased find their way to the afterlife to keep them from lingering in the mortal world and away from the living.
+> 1929/2/14 22:30 · It helps the deceased find their way to the afterlife to keep them from lingering in the mortal world and away from the living.
 
 <!-- reader-body:start -->
 <strong>Forget Me Not:</strong> Ms. Vertin doesn't seem to have any appetite.
@@ -1049,12 +1025,6 @@ COMBAT:
 <strong>Forget Me Not:</strong> Since you are still being such a bureaucrat …
 
 <strong>Forget Me Not:</strong> Why not let our believers help you get used to the Manus' manners.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Vertin:</strong> Uggh ...
 
@@ -1162,7 +1132,7 @@ Whispers of the oak forest sound like faint breaths
 <a id="episode-10207"></a>
 ## 10207 · The Good News
 
-> This is an opportunity for the intrepid! An epic adventure and an unprecedented gamble!
+> 1929/2/15 01:00 · This is an opportunity for the intrepid! An epic adventure and an unprecedented gamble!
 
 <!-- reader-body:start -->
 <strong>Druvis Ⅲ:</strong> It's a nice view here.
@@ -1355,7 +1325,7 @@ To Lawrence Cavendish
 <a id="episode-10208"></a>
 ## 10208 · Popular Literature
 
-> Pleased to meet you again. I'm glad that everything is still useful.
+> 1929/2/15 02:00 · Pleased to meet you again. I'm glad that everything is still useful.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> The second, the first, and underground—altogether three secret chambers in the speakeasy. There are mainly material rooms, study rooms, and corridor on the second floor. Cross out.
@@ -1429,12 +1399,6 @@ To Lawrence Cavendish
 <strong>Vertin:</strong> He can't be talked into sense ... Is he moving just by instinct?
 
 <strong>Vertin:</strong> I can only stun you first! Sorry ... Mr. Robert.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Vertin:</strong> Footsteps. At least five or six people. I should go downstairs quickly.
 
@@ -1580,7 +1544,7 @@ Long Night Trip
 <a id="episode-10209"></a>
 ## 10209 · Pearl and Bullet Hole
 
-> The kitty and puppy fight in the basket. Despite the constant grumbling, you know they actually don't hate each other.
+> 1929/2/15 05:20 · The kitty and puppy fight in the basket. Despite the constant grumbling, you know they actually don't hate each other.
 
 <!-- reader-body:start -->
 <strong>Sotheby:</strong> Okay, it's time to publish the lab results of the 42nd trial of The Chew-Chew Hallucinogen III!
@@ -1665,12 +1629,6 @@ Edge, Manor
 
 <strong>Sonetto:</strong> May the peace be with us.
 
-***
-
-COMBAT:
-
-***
-
 <strong>Sonetto:</strong> ... The enemies are cleared.
 
 <strong>Schneider:</strong> Good fight, old woman.
@@ -1715,7 +1673,7 @@ Everything went well, but the result doesn't seem to be what you want. Looks lik
 <a id="episode-10210"></a>
 ## 10210 · The Chew-Chew Potion
 
-> I wish that the felt and pearls won't be soiled. I pray that a down pillow can bring sweet dreams like it always did.
+> 1929/2/15 08:10 · I wish that the felt and pearls won't be soiled. I pray that a down pillow can bring sweet dreams like it always did.
 
 <!-- reader-body:start -->
 <strong>Sotheby:</strong> \*yawns\* ... So sleepy ... The Chew-Chew Hallucinogen IX is almost there ...
@@ -1759,12 +1717,6 @@ Everything went well, but the result doesn't seem to be what you want. Looks lik
 <strong>Sotheby:</strong> Hmm? Now they arrived. I feel a lot more awake!
 
 <strong>Sonetto:</strong> Everyone, please lend me your strength.
-
-***
-
-COMBAT:
-
-***
 
 <em>Although only half a day has passed, the woods are no longer the same as it was.</em>
 
@@ -1846,7 +1798,7 @@ The threat has been neutralized.
 <a id="episode-10211"></a>
 ## 10211 · Polypotion
 
-> The mist remained and covered everything that it could.
+> 1929/2/15 09:00 · The mist remained and covered everything that it could.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> These powders are not poisonous.
@@ -1886,12 +1838,6 @@ The threat has been neutralized.
 <strong>Tramp:</strong> No! You can't fool me ...! You're afraid of me ... you're afraid of getting burned! ... Gimme that ...!
 
 <strong>Vertin:</strong> Crap. Other people will be attracted here! I need to take him down ...
-
-***
-
-COMBAT:
-
-***
 
 <strong>Vertin:</strong> ... Sorry. Take a rest. You can no longer waste your energy like this.
 
@@ -2099,7 +2045,7 @@ Fight of the bulldogs
 <a id="episode-10212"></a>
 ## 10212 · About the New Era
 
-> Have the last wine before you leave. I saw the flames rising as the crowd cheered for the great festival and the wonderful heavens above.
+> 1929/2/15 10:00 · Have the last wine before you leave. I saw the flames rising as the crowd cheered for the great festival and the wonderful heavens above.
 
 <!-- reader-body:start -->
 <strong>President Michel:</strong> Oh, thank you, I've been starving for so long. Hmm ... not bad! Give me another potion.
@@ -2287,12 +2233,6 @@ Fight of the bulldogs
 <strong>Forget Me Not:</strong> It's time to clean the garden, my disciples!
 
 <strong>Manus Believer:</strong> \*roars\*
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① Gossip Magazine
@@ -2340,7 +2280,7 @@ More frightened than hurt.
 <a id="episode-10213"></a>
 ## 10213 · Documentary
 
-> The type 135 negative has appeared wherever conflict happens, from snow covered peaks to deep forests, and the wilderness within the soul.
+> 1929/2/15 10:40 · The type 135 negative has appeared wherever conflict happens, from snow covered peaks to deep forests, and the wilderness within the soul.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Why ... why can't the fog be cleared? ... How can we get in?
@@ -2522,12 +2462,6 @@ Clinic, Scorched Woods
 <strong>Sonetto:</strong> What comes next is the final battle!
 
 <strong>Sonetto:</strong> This time, please let me protect you.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① The Secret Business
@@ -2565,7 +2499,7 @@ More frightened than hurt.
 <a id="episode-10214"></a>
 ## 10214 · Puppet
 
-> Bark and fight within the confines of these muddy walls. We owe you eulogies and laurels for your bravery.
+> 1929/2/15 11:10 · Bark and fight within the confines of these muddy walls. We owe you eulogies and laurels for your bravery.
 
 <!-- reader-body:start -->
 <strong>Sotheby:</strong> Oh ...! It really hurts! I got hit!
@@ -2645,12 +2579,6 @@ More frightened than hurt.
 <strong>Sonetto:</strong> ... They ran away!
 
 <strong>Vertin:</strong> We can't relax yet. Defeat the shadows first! Please everybody hold on!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Vertin:</strong> Finally ...
 

@@ -41,7 +41,7 @@
 <a id="episode-11101"></a>
 ## 11101 · After the Flood
 
-> A new era bearing many marks of another time, caught in an endless spiral of war.
+> 1920/10/11 13:10 · A new era bearing many marks of another time, caught in an endless spiral of war.
 
 <!-- reader-body:start -->
 <em>Everyone imagines their future.</em>
@@ -388,7 +388,7 @@ Yet Another War
 <a id="episode-11102"></a>
 ## 11102 · Old Boots
 
-> They once belonged to an unfortunate soul, but perhaps they will grant you better luck.
+> 1920/10/19 06:02 · They once belonged to an unfortunate soul, but perhaps they will grant you better luck.
 
 <!-- reader-body:start -->
 Trenches
@@ -617,12 +617,6 @@ Forest Outside the Safe Zone
 
 <strong>???:</strong> You are led into perdition.
 
-***
-
-COMBAT:
-
-***
-
 <em>The final gunshot rings through the thick forest, then fades away.</em>
 
 <em>She crouches, retrieving a pouch from the fallen enemy.</em>
@@ -661,7 +655,7 @@ Why would he accept such a posting? Why even go back to the front at all? I know
 <a id="episode-11103"></a>
 ## 11103 · Battle of the Birds
 
-> Those who claim the pen is mightier than the sword rarely seem to live by their words.
+> 1920/10/19 11:03 · Those who claim the pen is mightier than the sword rarely seem to live by their words.
 
 <!-- reader-body:start -->
 Preparation Area
@@ -1018,7 +1012,7 @@ Summary: None.
 <a id="episode-11104"></a>
 ## 11104 · Grayish Blue
 
-> Shrouded in shadows and fog.
+> 1920/10/19 11:57 · Shrouded in shadows and fog.
 
 <!-- reader-body:start -->
 <em>Having parted ways with the curious gravedigger, the knight continues back to the Foundation's safe zone.</em>
@@ -1112,12 +1106,6 @@ Summary: None.
 <em>But she leans on her training, slowing her heartbeat to limit her bleeding and maintain focus.</em>
 
 <strong>Marsha:</strong> Need to leave one alive. Now, to get a little closer ...
-
-***
-
-COMBAT:
-
-***
 
 <em>(Are they the snipers?)</em>
 
@@ -1251,7 +1239,7 @@ COMBAT:
 <a id="episode-11105"></a>
 ## 11105 · Chrysanthemum
 
-> Hollow brass tubes stack into mountains beyond counting.
+> 1920/10/20 12:06 · Hollow brass tubes stack into mountains beyond counting.
 
 <!-- reader-body:start -->
 <em>"Since the first grenade exploded in our trench, we've been dreaming of the moment when the guns fall silent and our commander calls out 'The war is over.'"</em>
@@ -1351,12 +1339,6 @@ COMBAT:
 <strong>Wilhelm:</strong> Take cover!
 
 <strong>Wilhelm:</strong> Get in there! Move!
-
-***
-
-COMBAT:
-
-***
 
 <em>Take cover, boys!</em>
 
@@ -1516,7 +1498,7 @@ Marsha pauses before looking up.
 <a id="episode-11106"></a>
 ## 11106 · A Push for Peace
 
-> Inside the briefcase lies irrefutable evidence that peace is possible.
+> 1920/10/20 12:20 · Inside the briefcase lies irrefutable evidence that peace is possible.
 
 <!-- reader-body:start -->
 <em>The stranger studies Marsha again.</em>
@@ -1731,7 +1713,7 @@ Marsha pauses before looking up.
 <a id="episode-11107"></a>
 ## 11107 · Under the Veil
 
-> The bullet spares neither the kind nor the cruel; all are caught in the same tragic fate.
+> 1920/10/20 18:44 · The bullet spares neither the kind nor the cruel; all are caught in the same tragic fate.
 
 <!-- reader-body:start -->
 <em>"In the first three months, I had no idea who I was fighting or what lay on the other side of the trenches. It was as if there were a black wall standing between us and our enemy."</em>
@@ -2060,7 +2042,7 @@ A Mother's Rage
 <a id="episode-11108"></a>
 ## 11108 · Death of the Young
 
-> Both life and death are equally insignificant.
+> 1920/10/21 07:08 · Both life and death are equally insignificant.
 
 <!-- reader-body:start -->
 <em>Heh. Don't worry so much, Paul! We'll find glory on the battlefield! No man can stop us as long as we stick together!</em>
@@ -2301,7 +2283,7 @@ A Mother's Rage
 <a id="episode-11109"></a>
 ## 11109 · Paths Crossed
 
-> Whispers of movement lost beneath the clamor of calamity.
+> 1920/10/21 10:24 · Whispers of movement lost beneath the clamor of calamity.
 
 <!-- reader-body:start -->
 Depths of the Forest
@@ -2492,12 +2474,6 @@ Abandoned Village
 
 <strong>"Officer":</strong> Armored vehicle, 200 meters northwest of the village! Take cover!
 
-***
-
-COMBAT:
-
-***
-
 <em>The armor's too thick—we need a higher caliber weapon!</em>
 
 <em>You retreat. At least one of us needs to make it back to report this.</em>
@@ -2558,7 +2534,7 @@ The Last Turnip Stew
 <a id="episode-11110"></a>
 ## 11110 · Devil's Work
 
-> Sounds both gentle and harsh—the whispering wind and rustling grass.
+> 1920/10/21 11:31 · Sounds both gentle and harsh—the whispering wind and rustling grass.
 
 <!-- reader-body:start -->
 <em>Thick, acrid smoke billows from the wreckage of the armored vehicle.</em>
@@ -2787,7 +2763,7 @@ Windmill Plain
 <a id="episode-11111"></a>
 ## 11111 · Wounds and Scars
 
-> No one can make sense of why this war drags on.
+> 1920/10/21 12:40 · No one can make sense of why this war drags on.
 
 <!-- reader-body:start -->
 <strong>Captain:</strong> Fix bayonets!
@@ -2801,12 +2777,6 @@ Windmill Plain
 <strong>Captain:</strong> Hold the line! I'll shoot any coward that runs!
 
 <strong>Captain:</strong> You, you're from the Arcane Support Company? Go get that monster!
-
-***
-
-COMBAT:
-
-***
 
 <em>Damn it! Those accursed knights ...</em>
 
@@ -3052,7 +3022,7 @@ Arcane Support Company Special Regulations
 <a id="episode-11112"></a>
 ## 11112 · A Fractured Sanctuary
 
-> Legends say those stone statues come to life at night.
+> 1920/10/21 15:21 · Legends say those stone statues come to life at night.
 
 <!-- reader-body:start -->
 Office, Safe Zone
@@ -3383,7 +3353,7 @@ Gargoyles carry a curse. While the origins of their curse remain shrouded in sec
 <a id="episode-11113"></a>
 ## 11113 · Concessions for Peace
 
-> Could any treasure on earth possibly fill the void our losses have left?
+> 1920/10/21 17:59 · Could any treasure on earth possibly fill the void our losses have left?
 
 <!-- reader-body:start -->
 <strong>Merel:</strong> \*sigh\*
@@ -3582,7 +3552,7 @@ Gargoyles carry a curse. While the origins of their curse remain shrouded in sec
 <a id="episode-11114"></a>
 ## 11114 · Two Pounds of Sugar
 
-> So long, hungry rats!
+> 1920/11/09 16:43 · So long, hungry rats!
 
 <!-- reader-body:start -->
 <strong>Georg:</strong> Six years of war have deeply shaken the resolve and faith of our nation. It is clear to all that this war cannot continue any longer.
@@ -3885,7 +3855,7 @@ Gargoyles carry a curse. While the origins of their curse remain shrouded in sec
 <a id="episode-11115"></a>
 ## 11115 · Send-off
 
-> They remembered an ancient verse, with whose meaning is lost to history.
+> 1920/11/10 08:12 · They remembered an ancient verse, with whose meaning is lost to history.
 
 <!-- reader-body:start -->
 Graveyard
@@ -4082,7 +4052,7 @@ Class 3 Students
 <a id="episode-11116"></a>
 ## 11116 · An Unfulfilled Prophecy
 
-> Even now, her tears remain.
+> 1920/11/10 10:33 · Even now, her tears remain.
 
 <!-- reader-body:start -->
 <em>Ladislas hasn't spoken a word since news of the ceasefire reached their sanctuary.</em>
@@ -4325,7 +4295,7 @@ April 2, 1914
 <a id="episode-11117"></a>
 ## 11117 · Serenity on the Wind
 
-> If only this war had never begun ...
+> 1920/11/10 12:28 · If only this war had never begun ...
 
 <!-- reader-body:start -->
 <strong>War Horse:</strong> Neigh.
@@ -4434,7 +4404,7 @@ April 2, 1914
 <a id="episode-11118"></a>
 ## 11118 · The Armistice
 
-> History will remember this day.
+> 1920/11/10 12:49 · History will remember this day.
 
 <!-- reader-body:start -->
 <em>Half an hour earlier.</em>
@@ -4572,12 +4542,6 @@ April 2, 1914
 <strong>Manus Officer:</strong> Leave a few of the Foundation lapdogs alive. I have something to say to those sanctimonious hypocrites.
 
 <strong>Manus Officer:</strong> As for the rest, kill them all.
-
-***
-
-COMBAT:
-
-***
 
 <em>The ceasefire's signing descends into a bloody firefight.</em>
 
@@ -4751,7 +4715,7 @@ Dog Whistle
 <a id="episode-11119"></a>
 ## 11119 · A False Dawn
 
-> Only the dead have seen the end of war.
+> 1920/11/10 15:13 · Only the dead have seen the end of war.
 
 <!-- reader-body:start -->
 <strong>Rudolph:</strong> What's that sound?
@@ -4817,12 +4781,6 @@ Dog Whistle
 <em>He grabs a messenger by the collar.</em>
 
 <strong>Erich:</strong> All men from the 2nd Company, assemble! Focus fire on enemies in black uniforms!
-
-***
-
-COMBAT:
-
-***
 
 <em>Where are our men?</em>
 
@@ -5010,7 +4968,7 @@ The contingency plan drafted by Creius has now been submitted to the committee f
 <a id="episode-11120"></a>
 ## 11120 · Gates of Hell
 
-> This marks the beginning of another tragedy.
+> 1920/11/10 16:17 · This marks the beginning of another tragedy.
 
 <!-- reader-body:start -->
 No Man's Land
@@ -5038,12 +4996,6 @@ No Man's Land
 <em>They dive into a shell crater. A bullet skips off the lip of earth in front of them, kicking up wet clods of dirt.</em>
 
 <strong>Sentinel:</strong> Pin them down.
-
-***
-
-COMBAT:
-
-***
 
 <em>\*clang\*</em>
 
@@ -5179,7 +5131,7 @@ Abandoned Trenches
 <a id="episode-11121"></a>
 ## 11121 · 1-Hour Politics
 
-> Practical results often hold more weight than following orders.
+> 1920/11/10 16:23 · Practical results often hold more weight than following orders.
 
 <!-- reader-body:start -->
 <em>Deep underground, darkness reigns.</em>
@@ -5320,12 +5272,6 @@ Tunnel, Underground Fortress
 
 <strong>Creius:</strong> They're launching a second offensive! Hold your ground!
 
-***
-
-COMBAT:
-
-***
-
 <em>Charred earth splinters in the air, falling like black snow over the battlefield.</em>
 
 <em>The soldiers reel from another shockwave. Scattered across the trenches, they grip their weapons tight, certain only of the coming battle.</em>
@@ -5404,7 +5350,7 @@ COMBAT:
 <a id="episode-11122"></a>
 ## 11122 · Brimstone and Fire
 
-> Past the borders of bloodshed, boundaries, and concepts of purity and corruption.
+> 1920/11/10 17:16 · Past the borders of bloodshed, boundaries, and concepts of purity and corruption.
 
 <!-- reader-body:start -->
 <em>Though Agnès's voice has vanished, the sharp ringing in her ears remains.</em>
@@ -5578,12 +5524,6 @@ COME WITH ME
 KILL THEM ALL
 
 <strong>The Demon:</strong> Let's kill them all—together!
-
-***
-
-COMBAT:
-
-***
 
 <em>These things are pathetic. I could almost laugh.</em>
 
@@ -5873,7 +5813,7 @@ When the battlefield dispatches arrived, I understood the inevitable: people wil
 <a id="episode-11123"></a>
 ## 11123 · The Pardon
 
-> Coffee, pastries, family, memories of simpler times, and an ominous chain.
+> 1920/11/11 10:02 · Coffee, pastries, family, memories of simpler times, and an ominous chain.
 
 <!-- reader-body:start -->
 <em>After yet another night passes, the hidden chapel once again welcomes the light of day.</em>
@@ -6068,7 +6008,7 @@ Marsha
 <a id="episode-11124"></a>
 ## 11124 · The Hill
 
-> A tiny fraction of those names.
+> 1920/11/11 11:11 · A tiny fraction of those names.
 
 <!-- reader-body:start -->
 <em>A completed mountain. Though only a mere fraction of what death truly claims.</em>

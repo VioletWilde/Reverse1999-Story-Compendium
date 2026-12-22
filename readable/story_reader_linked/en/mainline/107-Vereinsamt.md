@@ -48,7 +48,7 @@
 <a id="episode-10701"></a>
 ## 10701 · The Secret of the Diagonal
 
-> From softened branches to transcendent heavens, she thought she could grasp it all.
+> 1914/1/12 20:30 · From softened branches to transcendent heavens, she thought she could grasp it all.
 
 <!-- reader-body:start -->
 <strong>37:</strong> Mama, I have a question.
@@ -201,7 +201,7 @@ Animal Symbolism
 <a id="episode-10702"></a>
 ## 10702 · The Blue and the Grey
 
-> From opposite ends of the prayer hall, wary eyes meet in a silent standoff.
+> 1914/1/12 20:30 · From opposite ends of the prayer hall, wary eyes meet in a silent standoff.
 
 <!-- reader-body:start -->
 The Hall of Apeiron
@@ -414,7 +414,7 @@ The Timekeeper has issued a 24-hour "Storm" warning. All investigators are to ab
 <a id="episode-10703"></a>
 ## 10703 · Bring the Gavel Down
 
-> Boundaries are intangible, existing within the depths of every heart.
+> 1914/1/12 21:00 · Boundaries are intangible, existing within the depths of every heart.
 
 <!-- reader-body:start -->
 <strong>Believer II:</strong> Ms. Vertin, did you just say the "Emanation" has happened?
@@ -570,12 +570,6 @@ The Timekeeper has issued a 24-hour "Storm" warning. All investigators are to ab
 <strong>Vertin:</strong> 888, stop conversing with him!
 
 <strong>Vertin:</strong> We must subdue him, now!
-
-***
-
-COMBAT:
-
-***
 
 The Hall of Apeiron
 
@@ -859,7 +853,7 @@ Based on feedback from investigators around the world, it has been tentatively c
 <a id="episode-10704"></a>
 ## 10704 · The Beginning of a Proof
 
-> A wise man once said, "A good start is half the battle." However, he forgot to mention what completes the rest of the battle.
+> 1914/1/12 23:00 · A wise man once said, "A good start is half the battle." However, he forgot to mention what completes the rest of the battle.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> The headquarters has issued a notice. The Critical Point of the "Storm" is in Vienna.
@@ -1122,7 +1116,7 @@ Guest Room, Island
 <a id="episode-10705"></a>
 ## 10705 · Four Cross-Checks
 
-> The first step is to reduce it to a quartic equation without a cubic term. The second step ... Ugh, #$%@ this math!
+> 1914/1/12 23:10 · The first step is to reduce it to a quartic equation without a cubic term. The second step ... Ugh, #$%@ this math!
 
 <!-- reader-body:start -->
 <strong>Researcher I:</strong> Damn! You narcissistic, fat-headed, humanocentrist freaks!
@@ -1320,12 +1314,6 @@ Guest Room, Island
 <strong>Lucy:</strong> Hm.
 
 <strong>Lucy:</strong> Another dead end.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Decryption Team Personnel List
@@ -1385,7 +1373,7 @@ Team leader's comments: I have my reservations. It's not that the team doesn't n
 <a id="episode-10706"></a>
 ## 10706 · Pride and Prejudice
 
-> A chaotic duo found in chaotic minds.
+> 1914/1/12 23:33 · A chaotic duo found in chaotic minds.
 
 <!-- reader-body:start -->
 Office of Director, Laplace
@@ -1531,12 +1519,6 @@ Cryptography Team's Office
 <em>The cryptography lead can feel his sanity teetering on the brink. He staggers towards the door, frantically smacking the big red button on the wall.</em>
 
 <strong>Cryptography Lead:</strong> Security! Security! We've got a code red!!!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Lucy:</strong> So, what are the implications for the decryption?
 
@@ -1794,7 +1776,7 @@ If the repairs cannot be completed in a short period of time, it is hoped that a
 <a id="episode-10707"></a>
 ## 10707 · Maze of The Minotaur
 
-> Hmm, have you found the thread?
+> 1914/1/12 23:33 · Hmm, have you found the thread?
 
 <!-- reader-body:start -->
 <strong>Lilya:</strong> Any news from Zeno?
@@ -1941,12 +1923,6 @@ Underground Labyrinth, the Island
 
 <strong>Vertin:</strong> The numbers are coming to life. We need to put them back in place!
 
-***
-
-COMBAT:
-
-***
-
 <em>Three times seven equals 21.</em>
 
 <em>What!? Are you making fun of my name?</em>
@@ -2041,7 +2017,7 @@ COMBAT:
 <a id="episode-10708"></a>
 ## 10708 · Oracles at Delphi
 
-> People don't disbelieve maxims, they just think they're the exception.
+> 1914/1/12 23:49 · People don't disbelieve maxims, they just think they're the exception.
 
 <!-- reader-body:start -->
 <strong>37:</strong> If my pursuit of Truth will be the destruction of my beliefs?
@@ -2123,12 +2099,6 @@ COMBAT:
 <strong>37:</strong> We should go, Vertin. There's a long way ahead.
 
 <strong>37:</strong> I hope the next question will be more fun.
-
-***
-
-COMBAT:
-
-***
 
 <em>Yes, 73, a good number. It's the 8th twin prime, the 8th lucky prime ...</em>
 
@@ -2256,7 +2226,7 @@ COMBAT:
 <a id="episode-10709"></a>
 ## 10709 · Outside the Limits
 
-> Unspeakable, indescribable. Untouchable, unsurpassable.
+> 1914/1/13 00:10 · Unspeakable, indescribable. Untouchable, unsurpassable.
 
 <!-- reader-body:start -->
 <em>The cave is basked in warm, flickering candlelight. Preparations for the cleansing ceremony are finally complete.</em>
@@ -2563,7 +2533,7 @@ Deep in the Labyrinth, the Island
 <a id="episode-10710"></a>
 ## 10710 · Returned to the Earth
 
-> Once representing abundance and life, it now holds the opposite meaning.
+> 1914/1/13 00:30 · Once representing abundance and life, it now holds the opposite meaning.
 
 <!-- reader-body:start -->
 <strong>Cryptographer III:</strong> What is going on?
@@ -2657,12 +2627,6 @@ Laplace Hallway
 <strong>Laplace Safety Officer:</strong> Researcher Adler, please evacuate immediately!
 
 <strong>Laplace Safety Officer:</strong> We will take over from here!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Enigma:</strong> I thought the worst case would be that the ritual is useless, since no one here can wield it.
 
@@ -2784,7 +2748,7 @@ Louis—dissolved into a puddle of goo
 <a id="episode-10711"></a>
 ## 10711 · The Rolling Boulder
 
-> The weight, hanging high above, finally falls.
+> 1914/1/13 00:30 · The weight, hanging high above, finally falls.
 
 <!-- reader-body:start -->
 <em>The winds died down. The cave is quiet again.</em>
@@ -3133,7 +3097,7 @@ If I become an assistant, I might be able to learn more. This position has been 
 <a id="episode-10712"></a>
 ## 10712 · The Party of Beans
 
-> I eat, therefore I am.
+> 1914/1/13 01:00 · I eat, therefore I am.
 
 <!-- reader-body:start -->
 <em><strong>One, abstain from beans.</strong></em>
@@ -3328,12 +3292,6 @@ If I become an assistant, I might be able to learn more. This position has been 
 
 <strong>Vertin:</strong> I have to get out of here!
 
-***
-
-COMBAT:
-
-***
-
 <em>Critters eating beans and a white rooster ... These are supposed to be taboos on the island.</em>
 
 <em>Is this an illusion brought on by the fog? Or a new trial ...</em>
@@ -3488,7 +3446,7 @@ Just like that, they talk about a bottomed sky.
 <a id="episode-10713"></a>
 ## 10713 · The Wave of Art
 
-> After the wave, what is left in its wake?
+> 1914/1/13 01:00 · After the wave, what is left in its wake?
 
 <!-- reader-body:start -->
 Military Station, 1914
@@ -3653,12 +3611,6 @@ Ring Road
 
 <strong>Marcus:</strong> This way, doctor. We have to get out of here!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Marcus:</strong> This way, doctor! We have to go back to your clinic. The special operations squad will meet us there.
 
 <em>The young investigator holds the doctor's hand, determined to do her duty.</em>
@@ -3803,7 +3755,7 @@ Seven Years of Bad Luck
 <a id="episode-10714"></a>
 ## 10714 · A Sandstorm in a Room
 
-> A tiny grain of sand slips into the eye, causing tears to well up in response.
+> 1914/1/13 02:30 · A tiny grain of sand slips into the eye, causing tears to well up in response.
 
 <!-- reader-body:start -->
 <em>The piston rotates on the floor like a toy top.</em>
@@ -4040,7 +3992,7 @@ Seven Years of Bad Luck
 <a id="episode-10715"></a>
 ## 10715 · The Pioneers
 
-> Even if there is no path, even if there is no destination.
+> 1914/1/13 03:00 · Even if there is no path, even if there is no destination.
 
 <!-- reader-body:start -->
 <strong>Enigma:</strong> ...
@@ -4347,7 +4299,7 @@ The subject's core remains stable, with no apparent external injuries, nor any i
 <a id="episode-10716"></a>
 ## 10716 · To Open the Flood Gates
 
-> Throw wide the gates.
+> 1914/1/13 03:15 · Throw wide the gates.
 
 <!-- reader-body:start -->
 <strong>Medicine Pocket:</strong> Ha! Fresh air! Green grass! The dew, the mud! This is what I'm talking about! A better world!
@@ -4518,12 +4470,6 @@ Resource Room, Laplace
 
 <strong>Enigma:</strong> Somebody, help!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Enigma:</strong> Hmm, you're not really here for revenge, and it wasn't you who pushed away the books and opened the door.
 
 <strong>Enigma:</strong> The invisible ghost ... Victor? Did you do that?
@@ -4586,7 +4532,7 @@ COMBAT:
 <a id="episode-10717"></a>
 ## 10717 · The "Storm" Speech
 
-> At the very least, we all now have a better understanding of how home appliances work.
+> 1914/1/13 04:30 · At the very least, we all now have a better understanding of how home appliances work.
 
 <!-- reader-body:start -->
 <strong>Enigma:</strong> We don't have time. I'll spare you the technicalities and explain it straight.
@@ -4824,12 +4770,19 @@ Encrypted Record #832
 
 \*Zeno then hung up the call.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> " ... Very well, then is Zeno preparing for a military operation against the Manus Vindictae and therefore needs to establish communication with the Timekeeper for this purpose?"
+
+</details>
+
 ---
 
 <a id="episode-10718"></a>
 ## 10718 · Numbers in Everything
 
-> Hearken, and be warned.
+> 1914/1/13 04:30 · Hearken, and be warned.
 
 <!-- reader-body:start -->
 <em>The smell of gunpowder hangs heavy in the air.</em>
@@ -4991,12 +4944,6 @@ Encrypted Record #832
 <strong>Sophia:</strong> I am the Corrector. I have to help her, or she'd get herself killed.
 
 <strong>Sophia:</strong> I have to right the wrongs here.
-
-***
-
-COMBAT:
-
-***
 
 <em>The world is warping, painted over with vibrant oil hues.</em>
 
@@ -5196,7 +5143,7 @@ COMBAT:
 <a id="episode-10719"></a>
 ## 10719 · The Fork in the Road
 
-> Once you enter the temple, there's no turning back.
+> 1914/1/13 05:00 · Once you enter the temple, there's no turning back.
 
 <!-- reader-body:start -->
 <em>37 stands dazed on the beach.</em>
@@ -5512,12 +5459,6 @@ COMBAT:
 <strong>Vertin:</strong> Now, on my mark ...
 
 <strong>Vertin:</strong> Run.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ---
@@ -5525,7 +5466,7 @@ COMBAT:
 <a id="episode-10720"></a>
 ## 10720 · A Greek Tragedy
 
-> Thus, people make the choices they ought to make, and walk the paths they ought to walk.
+> 1914/1/13 05:45 · Thus, people make the choices they ought to make, and walk the paths they ought to walk.
 
 <!-- reader-body:start -->
 <em>The world is a door,</em>
@@ -5681,12 +5622,6 @@ COMBAT:
 <strong>Sophia:</strong> Stop me, transcend me, defeat me …
 
 <strong>Sophia:</strong> Crush me to dust.
-
-***
-
-COMBAT:
-
-***
 
 <em>Why, Sophia? Why must we fight each other?!</em>
 
@@ -5876,7 +5811,7 @@ Are merely not in this procession.
 <a id="episode-10721"></a>
 ## 10721 · A Homage Paid
 
-> A multitude of hands overlap to salute the one and only Guide.
+> 1914/1/13 06:30 · A multitude of hands overlap to salute the one and only Guide.
 
 <!-- reader-body:start -->
 <strong>Liaison Staff II:</strong> We've got signal. Zeno has restored communications with Team Timekeeper.
@@ -6234,6 +6169,8 @@ Bullets and Calculus
 
 - Element：`100707`
 
+Read: [The Solver](#episode-1910105)
+
 
 
 ### Trail · Breakout
@@ -6245,7 +6182,7 @@ Bullets and Calculus
 <a id="episode-10722"></a>
 ## 10722 · The Ones Who Pray
 
-> Recognize the beauty and goodness of truth—free yourself from corruption, hatred, and evil.
+> 1914/1/13 12:00 · Recognize the beauty and goodness of truth—free yourself from corruption, hatred, and evil.
 
 <!-- reader-body:start -->
 <em>Here, on the level sand,</em>
@@ -6452,7 +6389,7 @@ Bullets and Calculus
 <a id="episode-10723"></a>
 ## 10723 · The Rosetta Stone
 
-> This may be the world's first trilingual dictionary.
+> 1914/1/13 13:00 · This may be the world's first trilingual dictionary.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> No, we are not aware of that. 37 and I had just entered the cave when the investigator sent back the ritual.
@@ -6647,7 +6584,7 @@ Bullets and Calculus
 <a id="episode-10724"></a>
 ## 10724 · The Cycle of History
 
-> By the time people realize its true nature, it has already moved.
+> 1914/1/13 14:00 · By the time people realize its true nature, it has already moved.
 
 <!-- reader-body:start -->
 The Hall of Apeiron
@@ -6823,12 +6760,6 @@ The Hall of Apeiron
 <strong>Lilya:</strong> A Manus aircraft? Worth a fight.
 
 <strong>Lilya:</strong> Haha, bring it on! Your downfall will be an explosive orchestra over the waters!
-
-***
-
-COMBAT:
-
-***
 
 <em>To safely cast the immunity ritual, two conditions must be met.</em>
 
@@ -7040,7 +6971,7 @@ Third, observe the pattern and draw conclusions.
 <a id="episode-10725"></a>
 ## 10725 · The First Circle
 
-> Thus, the proof is complete.
+> 1914/1/13 15:31 · Thus, the proof is complete.
 
 <!-- reader-body:start -->
 Office of Director, Laplace
@@ -7287,7 +7218,7 @@ Office of Director, Laplace
 <a id="episode-10726"></a>
 ## 10726 · Mirror and Curtains
 
-> A mirror, a razor in green, and hands reaching into nothingness.
+> 1914/1/13 17:45 · A mirror, a razor in green, and hands reaching into nothingness.
 
 <!-- reader-body:start -->
 <strong>Enigma:</strong> I never thought it would be the Timekeeper and the Apeiron arcanists who'd solve the problem. But now, even humans can cast this ritual.
@@ -7431,12 +7362,6 @@ Office of Director, Laplace
 <strong>Druvis III:</strong> The winds of triumph sweep through the woods. An excellent flight, Ms. Lilya.
 
 <strong>Druvis III:</strong> We will take it from here. Come, everyone, we shall vanquish our foes with the aid of the woods.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Marcus:</strong> The special operations squad is ready to go.
 
@@ -7602,7 +7527,7 @@ This article will appear in tomorrow's paper, along with the destruction of my e
 <a id="episode-10727"></a>
 ## 10727 · Hymnus Ad Bacchum
 
-> So I will rejoice, dance freely, and savor my wine.
+> 1914/1/13 20:45 · So I will rejoice, dance freely, and savor my wine.
 
 <!-- reader-body:start -->
 <strong>37:</strong> 6 is awake?
@@ -8210,7 +8135,7 @@ The Art of Knots
 <a id="episode-10729"></a>
 ## 10729 · The Umbrella and the Knot
 
-> It may not be important to remember an era, but it is important to remember the people.
+> 1990/8/21 12:15 · It may not be important to remember an era, but it is important to remember the people.
 
 <!-- reader-body:start -->
 <em>We are prisoners within these cavern walls,</em>
@@ -8463,7 +8388,7 @@ Hallway, Foundation
 <a id="episode-10730"></a>
 ## 10730 · And Now, the Curtain Call
 
-> She brushes off the raindrops from her shoulders and steps into the new world.
+> 1990/8/21 14:00 · She brushes off the raindrops from her shoulders and steps into the new world.
 
 <!-- reader-body:start -->
 <em>The youth are sailing for a new world.</em>

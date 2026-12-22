@@ -204,12 +204,6 @@ Leonardo reaches down toward the pinned APPLe, his smile increasingly less gentl
 
 **Leonardo:** Just a little slice.
 
-***
-
-COMBAT:
-
-***
-
 This devil twirls about like a fly! Get it!
 
 Of course I do! This APPLe won't go down without a fight!
@@ -530,12 +524,6 @@ He lowers his head reverently as the men drop beside him.
 **Ezio:** Death be not unkind.
 
 **Ezio:** Rest in peace.
-
-***
-
-COMBAT:
-
-***
 
 May ... the Father of Understanding guide ... us.
 
@@ -1371,12 +1359,6 @@ She raises her head proudly, adopting a proud and noble pose.
 
 **Sotheby:** Just let me prove it!
 
-***
-
-COMBAT:
-
-***
-
 Please forgive me, mia signorina. This invention was not made to fight you, but ...
 
 I guess I don't have a choice. Show yourself, "War Machine"! It's only a few gears away from completion, the most important gears, to be precise.
@@ -1978,12 +1960,6 @@ He falls to the ground before finishing the words.
 
 **Templar III:** Assassin ... Assassin over here!!
 
-***
-
-COMBAT:
-
-***
-
 **Ezio:** That should be the last one.
 
 **Ezio:** But the Templars will be on high alert. We need to hurry.
@@ -2537,12 +2513,6 @@ A breeze sweeps through, carrying up the tension in the air.
 
 **Templar Commander:** Get her!
 
-***
-
-COMBAT:
-
-***
-
 **Templar Commander:** Hurry! Flank her from the other side!
 
 **Templar Commander:** She must be with the Assassins! Don't let her get away!
@@ -2883,12 +2853,6 @@ He arrives just in time.
 **Ezio:** You claim to bring order, but all you do is seek control.
 
 **Ezio:** Fortunately, neither the world nor its people will bow so easily.
-
-***
-
-COMBAT:
-
-***
 
 Don't fall for his tricks ... Ezio.
 
@@ -3659,11 +3623,7 @@ Observation Experiment Record
 > Bonus Stage: The war goes on and on, and you're not allowed to turn back.
 
 <!-- reader-body:start -->
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -3675,11 +3635,7 @@ COMBAT:
 > Bonus Stage: Arrows are always greedy—they are made to pierce through flesh and blood.
 
 <!-- reader-body:start -->
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -3691,11 +3647,7 @@ COMBAT:
 > Bonus Stage: They chase and bite as ordered, disregarding the wounds on their bodies.
 
 <!-- reader-body:start -->
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -3707,11 +3659,7 @@ COMBAT:
 > Bonus Stage: He grants the shining grace to whoever He wants.
 
 <!-- reader-body:start -->
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

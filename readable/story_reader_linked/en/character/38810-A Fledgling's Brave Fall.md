@@ -476,12 +476,6 @@ She has some vague sense of them: how she was born as a song, how she watched th
 
 **Everecho:** Not these. I want a girl with long, braided black hair, someone connected to Zuzanna.
 
-***
-
-**GAMEPLAY**
-
-***
-
 Memories fly past her like a stream of bright light. She travels back five years, ten years, twenty years ...
 
 Atrium, The Building
@@ -827,12 +821,6 @@ Everecho nods and accepts the small stone, running her hand over its smooth, coo
 A familiar warmth washes over Everecho.
 
 Like an old friend, reunited after a long parting.
-
-***
-
-**GAMEPLAY**
-
-***
 
 The control bar spins in the puppeteer's hands as she tugs the rope to change the scene.
 
@@ -1196,12 +1184,6 @@ Everecho pulls off her hand puppet and sets it down on the ground.
 
 **Everecho:** I think I'm getting the hang of this.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Puppeteer:** Everecho, did you call me here for some kind of Shade party?
 
 Dozens of translucent figures drift among the pillars and geometric windowpanes, watching them quietly.
@@ -1445,12 +1427,6 @@ One mystery leads into the next.
 **Everecho:** What am I supposed to do?
 
 She reaches out and touches the Echo Stone once more.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Puppeteer:** I'm sorry I broke you. It was all my fault.
 
@@ -1914,11 +1890,7 @@ The music swells then fades away, and the radio bids its audience farewell with 
 ## 3881009 · Echoes' End
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

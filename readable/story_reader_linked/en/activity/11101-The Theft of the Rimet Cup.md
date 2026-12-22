@@ -200,12 +200,6 @@ The robot starts to blink in red and walks towards Diggers.
 
 **Diggers:** We want peace, not war!
 
-***
-
-COMBAT:
-
-***
-
 Iverson presses the switch with pleasure.
 
 The robot calms down.
@@ -663,12 +657,6 @@ A tramp in the restless crowd is extremely happy. He freely walks in the crowd a
 The soap bubbles, also the mind fragments of Diggers's, float around the tramp and fill him with confidence. He feels himself the most powerful, fearless, and courageous, like Hercules defending his war trophy.
 
 **Charlton:** Watch out. He's mad!
-
-***
-
-COMBAT:
-
-***
 
 **Charlton:** Geez! I can't tell his strength just from his appearance!
 
@@ -1611,12 +1599,6 @@ The police officers are getting closer.
 
 **Regulus & Diggers:** Whoa! Run!
 
-***
-
-COMBAT:
-
-***
-
 Someone escapes, while someone unfortunately gets arrested.
 
 Either of them has to lose the game, sadly.
@@ -1636,8 +1618,6 @@ Either of them has to lose the game, sadly.
 **Regulus:** "The Worst Beginning and the Best Ending—To Our Forever Ragged Lad"
 
 > **Title card：** TO BE CONTINUED ...
-
-
 <!-- reader-body:end -->
 
 
@@ -1784,12 +1764,6 @@ They stare at The Heart of London held by Melania with greed.
 **Melania:** It's on an important mission.
 
 **Ms. Acey:** Be careful.
-
-***
-
-COMBAT:
-
-***
 
 **Melania:** Phew! It's a rather wise decision to carry around Zizz Popping Nuts.
 
@@ -2240,6 +2214,42 @@ Of course, the newspaper in the air is included.
 
 > **Action：** Fill in the blanks
 
+**Missing Words**
+
+The mayor of London made a proud announcement to the citizens: London in 1966 had become a well-policed metropolis, and such an achievement surely deserved a celebration.
+
+However, the plan was met with some opposition. The critics brought up {3}'s name to prove their point. But the mayor argued that most of her crimes were committed on the high seas, beyond London's jurisdiction.
+
+Others tried to fuel the debate by pointing to recent news in the London Daily Newspaper, which indicated {6} had put many of London's security companies in a difficult position. The mayor raised a finger, emphasizing that all lost items were returned to their owners the very next day.
+
+He was next challenged by the press. A journalist presented his interview with {9}, the self-proclaimed "Fighter of the Streets," and asked for the Mayor's comment. The mayor, feeling slightly embarrassed and extremely powerless over the issue, admitted that the chemical composition of the bubble solutions remained unclear, but that the office would do its job with due diligence.
+
+Suddenly, a pack of dogs barges onto the scene, with {14} in tow. The dogs eagerly chased after the decorative balls, causing absolute pandemonium.
+
+This time, the mayor held his tongue.
+
+<details>
+<summary>Word bank</summary>
+
+1. Fighter of the Streets
+2. The Indigo Dog
+3. The Pirate Captain
+4. The Greedy Jack
+5. The Pioneer of Art
+6. The Great Thief Acey
+7. APPLe Radio
+8. Ramiraz
+9. Diggers
+10. The Pirate Captain
+11. The Little Bulldog
+12. The Security Robot
+13. Charlton
+14. Pickles
+15. Iverson
+16. Diggers
+
+</details>
+
 There is no denying that accidents exist.
 
 
@@ -2403,12 +2413,6 @@ They move towards Diggers immediately.
 **Diggers:** Pufffff … \*coughs\*
 
 The security robots are all here.
-
-***
-
-COMBAT:
-
-***
 
 **Diggers:** Hey, hey, hey!
 
@@ -2780,12 +2784,6 @@ She "accidentally" bumps into the security robots again and again, like a carele
 **Melania:** Oops!
 
 **Melania:** No noise. I have to be quick. Watch out for its detectors!
-
-***
-
-COMBAT:
-
-***
 
 Once again, Melania dodges the detectors of the security robot and waits on its path.
 
@@ -3290,15 +3288,7 @@ Regulus avoids the attacks in a rush.
 
 **Manus Believer:** Urrrrrgh ... Stooooonnne ...
 
-
 > **Title card：** TO BE CONTINUED ...
-
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -3310,6 +3300,40 @@ COMBAT:
 > **Description：** A meeting has been archived on the Foundation document.
 
 > **Action：** Fill in the blanks
+
+**Missing Words**
+
+The London branch of the Foundation recently held a meeting in a quintessentially British manner.
+
+Mr. Doug made a/an {3} proposal, but it was quickly shot down.
+
+Ms. Vera shared her own proposal, which {5}, and it was met with strong opposition.
+
+Ms. Yetta, the host of the meeting, suggested canceling the weekly proposals, so as to avoid passing {11} measures.
+
+As soon as Mr. Simpson declared Mr. Yetta's idea {14}, everyone quickly showed unanimous support for Doug and Vera's bills.
+
+<details>
+<summary>Word bank</summary>
+
+1. bland
+2. practical
+3. significant
+4. cliche
+5. involved multiple stakeholders
+6. worthless
+7. meaningless
+8. overly simple
+9. self-serving
+10. expensive
+11. controversial
+12. full of loopholes
+13. complicated
+14. innovative
+15. reasonable
+16. awful
+
+</details>
 
 Get over it. You have seen things like this before.
 
@@ -3958,12 +3982,6 @@ The security robots quickly react.
 
 Charlton fearlessly runs to the robots like a brave matador in a red cape.
 
-***
-
-COMBAT:
-
-***
-
 The security robots take back the sedative spray.
 
 Iverson is very pleased with their performance.
@@ -4374,12 +4392,6 @@ Iverson grabs a robot's weapon forcefully. His "employees" have finally regained
 **Diggers:** Perhaps people as insensible, cold, and numb as you will become mainstream in the end ...
 
 **Diggers:** But, it is not now.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 <details>
@@ -4758,12 +4770,6 @@ People become confused and surround Iverson, who is noticeably unpleased.
 **Journalist:** Wh-What are you doing!
 
 **Passerby:** Ruuuuuun!
-
-***
-
-COMBAT:
-
-***
 
 **Regulus:** Mr. APPLe, here! Put the tape away.
 
@@ -5152,12 +5158,6 @@ He presses the button.
 **Melania:** Looks like you guys made the worst choice.
 
 **Melania:** Well, it's not surprising.
-
-***
-
-COMBAT:
-
-***
 
 Iverson falls to the ground, dropping the remote control aside. It's like a period in the whole story.
 
@@ -5780,6 +5780,40 @@ On the other side of the hall, someone else is crying.
 > **Description：** An investigation report which has been left aside due to its insufficient sample size. Although no one really cares about the result, its one-time participants are keen to giving their opinions on it.
 
 > **Action：** Fill in the blanks
+
+**Missing Words**
+
+The local newspaper invited its readers to participate in a survey titled "What would you like to see improved about the Moonlit Daily?"
+
+Regulus suggested the paper to change its name. In her opinion, "{4} Newspaper" was a more meaningful name for it.
+
+Diggers hoped to see {7} in the headlines.
+
+Melania had no opinion on the paper. "May we all live in a world without {10}," she said.
+
+Pickles sincerely wished for a new column on {16}.
+
+<details>
+<summary>Word bank</summary>
+
+1. Rockin'
+2. Captain
+3. APPLe
+4. Free
+5. additional law enforcement
+6. classic art exhibition
+7. contemporary art
+8. classic books
+9. security robots
+10. term papers
+11. security handbook
+12. The Great Thief Acey
+13. dog rights
+14. human-dog relationships
+15. building new parks
+16. existentialism
+
+</details>
 
 Let's hope they get what they want.
 

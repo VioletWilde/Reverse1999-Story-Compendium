@@ -446,12 +446,6 @@ He drawls out each word as if intentionally playing up his accent, but raises hi
 ## 2191003 · A Hat and a Pistol
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 With the interrogation over, the deputy decides not to hold her any longer. Her gun, however, is confiscated pending "good behavior" until she leaves town.
 
 But Argus isn't about to walk out without her gun. Not ever.
@@ -617,12 +611,6 @@ Veins run up her head and fists, like a nest of snakes ready to attack.
 **Argus:** I'll do their job for them.
 
 **Argus:** I'm the only one who can.
-
-***
-
-**GAMEPLAY**
-
-***
 <!-- reader-body:end -->
 
 
@@ -1344,12 +1332,6 @@ The Red Wall.
 ## 2191008 · The Color of Apricots
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 **Resident I:** Adam! Beers!
 
 **Bartender:** Hold your horses!

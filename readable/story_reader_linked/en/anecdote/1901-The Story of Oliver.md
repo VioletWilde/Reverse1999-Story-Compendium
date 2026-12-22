@@ -596,15 +596,7 @@ Yet more shadows emerge from the forest depths, like smoke spewing from factory 
 
 **A Knight:** It appears we've found ourselves in something of a predicament.
 
-
 > **Title card：** TO BE CONTINUED ...
-
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -771,12 +763,6 @@ The Fogwalker's voice trembles slightly.
 **A Knight:** And it seems he was not as lucky as someone else. He was not granted the gift of returning to the world, born into a new identity.
 
 **A Knight:** But he'll never truly die.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 <details>
@@ -1033,12 +1019,6 @@ It feels as if in this moment now past they had forgotten they are still surroun
 
 Like an endless midnight fog, the terrifying critters encircled us like a rushing tide.
 
-***
-
-COMBAT:
-
-***
-
 **Oliver Fog:** !!!
 
 **Oliver Fog:** What's going on here? Are these critters... afraid?
@@ -1054,12 +1034,6 @@ Suddenly, the old suit of armor lifted his longsword, and a dazzling ball of lig
 **A Knight:** Don't forget this light! Let it burn into our memories, Oliver.
 
 **A Knight:** The suit of armor swung the longsword in his hand with renewed strength, bringing it to bear as he had done countless times before.
-
-***
-
-**GAMEPLAY**
-
-***
 
 The brilliant light exploded in a starry burst, piercing through the black fog like burning rays of sunlight through shadow.
 

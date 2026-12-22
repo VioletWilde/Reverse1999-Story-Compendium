@@ -39,12 +39,6 @@ not one thing more, not one thing less.
 
 **Melania:** This was where it all began. At that time, Ramirez had not been dissolved, and I was … just a student.
 
-***
-
-**GAMEPLAY**
-
-***
-
 Interview of the "New Humans"
 
 **Iverson:** Friends of the London security industry, I can now prove to you we are facing an unprecedented crisis.
@@ -430,12 +424,6 @@ Melania takes the newspaper from him, confused. The headline catches her attenti
 That news stuns her. She puts down the newspaper.
 
 **Melania:** Isn't that ... the exhibit we need to protect this time?
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Melania:** One week to go before the exhibition ends ...
 
@@ -859,12 +847,6 @@ It opens with a click.
 
 **Melania:** This is ... Father's sandbox?
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Melania:** It's beautiful. Absolutely.
 
 That sandbox inlaid in the suitcase remains silent.
@@ -1100,12 +1082,6 @@ He puts the paper down.
 **Fiennes:** Iverson's treasures Guidance on Security is soon going to have its own test.
 
 **Fiennes:** Another long night.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Roof, Methodist Central Hall
 

@@ -225,12 +225,6 @@ The man lashes out with another strike, harmlessly cutting through the air above
 
 **Daoist:** With the flow of Qi, the mind opens wide!
 
-***
-
-**GAMEPLAY**
-
-***
-
 A red paper swallow flutters in the air, spins twice, then comes to rest on the tip of the man's knife.
 
 **Man with a Knife:** Hmph. Is that all you've got?
@@ -1372,12 +1366,6 @@ A peer of the most observant, most caring kind.
 **Paper Heron:** Finch.
 
 **Paper Heron:** I want to remember more about you.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Pip stares at a patch of dead grass by her feet, lost in thought.
 

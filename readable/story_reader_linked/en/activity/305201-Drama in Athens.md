@@ -167,12 +167,6 @@ A broken spear is thrust into the brick next to him.
 
 Kassandra pounces on the still dumbfounded "actor."
 
-***
-
-COMBAT:
-
-***
-
 The "actor" curls up his legs in fear, his hands bound up tight behind his back. Kassandra clasps her hands and leans over him.
 
 **Kassandra:** So, whose throat were you sharpening this for again?
@@ -871,12 +865,6 @@ There is a surge of courage and conviction burning in her veins; she'll stop at 
 
 **Vertin:** Regulus, be careful. Hold my hand, stick close to me—
 
-***
-
-COMBAT:
-
-***
-
 The surge of the crowd separates their hands. As the torrent of movement passes, only one remains.
 
 **Vertin:** R-R-Regulus?
@@ -1106,12 +1094,6 @@ Her words sound colder than the edge of her spear. The hostage can't help but sh
 He grips his file aggressively; before either can react, a gnashing order is barked from within the darkness.
 
 **"Craftsman" I:** Malaka, kill her!
-
-***
-
-COMBAT:
-
-***
 
 The battle is over swiftly.
 
@@ -2060,12 +2042,6 @@ The cultist curses as the Evzoni form up their lines.
 
 **Cultist I:** Kill them all!
 
-***
-
-COMBAT:
-
-***
-
 The panicked, scattering crowd only adds to the chaos of the situation.
 
 Made worse by the growing number of cultists that join the fray, keeping the Evzoni divided.
@@ -2229,12 +2205,6 @@ Kassandra's knuckles turn white from her tightened grip.
 **Alexios:** But it is what I want.
 
 Sword meets spear in a shower of sparks; their battle has begun.
-
-***
-
-COMBAT:
-
-***
 
 Alexios, it's not too late to stop.
 
@@ -2547,17 +2517,7 @@ Yet the frantic mob chasing them does not yet seem to have diminished.
 > We look into the margins of history to watch the story again.
 
 <!-- reader-body:start -->
-***
-
-**COMBAT ONLY**
-
-***
-
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -2569,17 +2529,7 @@ COMBAT:
 > A figure shrouded in the darkness of night, exuding an aura of murderous intent.
 
 <!-- reader-body:start -->
-***
-
-**COMBAT ONLY**
-
-***
-
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -2591,17 +2541,7 @@ COMBAT:
 > It comes with honey ... or a viperine snake.
 
 <!-- reader-body:start -->
-***
-
-**COMBAT ONLY**
-
-***
-
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -2613,17 +2553,7 @@ COMBAT:
 > "Sing! Oh muses, of the anger of Phoebus Apollo, and the ills uncounted he brought upon the Achaeans!"
 
 <!-- reader-body:start -->
-***
-
-**COMBAT ONLY**
-
-***
-
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -2635,17 +2565,7 @@ COMBAT:
 > "With such grace did you thou, Phoebus Apollo, break the toils of the Achaeans."
 
 <!-- reader-body:start -->
-***
-
-**COMBAT ONLY**
-
-***
-
-***
-
-COMBAT:
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

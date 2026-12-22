@@ -246,12 +246,6 @@ The lackeys all square up beside their leader.
 
 **Pioneer:** We'll continue our conversation later, J.
 
-***
-
-COMBAT:
-
-***
-
 "Pop—"
 
 Gio's dagger falls to the ground in a ringing clatter.
@@ -607,12 +601,6 @@ The round bartender stammers out a revelation.
 **Sputnik:** Mr. J, all the money in the bar is, ah, how is it you're saying, "gone"!
 
 **J:** Ca- ... urgh ... Catch that kid!
-
-***
-
-COMBAT:
-
-***
 
 Boss! This kid's like a rat! He's scurrying in between those boxes, we can't catch him ...
 
@@ -1909,12 +1897,6 @@ Behind them, urgent footsteps reach the scene.
 J flings the girl from his hand like a hot potato.
 
 **Matilda:** Catch him!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -2402,12 +2384,6 @@ Where the finger points, the crowd instinctively makes way, leaving the two surr
 As Matilda returns to her senses, she realizes the dire nature of their predicament.
 
 **Matilda:** Not good.
-
-***
-
-COMBAT:
-
-***
 
 **Cateye Wisen:** Dang it! Dang it! Dang it! Where did you come from?! Didn't anyone tell you whose turf this is?! Ahh, we're in so much trouble.
 
@@ -3389,12 +3365,6 @@ And the revolver falls to the ground, still gripped by a severed arm.
 
 **Legers:** Kids, rip his face off.
 
-***
-
-COMBAT:
-
-***
-
 The Bowie knife is pointed at his throat.
 
 **J:** If that's the way it's gotta be, let's do this, old man.
@@ -4091,12 +4061,6 @@ From afar footfalls rush toward them.
 
 **Pioneer:** I have a feeling this one will be a hard nut to crack.
 
-***
-
-COMBAT:
-
-***
-
 **Matilda:** I clearly saw Mr. Pioneer and Wisen draw the guards away. Where did they go?
 
 **J:** Don't worry about them. They're probably just hiding somewhere. We've already taken down most of the guards. They'll realize soon.
@@ -4414,12 +4378,6 @@ Her shouting proves futile, only drawing more attention to herself.
 **Believers:** Desecrator! Leave that faithful believer alone!
 
 **Matilda:** Damn! Damn!!
-
-***
-
-COMBAT:
-
-***
 
 The bonfire blazes hotter and hotter.
 
@@ -4839,12 +4797,6 @@ The blade's edge gleams in his eyes.
 
 **J:** Then make it part of the plan!
 
-***
-
-COMBAT:
-
-***
-
 Fallen believers have piled up around him.
 
 But many more remain standing.
@@ -4982,12 +4934,6 @@ A flickering light blocks the way.
 **Matilda:** Ugh. You're right, but that incriminates you nonetheless! I cannot let you escape!
 
 **Matilda:** I will have to take the two of you to the Foundation! You can plead your case there.
-
-***
-
-COMBAT:
-
-***
 
 **Matilda:** \*coughs\* Was that a Misty Bubble Ball?! No, the smell is stronger. I can't even open my eyes! \*coughs\*
 
@@ -5338,12 +5284,6 @@ Layer by layer, like bandages being slowly unwrapped from a wound, the blade is 
 It shines like crystal in the glimmering moonlight.
 
 **J:** Long time no see, buddy.
-
-***
-
-COMBAT:
-
-***
 
 Have a little dream with me, cutie pies.
 

@@ -389,12 +389,6 @@ Hissabeth takes the document and leaves her colleagues, new and old, behind as t
 
 **Hissabeth:** Okay. You imply that a course correction is necessary.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Snake VIII:** You're always so resolute, sister.
 
 **Snake VIII:** The narrow tightrope ahead of us is shrouded in an inscrutable fog. Unless we walk it, blind to fate, how can we know we've made the right decision?
@@ -488,12 +482,6 @@ A vivid description. Irrefutable, and for many, visibly unpleasant. Hissabeth at
 **Snake VIII:** The Arctic Circle? Sounds like an adventure! What could possibly be better?
 
 **Hissabeth:** Let's wrap this up.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Hissabeth wakes from her dream, neck stiff as she looks down at the scattered project notes that fell from her hand.
 
@@ -668,12 +656,6 @@ As if struck by inspiration, Hissabeth claps her hands.
 **Snake I:** Awesome! A field trip and a scouting mission—maybe even fully expensed!
 
 **Hissabeth:** I do love an expense report. All right, let's vote.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Pointer:** I wanted to talk to you about—
 
@@ -1319,11 +1301,7 @@ Hissabeth looks unconvinced. Yet to head off the inevitable argument, Pointer ra
 ## 2760109 · Neuf Têtes-à-Têtes
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

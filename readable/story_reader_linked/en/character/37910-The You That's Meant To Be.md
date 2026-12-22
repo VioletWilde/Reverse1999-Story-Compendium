@@ -1511,11 +1511,7 @@ Rhiannon gives a proud little flourish with her wand, and the perched Adar Llwch
 ## 3791009 · Journey of the Brave
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

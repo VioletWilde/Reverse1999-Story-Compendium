@@ -38,7 +38,7 @@
 <a id="episode-10501"></a>
 ## 10501 · Bon Voyage
 
-> Be it the Thames or the Aegean, one must navigate carefully.
+> 1914/1/3 08:13 · Be it the Thames or the Aegean, one must navigate carefully.
 
 <!-- reader-body:start -->
 <strong>Regulus:</strong> Hold tight!
@@ -213,7 +213,7 @@ Third Place  Rebel Spokesperson, Mighty War Proclaimer
 <a id="episode-10502"></a>
 ## 10502 · Treasure Hunt
 
-> Secrets are hidden in the seams. Stretch out your hand, a bit further.
+> 1913/12/24 10:17 · Secrets are hidden in the seams. Stretch out your hand, a bit further.
 
 <!-- reader-body:start -->
 Joint Committee of SF
@@ -403,12 +403,6 @@ Olitiau Base
 > **Choice 1：** Unknown attackers.
 
 Everyone, be careful!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ---
@@ -416,7 +410,7 @@ COMBAT:
 <a id="episode-10503"></a>
 ## 10503 · Treasure Box
 
-> Among the dust and grass clippings lies a bright azure petal.
+> 1913/12/25 17:32 · Among the dust and grass clippings lies a bright azure petal.
 
 <!-- reader-body:start -->
 <strong>???:</strong> Hold on, hold on!
@@ -553,12 +547,6 @@ COMBAT:
 
 <strong>Vertin:</strong> Ms. Moissan, watch your six! Let us help you!
 
-***
-
-COMBAT:
-
-***
-
 <strong>The Manus Believer:</strong> BLEEHHAA!!
 
 <em>When the fog is cleared, the enemies are gone.</em>
@@ -655,7 +643,7 @@ Ceramic workshop. I was probably only a few years old when I moved away ... but 
 <a id="episode-10504"></a>
 ## 10504 · Time to Set Sail
 
-> A wave has come crashing down. Grab your umbrella and hold on to the railing.
+> 1914/1/1 09:50 · A wave has come crashing down. Grab your umbrella and hold on to the railing.
 
 <!-- reader-body:start -->
 <strong>Mesmer Jr.:</strong> I will explain all of these as briefly as possible.
@@ -847,12 +835,6 @@ Ceramic workshop. I was probably only a few years old when I moved away ... but 
 <strong>Lilya:</strong> Haha, I finally got you, d\*\*n b\*\*\*\*\*d!
 
 <strong>Lilya:</strong> It's my turn!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · In the "Storm"
@@ -904,7 +886,7 @@ A controlled experiment was conducted to explore the nature of Asymmetrical Nucl
 <a id="episode-10505"></a>
 ## 10505 · The Watch Losing Time
 
-> Now let's set the watch back to the right time.
+> 1914/1/3 08:45 · Now let's set the watch back to the right time.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Ed è subito sera!
@@ -968,12 +950,6 @@ A controlled experiment was conducted to explore the nature of Asymmetrical Nucl
 <strong>"Razor" Captain:</strong> Haha! Right down to business. Good, good! I like a straightforward person.
 
 <strong>"Razor" Captain:</strong> Alright, William, Todd, better get a move on!
-
-***
-
-COMBAT:
-
-***
 
 <em>The arcane blades are incredibly sharp.</em>
 
@@ -1065,7 +1041,7 @@ COMBAT:
 <a id="episode-10506"></a>
 ## 10506 · Kingdom of Numbers
 
-> Look, those numbers are no longer curled up on the manuscript.
+> 1914/1/3 10:00 · Look, those numbers are no longer curled up on the manuscript.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> You are saying we are in 2007?
@@ -1165,12 +1141,6 @@ COMBAT:
 <strong>Regulus:</strong> Huh, isn't that Vertin?!
 
 <strong>Regulus:</strong> Vertin! Are you done with the standing and staring?! Come give us a hand!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Regulus:</strong> Phew, thank God you are here, Vertin! Mr. APPLe and I were this close to being made a Stargazy pie by these clever bastards and served to the dinner table!
 
@@ -1348,7 +1318,7 @@ Now you may continue with your conversation uninterrupted.
 <a id="episode-10507"></a>
 ## 10507 · Canned Beans
 
-> In the pocket, there are green peas, flat beans, bitter beans ... It's not hard to tell them apart.
+> 1914/1/3 12:10 · In the pocket, there are green peas, flat beans, bitter beans ... It's not hard to tell them apart.
 
 <!-- reader-body:start -->
 Dungeon, Island
@@ -1487,12 +1457,6 @@ Dungeon, Island
 
 <strong>Vertin:</strong> This is not good. We need to separate them.
 
-***
-
-COMBAT:
-
-***
-
 <strong>Regulus:</strong> Let go! Let gooo! What are you, a dog?!
 
 <strong>Regulus:</strong> Vertin! Sonetto! Lilya! Get her off me!!
@@ -1565,7 +1529,7 @@ If you believe the weapon is exhibiting abnormalities, please contact the custom
 <a id="episode-10508"></a>
 ## 10508 · Ancient Rules
 
-> Boundaries of propriety always tempt daring fingers.
+> 1914/1/3 12:42 · Boundaries of propriety always tempt daring fingers.
 
 <!-- reader-body:start -->
 <strong>Sophia:</strong> We believe everything can be translated into numbers.
@@ -1724,12 +1688,6 @@ If you believe the weapon is exhibiting abnormalities, please contact the custom
 
 <strong>Vertin:</strong> This is not good. They seem dangerous. Regulus, come to my side!
 
-***
-
-COMBAT:
-
-***
-
 <strong>Sonetto:</strong> Regulus!
 
 <em>The enemy is almost invincible.</em>
@@ -1784,7 +1742,7 @@ COMBAT:
 <a id="episode-10509"></a>
 ## 10509 · Silent Meeting
 
-> Silence is golden—we'd do well to possess this virtue.
+> 1914/1/3 14:00 · Silence is golden—we'd do well to possess this virtue.
 
 <!-- reader-body:start -->
 <strong>Sophia:</strong> Before you enter the great hall, please place your right palm on the stone and swear to it solemnly.
@@ -1960,12 +1918,6 @@ The Hall of Apeiron
 <strong>Vertin:</strong> Get ready to run, Sonetto.
 
 <strong>Vertin:</strong> The Abraxases are coming.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · A Refresher of the Essentials
@@ -1981,7 +1933,7 @@ Enter right, exit left|right, left|right and left|enter from right, leave from l
 <a id="episode-10510"></a>
 ## 10510 · The Pirate's Proof
 
-> Crossword King, hah, lucky for once.
+> 1914/1/3 14:21 · Crossword King, hah, lucky for once.
 
 <!-- reader-body:start -->
 <strong>Regulus:</strong> Can somebody tell me …
@@ -2103,12 +2055,6 @@ Enter right, exit left|right, left|right and left|enter from right, leave from l
 <em>Small, rustling figures have gathered at her feet without her noticing.</em>
 
 <strong>Regulus:</strong> Hey, the underground critters are back! Go away. Don't touch my note. It's not your food!
-
-***
-
-COMBAT:
-
-***
 
 <strong>APPLe:</strong> Hold on, please, Captain. Seems like the critters are trying to tell us something.
 
@@ -2257,12 +2203,19 @@ Wonderful Coincidence
 
 ???: Even if it's only in your imagination, you have just witnessed the dawn of the Creation and the shock is real.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Choice** · We've been blind all the time.
+
+</details>
+
 ---
 
 <a id="episode-10511"></a>
 ## 10511 · The Ruler's Help
 
-> The perfect shape requires the help of a ruler, a compass, and a set square.
+> 1914/1/3 19:00 · The perfect shape requires the help of a ruler, a compass, and a set square.
 
 <!-- reader-body:start -->
 <strong>Sophia:</strong> An old admonition is engraved here.
@@ -2421,7 +2374,7 @@ Wonderful Coincidence
 <a id="episode-10512"></a>
 ## 10512 · Route of a Bird
 
-> Between the jar and the seat, it picks up pebbles, one after another.
+> 1914/1/3 20:00 · Between the jar and the seat, it picks up pebbles, one after another.
 
 <!-- reader-body:start -->
 <em>In pairs and dozens, the Apeiron believers enter the venue.</em>
@@ -2557,12 +2510,6 @@ Wonderful Coincidence
 <em>It's about winning.</em>
 
 <strong>Vertin:</strong> I—object!
-
-***
-
-COMBAT:
-
-***
 
 <em>I'd like to start by quoting 42's first argument.</em>
 
@@ -2756,7 +2703,7 @@ Yes, yes, the deserved victor.
 <a id="episode-10513"></a>
 ## 10513 · The Middle of the Axis
 
-> Neither biased nor neutral, neither positive nor negative, neither excessive nor deficient.
+> 1914/1/3 21:00 · Neither biased nor neutral, neither positive nor negative, neither excessive nor deficient.
 
 <!-- reader-body:start -->
 <em>There is an outbreak of muttering among the white robes.</em>
@@ -2947,7 +2894,7 @@ And wakefulness is all sleep.
 <a id="episode-10514"></a>
 ## 10514 · Chain of Peace
 
-> He declares that the old standoff must end.
+> 1914/1/4 12:00 · He declares that the old standoff must end.
 
 <!-- reader-body:start -->
 <em>In this life there are three kinds of men,</em>
@@ -3137,12 +3084,6 @@ And wakefulness is all sleep.
 <strong>37:</strong> Great! You always show up at the right time and right place.
 
 <strong>37:</strong> Stop the masked people, whatever it takes!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail① The Third Fork in the Road
@@ -3282,7 +3223,7 @@ One last bystander.
 <a id="episode-10515"></a>
 ## 10515 · Convergent Birds
 
-> The clamor has ceased. They settle on the treetops, enjoying a moment's rest.
+> 1914/1/4 15:04 · The clamor has ceased. They settle on the treetops, enjoying a moment's rest.
 
 <!-- reader-body:start -->
 Public Area, Island
@@ -3585,7 +3526,7 @@ Reciting poetry! Yeah, high art. No meat.
 <a id="episode-10516"></a>
 ## 10516 · Sound the Alarm
 
-> Ultimately, there is always more than one weather forecaster.
+> 1914/1/4 17:23 · Ultimately, there is always more than one weather forecaster.
 
 <!-- reader-body:start -->
 Laboratory, Island
@@ -3653,12 +3594,6 @@ Laboratory, Island
 <strong>Regulus:</strong> Aw, some critters are nesting here! Oh, did I break into your party?!
 
 <strong>Regulus:</strong> Vertin, come give me a hand! They won't let me touch 'em!
-
-***
-
-COMBAT:
-
-***
 
 <em>Green numbers appear on the screen.</em>
 
@@ -3778,7 +3713,7 @@ IDM Maintenance Records
 <a id="episode-10517"></a>
 ## 10517 · The Empty Ship
 
-> It returned as scheduled, yet empty-handed.
+> 1914/1/4 19:58 · It returned as scheduled, yet empty-handed.
 
 <!-- reader-body:start -->
 <strong>Ms. Radio:</strong> Now we are listening to the new year collection …
@@ -3985,7 +3920,7 @@ IDM Maintenance Records
 <a id="episode-10518"></a>
 ## 10518 · Outside the Cave
 
-> Caves cannot shield all rain, nor can paper manuscripts.
+> 1914/1/4 20:20 · Caves cannot shield all rain, nor can paper manuscripts.
 
 <!-- reader-body:start -->
 <strong>37:</strong> I just saw it.
@@ -4248,7 +4183,7 @@ The Misfit
 <a id="episode-10519"></a>
 ## 10519 · The Upstream Boat
 
-> Refuse quick fixes, door-to-door sales, flip-to-the-answer pages, and the porch that can be reached in only one step.
+> 1914/1/4 20:44 · Refuse quick fixes, door-to-door sales, flip-to-the-answer pages, and the porch that can be reached in only one step.
 
 <!-- reader-body:start -->
 Underground Cave, Island
@@ -4316,12 +4251,6 @@ Underground Cave, Island
 <strong>Vertin:</strong> Listen to me, Regulus, that's of prime importance!
 
 <strong>Regulus:</strong> Fine! If it is "prime importance," this Pirate will try her best!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Regulus:</strong> That's it? I still have ten more songs to play!
 
@@ -4463,7 +4392,7 @@ Now she can return home with peace of mind.
 <a id="episode-10520"></a>
 ## 10520 · The Truth Seeker
 
-> Reaching out, we are so close to the answer.
+> 1914/1/4 20:52 · Reaching out, we are so close to the answer.
 
 <!-- reader-body:start -->
 <strong>37:</strong> Apeiron, the Boundless, the beginning of all things.
@@ -4650,12 +4579,6 @@ Now she can return home with peace of mind.
 
 <strong>Vertin:</strong> I have to get rid of them first and go out to join the others!
 
-***
-
-COMBAT:      …
-
-***
-
 <em>The peace agreement no longer works? Or is it safe as long as the contracting parties have "no intention to fight"?</em>
 
 <em>... The conditions are not clear.</em>
@@ -4716,7 +4639,7 @@ COMBAT:      …
 <a id="episode-10521"></a>
 ## 10521 · Invaders in Black
 
-> That which obscures the sea, that which engulfs the clouds, comes heavily.
+> 1914/1/4 22:30 · That which obscures the sea, that which engulfs the clouds, comes heavily.
 
 <!-- reader-body:start -->
 <strong>Regulus:</strong> Vertin, finally!

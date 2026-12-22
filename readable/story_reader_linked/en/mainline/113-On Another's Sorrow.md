@@ -42,7 +42,7 @@
 <a id="episode-11301"></a>
 ## 11301 · Reckoning Time
 
-> Before the dust settles.
+> 1921/1/31 10:58 · Before the dust settles.
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 05:00</em>
@@ -322,12 +322,19 @@ Complaints From a Part-Time Guard
 
 "Fine, this is why he dumped us here. On top of standing guard and welcoming guests, we're also on riot control, reconnaissance, and counter-espionage duty—and at the critical moment, we might just end up digging a trench outside the building. Let's go, heads up. Time to rotate from patrol to the front door ... Stop it. I didn't mean for you to actually smile like that."
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> "At the end of the day, this all comes down to Creius and those 'Hawks' aggressively pushing through the Shelter Expansion Act. Ever since the Timekeeper announced the 'Storm' countdown, refugees from all over the world have flooded to the Foundation's doorstep, surrounding headquarters with no end in sight. Those lines stretch so far they could probably wrap around the entire earth."
+
+</details>
+
 ---
 
 <a id="episode-11302"></a>
 ## 11302 · Homecoming Day
 
-> A pure and pristine song.
+> 1921/1/31 11:32 · A pure and pristine song.
 
 <!-- reader-body:start -->
 Hallway, St. Pavlov Foundation
@@ -433,12 +440,6 @@ Registration Desk, St. Pavlov Foundation
 <em>Yermolai nods, then turns to give Paravyan an affectionate pat.</em>
 
 <strong>Yermolai:</strong> C'mon, Beagle. Let's take care of this lad.
-
-***
-
-COMBAT:
-
-***
 
 <em>Hound has cornered his prey. The intruder has nowhere left to run.</em>
 
@@ -643,12 +644,21 @@ After comparing handwriting, we have confirmed that the two students responsible
 
 Regarding my mistake, I can confirm that I did not mention the "Storm" or that reverse incident during the first "Storm." I will submit a three-thousand-word written apology and reflect seriously on my failures in student management.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Oh please. Maybe the name says it all—they're just there to watch us. The higher-ups have teachers on duty up there around the clock, holding a long-range lightning gun, just waiting for the moment you try to slip out ... and bang, you're down.
+
+> After comparing handwriting, we have confirmed that the two students responsible are fifth-years Andrea and Oliver. I will personally reprimand them and impose a one-week detention as punishment. Given the recent rumors circulating among students regarding the watchtowers, I propose increasing patrol frequency around the watchtower perimeter and strengthening oversight of the weather-stabilizing pigeons housed within to avoid any lapses during inspections from the Pax House.
+
+</details>
+
 ---
 
 <a id="episode-11303"></a>
 ## 11303 · Escape Plan
 
-> Some school traditions run older than the oak trees in the forest.
+> 1921/1/31 12:33 · Some school traditions run older than the oak trees in the forest.
 
 <!-- reader-body:start -->
 George the Oak
@@ -724,12 +734,6 @@ George the Oak
 <strong>Merel:</strong> I'm ready.
 
 <strong>Emilia:</strong> Ah, run!
-
-***
-
-COMBAT:
-
-***
 
 <em>Stop! You will not be getting away from me!</em>
 
@@ -958,6 +962,15 @@ What are you doing standing around? Aren't you heading to school? Go on then. Ch
 
 ???: You won't have anything like the fanfare your French classmate received—she was proud as a peacock when she walked through that gate. But you'll not chicken out, will you?
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> \*sigh\* Finally ...
+
+> College then. Get yourself a medical degree or a doctorate at least.
+
+</details>
+
 ### Trail · Perfect Exchange
 
 - Element：`1130302`
@@ -983,7 +996,7 @@ Trembling Tooth—Theoretically these should be molars from small to mid-sized o
 <a id="episode-11304"></a>
 ## 11304 · The Cube Researchers
 
-> Only by opening it can we know what's inside—but should we really?
+> 1921/1/31 12:29 · Only by opening it can we know what's inside—but should we really?
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 03:30</em>
@@ -1239,12 +1252,19 @@ Diagnosis:
 
 The patient's brain damage is largely within controllable limits. Although a deep personality overwrite should be performed upon completion of the undercover assignment, given the critical enemy intelligence and knowledge obtained during this infiltration of Manus Vindictae, an unconventional approach has been approved: the Phototaxis overwrite will be suspended for the time being. The patient will instead receive regular injections of neural repair peptides to maintain brain function. During this period, the patient's psychological state must be closely monitored to confirm the results of cognitive anchoring.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Examination reveals that the patient, having returned from the Antarctic Operation, performed repeated identity overwrites throughout their long-term undercover assignment, exceeding the safe iteration threshold. The patient's Phototaxis now shows multiple unstable segments, which may affect overwrite efficacy and increase the risk of personality collapse.
+
+</details>
+
 ---
 
 <a id="episode-11305"></a>
 ## 11305 · Stone Doves
 
-> It seems they could stand there in silence forever.
+> 1921/1/31 12:55 · It seems they could stand there in silence forever.
 
 <!-- reader-body:start -->
 Top Floor, Central Watchtower
@@ -1435,12 +1455,6 @@ First Floor, Southwestern Watchtower
 
 <strong>Matilda:</strong> I am Matilda Bouanich, Star Investigator of the Foundation and leader of the Security Assistance Team. You have no need to worry about me.
 
-***
-
-COMBAT:
-
-***
-
 <em>So, that dummy book actually helped you learn how to shapeshift?</em>
 
 <em>Dummy book ...? Oh, that—you remembered it?</em>
@@ -1529,7 +1543,7 @@ Southwestern Watchtower Perimeter
 <a id="episode-11306"></a>
 ## 11306 · Burned Feathers
 
-> A bird flies on more than wings alone.
+> 1921/1/31 13:16 · A bird flies on more than wings alone.
 
 <!-- reader-body:start -->
 02:45
@@ -1702,12 +1716,6 @@ Warehouse, Air Raid Shelter
 
 <strong>Merel:</strong> Let me save you some trouble. I'm over here.
 
-***
-
-COMBAT:
-
-***
-
 <em>This isn't like anything we've encountered before ... What kind of monster are you?</em>
 
 <em>...</em>
@@ -1769,12 +1777,6 @@ COMBAT:
 <strong>Merel:</strong> Closer? I can help with that. Cover me.
 
 <strong>Sonetto:</strong> Understood.
-
-***
-
-COMBAT:
-
-***
 
 <em>Watch my back, Sonetto!</em>
 
@@ -1891,12 +1893,19 @@ The only known source of the primary materials for teleport disks is located in 
 
 Due to the disruption of material supplies, teleport disk stocks have entered a critical shortage. The Laplace Scientific Computing Center is actively researching substitute materials. Headquarters requires all departments to strictly adhere to rationing standards and optimize usage strategy. All combat objectives must be carefully evaluated, with disks reserved for critical junctures capable of turning the tide of battle, in order to manage current and future supply pressures.
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Description** · Time to tighten our belts, soldiers.
+
+</details>
+
 ---
 
 <a id="episode-11307"></a>
 ## 11307 · The Alumni
 
-> Legends never belong to those who live them. No one knows what the ones that follow added to their story.
+> 1921/1/31 13:27 · Legends never belong to those who live them. No one knows what the ones that follow added to their story.
 
 <!-- reader-body:start -->
 Team Timekeeper's Room
@@ -2079,12 +2088,6 @@ Broom Closet, Air Raid Shelter
 
 <strong>Vertin:</strong> Alright. Grab Beverly, and let's move.
 
-***
-
-COMBAT:
-
-***
-
 Path, SPDM
 
 <strong>Merel:</strong> Sonetto!
@@ -2217,7 +2220,7 @@ Hallway, Library
 <a id="episode-11308"></a>
 ## 11308 · Bumpy Roads
 
-> Rockslides are just the beginning of their problems.
+> 1921/1/31 13:50 · Rockslides are just the beginning of their problems.
 
 <!-- reader-body:start -->
 Study Room, Library
@@ -2392,12 +2395,6 @@ Mountain Road
 
 <strong>Yermolai:</strong> Enemies on the slope. Fall back.
 
-***
-
-COMBAT:
-
-***
-
 Square, Committee Building
 
 02:00
@@ -2464,7 +2461,7 @@ Please note the following precautions during use:
 <a id="episode-11309"></a>
 ## 11309 · Rules Are Rules
 
-> What could be more pressing than the work right in front of us?
+> 1921/1/31 14:08 · What could be more pressing than the work right in front of us?
 
 <!-- reader-body:start -->
 Foundation Office
@@ -2789,7 +2786,7 @@ The Everlasting Chaos
 <a id="episode-11310"></a>
 ## 11310 · Emergency Measures
 
-> One must have the wisdom to adapt to endless change in the face of what never changes.
+> 1921/1/31 14:23 · One must have the wisdom to adapt to endless change in the face of what never changes.
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 01:35</em>
@@ -2959,12 +2956,6 @@ Room, St. Pavlov Foundation
 <strong>???:</strong> Wait! She's got a mask in her hand.
 
 <strong>???:</strong> Watch out! There's a kid, J.
-
-***
-
-COMBAT:
-
-***
 
 <em>\*coughing weakly\*</em>
 
@@ -3170,7 +3161,7 @@ No deeper contact has been made with the remaining leaders. Physical description
 <a id="episode-11311"></a>
 ## 11311 · A Hard Choice
 
-> Now each of us must find our own way forward.
+> 1921/1/31 14:24 · Now each of us must find our own way forward.
 
 <!-- reader-body:start -->
 01:20
@@ -3242,12 +3233,6 @@ No deeper contact has been made with the remaining leaders. Physical description
 <strong>Lopera:</strong> Yes, sir. In about three more minutes, before my arcane smoke lifts.
 
 <strong>Yermolai:</strong> Got it. We'll cover you in the meantime. Let me know when you're ready.
-
-***
-
-COMBAT:
-
-***
 
 <strong>Lopera:</strong> All set!
 
@@ -3532,12 +3517,19 @@ SPDM is under attack by Manus Vindictae. I'm on my way to assist. The attack cam
 
 <em>\[As the admiral reads the final word, the quill's glow dims. The writing catches fire along with the paper, consuming it in an instant, leaving not even ash.\]</em>
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> SPDM is under attack by Manus Vindictae. I'm on my way to assist. The attack came without warning. Amid the Foundation's containment expansion, headquarters is crowded with unfamiliar personnel. I suspect Manus Vindictae's plans run deeper than this. Share any relevant intelligence if you have it. Fewer than three hours remain until the "Storm." Stay cautious.
+
+</details>
+
 ---
 
 <a id="episode-11312"></a>
 ## 11312 · The Shapeshifter
 
-> What you learn in school isn't always useless—run into enough trouble, and you'll find a moment to put it to use.
+> 1921/1/31 14:29 · What you learn in school isn't always useless—run into enough trouble, and you'll find a moment to put it to use.
 
 <!-- reader-body:start -->
 Book Stacks, Library
@@ -3870,7 +3862,7 @@ Study Room, Library
 <a id="episode-11313"></a>
 ## 11313 · Thorny Thicket
 
-> Life finds a way, as it always has.
+> 1921/1/31 14:41 · Life finds a way, as it always has.
 
 <!-- reader-body:start -->
 Foundation Office
@@ -4071,12 +4063,6 @@ Third Floor, Committee Building
 
 <strong>Krutov:</strong> Now take her down!
 
-***
-
-COMBAT:
-
-***
-
 <em>Manus Vindictae's assault begins to slow as the Foundation's troops establish strong points along their lines.</em>
 
 <strong>Foundation Security:</strong> We can't thank you enough. You really saved our bacon back there.
@@ -4261,7 +4247,7 @@ END OF DIALOGUE
 <a id="episode-11314"></a>
 ## 11314 · Vacuum of Arcanum
 
-> Still and unmoved.
+> 1921/1/31 15:02 · Still and unmoved.
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 01:10</em>
@@ -4434,12 +4420,6 @@ Southern Annex, St. Pavlov Foundation
 
 <strong>Ms. Stranger:</strong> Come on, then. Let's see what tricks you've picked up in my absence.
 
-***
-
-COMBAT:
-
-***
-
 00:30
 
 <strong>Ritualist:</strong> \*choke\*
@@ -4609,12 +4589,29 @@ Topics: Social anxiety assessment in the tiered lecture hall, avoidance-attachme
 
 Content: Human-form photon holographic dress design study, personal aesthetic preference research (we're very curious!), compatibility study of photon dress materials with mucus and bone, cell photosensitive spectrum determination range study, height measurement, weight measurement, arm—or wing—span measurement ...
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> **Title** · "No Longer Poles Apart" Research Project Proposal
+
+> Dear and wonderful Ms. Nautika, Laplace Scientific Computing Center has taken a keen interest in your new body. We are writing in hopes that you will agree to participate in our experiments and research. Rest assured, we remain fully committed to humanitarian care and professional research ethics—which is why you are welcome to check off only the projects you are willing to take part in. The research projects regarding "No Longer Poles Apart" are listed below:
+
+> √1. October 13 - December 20, Research Theme: Biotic Force Field and Arcane Cell Compatibility in "No Longer Poles Apart"
+
+> √2. November 4 - January 29, Research Theme: Psychological Study of Self-Identity and Special Socialization Based on the Reconstructed Body of "No Longer Poles Apart"
+
+> Theme: Social anxiety assessment in the tiered lecture hall, avoidance-attachment relationship test in the auditorium (you are welcome to share your mythological archaeology), physical coordination test in Uluru Stadium, emotional and psychological clinical evaluation ...
+
+> √3. December 15 - January 30, Research Theme: Spatial Compatibility of the Photon Dynamic Holographic Dress with "No Longer Poles Apart"
+
+</details>
+
 ---
 
 <a id="episode-11315"></a>
 ## 11315 · Behind the Door
 
-> A path cleared ahead of you.
+> 1921/1/31 14:51 · A path cleared ahead of you.
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 00:45</em>
@@ -4710,12 +4707,6 @@ Square, SPDM
 <em>Though she answers the question with one of her own, she exits the vent rather than waiting for a response.</em>
 
 <strong>Merel:</strong> No, wait. Just stay right there.
-
-***
-
-COMBAT:
-
-***
 
 <em>Gosh, Emilia! Are you out of your mind?!</em>
 
@@ -4861,7 +4852,7 @@ Second Floor, Central Watchtower
 <a id="episode-11316"></a>
 ## 11316 · Overexposed
 
-> Don't worry—the guide hasn't gone anywhere.
+> 1921/1/31 15:00 · Don't worry—the guide hasn't gone anywhere.
 
 <!-- reader-body:start -->
 <strong>Vertin:</strong> You are the true creator of this "boon."
@@ -5012,12 +5003,6 @@ Second Floor, Central Watchtower
 
 <strong>Vertin:</strong> Let's get out of here.
 
-***
-
-<strong>GAMEPLAY</strong>
-
-***
-
 <strong>Sonetto:</strong> ...!
 
 <em>The moment the marble threshold is crossed, the mazelike space begins to collapse behind them. The library is now more than a hundred paces behind.</em>
@@ -5086,7 +5071,7 @@ Competitive Business
 <a id="episode-11317"></a>
 ## 11317 · The Hope in Her Heart
 
-> A single candle's light cannot fill an empty room.
+> 1921/1/31 15:22 · A single candle's light cannot fill an empty room.
 
 <!-- reader-body:start -->
 <em>The council chamber on the fifth floor is nearly overflowing.</em>
@@ -5311,7 +5296,7 @@ Competitive Business
 <a id="episode-11318"></a>
 ## 11318 · Song of the Black Sheep
 
-> Gaze into the abyss.
+> 1921/1/31 15:28 · Gaze into the abyss.
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 00:40</em>
@@ -5640,7 +5625,7 @@ Krutov: "She will come for us! Hold the line!"
 <a id="episode-11319"></a>
 ## 11319 · Amulets
 
-> It's time to leave—ready or not.
+> 1921/1/31 15:13 · It's time to leave—ready or not.
 
 <!-- reader-body:start -->
 00:30
@@ -5801,7 +5786,7 @@ Fourth Floor, Central Watchtower
 <a id="episode-11320"></a>
 ## 11320 · A Peek into Fate
 
-> Even the untouchable has a texture.
+> 1921/1/31 15:20 · Even the untouchable has a texture.
 
 <!-- reader-body:start -->
 <strong>Sonetto:</strong> Then the attack on the SPDM was a diversion. They wanted to pull Foundation forces away from headquarters.
@@ -6060,12 +6045,6 @@ Fourth Floor, Central Watchtower
 
 <strong>Merel:</strong> I'm more than enough to take you down!
 
-***
-
-COMBAT:
-
-***
-
 00:10
 
 <strong>Manus Disciple:</strong> ...
@@ -6120,7 +6099,7 @@ COMBAT:
 <a id="episode-11321"></a>
 ## 11321 · The White Tower
 
-> Power and reason were pressed into white bricks, and the great statue built from them is unbreakable.
+> 1921/1/31 15:29 · Power and reason were pressed into white bricks, and the great statue built from them is unbreakable.
 
 <!-- reader-body:start -->
 00:30
@@ -6343,12 +6322,6 @@ Hallway, Committee Tower
 
 <strong>Arcana:</strong> Farewell, mortals.
 
-***
-
-COMBAT:
-
-***
-
 <em>What is that?</em>
 
 <em>A seed. Arcane energy surge detected—it's growing.</em>
@@ -6526,12 +6499,31 @@ Let's move, Ustrina. It's not worth dwelling on.
 
 What are you lollygagging for, imbecile! Use a key or your arcane skill, I don't care, just lock the damned thing—unless you want the enemy to find us?!
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> 153122Z Krutov, are you satisfied?
+
+> 153130Z You're grinding your teeth too. You've got no room to talk.
+
+> 153139Z Our objective is met. There's no point in lingering.
+
+> 153141Z Don't let them learn the secret of the network.
+
+> 153148Z Idiot! Moth already pulled intel from that useless Prima's head!
+
+> 153152Z Let's move. Ustrina, don't be angry.
+
+> 153200Z Is she brainless? Can't she just lock the room with her arcane skill?
+
+</details>
+
 ---
 
 <a id="episode-11322"></a>
 ## 11322 · Wishing for Peace
 
-> Please don't forget every dove that flies your way—and the olive branches they carry from afar.
+> 1921/1/31 15:55 · Please don't forget every dove that flies your way—and the olive branches they carry from afar.
 
 <!-- reader-body:start -->
 <em>Countdown to the "Storm" : 00:03</em>
@@ -6819,12 +6811,41 @@ This confrontation has allowed Arcana to partially achieve her strategic objecti
 
 ...
 
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Arcana Invasion Assessment Report
+
+> The following is a strategic analysis and operational assessment of the recent Arcana invasion:
+
+> Arcana's invasion was not aimed at territorial or resource expansion—it was a strategic probe. Her core intentions are assessed as follows:
+
+> 1. To draw out the Pax House and force it to expose its operational movements under pressure.
+
+> 2. To test the Core Guard's combat effectiveness and collect critical data on our core security forces.
+
+> II. Current Situation and Response Assessment
+
+> The Core Guard has demonstrated loyalty and effectiveness, but its premature entry into direct combat has resulted in the following consequences:
+
+> 1. Our strategic cards were shown too early—the Core Guard's true capabilities and tactical characteristics may now be known to the enemy.
+
+> 2. Strategic initiative has been partially ceded. We will face targeted countermeasures going forward, while the enemy still holds options in reserve.
+
+> This confrontation has allowed Arcana to partially achieve her strategic objectives. We recommend the following:
+
+> 1. Reassess the threshold for deploying the Core Guard to avoid depleting strategic reserves in response to low-cost probes.
+
+> 2. Apply tactical deception and upgrades to the Core Guard—projecting a false profile alongside the real one to mislead the enemy.
+
+</details>
+
 ---
 
 <a id="episode-11323"></a>
 ## 11323 · Peace and Loss
 
-> Can I see a falling tear, and not feel my sorrow's share?
+> 1935/4/1 10:05 · Can I see a falling tear, and not feel my sorrow's share?
 
 <!-- reader-body:start -->
 <strong>Matilda:</strong> ...
@@ -7127,7 +7148,7 @@ Hallway, Laplace
 <a id="episode-11324"></a>
 ## 11324 · Her Reward
 
-> Walk free from the maze of lies and find a treasure as light as breath.
+> 1935/4/2 11:30 · Walk free from the maze of lies and find a treasure as light as breath.
 
 <!-- reader-body:start -->
 <em>The Committee Building's southern garden has, for the most part, been restored to its pre-battle state.</em>
@@ -7380,7 +7401,7 @@ Witness #47 Testimony <em>(Human Resources Department, Clerk)</em>: "These trait
 <a id="episode-11325"></a>
 ## 11325 · The Legendary Hermitage
 
-> People say that deep in the mountains, where birdsong echoes ...
+> 1935/4/6 12:37 · People say that deep in the mountains, where birdsong echoes ...
 
 <!-- reader-body:start -->
 Tylwyth Teg Berry Garden
@@ -7460,12 +7481,6 @@ Tylwyth Teg Berry Garden
 <strong>Sonetto:</strong> Who's there? Timekeeper, watch out!
 
 <strong>???:</strong> No! Don't hurt her!
-
-***
-
-COMBAT:
-
-***
 
 <em>Don't hurt her! Bechan, get back here!</em>
 
@@ -7811,6 +7826,39 @@ Security Department: Upgrade the missing items tracking system and enhance overa
 The tracking priority for this batch of historical relics is classified as "Low." Arcane items <em>(including overdue loaned items)</em> remain the primary priority.
 
 Appendix: Lost Era Relics Inventory
+
+<details>
+<summary>Earlier wording · v1.2.0 excerpts</summary>
+
+> Debriefing Record: Missing Items in the Display Room
+
+> I. Basic Information
+
+> This loss incident occurred in the headquarters display room and was triggered by uncontrollable factors, including the attack on headquarters. The affected items include one Italian portable typewriter from 1969, one set of 1980s disco music cassette tapes, one sword hilt of unknown age recovered from the lake bed of Snowdonia, and 42 era relics in total (see appendix "Lost Era Relics Inventory").
+
+> Incident: During the attack, the display room was temporarily used as part of the defensive structure, serving as an emergency shelter and wartime storage facility. In the process, multiple areas of the display room sustained severe damage, and a section of the wall in the "1960s-1970s" exhibit collapsed.
+
+> Discovery: Following the attack, the logistics department carried out post-"Storm" cleanup in accordance with the "Storm" Clearing Protocol. During a subsequent review, the administrator cross-checked the era relics inventory and discovered that items were missing.
+
+> Response: That day, the administrator reviewed the arcane surveillance records and confirmed no entries related to lending, requisition, damage, or maintenance. The following day, investigators completed a preliminary value assessment and transferred the case to the internal debriefing process.
+
+> Logistics Department: Due to the lack of arcane value in the missing items, cleaning staff were less vigilant during the post-"Storm" cleanup process.
+
+> Arcanum Containment Department: The "Storm" Clearing Protocol lacks clear criteria for distinguishing between "era relics" and "historic debris."
+
+> Conclusion: The cause remains undetermined.
+
+> IV. Improvement Measures
+
+> Logistics Department: Strengthen the disposal prevention mechanism—for example, by establishing a "72-hour holding period"—and incorporate this case into the "Storm" Clearing Protocol.
+
+> Arcanum Containment Department: Strengthen the classification standards for the collection and put all non-arcane items in the display room under unified management.
+
+> Security Department: Strengthen the missing items tracking system and enhance security measures.
+
+> The tracking level for this batch of historical relics is classified as "Low." Arcane items (including those currently on loan and not yet returned) take priority.
+
+</details>
 
 ---
 

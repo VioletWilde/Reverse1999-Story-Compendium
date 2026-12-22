@@ -635,12 +635,6 @@ And catch them with their own hands.
 <em>Sonetto feels it is slipping away from her grasp, so she pulls out her wand ...</em>
 
 <strong>Sonetto:</strong> Whoever you are ... May the peace be with us!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ---
@@ -861,12 +855,6 @@ Joint Committee of SF
 <strong>Matilda:</strong> Harrumph, I see you didn't learn your lesson then! You have wounded a caretaker and took the keys. I'm obliged to take you down!
 
 <strong>Matilda:</strong> May the peace be with us!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Sonetto:</strong> The "Storm" took our friend from us.
 
@@ -1226,12 +1214,6 @@ The Guardhouse
 <strong>Vertin:</strong> The solutions are more than I expected.
 
 <strong>Vertin:</strong> Alright, let's move! Expel them to the corner.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① With the City Builder
@@ -1477,12 +1459,6 @@ Of hopes and fears, being himself alone.
 <strong>“The Ring”:</strong> Vertin? Vertin!
 
 <strong>“The Ring”:</strong> Do you have to drift off now? Come over and help!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① Stuffed Robber
@@ -1502,6 +1478,30 @@ The smell is indeed tempting.
 > **Description：** The staff canteen is the best choice for filling the belly. Now you only need a bit more information to reach the fish and chips.
 
 > **Action：** Collect info
+
+Monday<br>
+Fish and chips in the closet. Bread in the cabinet. Peas puree on the shelf. Vegetables in the basket.
+
+Tuesday<br>
+Bread on the shelf. Vegetables in the closet. Peas puree in the basket. Fish and chips in the cabinet.
+
+Wednesday<br>
+Fish and chips on the shelf. Peas puree in the closet. Vegetables in the cabinet.
+
+Thursday
+
+Where are the fish and chips?
+
+Where is the peas puree?
+
+<details>
+<summary>Answers</summary>
+
+1. In the basket / Basket / In the basket / in the basket / basket
+
+2. Cabinet / cabinet
+
+</details>
 
 Lemon and white vinegar are both good choices, but Atlantic cod is always necessary.
 
@@ -1650,12 +1650,6 @@ School of Primary Defense of Mankind
 <strong>Lilya:</strong> Loser loser, vodka coaster!
 
 <strong>Airforce Trainee:</strong> Oi, hey ... Wait up!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① Arcanum Military Equipment List
@@ -1771,12 +1765,6 @@ For now all the models of the Su-01ве (Witch) series belong to the Zeno Arms A
 <strong>Joseph:</strong> You freak, you're just a bastard that can't even cast an incantation!
 
 <strong>Joseph:</strong> Go on, you two! I want her legs broken today!
-
-***
-
-COMBAT:
-
-***
 
 <strong>All Students:</strong> The instructor is here! The instructor is here! Stop fighting!
 
@@ -2211,12 +2199,6 @@ She was so preoccupied, paying so much attention on what would happen next, that
 <em>Isabella looks at her. This tiny girl gives her a sad smile while being pushed and pulled around by the guards by her side.</em>
 
 <strong>Vertin:</strong> Protect Isabella!!
-
-***
-
-COMBAT:
-
-***
 
 <em>Behind them, more and more people join in the singsing.</em>
 
@@ -2653,12 +2635,6 @@ Air-raid Tunnel
 <strong>Matilda:</strong> Let me! Get away ...! Let me try a new trick on them ...!
 
 <em>Matilda wipes her eyes and runs towards the critters.</em>
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · Trail ① Rumors from the Alley
@@ -3115,12 +3091,6 @@ Air-raid Tunnel
 <strong>Lilya:</strong> ... Haha, seriously? Is malpractice a compulsory course in your Foundation?
 
 <strong>Lilya:</strong> Then try me ... Let me see the best you got!
-
-***
-
-COMBAT:
-
-***
 
 <strong>Sonetto:</strong> Stono Swift!
 

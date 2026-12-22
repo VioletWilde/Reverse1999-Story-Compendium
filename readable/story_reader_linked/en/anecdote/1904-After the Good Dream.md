@@ -258,12 +258,6 @@ She storms over, kicking up a cloud of dust with each step.
 
 A battle for glory is inevitable.
 
-***
-
-COMBAT:
-
-***
-
 The three scuffle, pushing and shoving, but none yields to the others.
 
 The school bell rings. They freeze momentarily. Then, they scatter like kittens and race back to the classroom.
@@ -513,14 +507,6 @@ Listening intently, Sancho and Eifer gradually lower themselves to the floor unt
 From the fading rays of the twilight sun to the silvery glow of moonlight, night gracefully arrives.
 
 Their eyes glow brightly. They swallow hard, absorbing the tales of greatness, wonder, and the incredible.
-
-***
-
-**GAMEPLAY**
-
-***
-
-
 
 > **Title card：** TO BE CONTINUED…
 
@@ -1140,12 +1126,6 @@ She hurls the stone table into the corner, and it shatters with a deafening cras
 **Instructor:** No, Erick... I'm afraid you need to calm down first.
 
 **Instructor:** Security!
-
-***
-
-COMBAT:
-
-***
 
 "Bang! Bang! Bang!"
 
@@ -1857,12 +1837,6 @@ She turns the doorknob.
 The dawn light spills through the gaps in the trees, illuminating her in patterns.
 
 **Erick:** Goodbye, Dad.
-
-***
-
-COMBAT:
-
-***
 
 Is this the monster Harald spoke of...
 

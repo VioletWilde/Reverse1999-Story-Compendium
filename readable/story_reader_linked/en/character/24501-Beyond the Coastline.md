@@ -715,12 +715,6 @@ As soon as the hostess finishes speaking, a harmonious melody follows.
 
 Taking advantage of the quiet conversation, new notes quietly diffuse into the air.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Collector:** Oh, how novel! Besides violins, we will indeed need other timbres as a complement.
 
 **Musician:** Of course, amici! Young children need such diversions to cultivate their musical sense.
@@ -1278,12 +1272,6 @@ The other option is nearly impossible. But making small improvements to an exist
 
 Amid the stunned silence, she raises her bow.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Musician:** How refreshing! I've never heard music like this, and I've certainly never seen a violin like that.
 
 **Collector:** Our mischievous little ragazza has brought her precious toy to the stage. Quite adorable, don't you think?
@@ -1746,12 +1734,6 @@ But that famous name being roared aloud is enough to spur them into motion, gath
 
 **Barcarola:** Though I'm kind of busy right now, so ... va bene, I'll get started.
 
-***
-
-**GAMEPLAY**
-
-***
-
 The applause is exactly as she anticipated.
 
 **Tourist:** Lucky me! I've been in Cremona for days now, but this is the first time I've seen a show like this!
@@ -1940,11 +1922,7 @@ All she can do is wish her child well.
 ## 2450109 · Free Mode
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

@@ -1096,12 +1096,6 @@ Hassan gestures and calls out in the local tongue. The few locals from the auxil
 
 **Bertolt:** D\*\*n! All hands, battle positions!
 
-***
-
-COMBAT:
-
-***
-
 You see that, boss? They're wearing our uniforms!
 
 How is that possible?
@@ -1283,8 +1277,6 @@ The officer is troubled, wrestling with the dilemma at hand.
 **Bertolt:** And come, Lilya. Let's talk, just the two of us.
 
 > **Title card：** TO BE CONTINUED…
-
-
 <!-- reader-body:end -->
 
 
@@ -1767,12 +1759,6 @@ Cave, Juhalerat
 **Hassan:** This can't be happening!
 
 **Lilya:** Hassan pulled the trigger, the woman fell, and we were under fire.
-
-***
-
-COMBAT:
-
-***
 
 Damn it! I knew we shouldn't have trusted them!
 

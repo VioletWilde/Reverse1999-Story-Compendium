@@ -174,12 +174,6 @@ Marsha keeps that question in mind as she takes her leave from "Razor" and walks
 ## 3350102 · Where We Stand Now
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 Sen
 
 Sen has already seen the full brunt of arcane warfare, their aftereffects turning the streets into a twisted mockery of their former existence.
@@ -519,12 +513,6 @@ But then Marsha notices something in that cold detachment and pulls her friend's
 Anger, sadness, and disappointment begin to pass through their interlaced fingers into the young knight.
 
 The older woman exhales, relieved. Her emotions, too long dammed up, are now passed into another's hand.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Marsha:** You've borne this weight too long, Adelheid.
 
@@ -1174,12 +1162,6 @@ She tightens her trembling hand, then makes a resolute decision.
 
 **Marsha:** Reverend Mother, perhaps there's something more I can do.
 
-***
-
-**GAMEPLAY**
-
-***
-
 Early in the morning, Adelheid moves through the hospital, searching for someone.
 
 **Adelheid:** Sister Hildegard, have you seen Marsha?
@@ -1282,12 +1264,6 @@ She falls back into the abyss.
 ## 3350107 · The Eagle and the Firewood
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 **Marsha:** Hyah!
 
 **Marsha:** Hurry now, Freya!

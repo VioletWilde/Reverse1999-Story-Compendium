@@ -376,11 +376,7 @@ Perhaps, in another life, she would have.
 ## 3092003 · The Sweet Taste of Triumph
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -488,12 +484,6 @@ The soldiers fall silent, each recalling the horrors they have witnessed in the 
 
 **Marianne:** Find cover, now!
 
-***
-
-**GAMEPLAY**
-
-***
-
 Marianne charges forward, crashing into the foot of a low hill and heaving a last shaking breath before she curls up into a ball of stone. Francois's groans fade from her ears.
 
 Shrapnel, branches, dirt, ash—they all ricochet off her "armor."
@@ -570,11 +560,7 @@ She takes the paper, her fingers trembling, dread building in her chest.
 ## 3092005 · Marching Orders
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
@@ -681,12 +667,6 @@ But they strike a greater fear than any shell.
 **Officer:** S\*\*t, it's a trap! Masks on, now!
 
 A pale yellow mist spreads, silent and fatal.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Gunfire fills the battlefield. Marianne hauls herself out of the trench, bodies falling around her.
 
@@ -1554,12 +1534,6 @@ Marianne grips a letter pulled from one of the Manus in her hand—a lead.
 
 **Marianne:** I cannot allow this war to go on ...
 
-***
-
-**GAMEPLAY**
-
-***
-
 Forêt de Clotaire
 
 In the depths of the forest, where few human traces remain, only a few birds chirp.
@@ -1726,11 +1700,7 @@ Then, she steps forward into the forest, no longer as just Marianne, but as Sent
 ## 3092011 · Echoes of the Battlegrounds
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

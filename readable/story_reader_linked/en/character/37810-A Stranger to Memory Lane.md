@@ -1597,11 +1597,7 @@ But in the end, there is no choice but to leave her dozing in the snow and alert
 ## 3781009 · The Rustle of Moth Scales
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 

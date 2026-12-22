@@ -339,7 +339,11 @@ The list details the many kinds of spore sprays carried by the writer and descri
 
 List of Accompanying Sprays
 
-\[Formula\] Add a small amount of rough cocklebur extract and maidenhair fern powder to a chanterelle base. The soluble green pigment in the rough cocklebur's fruiting body gives the spray a bright green appearance, and its smell also helps to mask the slightly bitter taste of the maidenhair fern powder. \[Application\] Clinical use should pay attention to dosage control, as high doses may lead to excessive sedation, confusion, and sleep disorders such as drowsiness. The spray is also often used in specific spiritual rituals to achieve the purpose of deep meditation and relaxation. Being highly compatible, the addition of other nutrients can be considered according to the circumstances of usage and the patient's metabolic level to enrich its functional effects.  \[Formula\] The spores of umbrella jelly fungus are used as the main raw material. A suitable amount of lavender essence is also added to the formula. The fruiting body of umbrella jelly fungus contains fluorescein, while the aroma of lavender can soothe the patient's stress. \[Application\] The spray forms a layer of biofilm on the cotton filter, which generates a color reaction with the patient's exhalations. After chromatographic analysis, the patient's physical condition can be preliminarily identified, providing benchmark data for subsequent diagnosis, treatment, and observation. Commonly used in children, pregnant women, and patients with limited mobility due to trauma.  \[Usage Method\] Open the safety valve. Align with the source of the fire and press to spray. Foam will quickly form a mob of kangaroos to isolate the oxygen and extinguish the fire. \[Composition\] Each "foam kangaroo" is milky white in color and composed of small bubbles. Each charming kangaroo structure constitutes a complete bubble membrane. The "foam kangaroo" targets a fixed point at the flame's edge, thus making it suitable for indoor fires and complex building structures. \[Iterations\] The Kangaroo Foam No. 3 Fire Extinguisher is a standard public safety implement of the Australian branch of Laplace. The Kangaroo Foam No. 3 Fire Extinguisher demonstrates major strides in innovation with regard to the appearance of its "foam kangaroos" to avoid any risk of copyright infringement on the previous version. Compared to the previous versions 1 and 2, there is no significant difference in functionality.
+**\<Emerald Tranquility Spray\>** \[Formula\] Add a small amount of rough cocklebur extract and maidenhair fern powder to a chanterelle base. The soluble green pigment in the rough cocklebur's fruiting body gives the spray a bright green appearance, and its smell also helps to mask the slightly bitter taste of the maidenhair fern powder. \[Application\] Clinical use should pay attention to dosage control, as high doses may lead to excessive sedation, confusion, and sleep disorders such as drowsiness. The spray is also often used in specific spiritual rituals to achieve the purpose of deep meditation and relaxation. Being highly compatible, the addition of other nutrients can be considered according to the circumstances of usage and the patient's metabolic level to enrich its functional effects.
+
+**\<Umbrella Jelly Fungus Diagnostic Spray\>** \[Formula\] The spores of umbrella jelly fungus are used as the main raw material. A suitable amount of lavender essence is also added to the formula. The fruiting body of umbrella jelly fungus contains fluorescein, while the aroma of lavender can soothe the patient's stress. \[Application\] The spray forms a layer of biofilm on the cotton filter, which generates a color reaction with the patient's exhalations. After chromatographic analysis, the patient's physical condition can be preliminarily identified, providing benchmark data for subsequent diagnosis, treatment, and observation. Commonly used in children, pregnant women, and patients with limited mobility due to trauma.
+
+**\<Kangaroo Foam No. 3 Fire Extinguisher\>** \[Usage Method\] Open the safety valve. Align with the source of the fire and press to spray. Foam will quickly form a mob of kangaroos to isolate the oxygen and extinguish the fire. \[Composition\] Each "foam kangaroo" is milky white in color and composed of small bubbles. Each charming kangaroo structure constitutes a complete bubble membrane. The "foam kangaroo" targets a fixed point at the flame's edge, thus making it suitable for indoor fires and complex building structures. \[Iterations\] The Kangaroo Foam No. 3 Fire Extinguisher is a standard public safety implement of the Australian branch of Laplace. The Kangaroo Foam No. 3 Fire Extinguisher demonstrates major strides in innovation with regard to the appearance of its "foam kangaroos" to avoid any risk of copyright infringement on the previous version. Compared to the previous versions 1 and 2, there is no significant difference in functionality.
 
 
 ### Trail · Source of Rumors
@@ -991,12 +995,6 @@ Before they realize it, the flame "placed" on the couch has already devoured its
 
 **Vertin:** I'll protect it for you. Don't worry.
 
-***
-
-COMBAT:
-
-***
-
 **Medical Staff:** There you go. Now you're free from the fuzzy foam.
 
 **Spathodea:** Thank goodness, uh, I mean thank you. Though I still smell like a joey, I'm much better now.
@@ -1263,12 +1261,6 @@ The moment they duck, the scorching hot fire flies over the top of their heads.
 Taking a deep breath, Ezra grabs the straps even tighter.
 
 **Ezra:** I will! I will try my best!
-
-***
-
-COMBAT:
-
-***
 
 **Spathodea:** Ugh, where am I?
 
@@ -1539,12 +1531,6 @@ She swiftly takes a few steps back and presses the ON button on the digital pet 
 **Bunyip:** Sss ... GARH!!
 
 **Desert Flannel:** Ha! Like that "smell of rumors" from this ticket box? Come get it yourself!
-
-***
-
-COMBAT:
-
-***
 
 **Spathodea:** Told you I'm super healthy! You should let me go now!
 
@@ -2137,12 +2123,6 @@ Facing the boulders thrown by the critters, Spathodea does a forward roll and hi
 The little flame floats leisurely toward the monsters.
 
 **Vertin:** No time to hesitate. Protect Spathodea and engage!
-
-***
-
-COMBAT:
-
-***
 
 **Ezra:** Great, they are down!
 
@@ -2843,12 +2823,6 @@ A deep, angry roar comes from the depths of the Stadium.
 
 **Ulu:** Enough talk. Let's put them back to dust and ashes.
 
-***
-
-COMBAT:
-
-***
-
 **Desert Flannel:** Yes! Another great victory! And I dedicate this win to Ms. Spathodea!
 
 **Spathodea:** And to Ms. Desert Flannel!
@@ -2938,7 +2912,17 @@ With the return of the Uluru Games, certain sports will usher in a new wave of i
 
 List of Uluru Games Sporting Events (Provisional Version)
 
-**Arcanum-Themed Events** **\[Track and Field\]**  **\<400-Meter Dash\>** The use of arcane skills, such as vaporization, blink, and flying, is permitted. Potions and special vehicles are strictly prohibited. Requires implementable drug testing procedures to be designed. For example, random sampling before the start of the competition and standardized drug testing procedures for the top six athletes in each event after the competition.  The world record for this event was set by Carlos Castillo, the Cuban flying mouse, in 1924. By the time of his retirement, he was still unable to break his own record. **Mr. Pavia once surpassed this height in training—I witnessed it with my own eyes! I'm really looking forward to seeing him perform out on the field.** **\<10,000-Meter Vehicle Race\>** There are still uncertainties regarding the distinctions between certain vehicle drivers and the vehicles themselves, such as participants racing in vehicles like UFOs, wooden horses, and artificial satellites. The individual event rules will provide more detailed information on this situation to avoid any potential complications regarding the referee's decision-making duties. **\[Combat Events\]**  The competition venue needs to be set up next to a medical station. Guardrails and warning lines need to be placed around the arena to prevent excited spectators from entering the field of competition and disrupting the competition schedule. **\<500-Meter Water Beast Steeplechase\>** Competitors must tame strange water beasts, mount them, and race them. Druids will be allowed to participate. Algae needs to be planted at the water area's endpoint to maintain the physical condition and hemoglobin index of the beasts.
+**Arcanum-Themed Events** **\[Track and Field\]**
+
+**\<400-Meter Dash\>** The use of arcane skills, such as vaporization, blink, and flying, is permitted. Potions and special vehicles are strictly prohibited. Requires implementable drug testing procedures to be designed. For example, random sampling before the start of the competition and standardized drug testing procedures for the top six athletes in each event after the competition.
+
+**\<Branch Vault\>** The world record for this event was set by Carlos Castillo, the Cuban flying mouse, in 1924. By the time of his retirement, he was still unable to break his own record. **Mr. Pavia once surpassed this height in training—I witnessed it with my own eyes! I'm really looking forward to seeing him perform out on the field.**
+
+**\<10,000-Meter Vehicle Race\>** There are still uncertainties regarding the distinctions between certain vehicle drivers and the vehicles themselves, such as participants racing in vehicles like UFOs, wooden horses, and artificial satellites. The individual event rules will provide more detailed information on this situation to avoid any potential complications regarding the referee's decision-making duties. **\[Combat Events\]**
+
+**\<Incantation Duel\>** The competition venue needs to be set up next to a medical station. Guardrails and warning lines need to be placed around the arena to prevent excited spectators from entering the field of competition and disrupting the competition schedule.
+
+**\<500-Meter Water Beast Steeplechase\>** Competitors must tame strange water beasts, mount them, and race them. Druids will be allowed to participate. Algae needs to be planted at the water area's endpoint to maintain the physical condition and hemoglobin index of the beasts.
 
 
 ### Trail · The Sacred Flame of Legend
@@ -3134,12 +3118,6 @@ She emits her heat like she did as a newborn baby. Smoke coming billowing from t
 Ezra turns to Vertin. They both remember what happened that night at the park.
 
 **Vertin:** ... The good news is, we are already a skilled fire brigade.
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · City Street Corner
@@ -3551,12 +3529,6 @@ Huff, huff.
 **Ulu:** "MAYHEM! REVIVAL SQUAD OF ULURU GAMES IN CITY HALL WITH BUNNY GIRL?! MENTAL BREAKDOWN OF RECEPTIONIST! Exclusive on Australian Nagger ..."
 
 **Ulu:** Gosh, children ... What have you done out there?!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 ### Trail · A Work Log
@@ -4036,12 +4008,6 @@ She covers Ezra and rapidly moves backward, but behind them are still clicking c
 **Ezra:** We are cornered ...!
 
 **Desert Flannel:** Then we will break his camera and let him know the price of being a long-tongued liar!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -4158,12 +4124,6 @@ Hair messed up, the owner of the voice supports herself with hands on her knees,
 **Vertin:** I see. We'll deal with this problem before we talk.
 
 **Vertin:** Give me five minutes. They will no longer be a problem for us.
-
-***
-
-COMBAT:
-
-***
 
 **Spathodea:** Hah! Fireee uppercuuut!!
 
@@ -4767,12 +4727,6 @@ From the turmoil of lies and distrust, it gains additional power.
 **Ulu:** Light it up, conquer it, and make it burn ...
 
 **Spathodea:** I will. I know what my duty is.
-
-***
-
-COMBAT:
-
-***
 
 I, Priestess of the Uluru Games, and my friend, the Uluru Flame ... Both of us stand right here.
 

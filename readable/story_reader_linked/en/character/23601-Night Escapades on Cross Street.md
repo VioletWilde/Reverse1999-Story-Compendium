@@ -584,12 +584,6 @@ The scene unfolds too suddenly, denying the girl a moment to voice her disbelief
 
 Lamplighter grabs the girl's arm and pulls her along, as the hollow, terrifying roars of the darkness echo close behind.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **!+\*?%&#:** Huff ... puff ... Good thing ... I still remember ... how to run ...!
 
 **Lamplighter:** Almost there. Through that cave, and we'll be back to the streets!
@@ -816,12 +810,6 @@ The little, glowing entities seem to understand Flutterpage's outburst, and flit
 ## 2360104 · New Friends, Old Friends
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 Zombie Graveyard
 
 **Flutterpage:** Wow! So this is what a graveyard looks like at night. It's got that proper graveyard-y feel down pat, that's for sure!
@@ -1024,12 +1012,6 @@ The tomb watcher's necklace begins to warm in her hand, and the fireflies fly ou
 ## 2360105 · Flowers and Pebbles
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 Madwoman's Garden
 
 **Lady in the Garden:** Ah, a perfect blossom. So delicate, so beautiful.
@@ -1133,12 +1115,6 @@ Lamplighter's voice snaps Flutterpage out of her daze. Her eyes catch the soft g
 **Flutterpage:** The twig she dropped. Once we're done, I could stick it in a vase, see if it blossoms again, all pretty-like.
 
 Flutterpage picks up the twig left behind by the Lady in the Garden and places it in her pocket.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Afternoon Tea Club
 
@@ -1268,12 +1244,6 @@ Yet just as quickly, her thoughts are consumed again by a chaotic void.
 ## 2360106 · Peppy Paws
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 Meat Canning Factory
 
 **Packleader Girt:** Well, well, look who we 'ave here. A tiny squirt bold enough to come sniffing around for my finest treasure.
@@ -1450,12 +1420,6 @@ Lamplighter bright face darkens into a frown.
 ## 2360107 · Through the Darkness
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY**
-
-***
-
 **Lamplighter:** Watch out!
 
 **Lamplighter:** It's the Bananach! It's here!
@@ -1487,12 +1451,6 @@ A brilliant light bursts forth, banishing the darkness for a fleeting moment. La
 **Lamplighter:** Wait, no! Flutterpage?!
 
 Lamplighter's call goes unanswered, as Flutterpage's trailing dress vanishes into the shadows.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Flutterpage:** Hey! Where are ya?!
 

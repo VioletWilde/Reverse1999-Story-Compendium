@@ -1398,12 +1398,6 @@ The sand is moist, the sea breeze is salty, my clothes feel heavy, and my skin i
 
 The vast sea always by my side, with waves lapping against the shore, yet they never soaked me fully.
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Atticus:** Alma, I'm back ...
 
 I had spent too much time playing.
@@ -1815,12 +1809,6 @@ But stripping away all misunderstandings, its message is simple: Do not wait; yo
 **Atticus:** ... What else is there in this book that I had missed? That I needed?
 
 Before I realized it, I found I had walked to the beach. And it was already dark.
-
-***
-
-**GAMEPLAY**
-
-***
 
 The days that follow are calm.
 

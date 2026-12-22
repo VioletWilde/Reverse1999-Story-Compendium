@@ -174,12 +174,6 @@ She waves her hand, and security swiftly moves in.
 
 **Mesmer Jr.:** Restrain him. We already have enough mess to clean up.
 
-***
-
-COMBAT:
-
-***
-
 **Escaped Patient:** Uuhh—uh! Here! Yeah, right here! Have to bury my gold.
 
 The "gold" clutched in his arms is in fact a pillow. It slips from his grasp and falls to the floor.
@@ -1924,12 +1918,6 @@ Security personnel closed in on him.
 The man stepped back, suddenly realizing that his foot had been bound by a wire.
 
 **Security Personnel:** Now!
-
-***
-
-COMBAT:
-
-***
 
 The gurney carrying Dorothea was rushed down the corridor.
 

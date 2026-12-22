@@ -1911,12 +1911,6 @@ Before she even speaks, he already figures out who she is.
 
 **Thief:** Heh ... And what if I say no? You out here trying to be a saint while picking pockets yourself?
 
-***
-
-COMBAT:
-
-***
-
 More eyes gather, the crowd thickens, and escape looks harder by the second.
 
 **Thief:** Tch. Damn it! Of all the rotten luck—had to run into a dumb little brat.

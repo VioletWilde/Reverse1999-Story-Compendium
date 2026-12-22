@@ -479,12 +479,6 @@ Miraculously, the crying actually ceases.
 
 **Willow:** Get the bloody hell out of my garden!
 
-***
-
-COMBAT:
-
-***
-
 We just need to beat the witch, then we can rescue the people inside!
 
 Bothersome little pests ... We need a spell to strengthen the Critters in the garden—that should send the blighters packing.
@@ -1108,12 +1102,6 @@ The sky is dense with white clouds and the ground is oozing blood. Her feet are 
 
 The shining grass fades, and she pulls the door open.
 
-***
-
-COMBAT:
-
-***
-
 Charlotte, are you alright?! Open the door ... please!
 
 Come on, open the door! We're worried about you!
@@ -1614,12 +1602,6 @@ She wants to argue, but in this moment, a word of comfort cuts sharper than any 
 **Willow:** I don't want to see you ever again!
 
 **Caroline Bartley:** Charlotte!
-
-***
-
-COMBAT:
-
-***
 
 Hehehe ... Don't go outside, Charlotte ... You don't need or want their pity!
 

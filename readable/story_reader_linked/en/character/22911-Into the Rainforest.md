@@ -591,8 +591,6 @@ Rodrygo doesn't seem bothered by her trick.
 <!-- reader-body:start -->
 Rainforest Riverbank
 
-
-
 > **Title card：** Finding Sandro
 
 Bang—
@@ -644,12 +642,6 @@ A distant, almost unreal gunshot echoes through the rainforest.
 **Rodrygo:** I heard it too, this time. That gun ... The caliber sounds like the same gun that Sandro carries.
 
 **Rodrygo:** We should hurry. He might be in danger.
-
-***
-
-**GAMEPLAY**
-
-***
 
 A small black pellet, like a pepper kernel. Lopera holds it between her index finger and thumb, raising it up to her eye.
 
@@ -740,12 +732,6 @@ The two of them wrestle on the riverbank, but one has a clear advantage in stren
 **Rodrygo:** You need to stop eating just any old thing that pops out of that cauldron.
 
 **Rodrygo:** Come. I'll take you to Sandro. Now have some water first.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Long journeys necessitate a little small talk to ease the nerves, and the older the travelers, it seems, the more likely the topic turns to family.
 
@@ -924,12 +910,6 @@ Lopera is pushed through a narrow door, a spray of bullets zipping over her head
 **Lopera:** What are they doing?!
 
 **Rodrygo:** You gotta fight back, kid! Where's that gun of yours?!
-
-***
-
-**GAMEPLAY**
-
-***
 
 Antonio is the first to fall, toppling over into a heap, his soul seeping out with the blood pooling at his side.
 
@@ -1645,12 +1625,6 @@ Lopera reloads the spent chambers of her revolver as she moves toward the edge o
 Bang—
 
 Another warning shot rings out, and a flock of colorful birds screech and squawk as they soar up above the canopy.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Jungle Swamp
 
@@ -2547,8 +2521,6 @@ Bang—
 <!-- reader-body:start -->
 Remote Manor
 
-
-
 > **Title card：** No Place to Go
 
 **Lopera:** What ... What is this place?
@@ -2592,12 +2564,6 @@ A small gray pellet bounces in Lopera's hand.
 **Lopera:** Take them out first, ask questions later.
 
 **Lopera:** Be careful. I have a feeling that the turkey-eating mujer will be a toughie.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **???:** No! No, no, no!
 
@@ -3031,11 +2997,7 @@ Lopera looks up, only able to see her father's towering shoulders.
 ## 2291109 · Going All In
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
