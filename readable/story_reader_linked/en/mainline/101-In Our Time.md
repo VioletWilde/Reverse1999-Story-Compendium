@@ -1697,6 +1697,13 @@ Chapter 18 Monitor Assistant?!
 
 Chapter 19 Special Field Task
 
+<details>
+<summary>Answer</summary>
+
+86
+
+</details>
+
 ---
 
 <a id="episode-10111"></a>
@@ -2237,6 +2244,8 @@ At the bottom of the cliff, a river always flows.
 - Element：`1011401`
 - Description：A record on how to call the tune.<br>Sometimes your decision can change the game.
 - Action：Check
+
+You have made progress in mastering Tuning.
 
 ---
 

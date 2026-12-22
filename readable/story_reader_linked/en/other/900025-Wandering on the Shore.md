@@ -1,7 +1,7 @@
 # 900025 · Wandering on the Shore
 
 <!-- reading-navigation:start -->
-[Previous chapter：Trophy of the Past Glory](900024-Trophy%20of%20the%20Past%20Glory.md) · [Story index](../README.md)
+[Previous chapter：Trophy of the Past Glory](900024-Trophy%20of%20the%20Past%20Glory.md) · [Story index](../README.md) · [Next chapter：Corner of the Otherworld](900026-Corner%20of%20the%20Otherworld.md)
 <!-- reading-navigation:end -->
 
 - Story units：`4`
@@ -254,5 +254,5 @@ Sophia at the edge of her patience at last, reluctantly closes her magazine, int
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：Trophy of the Past Glory](900024-Trophy%20of%20the%20Past%20Glory.md) · [Story index](../README.md)
+[Previous chapter：Trophy of the Past Glory](900024-Trophy%20of%20the%20Past%20Glory.md) · [Story index](../README.md) · [Next chapter：Corner of the Otherworld](900026-Corner%20of%20the%20Otherworld.md)
 <!-- reading-navigation:end -->

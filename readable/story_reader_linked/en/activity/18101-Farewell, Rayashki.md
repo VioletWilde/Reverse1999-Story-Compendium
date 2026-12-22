@@ -3858,6 +3858,17 @@ He says nothing else, then turns to leave without looking back.
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · Workshop Area</summary>
+
+The sound of waves can be heard in the distance as workers navigate the orderly rows of cargo crates, convinced that hard work is the key to success.
+
+Dispatch 2 partners with search skills to speed up the process.
+
+Working
+
+</details>
+
 Thanks to your help, everyone is one step closer to achieving their goal and transitioning into a town life.
 
 
@@ -5067,6 +5078,17 @@ Knut: Here. This is all of it.
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · School</summary>
+
+Keeping an eye on the children is no easy task, as evidenced by the graffiti on the walls and scratches on the desks. In one corner, a simple sunflower has been etched onto a desk.
+
+Dispatch 2 partners with teaching experience to speed up the process.
+
+Working
+
+</details>
+
 Thanks to your help, everyone is one step closer to achieving their goal and transitioning into a town life.
 
 
@@ -5842,6 +5864,17 @@ Miners' Code and Appendix
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · Production Factory</summary>
+
+The frame, made from these small but sturdy pieces, is virtually unbreakable. One person may not be able to accomplish what is needed, but with many hands working together, anything is possible.
+
+Dispatch 2 partners skilled in craftsmanship to speed up the process.
+
+Working
+
+</details>
+
 Everything is going smoothly, but it never hurts to be careful.
 
 
@@ -6013,6 +6046,17 @@ Vila: Welcome home, Comrade Ulyana!
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · Laborer's Canteen</summary>
+
+Will everyone join in the celebration? Did we remember to invite the sea swallows, the sunflowers, and the snowy field critters?
+
+Dispatch 2 partners skilled in planning to speed up the process.
+
+Preparing
+
+</details>
+
 Now that all the important tasks have been completed, it's time to celebrate.
 
 
@@ -6084,6 +6128,17 @@ The children have triumphantly gathered a pile of precious twigs.
 
 > **Action：** Provide help
 
+<details>
+<summary>Dispatch · Abandoned Mines</summary>
+
+As bright as the sun and pure as freshly fallen snow, it was lovingly placed on the snowman's chest by tiny hands. In this lonely and barren terrain, let us find comfort in each other's embrace.
+
+Dispatch 1 partner familiar with the environment to speed up the process.
+
+Searching
+
+</details>
+
 This is the result of your combined efforts. Now, the snowman can proudly display buttons made of precious ore.
 
 
@@ -6131,6 +6186,17 @@ It was unanimous: a larger venue was needed for this lecture.
 > **Description：** The best way to solve local problems is to consult with the locals. The most direct approach is to go door to door.
 
 > **Action：** Knock on Doors
+
+<details>
+<summary>Dispatch · Dormitory</summary>
+
+There are plenty of swindlers, but there are also those who are the real deal. Rayashki attracts more visitors than one might think. Don't worry, we won't be the only ones coming to this place.
+
+Dispatch 2 partners skilled in communication to speed up the process.
+
+Investigating
+
+</details>
 
 The next step is to sift through the information, a task best left to the experienced scholars.
 

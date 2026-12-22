@@ -2336,6 +2336,24 @@ Cristallo takes it and puts it in her mouth.
 
 **Cristallo:** It's sweet.
 
+> The Lady's Code of Conduct: Revised Edition Chapter 6 ...
+
+> If one is to fail in the aforementioned etiquette, it is of no matter.
+
+> Because there is one etiquette that makes all others pale in comparison.
+
+> One that is learned the moment one is born.
+
+> The Lady's Code of Conduct: Revised Edition, Chapter 6: Caring for Others
+
+> One must care for others, in joy or sorrow, misunderstanding or anger.
+
+> Indeed, one must never stop caring for those around oneself.
+
+> Although love cannot save us from the fate of death ...
+
+> It can allow us to imagine an eternal kingdom—a place without loneliness.
+
 **APPLe:** Well, well, it seems our story has come to an end. But this is just one of many stories of our little lady making new friends.
 
 **APPLe:** It seems that she is becoming a true lady, isn't she?

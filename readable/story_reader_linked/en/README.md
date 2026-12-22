@@ -2,15 +2,17 @@
 
 [Back to all languages](../README.md)
 
-The client resource baseline is international version 3.9. The CN and international editions follow different release schedules; chapters awaiting international release are outside the current international coverage. All choices and responses are included, with text variants in collapsible sections.
+The client resource baseline is international version 4.0. The CN and international editions follow different release schedules; chapters awaiting international release are outside the current international coverage. All choices and responses are included, with text variants in collapsible sections.
 
-**137 chapters, 1,509 story units, and 620 Trails.**
+**146 chapters, 1,597 story units, and 647 Trails.**
 
 [November 23, 2026 update](../../../structured/story_reader_completion_20261123/README.md)
 
 [November 25, 2026 text corrections](../../../structured/story_reader_proofreading_20261125/README.md)
 
-## Main Story (16)
+[Global 4.0 update · December 22, 2026](../../../structured/story_global_4_0/README.md)
+
+## Main Story (18)
 
 - [301 · This Is Tomorrow](mainline/301-This%20Is%20Tomorrow.md) — 6 · 0
 - [101 · In Our Time](mainline/101-In%20Our%20Time.md) — 16 · 23
@@ -28,6 +30,8 @@ The client resource baseline is international version 3.9. The CN and internatio
 - [111 · A Long Long Way](mainline/111-A%20Long%20Long%20Way.md) — 24 · 18
 - [112 · The Campaign's Tale](mainline/112-The%20Campaign%27s%20Tale.md) — 25 · 20
 - [113 · On Another's Sorrow](mainline/113-On%20Another%27s%20Sorrow.md) — 25 · 24
+- [114 · Pa gur yv y porthaur?](mainline/114-Pa%20gur%20yv%20y%20porthaur_.md) — 25 · 25
+- [313 · Ship of State](mainline/313-Ship%20of%20State.md) — 6 · 2
 
 ## Event Story (23)
 
@@ -55,10 +59,12 @@ The client resource baseline is international version 3.9. The CN and internatio
 - [385101 · Polymerized Dreams](activity/385101-Polymerized%20Dreams.md) — 16 · 8
 - [28101 · Against the Flood](activity/28101-Against%20the%20Flood.md) — 5 · 0
 
-## Character Story (53)
+## Character Story (55)
 
+- [14014 · The Unsworn](character/14014-The%20Unsworn.md) — 11 · 0
 - [13918 · Of All Ripples, the Quietest](character/13918-Of%20All%20Ripples%2C%20the%20Quietest.md) — 8 · 0
 - [13904 · Of Mortals and Immortality](character/13904-Of%20Mortals%20and%20Immortality.md) — 9 · 0
+- [14013 · To the Sky Once Young](character/14013-To%20the%20Sky%20Once%20Young.md) — 8 · 0
 - [37810 · A Stranger to Memory Lane](character/37810-A%20Stranger%20to%20Memory%20Lane.md) — 9 · 0
 - [37910 · The You That's Meant To Be](character/37910-The%20You%20That%27s%20Meant%20To%20Be.md) — 9 · 0
 - [38810 · A Fledgling's Brave Fall](character/38810-A%20Fledgling%27s%20Brave%20Fall.md) — 9 · 0
@@ -111,9 +117,10 @@ The client resource baseline is international version 3.9. The CN and internatio
 - [900008 · One Flew Over the Old House](character/900008-One%20Flew%20Over%20the%20Old%20House.md) — 18 · 0
 - [900009 · The Old Teeth & The Worn Marks](character/900009-The%20Old%20Teeth%20%26%20The%20Worn%20Marks.md) — 9 · 0
 
-## Anecdotes (33)
+## Anecdotes (34)
 
 - [900010 · The Eaglet Takes Wing](anecdote/900010-The%20Eaglet%20Takes%20Wing.md) — 8 · 0
+- [1934 · Auguries of Innocence](anecdote/1934-Auguries%20of%20Innocence.md) — 6 · 0
 - [900011 · In the Shadow of the Mountains](anecdote/900011-In%20the%20Shadow%20of%20the%20Mountains.md) — 7 · 0
 - [1923 · The Sea Breeze Still Whispers](anecdote/1923-The%20Sea%20Breeze%20Still%20Whispers.md) — 8 · 0
 - [1919 · A Fool's Gold](anecdote/1919-A%20Fool%27s%20Gold.md) — 8 · 0
@@ -147,7 +154,7 @@ The client resource baseline is international version 3.9. The CN and internatio
 - [1911 · Finding Xavier](anecdote/1911-Eagle.md) — 8 · 0
 - [1910 · The Winds of Juhalerat](anecdote/1910-The%20Winds%20of%20Juhalerat.md) — 8 · 0
 
-## Other Stories (10)
+## Other Stories (14)
 
 - [900003 · From the Depths of Space](other/900003-From%20the%20Depths%20of%20Space.md) — 9 · 0
 - [900017 · A Night Visit to the Lake](other/900017-A%20Night%20Visit%20to%20the%20Lake.md) — 4 · 0
@@ -159,6 +166,10 @@ The client resource baseline is international version 3.9. The CN and internatio
 - [900023 · The Syndrome of Silence](other/900023-The%20Syndrome%20of%20Silence.md) — 5 · 0
 - [900024 · Trophy of the Past Glory](other/900024-Trophy%20of%20the%20Past%20Glory.md) — 4 · 0
 - [900025 · Wandering on the Shore](other/900025-Wandering%20on%20the%20Shore.md) — 4 · 0
+- [900026 · Corner of the Otherworld](other/900026-Corner%20of%20the%20Otherworld.md) — 27 · 0
+- [900027 · Sonata of a Falcon](other/900027-Sonata%20of%20a%20Falcon.md) — 1 · 0
+- [900030 · Stories of Collectibles](other/900030-Stories%20of%20Collectibles.md) — 2 · 0
+- [900031 · Version 4.0 Trailers](other/900031-Version%204.0%20Trailers.md) — 2 · 0
 
 ## Standalone Trails (2)
 

@@ -48,7 +48,7 @@ Office, TV Station
 
 ***
 
-The director holds a paper file nearly an inch thick, laying out in excruciating and desperate detail why Headonion deserves a spot as a feature show.
+The director holds a paper file nearly an inch thick, laying out in excruciating and desperate detail why Headonion deserves a spot as a feature program.
 
 **Director:** "Ms. ONiON, are you really that confident that people will care about this kind of thing?"
 
@@ -92,7 +92,7 @@ The man's patience snaps. He slams the nearly one-inch-thick report down on the 
 
 **ONiON:** "If you're looking for something to hold water, there are better options. A glass tank, a ceramic bowl ..."
 
-**ONiON:** "Director, would you call that sarcasm?"
+**ONiON:** "Wait ... Director, were you being sarcastic?"
 
 **Director:** "Seems your social skills aren't totally hopeless after all."
 
@@ -164,6 +164,15 @@ The host sighs.
 
 **Host:** "People don't care if there's some greater truth to unwrap. They just want to know why you're wearing that funny headgear."
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+The director holds a paper file nearly an inch thick, laying out in excruciating and desperate detail why Headonion deserves a spot as a feature show.
+
+**ONiON:** "Director, would you call that sarcasm?"
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -353,7 +362,7 @@ The object flickers with strange, unearthly light.
 
 UFO
 
-Clue 1 - Unidentified Flying Object
+Lead 1 - Unidentified Flying Object
 
 **Fact** An unidentified flying object appears above Manhattan. The purpose of its visit, whether for body-snatching or Broadway, remains unknown.
 
@@ -393,7 +402,7 @@ One, though, breaks from the herd to approach their unusual visitor.
 
 ***
 
-Clue 2 - Holstein Cow
+Lead 2 - Holstein Cow
 
 **Fact** A special breed of cow set apart by their peculiar call, "DUU-DUU-BELL-BOO."
 
@@ -481,6 +490,15 @@ She had been too caught up in the excitement of the discovery.
 
 **ONiON:** "Nice going, onion-for-brains."
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 1 - Unidentified Flying Object
+
+Clue 2 - Holstein Cow
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -704,7 +722,7 @@ The farmer stares down at the cash in her hands and offers a small nod.
 
 Crop Circle Farmer's Testimony
 
-Clue 3 - Farmer's Testimony
+Lead 3 - Farmer's Testimony
 
 **Fact** The UFO is apparently a frequent upstate tourist in the Finger Lakes region. A local farmer proclaims that these alien visitors are untidy cattle rustlers. For the sake of your herd, watch the skies!
 
@@ -748,7 +766,7 @@ The floundering Foundation member composes himself, snaps his fingers, and an ar
 
 The staff member ignores ONiON's protests, addressing his promise to the farmer instead.
 
-**Bob:** "I apologize, but I don't have any arcane incantation that could bring her back to you. Nonetheless, the Foundation is offering to reimburse you for your loss."
+**Bob:** "I'm afraid bringing her back simply isn't in my power. Nonetheless, the Foundation is offering to compensate you for your loss."
 
 The farmer's chilly disposition thaws a little at the offer of compensation.
 
@@ -800,7 +818,7 @@ She breathes out, realizing at this point just how long she had been ranting.
 
 The Foundation Staff Member Cleans Up
 
-Clue 4 - Cleanup
+Lead 4 - Cleanup
 
 **Fact** As always, the Foundation takes responsibility for these arcane cases. They cover the losses and repair the wheat field.
 
@@ -826,6 +844,17 @@ A hiring notice on the bulletin board catches her eye.
 
 **ONiON:** "A perfect opportunity! What better place for an investigative journalist to gather leads than from the inside?"
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 3 - Farmer's Testimony
+
+**Bob:** "I apologize, but I don't have any arcane incantation that could bring her back to you. Nonetheless, the Foundation is offering to reimburse you for your loss."
+
+Clue 4 - Cleanup
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -1067,7 +1096,7 @@ ONiON heads toward the sound.
 
 Arguments in the Office
 
-Clue 5 - The Crack in the Foundation
+Lead 5 - The Crack in the Foundation
 
 **Fact** St. Pavlov Foundation hires with precision and rigor, making sure every staff member can put their expertise to full use and maximize productivity.
 
@@ -1093,7 +1122,7 @@ Her voice is tight with worry.
 
 Missing Student
 
-Clue 6 - Missing Student
+Lead 6 - Missing Student
 
 **Fact** A student has gone missing from the SPDM, possibly linked to the school's high-pressure policies. The Foundation is apparently taking action.
 
@@ -1101,7 +1130,7 @@ Clue 6 - Missing Student
 
 The woman seems to sense something suddenly. She glances toward where ONiON is hiding and leaves.
 
-> **Choice 3：** A stray notebook lies abandoned by the roadside.
+> **Choice 3：** A notebook lies abandoned by the roadside.
 
 It's a notebook with a sheepskin cover, the words Student Handbook written across it.
 
@@ -1117,16 +1146,31 @@ She opens it.
 
 Student Handbook
 
-Clue 7 - Student Handbook
+Lead 7 - Student Handbook
 
 **Fact** The SPDM is a school built to educate arcanists and meant to serve human society.
 
-**Hypothesis** The SPDM isn't a school. It's a prison. It reshapes its students through particular methods until they willingly accept a fate that ends in inevitable sacrifice for their cause.
+**Hypothesis** The SPDM isn't a school. It's a prison. It reshapes its students through particular methods until they willingly accept a fate that ends in inevitable sacrifice for their so-called cause.
 
 Footsteps echo faintly in the distance. It's not safe to linger here any longer.
 
 ONiON slips sideways into an employee lounge.
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 5 - The Crack in the Foundation
+
+Clue 6 - Missing Student
+
+> **Choice 3：** A stray notebook lies abandoned by the roadside.
+
+Clue 7 - Student Handbook
+
+**Hypothesis** The SPDM isn't a school. It's a prison. It reshapes its students through particular methods until they willingly accept a fate that ends in inevitable sacrifice for their cause.
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -1350,7 +1394,7 @@ He raises his hand and points toward the pond in front of them.
 
 White-Haired Student's Testimony
 
-Clue 8 - Student's Testimony
+Lead 8 - Student's Testimony
 
 **Fact** SPDM students stay busy, but they carve out a little time for hobbies. To them, life feels orderly and safe.
 
@@ -1446,6 +1490,13 @@ The bobber twitches, and the president lifts the rod again. He sighs at the empt
 
 **President:** "I'm beginning to miss the south bank of the Thames."
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 8 - Student's Testimony
+
+</details>
 
 <details>
 <summary>Client transcript</summary>

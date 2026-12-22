@@ -1,7 +1,7 @@
 # 900010 · The Eaglet Takes Wing
 
 <!-- reading-navigation:start -->
-[Next chapter：In the Shadow of the Mountains](900011-In%20the%20Shadow%20of%20the%20Mountains.md) · [Story index](../README.md)
+[Story index](../README.md) · [Next chapter：Auguries of Innocence](1934-Auguries%20of%20Innocence.md)
 <!-- reading-navigation:end -->
 
 - Story units：`8`
@@ -1268,5 +1268,5 @@ The world is a chaotic system, yet chaos always stems from an initial condition.
 ---
 
 <!-- reading-navigation:start -->
-[Next chapter：In the Shadow of the Mountains](900011-In%20the%20Shadow%20of%20the%20Mountains.md) · [Story index](../README.md)
+[Story index](../README.md) · [Next chapter：Auguries of Innocence](1934-Auguries%20of%20Innocence.md)
 <!-- reading-navigation:end -->

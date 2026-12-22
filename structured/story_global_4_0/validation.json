@@ -1,0 +1,132 @@
+{
+  "edition": "Global",
+  "version": "4.0.0",
+  "resource_version": "112.0.1112.0",
+  "date": "2026-12-22",
+  "passed": true,
+  "verified_inputs": 17,
+  "config_tables_decoded": 2012,
+  "failed": 0,
+  "dict_row_warnings": [],
+  "exported_story_assets": 4723,
+  "extraction_failures": [],
+  "paired_client_scripts": 2361,
+  "core_graphs_checked": 1451,
+  "incremental_graphs_checked": 73,
+  "unique_graphs_checked": 1458,
+  "missing_groups": [],
+  "missing_steps": [],
+  "unresolved_language_keys": {
+    "en": 0,
+    "ja": 0,
+    "ko": 0,
+    "zh-TW": 0
+  },
+  "preserved_client_empty_activity_fields": 4,
+  "trail_alignment_per_locale": {
+    "matched": 638,
+    "mismatches": 0,
+    "extra_in_client": [
+      1011401,
+      1011601,
+      1011602,
+      3210501,
+      3210502,
+      3210503,
+      3210504,
+      3210505,
+      3210506
+    ],
+    "extra_in_uttu": [],
+    "placement_follows_unlock_on_uttu": 18,
+    "reader_placements_preserved": 620,
+    "added": {
+      "matched": 27,
+      "mismatches": 0,
+      "extra_in_client": [],
+      "extra_in_uttu": []
+    },
+    "client_only_sonnet_text": [
+      3130501,
+      3130502
+    ],
+    "recursive_choices": 276,
+    "nested_choices": 10,
+    "questionnaire_choices": 48,
+    "independent_lines": 895,
+    "forum_trail_posts": 64,
+    "reader_missing_fields": 0,
+    "reader_order_mismatches": 0,
+    "unplaced_dialogue_groups": 33
+  },
+  "body_checks_per_locale": {
+    "new_chapters": 9,
+    "new_units": 88,
+    "anecdote_dialogue": 350,
+    "anecdote_narration": 113,
+    "anecdote_choices": 16,
+    "anecdote_outcomes": 5,
+    "college_nodes": 23,
+    "college_image_dialogue": 205,
+    "college_standalone_lines": 48,
+    "gameplay_only_units": [
+      1401409,
+      1401410,
+      1401411
+    ],
+    "missing_client_passages": 0,
+    "missing_qa_replies": 0,
+    "untranslated_substitutions": 0
+  },
+  "reader_editions": {
+    "en": {
+      "chapters": 146,
+      "episodes": 1597,
+      "trails": 647,
+      "html_anchors": 1624,
+      "trail_options": 324,
+      "old_anchors_lost": 0,
+      "old_trail_ids_lost": 0,
+      "old_choice_labels_lost": 0,
+      "missing_navigation": []
+    },
+    "ja": {
+      "chapters": 145,
+      "episodes": 1593,
+      "trails": 647,
+      "html_anchors": 1620,
+      "trail_options": 324,
+      "old_anchors_lost": 0,
+      "old_trail_ids_lost": 0,
+      "old_choice_labels_lost": 0,
+      "missing_navigation": []
+    },
+    "ko": {
+      "chapters": 145,
+      "episodes": 1593,
+      "trails": 647,
+      "html_anchors": 1620,
+      "trail_options": 324,
+      "old_anchors_lost": 0,
+      "old_trail_ids_lost": 0,
+      "old_choice_labels_lost": 0,
+      "missing_navigation": []
+    },
+    "zh-TW": {
+      "chapters": 145,
+      "episodes": 1593,
+      "trails": 647,
+      "html_anchors": 1620,
+      "trail_options": 324,
+      "old_anchors_lost": 0,
+      "old_trail_ids_lost": 0,
+      "old_choice_labels_lost": 0,
+      "missing_navigation": []
+    }
+  },
+  "repository_links": {
+    "markdown_files": 754,
+    "relative_links": 13421,
+    "broken_links": []
+  }
+}

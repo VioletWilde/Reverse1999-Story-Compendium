@@ -1,7 +1,7 @@
 # 13904 · Of Mortals and Immortality
 
 <!-- reading-navigation:start -->
-[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：A Stranger to Memory Lane](37810-A%20Stranger%20to%20Memory%20Lane.md)
+[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：To the Sky Once Young](14013-To%20the%20Sky%20Once%20Young.md)
 <!-- reading-navigation:end -->
 
 - Story units：`9`
@@ -2149,5 +2149,5 @@ Hedone pushes herself up and stretches her joints on the sofa.
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：A Stranger to Memory Lane](37810-A%20Stranger%20to%20Memory%20Lane.md)
+[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：To the Sky Once Young](14013-To%20the%20Sky%20Once%20Young.md)
 <!-- reading-navigation:end -->

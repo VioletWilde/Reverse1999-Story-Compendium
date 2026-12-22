@@ -1143,7 +1143,7 @@ Her friend drifts off to sleep, wandering into some dream not yet connected to A
 **Brume:** Just as she had foreseen all that came afterward.
 <!-- reader-body:end -->
 
-### Trail · \<i\>Arcanist Observer Journal\</i\>
+### Trail · <em>Arcanist Observer Journal</em>
 
 - Element：`3210101`
 
@@ -1807,6 +1807,13 @@ Midnight Whimper
 
 A hotel security guard says he often hears a woman's sorrowful voice during his nightly rounds. But whenever he investigates, he finds no trace of anyone hiding in the hallways or rooms.
 
+<details>
+<summary>Investigation notes</summary>
+
+1. It may be a rare kind of Awakened. Mass screening of objects is not recommended unless it makes a sound it shouldn't right in front of you.
+
+</details>
+
 
 
 ---
@@ -1969,6 +1976,13 @@ But a glimmer of genuine confusion passes over Beryl's face.
 Exotic Mask
 
 A homeless man claims he saw someone in a blind alley wearing a crab mask. The person appeared well-dressed, not like someone living on the streets. The animated expression on the mask could change, as though the shell itself were the person's real face.
+
+<details>
+<summary>Investigation notes</summary>
+
+2. New information about this person can still be gathered. Someone who hides their tracks will not make themselves stand out, unless what they wear on their face is the more essential part of them.
+
+</details>
 
 
 ### Trail · Voices in Debate
@@ -3308,6 +3322,13 @@ Riverbank Lights
 
 A boatman on the Seine says he saw unusual blue flames near the riverbank one night. They disappeared when he got closer. He insists he's never seen will-o'-the-wisps in all his twenty years on the river.
 
+<details>
+<summary>Investigation notes</summary>
+
+3. After a vote by the Foundation's Paris field team, most members concluded that this phenomenon holds no investigative value. Only a historian remarked that when ancient Romans mentioned the Styx, they often associated it with fire. We consider the connection far-fetched.
+
+</details>
+
 
 
 ---
@@ -4074,6 +4095,13 @@ As if it had always been there.
 Elephant in the Dream
 
 Many mothers report that their children, scared and screaming, run back to them when playing in the park, only to have severe nightmares afterward. Each dream begins the same way: with a blurry image of a toy elephant.
+
+<details>
+<summary>Investigation notes</summary>
+
+4. More concrete eyewitness evidence is required. Dream accounts will not be accepted, though if people dream of the same thing, they may well have seen the same thing.
+
+</details>
 
 
 
@@ -5294,6 +5322,13 @@ A Stroke of Genius
 
 A painter sketching in a square remembers reaching a point where his artwork was "stuck in a bottleneck." That's when a "young person with a uniquely inspired touch" helped him finish it. The piece, with its "exquisite cubist composition," now "shines with the light of a new-age Muse." The painter believes this must be the work of "some magnificent god of art" who manifested to guide him.
 
+<details>
+<summary>Investigation notes</summary>
+
+5. In Paris, do not report matters that involve artists.
+
+</details>
+
 
 
 ---
@@ -6156,6 +6191,13 @@ Whale Song on Land
 
 A report from a special investigator mentions that her sound measurement equipment picked up steady infrasound at the Champ de Mars. The frequency and rhythm matched the calls of a whale—something impossible to hear in Paris. She tried to track the source but couldn't find it.
 
+<details>
+<summary>Investigation notes</summary>
+
+6. Contact the Foundation's Europe HQ immediately, as this may be an important lead. Apply for higher intel clearance as well. We cannot remain blind to a possible containment target ...
+
+</details>
+
 
 
 ---
@@ -6790,6 +6832,70 @@ She must have foreseen this moment before. The clean lines of the dark marble fl
 **Brume：** None. I'm certain.
 
 
+
+---
+
+### Investigation results
+
+<details>
+<summary>The Self You Portray</summary>
+
+The entire history of humankind lives inside the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression comes the "collective unconscious."
+
+According to your assessment, your inner core resonates most strongly with the Persona.
+
+You adapt to every era.
+
+Decorum and social instinct are your tools; only the citadel of order can hold back the collapse of chaos, can't it? Even though relying on crumbling structures is risky, there is always another social role waiting to take you in for a while. Layer upon layer of masks—you don't mind being the hero or the clown, the sage or the fool. You are you, and you are the multitude.
+
+Remember: a masked person gains an identity but loses their own face.
+
+</details>
+
+<details>
+<summary>The Self You Fear</summary>
+
+The entire history of humankind lives inside the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression comes the "collective unconscious."
+
+According to your assessment, your inner core resonates most strongly with the Shadow.
+
+You tear apart every era.
+
+You believe truth lies beyond reason—found in dreams, madness, and primal impulse. A decaying age suits this tendency well; after the necessary destruction, everything will be reborn. It's dangerous, but worth it. You feel summoned by something older and greater. You are you, and you are the world's inverse.
+
+Remember: the undercurrent is the source of motion, and also the abyss that devours.
+
+</details>
+
+<details>
+<summary>The Self You Complete</summary>
+
+The entire history of humankind lives inside the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression comes the "collective unconscious."
+
+According to your assessment, your inner core resonates most strongly with the Anima and Animus.
+
+You complete every era.
+
+Conflict comes from divided souls—how could they not struggle? The damaged, the incomplete, are always calling out for what they lack. Something must be missing, so you search for the other part of yourself among humankind. Somewhere out there, a perfectly whole ideal waits to be confirmed. You are you, and you are your missing half.
+
+Remember: projection creates imagination, and imagination always leads to disappointment.
+
+</details>
+
+<details>
+<summary>The Self You Unify</summary>
+
+The entire history of humankind lives within the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression arises the "collective unconscious."
+
+According to your assessment, your inner core resonates most deeply with the Self.
+
+You are every era.
+
+To pursue the center and totality of the personality is to pursue the Self. No matter how turbulent the world becomes, you yearn for a higher-dimensional, more primordial, more eternal order. Inner harmony and cosmic harmony are, in truth, the same thing. To reach that place, anything may be carried out—or abandoned. You are you, and you are the sum of all ages.
+
+Remember: transcendence in higher dimensions often demands sacrifice in lower ones.
+
+</details>
 
 ---
 

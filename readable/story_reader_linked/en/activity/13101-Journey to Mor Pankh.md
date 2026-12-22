@@ -2837,11 +2837,15 @@ She looks up at the almost endless stairs.
 
 Stargazing Today
 
+> **Action：** Start
+
 ### Trail · Venus shines. Thoughts flow easily from your lips into your pen. The wellspring of Creation shall gush unabated.
 
 - Element：`13101021`
 
 Stargazing Today
+
+> **Action：** Start
 
 ### Trail · Jupiter falls silent. Light a lamp in your attic and allow your boundless imagination to wander.
 
@@ -2849,17 +2853,23 @@ Stargazing Today
 
 Stargazing Today
 
+> **Action：** Start
+
 ### Trail · Mercury is in retrograde. A projector that plays on its own, the predictions that issue forth uninvited. Any desire for reticence must be stymied.
 
 - Element：`13101041`
 
 Stargazing Today
 
+> **Action：** Start
+
 ### Trail · The Moon hangs high in the sky, the Sun in its thrall. Heaven and Earth have joined hands again, as they did when the world was born.
 
 - Element：`13101051`
 
 Stargazing Today
+
+> **Action：** Start
 
 ### Trail · The Other Mountain Boulder
 

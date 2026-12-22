@@ -1,7 +1,7 @@
 # 13918 · Of All Ripples, the Quietest
 
 <!-- reading-navigation:start -->
-[Next chapter：Of Mortals and Immortality](13904-Of%20Mortals%20and%20Immortality.md) · [Story index](../README.md)
+[Previous chapter：The Unsworn](14014-The%20Unsworn.md) · [Story index](../README.md) · [Next chapter：Of Mortals and Immortality](13904-Of%20Mortals%20and%20Immortality.md)
 <!-- reading-navigation:end -->
 
 - Story units：`8`
@@ -2307,5 +2307,5 @@ In that moment, her heart brims with anticipation, a lightness unlike anything s
 ---
 
 <!-- reading-navigation:start -->
-[Next chapter：Of Mortals and Immortality](13904-Of%20Mortals%20and%20Immortality.md) · [Story index](../README.md)
+[Previous chapter：The Unsworn](14014-The%20Unsworn.md) · [Story index](../README.md) · [Next chapter：Of Mortals and Immortality](13904-Of%20Mortals%20and%20Immortality.md)
 <!-- reading-navigation:end -->

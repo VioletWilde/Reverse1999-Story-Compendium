@@ -1,7 +1,7 @@
 # 37810 · A Stranger to Memory Lane
 
 <!-- reading-navigation:start -->
-[Previous chapter：Of Mortals and Immortality](13904-Of%20Mortals%20and%20Immortality.md) · [Story index](../README.md) · [Next chapter：The You That's Meant To Be](37910-The%20You%20That%27s%20Meant%20To%20Be.md)
+[Previous chapter：To the Sky Once Young](14013-To%20the%20Sky%20Once%20Young.md) · [Story index](../README.md) · [Next chapter：The You That's Meant To Be](37910-The%20You%20That%27s%20Meant%20To%20Be.md)
 <!-- reading-navigation:end -->
 
 - Story units：`9`
@@ -1604,5 +1604,5 @@ But in the end, there is no choice but to leave her dozing in the snow and alert
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：Of Mortals and Immortality](13904-Of%20Mortals%20and%20Immortality.md) · [Story index](../README.md) · [Next chapter：The You That's Meant To Be](37910-The%20You%20That%27s%20Meant%20To%20Be.md)
+[Previous chapter：To the Sky Once Young](14013-To%20the%20Sky%20Once%20Young.md) · [Story index](../README.md) · [Next chapter：The You That's Meant To Be](37910-The%20You%20That%27s%20Meant%20To%20Be.md)
 <!-- reading-navigation:end -->

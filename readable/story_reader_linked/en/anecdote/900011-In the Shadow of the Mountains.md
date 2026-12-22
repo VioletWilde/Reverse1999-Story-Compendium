@@ -1,7 +1,7 @@
 # 900011 · In the Shadow of the Mountains
 
 <!-- reading-navigation:start -->
-[Previous chapter：The Eaglet Takes Wing](900010-The%20Eaglet%20Takes%20Wing.md) · [Story index](../README.md) · [Next chapter：The Sea Breeze Still Whispers](1923-The%20Sea%20Breeze%20Still%20Whispers.md)
+[Previous chapter：Auguries of Innocence](1934-Auguries%20of%20Innocence.md) · [Story index](../README.md) · [Next chapter：The Sea Breeze Still Whispers](1923-The%20Sea%20Breeze%20Still%20Whispers.md)
 <!-- reading-navigation:end -->
 
 - Story units：`7`
@@ -1273,5 +1273,5 @@ The troop falls into formation, silently waiting for whatever order comes next.
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：The Eaglet Takes Wing](900010-The%20Eaglet%20Takes%20Wing.md) · [Story index](../README.md) · [Next chapter：The Sea Breeze Still Whispers](1923-The%20Sea%20Breeze%20Still%20Whispers.md)
+[Previous chapter：Auguries of Innocence](1934-Auguries%20of%20Innocence.md) · [Story index](../README.md) · [Next chapter：The Sea Breeze Still Whispers](1923-The%20Sea%20Breeze%20Still%20Whispers.md)
 <!-- reading-navigation:end -->

@@ -1,7 +1,7 @@
 # 113 · On Another's Sorrow
 
 <!-- reading-navigation:start -->
-[Previous chapter：The Campaign's Tale](112-The%20Campaign%27s%20Tale.md) · [Story index](../README.md)
+[Previous chapter：The Campaign's Tale](112-The%20Campaign%27s%20Tale.md) · [Story index](../README.md) · [Next chapter：Pa gur yv y porthaur?](114-Pa%20gur%20yv%20y%20porthaur_.md)
 <!-- reading-navigation:end -->
 
 - Story units：`25`
@@ -7863,5 +7863,5 @@ Appendix: Lost Era Relics Inventory
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：The Campaign's Tale](112-The%20Campaign%27s%20Tale.md) · [Story index](../README.md)
+[Previous chapter：The Campaign's Tale](112-The%20Campaign%27s%20Tale.md) · [Story index](../README.md) · [Next chapter：Pa gur yv y porthaur?](114-Pa%20gur%20yv%20y%20porthaur_.md)
 <!-- reading-navigation:end -->
