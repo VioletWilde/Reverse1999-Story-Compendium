@@ -18,6 +18,7 @@
 
 2026 年 11 月 23 日补录了五种语言的剧情、选项分支、论坛帖子与私信、词条注释、弹窗文档和独立小径。现共收录 692 份章节文件、7,660 个剧情单元、3,151 条小径。原有章节路径和锚点保留，部分篇目的客户端原文与旧版小径异文保留在同节折叠框中。
 
+- [2026-12-22 国服小径核对与增补](structured/story_reader_trails_20261222/README.md) · 补录派遣说明、调查批注、测评结果和《户外实验》沿途对话，列出与 UTTU 的差异。
 - [2026-12-19 UTTU 正文合并与五语小径核对](structured/story_reader_uttu_20261204/README.md) · 依照 UTTU 12 月 4 日快照校对正文，保留本地小径并补齐谜题、信件和调查档案。
 - [2026-12-01 主线逐章修订](structured/story_reader_mainline_20261201/README.md)
 - [2026-11-28 重复收录修订](structured/story_reader_repetition_20261128/README.md) · [阅读文字修订](structured/story_reader_proofreading_20261128/README.md) · [2026-11-25 正文修订](structured/story_reader_proofreading_20261125/README.md)

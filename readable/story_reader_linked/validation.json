@@ -1,6 +1,6 @@
 {
   "format": "reverse1999-linked-reader-index-validation-v6",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "editions": {
     "zh-CN": {
       "chapters": 147,
@@ -55,8 +55,8 @@
   "missing_navigation": [],
   "coverage_report": "../../structured/story_reader_completion_20261123/README.md",
   "passed": true,
-  "relative_links_checked": 12518,
-  "readme_files_checked": 17,
+  "relative_links_checked": 12528,
+  "readme_files_checked": 18,
   "body_proofreading_report": "../../structured/story_reader_proofreading_20261125/README.md",
   "body_proofreading": {
     "text_parts_compared": 7622,
@@ -295,5 +295,29 @@
       },
       "earlier_ja_response": 3810104
     }
+  },
+  "cn_trail_recheck": {
+    "report": "../../structured/story_reader_trails_20261222/README.md",
+    "map_source_version": "4.2",
+    "installed_resource_version": "113.0.1455.0",
+    "cn42_map_verified": true,
+    "checked_trails": 671,
+    "updated_existing_elements": 18,
+    "uttu_date": "2026-12-22",
+    "uttu_pages": 151,
+    "uttu_trails": 684,
+    "common": 662,
+    "reader_only": 9,
+    "uttu_only_4_2": 22,
+    "map_dialogue_lines": 1664,
+    "map_choices": 276,
+    "nested_choices": 10,
+    "standalone_lines": 940,
+    "questionnaire_choices_with_feedback": 48,
+    "voice_references_checked": 1459,
+    "unmatched_voice_references": 0,
+    "jump_event_lines": 12,
+    "jump_dialogue_lines": 36,
+    "reader_baseline": "4.1"
   }
 }
