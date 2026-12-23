@@ -3,8 +3,8 @@
   "date": "2026-12-22",
   "editions": {
     "zh-CN": {
-      "chapters": 152,
-      "episodes": 1711,
+      "chapters": 159,
+      "episodes": 1727,
       "trails": 693,
       "edition": "CN",
       "version_baseline": "4.2",
@@ -12,8 +12,8 @@
       "source_date": "2026-12-22"
     },
     "en": {
-      "chapters": 146,
-      "episodes": 1597,
+      "chapters": 148,
+      "episodes": 1603,
       "trails": 647,
       "edition": "Global",
       "version_baseline": "4.0.0",
@@ -21,8 +21,8 @@
       "source_date": "2026-12-22"
     },
     "ja": {
-      "chapters": 145,
-      "episodes": 1593,
+      "chapters": 147,
+      "episodes": 1599,
       "trails": 647,
       "edition": "Global",
       "version_baseline": "4.0.0",
@@ -30,8 +30,8 @@
       "source_date": "2026-12-22"
     },
     "ko": {
-      "chapters": 145,
-      "episodes": 1593,
+      "chapters": 147,
+      "episodes": 1599,
       "trails": 647,
       "edition": "Global",
       "version_baseline": "4.0.0",
@@ -39,8 +39,8 @@
       "source_date": "2026-12-22"
     },
     "zh-TW": {
-      "chapters": 145,
-      "episodes": 1593,
+      "chapters": 147,
+      "episodes": 1599,
       "trails": 647,
       "edition": "Global",
       "version_baseline": "4.0.0",
@@ -49,14 +49,14 @@
     }
   },
   "version_scope": "国服与国际服按各自进度收录。国际服未上线的版本不计为漏收或缺译。",
-  "chapter_files_checked": 733,
+  "chapter_files_checked": 748,
   "blank_titles": [],
   "broken_links": [],
   "missing_navigation": [],
   "coverage_report": "../../structured/story_reader_completion_20261123/README.md",
   "passed": true,
-  "relative_links_checked": 13431,
-  "readme_files_checked": 20,
+  "relative_links_checked": 13622,
+  "readme_files_checked": 21,
   "body_proofreading_report": "../../structured/story_reader_proofreading_20261125/README.md",
   "body_proofreading": {
     "text_parts_compared": 7622,
@@ -89,23 +89,6 @@
   "mainline_revision_report": "../../structured/story_reader_mainline_20261201/README.md",
   "date_scope": "repository_markdown_and_reader_index",
   "historical_body_checks_as_of": "2026-11-28",
-  "uttu_merge_report": "../../structured/story_reader_uttu_20261204/README.md",
-  "uttu_merge": {
-    "snapshot": "2026-12-04",
-    "zh-CN": {
-      "aligned": 1630,
-      "compared_bodies": 1577,
-      "updated_chapters": 88,
-      "retained_trails": 671
-    },
-    "en": {
-      "aligned": 1503,
-      "compared_bodies": 1472,
-      "updated_chapters": 80,
-      "retained_trails": 620
-    },
-    "episode_anchors_and_trail_ids_preserved": true
-  },
   "trail_version_check": {
     "historical_anchors_preserved": true,
     "editions": {
@@ -300,7 +283,6 @@
         "old_wording_trails": 1
       }
     },
-    "uttu_snapshot": "2026-12-04",
     "early_sources": {
       "runtime_export": "fc7ebcc4",
       "runtime_elements": 161,
@@ -330,8 +312,7 @@
       },
       "earlier_ja_response": 3810104
     },
-    "historical_snapshot": "2026-12-04",
-    "global_uttu_snapshot": "2026-12-22"
+    "historical_snapshot": "2026-12-04"
   },
   "cn_trail_recheck": {
     "report": "../../structured/story_reader_trails_20261222/README.md",
@@ -340,9 +321,6 @@
     "cn42_map_verified": true,
     "checked_trails": 693,
     "updated_existing_elements": 18,
-    "uttu_date": "2026-12-22",
-    "uttu_pages": 151,
-    "uttu_trails": 684,
     "common": 684,
     "reader_only": 9,
     "map_dialogue_lines": 1735,
@@ -355,7 +333,6 @@
     "jump_event_lines": 12,
     "jump_dialogue_lines": 36,
     "reader_baseline": "4.2",
-    "uttu_only": 0,
     "added_from_4_2": 22,
     "cn42_additions": {
       "report": "../../structured/story_text_cn_4_2_20261222/README.md",
@@ -363,7 +340,6 @@
       "unchanged_map_rows": 727,
       "new_trails": 22,
       "map_only": 2,
-      "matched_uttu_ids": 22,
       "college_nodes": 23,
       "additional_story_files_verified": 136,
       "document": 14,
@@ -396,8 +372,8 @@
     "anecdote_bonuses": 14
   },
   "totals": {
-    "chapters": 733,
-    "episodes": 8087,
+    "chapters": 748,
+    "episodes": 8127,
     "trails": 3281
   },
   "global40_release": {
@@ -429,11 +405,67 @@
     "prior_reader_anchors_preserved": true,
     "prior_trail_order_preserved": true,
     "prior_choice_labels_preserved": true,
-    "old_uttu_sections_compared": 6000,
     "matched_trails_per_locale": 638,
     "client_only_trails_per_locale": 9,
     "unplaced_dialogue_groups": 33
   },
-  "markdown_files_checked": 754,
-  "anchor_links_checked": 8242
+  "markdown_files_checked": 771,
+  "anchor_links_checked": 8288,
+  "global39_supplement": {
+    "report": "../../structured/story_global_3_9/supplement_20261222/README.md",
+    "validation": "../../structured/story_global_3_9/supplement_20261222/validation.json",
+    "content_version": "3.9",
+    "client_version": "4.0.0",
+    "historical_source_date": "2026-11-10",
+    "locales": [
+      "en",
+      "ja",
+      "ko",
+      "zh-TW"
+    ],
+    "added_chapters": [
+      13924,
+      900032
+    ],
+    "new_units_per_locale": 6,
+    "added_trails": 0,
+    "existing_trails_checked": 9
+  },
+  "zh_cn_local_sources_20261223": {
+    "added_chapters": [
+      900030,
+      13924,
+      900032,
+      900031,
+      900034,
+      900033,
+      900024
+    ],
+    "added_episodes": 16,
+    "added_trails": 0,
+    "existing_page_added_episodes": [
+      90002702
+    ],
+    "trophy_of_the_past_glory": {
+      "locale": "zh-CN",
+      "anchors": [
+        90002401,
+        90002402,
+        90002403,
+        90002404
+      ],
+      "scripts_in_reader_order": [
+        201001,
+        201003,
+        201004,
+        201005
+      ],
+      "source_visible_lines": [
+        58,
+        12,
+        26,
+        24
+      ]
+    }
+  }
 }

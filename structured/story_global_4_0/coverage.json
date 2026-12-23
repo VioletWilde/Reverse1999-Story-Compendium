@@ -178,7 +178,7 @@
   "comparison": {
     "reference": "../story_global_3_9/episode_bindings.json",
     "raw_previous_tables_available": false,
-    "baseline": "Reviewed 3.9 core bindings, archived client transcripts and reader editions, resource digests and UTTU snapshots. No raw 3.9 table-by-table diff.",
+    "baseline": "Reviewed 3.9 core bindings, archived client transcripts and reader editions, and resource digests. No raw 3.9 table-by-table dump was retained.",
     "datacfg_packages_with_changed_digest": 5,
     "extracted_script_pairs": [
       2281,
@@ -6218,26 +6218,6 @@
       15108002,
       15108003
     ],
-    "uttu_uses_unlock_instead_of_owner": [
-      100709,
-      2010201,
-      2010203,
-      2010211,
-      13101011,
-      13101021,
-      13101031,
-      13101041,
-      13101051,
-      13101061,
-      13101071,
-      38510102,
-      38510103,
-      38510104,
-      38510105,
-      38510106,
-      38510107,
-      38510108
-    ],
     "independent_dialog_start_overrides": {
       "3702": {
         "configured": 3701002,
@@ -6401,10 +6381,7 @@
       },
       "changed_prior_lines": 13,
       "changed_titles": 0,
-      "updated_old_trail_elements": 26,
-      "prior_uttu_units": 1503,
-      "prior_uttu_paragraphs": 144873,
-      "non_story_or_parallel_uttu_lines": 79
+      "updated_old_trail_elements": 26
     },
     "ja": {
       "before": {
@@ -6419,10 +6396,7 @@
       },
       "changed_prior_lines": 7,
       "changed_titles": 2,
-      "updated_old_trail_elements": 25,
-      "prior_uttu_units": 1499,
-      "prior_uttu_paragraphs": 144886,
-      "non_story_or_parallel_uttu_lines": 14
+      "updated_old_trail_elements": 25
     },
     "ko": {
       "before": {
@@ -6437,10 +6411,7 @@
       },
       "changed_prior_lines": 39,
       "changed_titles": 2,
-      "updated_old_trail_elements": 38,
-      "prior_uttu_units": 1499,
-      "prior_uttu_paragraphs": 144779,
-      "non_story_or_parallel_uttu_lines": 14
+      "updated_old_trail_elements": 38
     },
     "zh-TW": {
       "before": {
@@ -6455,10 +6426,7 @@
       },
       "changed_prior_lines": 0,
       "changed_titles": 2,
-      "updated_old_trail_elements": 22,
-      "prior_uttu_units": 1499,
-      "prior_uttu_paragraphs": 144821,
-      "non_story_or_parallel_uttu_lines": 14
+      "updated_old_trail_elements": 22
     }
   }
 }

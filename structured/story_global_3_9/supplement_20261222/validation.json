@@ -1,0 +1,307 @@
+{
+  "content_version": "3.9",
+  "snapshot_version": "4.0.0",
+  "resource_version": "112.0.1112.0",
+  "snapshot_inputs": 17,
+  "client_tables": 2012,
+  "failed": 0,
+  "historical_table_counts": 18,
+  "full_historical_snapshot": false,
+  "selected_table_rows": {
+    "243_const": 10,
+    "243_episode": 10,
+    "activity": 25,
+    "activity113_dungeon": 4,
+    "activity113_task": 27,
+    "activity125": 5,
+    "activity128_episode": 6,
+    "activity128_stage": 6,
+    "activity186_const": 2,
+    "activity220_episode": 17,
+    "activity220_hedone_game": 5,
+    "activity220_nxss_map": 4,
+    "activity220_sub_type": 1,
+    "activity220_task": 19,
+    "activity229_episode": 3,
+    "activity229_task": 10,
+    "activity_dungeon": 1,
+    "battle": 3,
+    "battle_dialog": 19,
+    "chapter": 6,
+    "chapter_map": 15,
+    "chapter_map_element": 9,
+    "chapter_map_fragment": 7,
+    "chapter_map_hole": 15,
+    "currency": 3,
+    "dialog": 2,
+    "dialog_group": 2,
+    "dialog_step": 24,
+    "episode": 31,
+    "hero_story": 1,
+    "hero_story_mode_v3a9_base": 6,
+    "hero_story_mode_v3a9_item": 16,
+    "hero_story_mode_v3a9_item_new": 4,
+    "hero_story_mode_v3a9_item_new_star": 3,
+    "hero_story_plot": 460,
+    "hero_story_plot_group": 6,
+    "hero_story_task": 9,
+    "pat_face": 1,
+    "racing_game_level": 8,
+    "v3a2_chapter_map": 15,
+    "warmup_h5": 1
+  },
+  "keys_per_locale": 756,
+  "unresolved_keys": 0,
+  "empty_client_keys": {
+    "en": [],
+    "ja": [],
+    "ko": [],
+    "zh-TW": []
+  },
+  "paired_scripts": 48,
+  "visited_steps": 4560,
+  "unvisited_steps": 0,
+  "missing_groups": [],
+  "missing_steps": [],
+  "trails": 9,
+  "documents": 7,
+  "standalone_groups": [
+    68,
+    69
+  ],
+  "standalone_lines": 24,
+  "battle_lines": 19,
+  "date": "2026-12-22",
+  "source_commit": "a4162022845a34c85f99a22f15a4ada1ac7ff666",
+  "previous_archive": {
+    "source_version": "3.9.0",
+    "compared_to": "4.0.0",
+    "historical_binding_chapters": 77,
+    "historical_binding_units": 1027,
+    "existing_core_script_ids": 1385,
+    "missing_script_pairs": 0,
+    "changed_script_bindings": 0,
+    "historical_binding_trails": 614,
+    "pre_4_0_reader_trails": 620,
+    "reader_only_at_the_time": {
+      "100703": {
+        "chapter": 107,
+        "episode": 10721
+      },
+      "100704": {
+        "chapter": 107,
+        "episode": 10721
+      },
+      "100705": {
+        "chapter": 107,
+        "episode": 10721
+      },
+      "100706": {
+        "chapter": 107,
+        "episode": 10721
+      },
+      "100707": {
+        "chapter": 107,
+        "episode": 10721
+      },
+      "100708": {
+        "chapter": 107,
+        "episode": 10721
+      }
+    },
+    "reader_trail_placement_changes": 0
+  },
+  "checked_reader_chapters": [
+    39101,
+    13904,
+    13918,
+    1933
+  ],
+  "content_validation": {
+    "en": {
+      "checked": {
+        "units": 38,
+        "text_units": 37,
+        "web_paragraphs": 4177,
+        "visible_web_paragraphs": 4177,
+        "client_text_fields": 4114,
+        "client_literal": 4114,
+        "battle_lines": 19,
+        "gameplay_only": 1,
+        "matched_trails": 9,
+        "trail_fields": 65,
+        "trail_documents": 7,
+        "independent_lines": 24,
+        "anecdote_extra_fields": 42
+      },
+      "historical_units": 37,
+      "existing_gameplay_only": [
+        1390409
+      ],
+      "prior_reader_variants": [],
+      "prior_document_variants": [],
+      "historical_source_ref": "ab56a8d8",
+      "current_source_ref": "a4162022845a",
+      "new_unresolved_differences": 0
+    },
+    "ja": {
+      "checked": {
+        "units": 38,
+        "text_units": 37,
+        "web_paragraphs": 4180,
+        "visible_web_paragraphs": 4180,
+        "client_text_fields": 4116,
+        "client_literal": 4116,
+        "battle_lines": 19,
+        "gameplay_only": 1,
+        "matched_trails": 9,
+        "trail_fields": 65,
+        "trail_documents": 7,
+        "independent_lines": 24,
+        "anecdote_extra_fields": 42
+      },
+      "historical_units": 37,
+      "existing_gameplay_only": [
+        1390409
+      ],
+      "prior_reader_variants": [
+        {
+          "chapter": 13904,
+          "episode": 1390407,
+          "script_or_plot_group": "315611",
+          "step": 99
+        },
+        {
+          "chapter": 1933,
+          "episode": 193301,
+          "script_or_plot_group": "305401",
+          "step": 305401020
+        },
+        {
+          "chapter": 1933,
+          "episode": 193301,
+          "script_or_plot_group": "305401",
+          "step": 305401021
+        },
+        {
+          "chapter": 1933,
+          "episode": 193305,
+          "script_or_plot_group": "305405",
+          "step": 305405049
+        }
+      ],
+      "prior_document_variants": [
+        3910117,
+        3910119
+      ],
+      "historical_source_ref": "ab56a8d8",
+      "current_source_ref": "a4162022845a",
+      "new_unresolved_differences": 0
+    },
+    "ko": {
+      "checked": {
+        "units": 38,
+        "text_units": 37,
+        "web_paragraphs": 4179,
+        "visible_web_paragraphs": 4179,
+        "client_text_fields": 4115,
+        "client_literal": 4115,
+        "battle_lines": 19,
+        "gameplay_only": 1,
+        "matched_trails": 9,
+        "trail_fields": 65,
+        "trail_documents": 7,
+        "independent_lines": 24,
+        "anecdote_extra_fields": 42
+      },
+      "historical_units": 37,
+      "existing_gameplay_only": [
+        1390409
+      ],
+      "prior_reader_variants": [
+        {
+          "chapter": 39101,
+          "episode": 3910103,
+          "script_or_plot_group": "203906",
+          "step": 14
+        },
+        {
+          "chapter": 13904,
+          "episode": 1390401,
+          "script_or_plot_group": "315601",
+          "step": 38
+        },
+        {
+          "chapter": 13918,
+          "episode": 1391804,
+          "script_or_plot_group": "315706",
+          "step": 16
+        },
+        {
+          "chapter": 1933,
+          "episode": 193303,
+          "script_or_plot_group": "305403",
+          "step": 305403032
+        }
+      ],
+      "prior_document_variants": [],
+      "historical_source_ref": "ab56a8d8",
+      "current_source_ref": "a4162022845a",
+      "new_unresolved_differences": 0
+    },
+    "zh-TW": {
+      "checked": {
+        "units": 38,
+        "text_units": 37,
+        "web_paragraphs": 4179,
+        "visible_web_paragraphs": 4179,
+        "client_text_fields": 4115,
+        "client_literal": 4115,
+        "battle_lines": 19,
+        "gameplay_only": 1,
+        "matched_trails": 9,
+        "trail_fields": 65,
+        "trail_documents": 7,
+        "independent_lines": 24,
+        "anecdote_extra_fields": 42
+      },
+      "historical_units": 37,
+      "existing_gameplay_only": [
+        1390409
+      ],
+      "prior_reader_variants": [],
+      "prior_document_variants": [],
+      "historical_source_ref": "ab56a8d8",
+      "current_source_ref": "a4162022845a",
+      "new_unresolved_differences": 0
+    }
+  },
+  "trail_alignment_per_locale": {
+    "matched": 9,
+    "mismatches": 0,
+    "extra_in_client": [],
+    "element_owner_mismatches": 0
+  },
+  "additional_per_locale": {
+    "chapters": 2,
+    "units": 6,
+    "documents": 5,
+    "trailer_subtitles": 29,
+    "trails": 0
+  },
+  "mode_notes_per_locale": {
+    "stage_bindings": 6,
+    "distinct_descriptions": 5,
+    "race_descriptions": 8
+  },
+  "retained_4_0_coverage": "../../story_global_4_0/coverage.json",
+  "first_publication": "ab56a8d8",
+  "passed": true,
+  "repository_links": {
+    "markdown_files_checked": 764,
+    "readme_files_checked": 21,
+    "relative_links_checked": 13552,
+    "anchor_links_checked": 8270,
+    "broken_links": []
+  }
+}

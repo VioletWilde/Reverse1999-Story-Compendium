@@ -37,14 +37,11 @@
       3210505,
       3210506
     ],
-    "extra_in_uttu": [],
-    "placement_follows_unlock_on_uttu": 18,
     "reader_placements_preserved": 620,
     "added": {
       "matched": 27,
       "mismatches": 0,
-      "extra_in_client": [],
-      "extra_in_uttu": []
+      "extra_in_client": []
     },
     "client_only_sonnet_text": [
       3130501,
@@ -80,10 +77,10 @@
   },
   "reader_editions": {
     "en": {
-      "chapters": 146,
-      "episodes": 1597,
+      "chapters": 148,
+      "episodes": 1603,
       "trails": 647,
-      "html_anchors": 1626,
+      "html_anchors": 1632,
       "trail_options": 324,
       "old_anchors_lost": 0,
       "old_trail_ids_lost": 0,
@@ -91,10 +88,10 @@
       "missing_navigation": []
     },
     "ja": {
-      "chapters": 145,
-      "episodes": 1593,
+      "chapters": 147,
+      "episodes": 1599,
       "trails": 647,
-      "html_anchors": 1622,
+      "html_anchors": 1628,
       "trail_options": 324,
       "old_anchors_lost": 0,
       "old_trail_ids_lost": 0,
@@ -102,10 +99,10 @@
       "missing_navigation": []
     },
     "ko": {
-      "chapters": 145,
-      "episodes": 1593,
+      "chapters": 147,
+      "episodes": 1599,
       "trails": 647,
-      "html_anchors": 1622,
+      "html_anchors": 1628,
       "trail_options": 324,
       "old_anchors_lost": 0,
       "old_trail_ids_lost": 0,
@@ -113,10 +110,10 @@
       "missing_navigation": []
     },
     "zh-TW": {
-      "chapters": 145,
-      "episodes": 1593,
+      "chapters": 147,
+      "episodes": 1599,
       "trails": 647,
-      "html_anchors": 1622,
+      "html_anchors": 1628,
       "trail_options": 324,
       "old_anchors_lost": 0,
       "old_trail_ids_lost": 0,
@@ -125,8 +122,11 @@
     }
   },
   "repository_links": {
-    "markdown_files": 754,
-    "relative_links": 13431,
+    "markdown_files": 764,
+    "relative_links": 13552,
     "broken_links": []
-  }
+  },
+  "reader_counts_include": [
+    "../story_global_3_9/supplement_20261222/validation.json"
+  ]
 }

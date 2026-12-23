@@ -1,0 +1,600 @@
+{
+  "edition": "Global",
+  "content_version": "3.9",
+  "client_source": "4.0.0",
+  "original_index": "../episode_bindings.json",
+  "scope": "Current reader IDs for the 3.9 event, both character stories, anecdote, five event documents and trailer. IDs 1392401–1392405 and 90003201 are editorial reader anchors.",
+  "chapters": [
+    {
+      "chapter_id": 39101,
+      "category": "activity",
+      "title_key": "language_10132073",
+      "titles": {
+        "en": "Rekindled! Games of the Summer-Gold Sea",
+        "ja": "再燃！流金の海にて",
+        "ko": "다시 타올라라, 황금빛 바다여!",
+        "zh-TW": "重燃！流金之海"
+      },
+      "episodes": [
+        {
+          "episode_id": 3910101,
+          "scripts": [
+            "203901",
+            "203902"
+          ],
+          "trails": [
+            3910101
+          ],
+          "title_key": "language_10132077",
+          "subtitle_key": "language_10132078",
+          "binding": "episode",
+          "battle_dialog_groups": [
+            119391010
+          ]
+        },
+        {
+          "episode_id": 3910102,
+          "scripts": [
+            "203903",
+            "203904"
+          ],
+          "trails": [
+            3910104
+          ],
+          "title_key": "language_10132079",
+          "subtitle_key": "language_10132080",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910103,
+          "scripts": [
+            "203905",
+            "203906"
+          ],
+          "trails": [],
+          "title_key": "language_10132081",
+          "subtitle_key": "language_10132082",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910104,
+          "scripts": [
+            "203907"
+          ],
+          "trails": [
+            3910105
+          ],
+          "title_key": "language_10132083",
+          "subtitle_key": "language_10132084",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910105,
+          "scripts": [
+            "203908",
+            "203909"
+          ],
+          "trails": [
+            3910107,
+            3910108
+          ],
+          "title_key": "language_10132085",
+          "subtitle_key": "language_10132086",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910106,
+          "scripts": [
+            "203910"
+          ],
+          "trails": [
+            3910117
+          ],
+          "title_key": "language_10132087",
+          "subtitle_key": "language_10132088",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910107,
+          "scripts": [
+            "203911",
+            "203912"
+          ],
+          "trails": [
+            3910118
+          ],
+          "title_key": "language_10132089",
+          "subtitle_key": "language_10132090",
+          "binding": "episode",
+          "battle_dialog_groups": [],
+          "continuation": {
+            "table": "243_const",
+            "activity_id": 13921,
+            "key": 4,
+            "script": "203912",
+            "archive_episode_id": 3910107
+          }
+        },
+        {
+          "episode_id": 3910108,
+          "scripts": [
+            "203913"
+          ],
+          "trails": [],
+          "title_key": "language_10132091",
+          "subtitle_key": "language_10132092",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910109,
+          "scripts": [
+            "203914",
+            "203915"
+          ],
+          "trails": [],
+          "title_key": "language_10132093",
+          "subtitle_key": "language_10132094",
+          "binding": "episode",
+          "battle_dialog_groups": [
+            119391050
+          ]
+        },
+        {
+          "episode_id": 3910110,
+          "scripts": [
+            "203916"
+          ],
+          "trails": [],
+          "title_key": "language_10132095",
+          "subtitle_key": "language_10132096",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910111,
+          "scripts": [
+            "203917",
+            "203918"
+          ],
+          "trails": [],
+          "title_key": "language_10037029",
+          "subtitle_key": "language_10132097",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910112,
+          "scripts": [
+            "203919",
+            "203920"
+          ],
+          "trails": [
+            3910119
+          ],
+          "title_key": "language_10132098",
+          "subtitle_key": "language_10132099",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910113,
+          "scripts": [
+            "203921"
+          ],
+          "trails": [],
+          "title_key": "language_10132100",
+          "subtitle_key": "language_10132101",
+          "binding": "episode",
+          "battle_dialog_groups": [
+            119395080
+          ]
+        },
+        {
+          "episode_id": 3910114,
+          "scripts": [
+            "203922"
+          ],
+          "trails": [],
+          "title_key": "language_10132102",
+          "subtitle_key": "language_10132103",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        },
+        {
+          "episode_id": 3910115,
+          "scripts": [
+            "203923"
+          ],
+          "trails": [
+            3910120
+          ],
+          "title_key": "language_10132104",
+          "subtitle_key": "language_10132105",
+          "binding": "episode",
+          "battle_dialog_groups": []
+        }
+      ]
+    },
+    {
+      "chapter_id": 13904,
+      "category": "character",
+      "title_key": "language_10132074",
+      "titles": {
+        "en": "Of Mortals and Immortality",
+        "ja": "凡人か、英雄か",
+        "ko": "필멸자, 혹은 영웅",
+        "zh-TW": "凡人或英雄"
+      },
+      "episodes": [
+        {
+          "episode_id": 1390401,
+          "scripts": [
+            "315601"
+          ],
+          "trails": [],
+          "title_key": "language_10134254",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390402,
+          "scripts": [
+            "315602"
+          ],
+          "trails": [],
+          "title_key": "language_10134255",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390403,
+          "scripts": [
+            "315603",
+            "315604"
+          ],
+          "trails": [],
+          "title_key": "language_10134256",
+          "binding": "activity220_episode",
+          "gameplay_id": 39001,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390404,
+          "scripts": [
+            "315605",
+            "315606"
+          ],
+          "trails": [],
+          "title_key": "language_10134257",
+          "binding": "activity220_episode",
+          "gameplay_id": 39002,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390405,
+          "scripts": [
+            "315607",
+            "315608"
+          ],
+          "trails": [],
+          "title_key": "language_10134258",
+          "binding": "activity220_episode",
+          "gameplay_id": 39003,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390406,
+          "scripts": [
+            "315609",
+            "315610"
+          ],
+          "trails": [],
+          "title_key": "language_10134259",
+          "binding": "activity220_episode",
+          "gameplay_id": 39004,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390407,
+          "scripts": [
+            "315611"
+          ],
+          "trails": [],
+          "title_key": "language_10134260",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390408,
+          "scripts": [
+            "315612"
+          ],
+          "trails": [],
+          "title_key": "language_10134261",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1390409,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10134262",
+          "binding": "activity220_episode",
+          "gameplay_id": 39005,
+          "gameplay_only": true
+        }
+      ]
+    },
+    {
+      "chapter_id": 13918,
+      "category": "character",
+      "title_key": "language_10132076",
+      "titles": {
+        "en": "Of All Ripples, the Quietest",
+        "ja": "この世における<nobr>最小のさざ波</nobr>",
+        "ko": "세상에서 가장 작은 물결",
+        "zh-TW": "世界上最小的漣漪"
+      },
+      "episodes": [
+        {
+          "episode_id": 1391801,
+          "scripts": [
+            "315701"
+          ],
+          "trails": [],
+          "title_key": "language_10134263",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391802,
+          "scripts": [
+            "315702",
+            "315703"
+          ],
+          "trails": [],
+          "title_key": "language_10134264",
+          "binding": "activity220_episode",
+          "gameplay_id": 101,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391803,
+          "scripts": [
+            "315704"
+          ],
+          "trails": [],
+          "title_key": "language_10134265",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391804,
+          "scripts": [
+            "315705",
+            "315706"
+          ],
+          "trails": [],
+          "title_key": "language_10134266",
+          "binding": "activity220_episode",
+          "gameplay_id": 102,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391805,
+          "scripts": [
+            "315707",
+            "315708"
+          ],
+          "trails": [],
+          "title_key": "language_10134267",
+          "binding": "activity220_episode",
+          "gameplay_id": 103,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391806,
+          "scripts": [
+            "315709",
+            "315710"
+          ],
+          "trails": [],
+          "title_key": "language_10134268",
+          "binding": "activity220_episode",
+          "gameplay_id": 104,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391807,
+          "scripts": [
+            "315711"
+          ],
+          "trails": [],
+          "title_key": "language_10134269",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        },
+        {
+          "episode_id": 1391808,
+          "scripts": [
+            "315712"
+          ],
+          "trails": [],
+          "title_key": "language_10134270",
+          "binding": "activity220_episode",
+          "gameplay_id": 0,
+          "gameplay_only": false
+        }
+      ]
+    },
+    {
+      "chapter_id": 1933,
+      "category": "anecdote",
+      "title_key": "language_10133286",
+      "titles": {
+        "en": "Broadcast to the World",
+        "ja": "世界に届く声",
+        "ko": "세계로",
+        "zh-TW": "流行於世界"
+      },
+      "episodes": [
+        {
+          "episode_id": 193301,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10132251",
+          "subtitle_key": "language_10132692",
+          "plot_group": 305401,
+          "binding": "hero_story_plot_group"
+        },
+        {
+          "episode_id": 193302,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10132252",
+          "subtitle_key": "language_10132692",
+          "plot_group": 305402,
+          "binding": "hero_story_plot_group"
+        },
+        {
+          "episode_id": 193303,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10132253",
+          "subtitle_key": "language_10132692",
+          "plot_group": 305403,
+          "binding": "hero_story_plot_group"
+        },
+        {
+          "episode_id": 193304,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10094155",
+          "subtitle_key": "language_10132692",
+          "plot_group": 305404,
+          "binding": "hero_story_plot_group"
+        },
+        {
+          "episode_id": 193305,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10132254",
+          "subtitle_key": "language_10132692",
+          "plot_group": 305405,
+          "binding": "hero_story_plot_group"
+        },
+        {
+          "episode_id": 193306,
+          "scripts": [],
+          "trails": [],
+          "title_key": "language_10132255",
+          "subtitle_key": "language_10132692",
+          "plot_group": 305406,
+          "binding": "hero_story_plot_group"
+        }
+      ]
+    },
+    {
+      "chapter_id": 13924,
+      "category": "other",
+      "title_key": "language_10132730",
+      "titles": {
+        "en": "A Glimpse of the Legend",
+        "ja": "垣間見る伝説の先",
+        "ko": "서사시가 보이는 곳",
+        "zh-TW": "可窺史詩之處"
+      },
+      "episodes": [
+        {
+          "episode_id": 1392401,
+          "scripts": [],
+          "trails": [],
+          "binding": "activity125",
+          "activity_id": 13924,
+          "document_number": 1,
+          "title_key": "language_10133795",
+          "body_key": "language_10133796"
+        },
+        {
+          "episode_id": 1392402,
+          "scripts": [],
+          "trails": [],
+          "binding": "activity125",
+          "activity_id": 13924,
+          "document_number": 2,
+          "title_key": "language_10133797",
+          "body_key": "language_10133798"
+        },
+        {
+          "episode_id": 1392403,
+          "scripts": [],
+          "trails": [],
+          "binding": "activity125",
+          "activity_id": 13924,
+          "document_number": 3,
+          "title_key": "language_10133799",
+          "body_key": "language_10133800"
+        },
+        {
+          "episode_id": 1392404,
+          "scripts": [],
+          "trails": [],
+          "binding": "activity125",
+          "activity_id": 13924,
+          "document_number": 4,
+          "title_key": "language_10133801",
+          "body_key": "language_10133802"
+        },
+        {
+          "episode_id": 1392405,
+          "scripts": [],
+          "trails": [],
+          "binding": "activity125",
+          "activity_id": 13924,
+          "document_number": 5,
+          "title_key": "language_10133803",
+          "body_key": "language_10133804"
+        }
+      ]
+    },
+    {
+      "chapter_id": 900032,
+      "category": "other",
+      "title_key": null,
+      "titles": {
+        "en": "Version 3.9 Trailer",
+        "ja": "Ver.3.9 PV",
+        "ko": "3.9 버전 PV",
+        "zh-TW": "3.9 版本預告"
+      },
+      "episodes": [
+        {
+          "episode_id": 90003201,
+          "binding": "activity",
+          "activity_ids": [
+            13901,
+            13902
+          ],
+          "title_key": "language_10132073",
+          "scripts": [
+            "203900"
+          ],
+          "trails": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # 900030 · Stories of Collectibles
 
 <!-- reading-navigation:start -->
-[Previous chapter：Sonata of a Falcon](900027-Sonata%20of%20a%20Falcon.md) · [Story index](../README.md) · [Next chapter：Version 4.0 Trailers](900031-Version%204.0%20Trailers.md)
+[Previous chapter：Sonata of a Falcon](900027-Sonata%20of%20a%20Falcon.md) · [Story index](../README.md) · [Next chapter：A Glimpse of the Legend](13924-A%20Glimpse%20of%20the%20Legend.md)
 <!-- reading-navigation:end -->
 
 - Story units：`2`
@@ -137,5 +137,5 @@ The crystal refracts thousands of images of the world, and you once wandered thr
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：Sonata of a Falcon](900027-Sonata%20of%20a%20Falcon.md) · [Story index](../README.md) · [Next chapter：Version 4.0 Trailers](900031-Version%204.0%20Trailers.md)
+[Previous chapter：Sonata of a Falcon](900027-Sonata%20of%20a%20Falcon.md) · [Story index](../README.md) · [Next chapter：A Glimpse of the Legend](13924-A%20Glimpse%20of%20the%20Legend.md)
 <!-- reading-navigation:end -->

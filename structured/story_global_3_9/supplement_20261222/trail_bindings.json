@@ -1,0 +1,148 @@
+{
+  "content_version": "3.9",
+  "configuration_source": "4.0.0",
+  "historical_fields": "historical_evidence_3_9.json",
+  "trails": [
+    {
+      "element_id": 3910101,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910101,
+      "owner_episode_id": 3910101,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910000,
+      "unlock_condition": "EpisodeFinish=3910101",
+      "title_key": "language_10132110",
+      "description_key": "language_10132111",
+      "button_keys": [
+        "language_10105131"
+      ]
+    },
+    {
+      "element_id": 3910104,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910102,
+      "owner_episode_id": 3910102,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910001,
+      "unlock_condition": "EpisodeFinish=3910102",
+      "title_key": "language_10132112",
+      "description_key": "language_10132113",
+      "button_keys": [
+        "language_10132114"
+      ]
+    },
+    {
+      "element_id": 3910105,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910104,
+      "owner_episode_id": 3910104,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910002,
+      "unlock_condition": "EpisodeFinish=3910104",
+      "title_key": "language_10132115",
+      "description_key": "language_10132116",
+      "button_keys": [
+        "language_10115951"
+      ]
+    },
+    {
+      "element_id": 3910107,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910105,
+      "owner_episode_id": 3910105,
+      "interaction_type": 18,
+      "parameter": "68",
+      "fragment_id": 0,
+      "unlock_condition": "EpisodeFinish=3910105",
+      "title_key": "language_10132117",
+      "description_key": "language_10132118",
+      "button_keys": [
+        "language_10120917"
+      ],
+      "dialogue_group": 68,
+      "first_visible_step": 68001,
+      "visible_steps": 10
+    },
+    {
+      "element_id": 3910108,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910105,
+      "owner_episode_id": 3910105,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910003,
+      "unlock_condition": "EpisodeFinish=3910105",
+      "title_key": "language_10132119",
+      "description_key": "language_10132120",
+      "button_keys": [
+        "language_10132121"
+      ]
+    },
+    {
+      "element_id": 3910117,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910106,
+      "owner_episode_id": 3910106,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910004,
+      "unlock_condition": "EpisodeFinish=3910106",
+      "title_key": "language_10132122",
+      "description_key": "language_10132123",
+      "button_keys": [
+        "language_10132124"
+      ]
+    },
+    {
+      "element_id": 3910118,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910107,
+      "owner_episode_id": 3910107,
+      "interaction_type": 18,
+      "parameter": "69",
+      "fragment_id": 0,
+      "unlock_condition": "EpisodeFinish=3910107",
+      "title_key": "language_10132125",
+      "description_key": "language_10132126",
+      "button_keys": [
+        "language_10132127"
+      ],
+      "dialogue_group": 69,
+      "first_visible_step": 69001,
+      "visible_steps": 14
+    },
+    {
+      "element_id": 3910119,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910112,
+      "owner_episode_id": 3910112,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910005,
+      "unlock_condition": "EpisodeFinish=3910112",
+      "title_key": "language_10132128",
+      "description_key": "language_10132129",
+      "button_keys": [
+        "language_10132130"
+      ]
+    },
+    {
+      "element_id": 3910120,
+      "chapter_id": 39101,
+      "reader_episode_id": 3910115,
+      "owner_episode_id": 3910115,
+      "interaction_type": 1,
+      "parameter": "",
+      "fragment_id": 3910006,
+      "unlock_condition": "EpisodeFinish=3910115",
+      "title_key": "language_10132131",
+      "description_key": "language_10132132",
+      "button_keys": [
+        "language_10132133"
+      ]
+    }
+  ]
+}

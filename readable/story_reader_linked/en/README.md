@@ -4,13 +4,15 @@
 
 The client resource baseline is international version 4.0. The CN and international editions follow different release schedules; chapters awaiting international release are outside the current international coverage. All choices and responses are included, with text variants in collapsible sections.
 
-**146 chapters, 1,597 story units, and 647 Trails.**
+**148 chapters, 1,603 story units, and 647 Trails.**
 
 [November 23, 2026 update](../../../structured/story_reader_completion_20261123/README.md)
 
 [November 25, 2026 text corrections](../../../structured/story_reader_proofreading_20261125/README.md)
 
 [Global 4.0 update · December 22, 2026](../../../structured/story_global_4_0/README.md)
+
+[Version 3.9 supplement · Preview and event documents](../../../structured/story_global_3_9/supplement_20261222/README.md)
 
 ## Main Story (18)
 
@@ -154,7 +156,7 @@ The client resource baseline is international version 4.0. The CN and internatio
 - [1911 · Finding Xavier](anecdote/1911-Eagle.md) — 8 · 0
 - [1910 · The Winds of Juhalerat](anecdote/1910-The%20Winds%20of%20Juhalerat.md) — 8 · 0
 
-## Other Stories (14)
+## Other Stories (16)
 
 - [900003 · From the Depths of Space](other/900003-From%20the%20Depths%20of%20Space.md) — 9 · 0
 - [900017 · A Night Visit to the Lake](other/900017-A%20Night%20Visit%20to%20the%20Lake.md) — 4 · 0
@@ -169,6 +171,8 @@ The client resource baseline is international version 4.0. The CN and internatio
 - [900026 · Corner of the Otherworld](other/900026-Corner%20of%20the%20Otherworld.md) — 27 · 0
 - [900027 · Sonata of a Falcon](other/900027-Sonata%20of%20a%20Falcon.md) — 1 · 0
 - [900030 · Stories of Collectibles](other/900030-Stories%20of%20Collectibles.md) — 2 · 0
+- [13924 · A Glimpse of the Legend](other/13924-A%20Glimpse%20of%20the%20Legend.md) — 5 · 0
+- [900032 · Version 3.9 Trailer](other/900032-Version%203.9%20Trailer.md) — 1 · 0
 - [900031 · Version 4.0 Trailers](other/900031-Version%204.0%20Trailers.md) — 2 · 0
 
 ## Standalone Trails (2)

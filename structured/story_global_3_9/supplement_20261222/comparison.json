@@ -1,0 +1,139 @@
+{
+  "source_versions": [
+    "3.9.0",
+    "4.0.0"
+  ],
+  "full_previous_config_available": false,
+  "baseline": "Windows Global 3.9, 2026-11-10. Counts describe the complete named tables. Only recorded columns are compared. A net change is not an insert count.",
+  "table_counts": {
+    "activity": {
+      "3.9": 701,
+      "4.0": 738,
+      "net_change": 37
+    },
+    "activity220_episode": {
+      "3.9": 116,
+      "4.0": 135,
+      "net_change": 19
+    },
+    "chapter": {
+      "3.9": 347,
+      "4.0": 353,
+      "net_change": 6
+    },
+    "chapter_map_element": {
+      "3.9": 676,
+      "4.0": 703,
+      "net_change": 27
+    },
+    "chapter_map_element_dialog": {
+      "3.9": 2277,
+      "4.0": 2357,
+      "net_change": 80
+    },
+    "chapter_map_fragment": {
+      "3.9": 408,
+      "4.0": 438,
+      "net_change": 30
+    },
+    "dialog": {
+      "3.9": 92,
+      "4.0": 100,
+      "net_change": 8
+    },
+    "dialog_group": {
+      "3.9": 92,
+      "4.0": 100,
+      "net_change": 8
+    },
+    "dialog_step": {
+      "3.9": 1167,
+      "4.0": 1281,
+      "net_change": 114
+    },
+    "episode": {
+      "3.9": 4345,
+      "4.0": 4416,
+      "net_change": 71
+    },
+    "handbook_story_group": {
+      "3.9": 300,
+      "4.0": 331,
+      "net_change": 31
+    },
+    "hero_story": {
+      "3.9": 33,
+      "4.0": 34,
+      "net_change": 1
+    },
+    "hero_story_plot": {
+      "3.9": 5245,
+      "4.0": 5796,
+      "net_change": 551
+    },
+    "hero_story_plot_group": {
+      "3.9": 58,
+      "4.0": 64,
+      "net_change": 6
+    },
+    "hero_story_mode_v3a9_item_new": {
+      "3.9": 4,
+      "4.0": 4,
+      "net_change": 0
+    },
+    "hero_story_mode_v3a9_base": {
+      "3.9": 6,
+      "4.0": 6,
+      "net_change": 0
+    },
+    "hero_story_mode_v3a9_item": {
+      "3.9": 16,
+      "4.0": 16,
+      "net_change": 0
+    },
+    "hero_story_mode_v3a9_item_new_star": {
+      "3.9": 3,
+      "4.0": 3,
+      "net_change": 0
+    }
+  },
+  "unique_historical_rows": {
+    "chapter": 2,
+    "episode": 15,
+    "activity": 2,
+    "hero_story": 1,
+    "chapter_map_element": 9,
+    "chapter_map_fragment": 1,
+    "hero_story_plot_group": 6,
+    "hero_story_plot": 39,
+    "activity220_episode": 17
+  },
+  "unique_historical_fields": 864,
+  "compared_english_gameplay_rows": {
+    "hero_story_mode_v3a9_item_new": 4,
+    "hero_story_mode_v3a9_base": 6,
+    "hero_story_mode_v3a9_item": 7,
+    "hero_story_mode_v3a9_item_new_star": 3
+  },
+  "compared_language_keys": {
+    "en": 19,
+    "ja": 3,
+    "ko": 3,
+    "zh-TW": 3
+  },
+  "comparisons": {
+    "matched_fields": 862,
+    "localized_time_fields": 2,
+    "shifted_role_fields": 68
+  },
+  "unexplained_differences": [],
+  "schema_notes": {
+    "activity220_episode": "All 17 observed rows match after mapping the first ten recorded 3.9 columns to 4.0 columns 0–5 and 7–10. Index 6 in the 4.0 rows is zero for this selection. The historical record printed only the first ten columns and does not establish the full earlier row width.",
+    "hero_story_plot": "Row 305401003 changed from the literal 10:14 to language_10135762. All four language values resolve to 10:14."
+  },
+  "recovered_script_index_entries": [
+    "203912"
+  ],
+  "historical_story_scripts": 2281,
+  "current_story_scripts": 2361
+}

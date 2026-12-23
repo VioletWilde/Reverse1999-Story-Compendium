@@ -18,23 +18,6 @@
     "hero_story_plot": 7096,
     "handbook_story_chapter": 56
   },
-  "uttu_4_2_map_verification": {
-    "chapter_map_elements_4_2": 22,
-    "uttu_candidates_matched": 22,
-    "mismatches": 0,
-    "extra_in_client_not_uttu": [],
-    "extra_in_uttu_not_client": [],
-    "documents": 14,
-    "dialogue_groups": 4,
-    "dialogue_lines": 71,
-    "choices_with_responses": 13,
-    "standalone_groups": 2,
-    "standalone_lines": 35,
-    "map_only": [
-      3140301,
-      3140401
-    ]
-  },
   "pre_4_2_changes": {
     "chapter_map_element_changed_vs_4_0": 0,
     "chapter_map_element_changed_vs_4_1": 0,
@@ -174,7 +157,6 @@
   },
   "cn_reader_4_2": {
     "new_ids": 22,
-    "uttu_ids": 684,
     "local_only": [
       1011401,
       1011601,
@@ -186,7 +168,6 @@
       3210505,
       3210506
     ],
-    "uttu_only": [],
     "old_ids_with_client_text_differences": [
       1011001,
       1811401,

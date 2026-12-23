@@ -14,3 +14,5 @@
 4.1 配置还用于复核旧章中的独立对话小径。`standalone_trails_pre_4_1.json` 保留 59 条小径的元素、对话组和原始步骤，其中 16 条补入正文，43 条改回该元素实际引用的对话。《入雅典记》另有 3 条候选记录，解锁条件指向《翡冷翠之春》，引用的台词则与《复乐园》重复，暂待游戏内核对。
 
 旧篇目的正文和关卡修订见 [Issue #2 修订记录](../story_reader_corrections/README.md)。后续补录见 [2026-11-23 补录说明](../story_reader_completion_20261123/README.md)，当前数量与目录检查见 [阅读目录校验](../../readable/story_reader_linked/validation.json)。
+
+- [《亚特兰蒂斯谋杀案》版本预告](../../readable/story_reader_linked/zh-CN/other/900034-4.1%20版本预告.md)按本目录脚本 `204100` 收录 28 条简中字幕。序章 `100011`、`100012` 各三句台词已见于[《此即明日》第二节](../../readable/story_reader_linked/zh-CN/mainline/301-此即明日.md#episode-30102)的现有分支。
